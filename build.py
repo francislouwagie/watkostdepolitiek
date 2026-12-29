@@ -198,6 +198,10 @@ for _asm, _votes in VOTES_BY_ASSEMBLY.items():
 # Portretfoto's (Wikimedia-hoofdbeelden) per slug; ontbreekt het bestand of
 # de slug, dan rendert de site een monogram (zie README, "Portretfoto's").
 PHOTOS = load_json("photos.json") if (DATA / "photos.json").exists() else {}
+# Partijkleuren en -logo's voor de partijblokken van de assemblees en de
+# partijpagina's (zie data/parties.json; logo's uitsluitend echte
+# partijlogo's van Wikimedia Commons, anders een lettertegel).
+PARTIES = load_json("parties.json")["parties"] if (DATA / "parties.json").exists() else {}
 
 PEOPLE = []
 for f in sorted(DATA.glob("people-*.json")):
@@ -400,6 +404,40 @@ def party_total(gov_id, count):
     het partijtotaal is zetels × het pakket per jaar; de partijtotalen van
     een assemblee tellen exact op tot haar personal_total."""
     return PACKAGES[gov_id]["total_year"] * count
+
+
+def party_info(party):
+    """Kleur- en logogegevens van een partij uit data/parties.json.
+    Onbekende partijen vallen terug op neutraal grijs zonder logo."""
+    return PARTIES.get(party) or {"color": "#9AA0A6"}
+
+
+def party_visual_html(party, full, cls="party-logo"):
+    """Rechterkant van een partijblok of partijpaginakop: het echte
+    partijlogo (Wikimedia Commons, zie data/parties.json), of een
+    lettertegel in de partijkleur waar geen vrij logo bestaat. Nooit een
+    verzonnen of nagemaakt beeldmerk; 'Onafhankelijk' krijgt niets."""
+    info = party_info(party)
+    logo = info.get("logo")
+    if logo:
+        src = rel_href(full, logo["file"])
+        return (f'<img class="{cls}" src="{src}" alt="{esc(party)}" '
+                f'loading="lazy">')
+    if info.get("tile"):
+        return (f'<span class="party-tile" style="background:{esc(info["color"])}" '
+                f'aria-hidden="true">{esc(info["tile"])}</span>')
+    return ""
+
+
+def party_logo_credit_html(party):
+    """Bronvermelding van het partijlogo op de partijpagina (zelfde
+    conventie als bij de portretfoto's)."""
+    logo = party_info(party).get("logo")
+    if not logo:
+        return ""
+    return (f'<p class="logo-credit">Logo: <a href="{esc(logo["page"])}" '
+            f'rel="noopener">{esc(logo.get("credit") or "Wikimedia Commons")}</a>'
+            f' / {esc(logo.get("license", ""))}</p>')
 
 
 def sources_html(sources):
@@ -1286,10 +1324,16 @@ def build_government(gov, lang):
         for g in party_groups(gov["id"]):
             href = rel_href(full, LANG_PREFIX[lang] + party_path(gov["id"], g["party"]))
             chip = camp_chip({"camp": g["camp"]}, lang) if g["camp"] else ""
-            parts.append(f'<a class="card party-card" href="{href}"><h3>{esc(g["party"])}</h3>'
+            info = party_info(g["party"])
+            outline = (f' box-shadow:inset 0 0 0 1.5px {esc(info["strip_outline"])};'
+                       if info.get("strip_outline") else "")
+            visual = party_visual_html(g["party"], full)
+            parts.append(f'<a class="card party-card" style="--party:{esc(info["color"])}" href="{href}">'
+                         f'<span class="party-strip" style="background:{esc(info["color"])};{outline}"></span>'
+                         f'<div class="party-card-main"><div class="party-card-text"><h3>{esc(g["party"])}</h3>'
                          f'<p class="party-meta">{len(g["members"])} {esc(t(lang, "seats"))}{chip}</p>'
                          f'<p class="key-figure">{fmt_money(party_total(gov["id"], len(g["members"])))} {esc(t(lang, "per_year"))}</p>'
-                         f'<p class="note">{esc(t(lang, "party_total_note"))}</p></a>')
+                         f'<p class="note">{esc(t(lang, "party_total_note"))}</p></div>{visual}</div></a>')
         parts.append("</div>")
     else:
         members = [p for p in PEOPLE if any(m["gov"] == gov["id"] for m in p["mandates"])]
@@ -1316,12 +1360,23 @@ def build_party_page(gov, group, lang):
     per_member = PACKAGES[gov["id"]]["total_year"]
     total = party_total(gov["id"], len(group["members"]))
     parts = [f'<p class="back-link"><a href="{asm_href}">← {esc(pick(gov["full_name"], lang))}</a></p>']
+    info = party_info(group["party"])
+    visual = party_visual_html(group["party"], full, cls="party-logo party-logo-lg")
+    parts.append(f'<div class="party-head" style="--party:{esc(info["color"])}">'
+                 f'<span class="party-strip" style="background:{esc(info["color"])};'
+                 f'{"box-shadow:inset 0 0 0 1.5px " + esc(info["strip_outline"]) + ";" if info.get("strip_outline") else ""}"></span>'
+                 f'<div class="party-head-main"><div class="party-head-text">')
     parts.append(f"<h1>{esc(group['party'])}</h1>")
     parts.append(f'<p class="stats">{len(group["members"])} {esc(t(lang, "seats"))} · '
                  f'{esc(pick(gov["full_name"], lang))}{chip}</p>')
     parts.append(f'<p class="party-total-line"><strong>{fmt_money(total)}</strong> {esc(t(lang, "per_year"))} '
                  f'<span class="note">({esc(t(lang, "party_total_note"))}: '
                  f'{len(group["members"])} × {fmt_money(per_member)})</span></p>')
+    parts.append(f'</div>{visual}</div>')
+    credit = party_logo_credit_html(group["party"])
+    if credit:
+        parts.append(credit)
+    parts.append("</div>")
     parts.append('<div class="cards">')
     for p in group["members"]:
         parts.append(member_card(p, gov["id"], lang, full))
@@ -1490,6 +1545,19 @@ h3{font-size:1.08rem;font-weight:700}
 .party{font-weight:700;color:var(--red);margin:.2em 0}
 .party-meta{font-weight:600;margin:.2em 0}
 .party-total-line{font-size:1.08rem}
+.party-card{overflow:hidden}
+.party-strip{position:absolute;top:0;left:0;right:0;height:6px}
+.party-card-main{display:flex;gap:14px;align-items:flex-start;justify-content:space-between}
+.party-card-text{min-width:0}
+.party-logo{max-width:104px;max-height:46px;width:auto;height:auto;object-fit:contain;flex:0 0 auto;margin-top:2px}
+.party-logo-lg{max-width:160px;max-height:68px}
+.party-tile{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;color:#fff;font-weight:800;font-size:.95rem;letter-spacing:.02em;flex:0 0 auto;margin-top:2px}
+.party-head{position:relative;overflow:hidden;background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:22px 20px 16px;margin:14px 0 18px}
+.party-head-main{display:flex;gap:16px;align-items:flex-start;justify-content:space-between}
+.party-head-text{min-width:0}
+.party-head h1{margin-top:0}
+.logo-credit{font-size:.75rem;color:var(--muted);margin:.6em 0 0}
+.logo-credit a{color:var(--muted)}
 .back-link a{color:var(--red);text-decoration:none;font-weight:600}
 .role{color:var(--muted)}
 .stats{color:var(--muted)}

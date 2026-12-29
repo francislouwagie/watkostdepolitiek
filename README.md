@@ -450,6 +450,22 @@ leden staan samen op de pagina `onafhankelijk.html`. In `build.py`:
 `build_party_page()`; de ledenkaart zelf is ongewijzigd en gedeeld via
 `member_card()`. Methodologie-versielogboek: v1.6.
 
+**Partijkleuren en -logo's (gebruiker, 29 december 2026).** Elk partijblok
+op de assembleepagina's en de kop van elke partijpagina dragen de
+huiskleur van de partij als smalle strook bovenaan plus rechts het echte
+partijlogo (bescheiden formaat). Kleuren en logo's staan centraal in
+`data/parties.json` (sleutel = partijnaam zoals in de people-data), zodat
+productie en testsite dezelfde waarden gebruiken. Logo's zijn uitsluitend
+echte partijlogo's van Wikimedia Commons (publiek domein of CC0), lokaal
+in `assets/parties/`, met bronpagina en licentie in `parties.json` en een
+bronvermelding onder de kop van de partijpagina. Vlaams Belang (donkerder
+geel `#E9B000` met zwarte omlijning van de strook) is zo visueel te
+onderscheiden van N-VA (geel `#FFCD00`). Team Fouad Ahidar heeft geen vrij
+logo op Commons en krijgt een lettertegel "TFA" in een neutrale kleur;
+Onafhankelijk krijgt bewust geen logo of tegel, alleen de grijze strook.
+Er wordt nooit een logo verzonnen of nagetekend. In `build.py`:
+`party_info()`, `party_visual_html()`, `party_logo_credit_html()`.
+
 ## Lanceerlijst (door de gebruiker zelf te doen)
 
 1. **GitHub-repository aanmaken** (bv. `watkostdepolitiek-website`) en de map

@@ -549,13 +549,29 @@ def pie_chart(parts, lang):
 
 
 # ------------------------------------------------------- dienstwagenlaag
+def lease_color(amount_month):
+    """Kleurverloop op vraag van de gebruiker: de goedkoopste gedocumenteerde
+    lease krijgt een groene balk, de duurste een rode, en alles daartussen
+    schakeringen van geel via oranje naar rood. De tint volgt de positie van
+    de prijs binnen het gedocumenteerde bereik (scale_min_month tot
+    scale_max_month) via een vloeiende HSL-interpolatie (hue 120 = groen
+    naar hue 0 = rood, door geel en oranje heen). Alleen de kleur verandert;
+    balklengte en bedrag blijven de gedeelde schaal volgen."""
+    lo = DIENSTWAGEN["scale_min_month"]
+    hi = DIENSTWAGEN["scale_max_month"]
+    t = 0.0 if hi <= lo else max(0.0, min(1.0, (amount_month - lo) / (hi - lo)))
+    hue = round(120 * (1 - t))
+    return f"linear-gradient(90deg,hsl({hue} 72% 40%),hsl({hue} 82% 50%))"
+
+
 def price_bar(amount_month, lang):
     """Klein prijsbalkje op de ene gedeelde schaal van de hele site:
     100% = scale_max_month (de duurste gedocumenteerde ministerwagen).
-    Het jaarbedrag is een berekening (maand × 12), geen nieuw feit."""
+    Het jaarbedrag is een berekening (maand × 12), geen nieuw feit.
+    De balkkleur volgt het prijsverloop van lease_color()."""
     pct = amount_month / DIENSTWAGEN["scale_max_month"] * 100
     return (f'<div class="price-bar"><div class="price-track">'
-            f'<div class="price-fill" style="width:{pct:.1f}%"></div></div>'
+            f'<div class="price-fill" style="width:{pct:.1f}%;background:{lease_color(amount_month)}"></div></div>'
             f'<p class="price-amounts">{esc(t(lang, "lease_label"))}: {fmt_money(amount_month)} '
             f'{esc(t(lang, "per_month"))} · {fmt_money(round(amount_month * 12, 2))} '
             f'{esc(t(lang, "per_year"))}</p></div>')
@@ -943,6 +959,10 @@ def compare_html(lang, full):
     if lang != "nl":
         parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
     parts.append(f'<p class="note">{esc(pu["note"])}</p></div></div>')
+    parts.append(f'<div class="color-legend"><span>{esc(t(lang, "color_scale_low"))}</span>'
+                 f'<span class="color-strip"></span>'
+                 f'<span>{esc(t(lang, "color_scale_high"))}</span></div>')
+    parts.append(f'<p class="note">{esc(t(lang, "color_scale_note"))}</p>')
     parts.append(f'<p class="note">{esc(t(lang, "scale_note"))}</p>')
     parts.append("</div>")
     return "\n".join(parts)
@@ -1609,6 +1629,8 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .price-track{background:#ececf0;border-radius:999px;height:20px;max-width:520px}
 .price-fill{background:linear-gradient(90deg,var(--red),var(--red-bright));height:100%;border-radius:999px}
 .price-amounts{font-weight:bold;margin:.3em 0}
+.color-legend{display:flex;align-items:center;gap:10px;margin:14px 0 4px;font-size:.85rem;color:var(--muted);max-width:520px}
+.color-strip{flex:1;height:10px;border-radius:999px;background:linear-gradient(90deg,hsl(120 72% 40%),hsl(60 82% 45%),hsl(30 85% 48%),hsl(0 82% 50%))}
 .refusal-block{background:var(--gold-bg);border:1.5px solid var(--gold);border-radius:18px;box-shadow:var(--shadow);padding:16px 20px;margin:22px 0}
 .refusal-block h3{color:var(--gold);margin-top:0}
 .fleet{margin-top:28px}

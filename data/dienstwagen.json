@@ -1,5 +1,6 @@
 {
  "scale_max_month": 2599.89,
+ "scale_min_month": 1424.63,
  "records": {
   "bart-de-wever|federaal": {
    "status": "ja",

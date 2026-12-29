@@ -104,6 +104,17 @@ telling, dus bewust géén chauffeursbedrag per minister).
   site (nu 2599.89, de Audi Q7 van Francken = 100%). Elk balkje toont het
   maand- én jaarbedrag (jaar = maand × 12, een berekening). Komt er een
   duurder gedocumenteerde wagen, dan alleen dit getal aanpassen en herbouwen.
+- `scale_min_month`: de laagste gedocumenteerde lease (nu 1424.63, de Volvo
+  XC90 van Van Peteghem). Samen met `scale_max_month` bepaalt dit het
+  **kleurverloop** van de balkjes (gebruikersvraag 29 december 2026): de
+  balkkleur volgt de positie van de prijs binnen dit bereik, met een
+  vloeiende HSL-interpolatie van groen (hue 120, goedkoopste) via geel en
+  oranje naar rood (hue 0, duurste) — zie `lease_color()` in `build.py`.
+  Alleen de kleur verandert; lengte en bedrag blijven de gedeelde schaal
+  volgen. De duurste balk is dus die van Francken (rood), niet die van
+  Vandenbroucke, zoals de gebruiker aanvankelijk veronderstelde. Bij het
+  vlootoverzicht staat een legenda (`.color-legend` + i18n-sleutels
+  `color_scale_low/high/note`) die het verloop uitlegt.
 - **Weigeringsnota** (`pages.json` → `driver_refusal`, vier talen): "Wat
   kost een chauffeur? De regering wil het niet zeggen". De kost per
   chauffeur wordt uitdrukkelijk niet meegedeeld om privacyredenen (antwoord
@@ -224,7 +235,8 @@ bibliotheken):
   als pillinks. Op mobiel schuift het menu horizontaal en breekt de balk
   netjes om.
 - Alle bestaande elementen zijn mee herstyled en blijven functioneel:
-  prijsbalkjes (rode verloopvulling, pilvorm), schijfdiagrammen,
+  prijsbalkjes (pilvorm; de wagenbalkjes hebben een prijsverloop van
+  groen naar rood, zie de dienstwagenlaag), schijfdiagrammen,
   wagenminiaturen (nog steeds maximaal 3 cm breed), statuschips,
   goudkleurige nota- en weigeringsblokken en de cumul-tabellen.
 

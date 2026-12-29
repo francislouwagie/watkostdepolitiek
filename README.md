@@ -601,6 +601,37 @@ van de gebruiker naar de productiesite verhuisd, als shop met winkelmandje.
   € 5,90 → € 5,90; boven maximum: € 20,09 → € 19,95) en de rapportopbouw in
   NL en FR.
 
+## Beschermlaag tegen kopiëren (gebruiker, 29 december 2026)
+
+Drie delen, samen methodologie **v1.9**:
+
+1. **`robots.txt`** — `build.py` schrijft bij elke bouw een `robots.txt` in
+   de wortel van `dist/` (constante `AI_CRAWLERS` en functie `robots_txt()`
+   in `build.py`). De bekende AI-crawlers en AI-assistentbots (GPTBot,
+   ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, anthropic-ai, CCBot,
+   Google-Extended, PerplexityBot, Perplexity-User, Bytespider, cohere-ai,
+   Meta-ExternalAgent, Meta-ExternalFetcher, Applebot-Extended, Amazonbot,
+   Diffbot, YouBot, MistralAI-User, Timpibot) krijgen expliciet
+   `Disallow: /` voor de hele site. Gewone zoekmachines blijven welkom via
+   `User-agent: *` met `Allow: /` — bewust geen algemene blokkade, de site
+   moet vindbaar blijven. Een commentaarregel in het bestand vermeldt dat de
+   inhoud beschermd is en verwijst voor hergebruik naar het meldadres
+   (melding@watkostdepolitiek.be). Eerlijke grens: robots.txt houdt alleen
+   bots tegen die zich eraan houden.
+2. **Voettekstregel op elke pagina** — i18n-sleutel `footer_rights`, in de
+   `layout()`-voettekst onder `footer_note`, in vier talen: de teksten en de
+   samenstelling van de gegevensverzameling zijn beschermd (auteursrecht en
+   databankenrecht); overname van de verzameling als geheel of van een
+   substantieel deel mag niet zonder toestemming. Er worden bewust géén
+   rechten geclaimd op de kale feiten: die blijven vrij te citeren, met
+   bronvermelding en een link.
+3. **Sectie "Hergebruik en voorwaarden"** in `data/methodology.json` (laatste
+   sectie, vóór het versielogboek), in vier talen: wat wel mag (citeren met
+   bron en link, eigen gebruik), wat niet mag (de verzameling geheel of
+   grotendeels overnemen, systematisch uitlezen om een concurrerend overzicht
+   te bouwen, rapporten verder verspreiden) en bij twijfel contact opnemen.
+   Leesbare, niet-dreigende toon.
+
 ## Lanceerlijst (door de gebruiker zelf te doen)
 
 1. **GitHub-repository aanmaken** (bv. `watkostdepolitiek-website`) en de map

@@ -1114,6 +1114,7 @@ def layout(lang, path_in_lang, title, body, description="", shop_script=False, b
 <footer class="site-footer">
 <div class="wrap">
 <p>{esc(t(lang, 'footer_note'))}</p>
+<p>{esc(t(lang, 'footer_rights'))}</p>
 <p>{esc(t(lang, 'peildatum'))} · <a class="report" href="{mail}">{esc(t(lang, 'report_error'))}</a></p>
 <!-- Meldadres is een placeholder; definitief adres nog te bepalen door de gebruiker. -->
 </div>
@@ -1251,6 +1252,44 @@ SHOP_MAX_CENTS = 1995
 # hoeveel blokken een volledig profiel telt (gevuld tijdens de bouw).
 SHOP_MAX_PIECES = 40
 SHOP_FULL_PIECES = {}
+
+# ------------------------------------------------------------ beschermlaag
+# Beschermlaag tegen kopiëren (beslissing gebruiker, 29 december 2026,
+# methodologie v1.9): build.py schrijft bij elke bouw een robots.txt in de
+# wortel van dist. De bekende AI-crawlers en AI-assistentbots krijgen er
+# expliciet "Disallow: /" voor de hele site; gewone zoekmachines (Googlebot,
+# Bingbot, ...) blijven welkom via de algemene groep met "Allow: /", want de
+# site moet vindbaar blijven. robots.txt houdt alleen bots tegen die zich
+# eraan houden; de juridische kant (geen rechten op de kale feiten, wel op
+# de teksten en de samenstelling van de verzameling) staat in de voettekst
+# van elke pagina (i18n-sleutel footer_rights) en in de methodologiesectie
+# "Hergebruik en voorwaarden".
+AI_CRAWLERS = [
+    "GPTBot", "ChatGPT-User", "OAI-SearchBot",
+    "ClaudeBot", "Claude-User", "anthropic-ai",
+    "CCBot", "Google-Extended", "PerplexityBot", "Perplexity-User",
+    "Bytespider", "cohere-ai", "Meta-ExternalAgent", "Meta-ExternalFetcher",
+    "Applebot-Extended", "Amazonbot", "Diffbot", "YouBot",
+    "MistralAI-User", "Timpibot",
+]
+
+
+def robots_txt():
+    lines = [
+        "# WatKostDePolitiek.be — robots.txt",
+        "# De teksten en de samenstelling van de gegevensverzameling op deze",
+        "# site zijn beschermd (auteursrecht en databankenrecht). Wie de",
+        "# gegevens wil hergebruiken, neemt contact op via het meldadres van",
+        "# de site: melding@watkostdepolitiek.be.",
+        "# AI-crawlers en AI-assistentbots zijn op deze site niet welkom",
+        "# (Disallow: / hieronder). Gewone zoekmachines blijven welkom: er",
+        "# is bewust geen algemene blokkade, de site moet vindbaar blijven.",
+        "",
+    ]
+    for bot in AI_CRAWLERS:
+        lines += [f"User-agent: {bot}", "Disallow: /", ""]
+    lines += ["User-agent: *", "Allow: /", ""]
+    return "\n".join(lines)
 
 
 def shop_block_size(block_key):
@@ -2321,6 +2360,7 @@ def main():
         shutil.rmtree(DIST)
     (DIST / "assets").mkdir(parents=True)
     (DIST / "assets" / "style.css").write_text(CSS, encoding="utf-8")
+    (DIST / "robots.txt").write_text(robots_txt(), encoding="utf-8")
     src_assets = BASE / "assets"
     if src_assets.exists():
         import shutil

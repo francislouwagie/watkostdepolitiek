@@ -188,6 +188,7 @@ CUMUL_OVERVIEW = NEVENMANDATEN["overview"]
 # Stemgedrag: alleen naamstemmingen met een door de assemblee zelf
 # gepubliceerde namenlijst (zie data/stemgedrag.json en
 # files/dataset-stemgedrag.md voor de dekkingsverklaring per assemblee).
+NAMANDAAT = load_json("namandaat.json")
 STEMGEDRAG = load_json("stemgedrag.json") if (DATA / "stemgedrag.json").exists() else {"assemblies": {}}
 VOTES_BY_ASSEMBLY = {a: v.get("votes", []) for a, v in STEMGEDRAG.get("assemblies", {}).items()}
 VOTES_BY_SLUG = {}
@@ -1034,6 +1035,8 @@ def active_section(path_in_lang):
         return "promises"
     if path_in_lang.startswith("burgerkant"):
         return "citizen"
+    if path_in_lang.startswith("na-het-mandaat"):
+        return "aftermandate"
     if path_in_lang.startswith("methodologie"):
         return "methodology"
     if path_in_lang.startswith(("rapport", "voorbeeldrapport")):
@@ -1059,6 +1062,7 @@ def layout(lang, path_in_lang, title, body, description="", shop_script=False, b
         ("totaaloverzicht.html", "totals", t(lang, "nav_totals")),
         ("beloftes.html", "promises", t(lang, "nav_promises")),
         ("burgerkant.html", "citizen", t(lang, "nav_citizen")),
+        ("na-het-mandaat.html", "aftermandate", t(lang, "nav_after_mandate")),
         ("methodologie.html", "methodology", t(lang, "nav_methodology")),
     ]
     nav_html = "".join(
@@ -1701,6 +1705,16 @@ def build_home(lang):
         parts.append(f'<a class="card gov-card" href="{href}"><h3>{esc(pick(gov["name"], lang))}</h3>'
                      f'<p>{gov["mandates"]} {esc(t(lang, "mandates"))} · {gov["persons"]} {esc(t(lang, "persons"))}</p></a>')
     parts.append("</div></section>")
+    # Apart blok, buiten de kerncijfers en de regeringstotalen: de laag
+    # "Na het mandaat" (pensioenen en uittredingsvergoedingen van gewezen
+    # leden) telt niet mee in de cijfers hierboven.
+    nm_href = rel_href(full, LANG_PREFIX[lang] + "na-het-mandaat.html")
+    nm_home_text = {"nl": "Wat ontvangen politici nadat hun mandaat eindigt? De uittredingsvergoedingen en de pensioenen van gewezen leden — de federale pensioenkas betaalde in 2024 € 24,1 miljoen aan pensioenen uit — staan als eigen laag apart van de totalen hierboven.",
+                    "fr": "Que reçoivent les politiciens après la fin de leur mandat? Les indemnités de départ et les pensions des anciens membres — la caisse de pension fédérale a payé 24,1 millions € de pensions en 2024 — forment une couche distincte, séparée des totaux ci-dessus.",
+                    "de": "Was erhalten Politiker, nachdem ihr Mandat endet? Die Austrittsentschädigungen und die Pensionen ehemaliger Mitglieder — die föderale Pensionskasse zahlte 2024 24,1 Mio. € an Pensionen aus — stehen als eigene Schicht getrennt von den obigen Summen.",
+                    "en": "What do politicians receive after their mandate ends? The severance allowances and the pensions of former members — the federal pension fund paid out €24.1 million in pensions in 2024 — form a separate layer, apart from the totals above."}[lang]
+    parts.append(f'<section><h2>{esc(t(lang, "nav_after_mandate"))}</h2><p>{esc(nm_home_text)}</p>'
+                 f'<p><a href="{nm_href}">{esc(t(lang, "nav_after_mandate"))} →</a></p></section>')
     return "\n".join(parts)
 
 
@@ -1737,6 +1751,21 @@ def build_totals(lang):
     parts.append(f'<p>{esc(pick(tot["pct_note"], lang))}</p>')
     parts.append(f'<div class="scope-note"><p><em>{esc(pick(tot["scope_note"], lang))}</em></p></div>')
     parts.append(render_cumul_overview(lang))
+    # Apart gelabeld blok: de pensioenen van gewezen leden horen NIET in
+    # het hoofdtotaal hierboven (dat telt alleen de huidige mandatarissen);
+    # ze staan als eigen laag op de pagina "Na het mandaat".
+    nm_full = LANG_PREFIX[lang] + "totaaloverzicht.html"
+    nm_href = rel_href(nm_full, LANG_PREFIX[lang] + "na-het-mandaat.html")
+    nm_heading = {"nl": "Pensioenen van gewezen leden (niet in het totaal hierboven)",
+                  "fr": "Pensions des anciens membres (pas dans le total ci-dessus)",
+                  "de": "Pensionen ehemaliger Mitglieder (nicht in der obigen Summe)",
+                  "en": "Pensions of former members (not in the total above)"}[lang]
+    nm_text = {"nl": "De pensioenen van gewezen leden lopen via de eigen pensioenkassen van de assemblees en staan los van het totaal hierboven: de federale pensioenkas betaalde in 2024 € 24.120.984 aan pensioenen uit (jaarrekening). De volledige laag — uittredingsvergoedingen, de pensioenformule, de plafonds en de gedocumenteerde uitzonderingen — staat op de pagina ",
+               "fr": "Les pensions des anciens membres passent par les caisses de pension propres aux assemblées et sont distinctes du total ci-dessus: la caisse de pension fédérale a payé 24.120.984 € de pensions en 2024 (comptes annuels). La couche complète — indemnités de départ, formule de pension, plafonds et exceptions documentées — se trouve sur la page ",
+               "de": "Die Pensionen ehemaliger Mitglieder laufen über die eigenen Pensionskassen der Versammlungen und stehen getrennt von der obigen Summe: Die föderale Pensionskasse zahlte 2024 24.120.984 € an Pensionen aus (Jahresrechnung). Die vollständige Schicht — Austrittsentschädigungen, Pensionsformel, Obergrenzen und die dokumentierten Ausnahmen — steht auf der Seite ",
+               "en": "The pensions of former members run through the assemblies' own pension funds and are separate from the total above: the federal pension fund paid out €24,120,984 in pensions in 2024 (annual accounts). The full layer — severance allowances, the pension formula, the ceilings and the documented exceptions — is on the page "}[lang]
+    parts.append(f'<section><h2>{esc(nm_heading)}</h2><p>{esc(nm_text)}'
+                 f'<a href="{nm_href}">{esc(t(lang, "nav_after_mandate"))}</a>.</p></section>')
     return "\n".join(parts)
 
 
@@ -1764,6 +1793,64 @@ def build_citizen(lang):
     parts.append(f'<section><p>{esc(pick(tot["pct_note"], lang))}</p>'
                  f'<div class="scope-note"><p><em>{esc(pick(tot["scope_note"], lang))}</em></p></div></section>')
     parts.append(f'<section><h2>{esc(t(lang, "sources"))}</h2>{sources_html(bc["sources"])}</section>')
+    return "\n".join(parts)
+
+
+# ------------------------------------------------------- "Na het mandaat"
+def nm_kind_chip(kind, lang):
+    """Aardlabel van de laag 'Na het mandaat' (hard cijfer, formule,
+    persberekening, ...), letterlijk overgenomen uit de dataset
+    (files/dataset-na-het-mandaat.md) met zijn eigen i18n-sleutels."""
+    if not kind:
+        return ""
+    return f' <span class="chip chip-kind">{esc(t(lang, "nm_kind_" + kind))}</span>'
+
+
+def nm_sources_html(sources):
+    """Bronnenlijst van de laag 'Na het mandaat': de dataset citeert de
+    bronnen tekstueel (document, datum, kanaal); alleen waar een URL in de
+    data staat, wordt er gelinkt. Er worden geen URL's bijverzonnen."""
+    items = "".join(
+        f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["label"])}</a></li>'
+        if s.get("url") else f"<li>{esc(s['label'])}</li>"
+        for s in sources)
+    return f'<ul class="sources">{items}</ul>'
+
+
+def build_after_mandate(lang):
+    """Eigen sectie 'Na het mandaat': uittredingsvergoedingen en pensioenen
+    van gewezen mandatarissen. Alle inhoud komt uit data/namandaat.json,
+    dat op zijn beurt uitsluitend de onderzoeksdataset volgt; de
+    aardlabels (hard/formule/pers/zelf/partij/niet publiek) staan als chip
+    bij elk blok en tegenstrijdigheden staan naast elkaar in de noten."""
+    nm = NAMANDAAT
+    parts = [f"<h1>{esc(t(lang, 'nav_after_mandate'))}</h1>",
+             f'<p class="intro">{esc(pick(nm["intro"], lang))}</p>']
+    for b in nm["blocks"]:
+        heading = esc(pick(b["heading"], lang))
+        if b["level"] == 2:
+            inner = [f"<h2>{heading}</h2>"]
+        else:
+            inner = [f"<h3>{heading}{nm_kind_chip(b.get('kind'), lang)}</h3>"]
+        paras = b.get("paras") or {}
+        for para in paras.get(lang) or paras.get("nl", []):
+            inner.append(f"<p>{esc(para)}</p>")
+        tbl = b.get("table")
+        if tbl:
+            heads = tbl["headers"].get(lang) or tbl["headers"]["nl"]
+            rows = tbl["rows"].get(lang) or tbl["rows"]["nl"]
+            th = "".join(f"<th>{esc(h)}</th>" for h in heads)
+            trs = "".join("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in r) + "</tr>"
+                          for r in rows)
+            inner.append(f"<table><thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table>")
+        if b.get("note"):
+            inner.append(f'<p class="note"><em>{esc(pick(b["note"], lang))}</em></p>')
+        if b.get("style") == "scope":
+            parts.append('<div class="scope-note">' + "\n".join(inner) + "</div>")
+        else:
+            parts.append("<section>" + "\n".join(inner) + "</section>")
+    parts.append(f'<section><h2>{esc(t(lang, "sources"))}</h2>'
+                 f'{nm_sources_html(nm["sources"])}</section>')
     return "\n".join(parts)
 
 
@@ -2374,6 +2461,7 @@ def main():
         write_page(lang, "index.html", t(lang, "nav_home"), build_home(lang))
         write_page(lang, "totaaloverzicht.html", t(lang, "totals_title"), build_totals(lang))
         write_page(lang, "burgerkant.html", t(lang, "citizen_title"), build_citizen(lang))
+        write_page(lang, "na-het-mandaat.html", t(lang, "nav_after_mandate"), build_after_mandate(lang))
         write_page(lang, "beloftes.html", t(lang, "nav_promises"), build_promises(lang))
         write_page(lang, "methodologie.html", t(lang, "methodology_title"), build_methodology(lang))
         write_page(lang, "rapport.html", t(lang, "shop_title"), build_shop_page(lang),

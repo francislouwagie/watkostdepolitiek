@@ -632,6 +632,53 @@ Drie delen, samen methodologie **v1.9**:
    te bouwen, rapporten verder verspreiden) en bij twijfel contact opnemen.
    Leesbare, niet-dreigende toon.
 
+## Na het mandaat (`data/namandaat.json`, gebruiker 29 december 2026)
+
+Eigen sectie `na-het-mandaat.html` (in de navigatie, na "De burgerkant"),
+methodologie **v2.0**. Inhoud uitsluitend uit de onderzoeksdataset
+`files/dataset-na-het-mandaat.md`; er is niets bijverzonnen en de
+aardlabels van de dataset staan als chip bij elk blok (i18n-sleutels
+`nm_kind_*`: hard cijfer, formule, persberekening, officieel document via
+de pers, zelf bekendgemaakt, partijberekening als schatting/ondergrens,
+niet publiek). Tegenstrijdigheden staan naast elkaar in cursieve noten
+(onder meer de uitspraak in de zaak-Bracke: REA Antwerpen, 10 oktober
+2025, tegenover VRT "rechtbank van Turnhout"; en de drie maandbedragen
+van De Croo's extra).
+
+- **Uittredingsvergoeding:** de regels voor de Kamer (min. 4, max. 12
+  maanden à € 11.640,56), het Vlaams Parlement (oud max. 24 maanden,
+  vanaf 2027 max. 12 maanden / € 107.888) en ministers (geen eigen
+  stelsel; protocol van 3 februari 2003), het Brusselse praktijkcijfer
+  (€ 9.937,35/maand, parlementair antwoord 2021) en de verkiezingstotalen
+  naast elkaar (De Tijd ± € 22 mln in 2019 en € 20,1 mln in 2024;
+  HLN € 11,5 mln effectieve aanvragen, alleen Kamer).
+- **Pensioen:** de opbouwformule (× 75% × breuk /240, /432, /540;
+  maximum € 7.097,91/maand), de plafonds-Wijninckx (€ 7.813,40 in
+  december 2022, € 8.291,60 in februari 2025), de afgeschafte bonus van
+  20% met de vonnissen van oktober 2025 en 1 juli 2026, de
+  Arizona-wijzigingen (programmawet 18 juli 2025) en de jaarrekeningen
+  van de pensioenkassen (federaal € 24.120.984 uitbetaald in 2024;
+  Vlaamse voorziening € 194.612.867 in 2025).
+- **Wat niet publiek is:** apart blok (scope-stijl) dat uitdrukkelijk
+  zegt dat individuele pensioenbedragen nergens worden gepubliceerd en
+  waarom (private pensioenkassen-vzw's van de assemblees, Federale
+  Pensioendienst niet bevoegd, AVG, geen publicatieplicht).
+- **Uitzonderingen als dossiers:** Bracke (extra ± € 3.000/maand,
+  € 126.015 totaal, vonnis oktober 2025; zijn totale pensioen onbekend),
+  de vijf ex-Kamervoorzitters uit de Bureaunota via HLN (samen
+  € 1.294.049), De Croo's eigen interviewuitspraken en de EU-cumul van
+  Michel, Busquin en Reynders als PVDA-berekening en ondergrens
+  gelabeld; voor Verhofstadt, Van Rompuy, De Gucht en Bourgeois bestaat
+  geen bedrag.
+- **Totalen:** het hoofdtotaal op start- en totaalpagina is niet
+  gewijzigd (telt alleen huidige mandatarissen). De pensioenkastotalen
+  staan alleen in deze laag; op de totaalpagina en de startpagina staat
+  een apart gelabeld blok met het federale uitbetalingscijfer 2024 en
+  een verwijzing naar de nieuwe pagina.
+- **Bronnen:** de dataset citeert tekstueel (document, datum, kanaal);
+  `nm_sources_html()` linkt alleen waar een URL in de data staat en
+  verzint er geen bij.
+
 ## Lanceerlijst (door de gebruiker zelf te doen)
 
 1. **GitHub-repository aanmaken** (bv. `watkostdepolitiek-website`) en de map

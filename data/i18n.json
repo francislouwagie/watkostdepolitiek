@@ -187,7 +187,15 @@
   "shop_pieces_label": "Stücke",
   "shop_pieces_word": "Stücke",
   "shop_limit_note": "Das Maximum von 40 Stücken pro Bericht ist erreicht. Wer mehr möchte, erstellt einen zweiten Bericht.",
-  "shop_limit_explain": "Pro Bericht können Sie höchstens 40 Stücke auswählen. Jeder einzelne Block zählt als 1 Stück; ein vollständiges Profil zählt als die Anzahl der darin enthaltenen Blöcke. Wer mehr bündeln möchte, erstellt einfach einen zweiten Bericht."
+  "shop_limit_explain": "Pro Bericht können Sie höchstens 40 Stücke auswählen. Jeder einzelne Block zählt als 1 Stück; ein vollständiges Profil zählt als die Anzahl der darin enthaltenen Blöcke. Wer mehr bündeln möchte, erstellt einfach einen zweiten Bericht.",
+  "nav_after_mandate": "Nach dem Mandat",
+  "nm_kind_hard": "Belegte Zahl",
+  "nm_kind_formule": "Formel (Regelung)",
+  "nm_kind_pers": "Presseberechnung",
+  "nm_kind_doc": "Offizielles Dokument, über die Presse",
+  "nm_kind_zelf": "Selbst bekannt gegeben",
+  "nm_kind_partij": "Parteiberechnung (Schätzung, Untergrenze)",
+  "nm_kind_nietpubliek": "Nicht öffentlich"
  },
  "en": {
   "all_promises": "All promises",
@@ -377,7 +385,15 @@
   "shop_pieces_label": "Items",
   "shop_pieces_word": "items",
   "shop_limit_note": "The maximum of 40 items per report has been reached. If you want more, create a second report.",
-  "shop_limit_explain": "You can select at most 40 items per report. Each separate block counts as 1 item; a full profile counts as the number of blocks it contains. If you want to bundle more, simply create a second report."
+  "shop_limit_explain": "You can select at most 40 items per report. Each separate block counts as 1 item; a full profile counts as the number of blocks it contains. If you want to bundle more, simply create a second report.",
+  "nav_after_mandate": "After the mandate",
+  "nm_kind_hard": "Substantiated figure",
+  "nm_kind_formule": "Formula (rules)",
+  "nm_kind_pers": "Press calculation",
+  "nm_kind_doc": "Official document, via the press",
+  "nm_kind_zelf": "Self-disclosed",
+  "nm_kind_partij": "Party calculation (estimate, lower bound)",
+  "nm_kind_nietpubliek": "Not public"
  },
  "fr": {
   "all_promises": "Toutes les promesses",
@@ -567,7 +583,15 @@
   "shop_pieces_label": "Éléments",
   "shop_pieces_word": "éléments",
   "shop_limit_note": "Le maximum de 40 éléments par rapport est atteint. Si vous en voulez davantage, créez un deuxième rapport.",
-  "shop_limit_explain": "Vous pouvez sélectionner au maximum 40 éléments par rapport. Chaque bloc séparé compte pour 1 élément ; un profil complet compte pour le nombre de blocs qu'il contient. Si vous voulez en rassembler davantage, créez simplement un deuxième rapport."
+  "shop_limit_explain": "Vous pouvez sélectionner au maximum 40 éléments par rapport. Chaque bloc séparé compte pour 1 élément ; un profil complet compte pour le nombre de blocs qu'il contient. Si vous voulez en rassembler davantage, créez simplement un deuxième rapport.",
+  "nav_after_mandate": "Après le mandat",
+  "nm_kind_hard": "Chiffre étayé",
+  "nm_kind_formule": "Formule (règlement)",
+  "nm_kind_pers": "Calcul de presse",
+  "nm_kind_doc": "Document officiel, via la presse",
+  "nm_kind_zelf": "Déclaré par l'intéressé",
+  "nm_kind_partij": "Calcul de parti (estimation, limite inférieure)",
+  "nm_kind_nietpubliek": "Non public"
  },
  "nl": {
   "all_promises": "Alle beloftes",
@@ -757,6 +781,14 @@
   "shop_pieces_label": "Stukken",
   "shop_pieces_word": "stukken",
   "shop_limit_note": "Het maximum van 40 stukken per rapport is bereikt. Wie meer wil, maakt een tweede rapport.",
-  "shop_limit_explain": "Per rapport kan je maximaal 40 stukken selecteren. Elk los blok telt als 1 stuk; een volledig profiel telt als het aantal blokken dat erin zit. Wie meer wil bundelen, maakt gewoon een tweede rapport."
+  "shop_limit_explain": "Per rapport kan je maximaal 40 stukken selecteren. Elk los blok telt als 1 stuk; een volledig profiel telt als het aantal blokken dat erin zit. Wie meer wil bundelen, maakt gewoon een tweede rapport.",
+  "nav_after_mandate": "Na het mandaat",
+  "nm_kind_hard": "Hard cijfer",
+  "nm_kind_formule": "Formule (reglement)",
+  "nm_kind_pers": "Persberekening",
+  "nm_kind_doc": "Officieel document, via de pers",
+  "nm_kind_zelf": "Zelf bekendgemaakt",
+  "nm_kind_partij": "Partijberekening (schatting, ondergrens)",
+  "nm_kind_nietpubliek": "Niet publiek"
  }
 }

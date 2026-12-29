@@ -91,6 +91,11 @@ section.package>h2,section.cabinet>h2,section.car>h2,section.cumul>h2,section.pr
 .chip-kind{background:#eee;color:#555}
 .chip-berekening{background:#e6e0f5;color:#3b2d6b}
 .chip-dubbelpet{background:#c8102e;color:#fff}
+.chip-voor{background:#dcefe0;color:#14532d}
+.chip-tegen{background:#fbe0d5;color:#7c2d12}
+.chip-onthouding{background:#e5e5e5;color:#444}
+.votes-table{font-size:.88rem}
+.table-scroll .votes-table{min-width:640px}
 .chip-meerderheid{background:#dde7f5;color:#1e3a5f}
 .chip-oppositie{background:#fbe0d5;color:#7c2d12}
 .chip-status{background:#eef2ee;color:#333}

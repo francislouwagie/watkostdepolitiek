@@ -145,6 +145,32 @@
    }
   },
   {
+   "heading": {
+    "nl": "Stemgedrag",
+    "fr": "Votes nominatifs",
+    "de": "Namentliche Abstimmungen",
+    "en": "Recorded votes"
+   },
+   "body": {
+    "nl": [
+     "Voor parlementsleden telt ook wat ze doen, niet alleen wat ze kosten. Daarom publiceert deze site per parlementslid het stemgedrag, maar uitsluitend waar de assemblee zelf een namenlijst per lid publiceert: naamstemmingen (hoofdelijke stemmingen) met een uitslag per lid. Elke namenlijst wordt naam per naam nageteld tegen de gedrukte uitslag voordat ze op de site komt. Stemmingen bij zitten en opstaan of bij handopsteking hebben geen uitslag per lid en staan hier niet.",
+     "De site toont per stemming het voorstel, de officiële uitslag en de stem van het lid, met de bron erbij. Er wordt geen oordeel aan gekoppeld: de site zegt waar iemand voor of tegen stemde en kwalificeert niets als tegengehouden of geblokkeerd. De dekking is bewust onvolledig en wordt per assemblee exact verklaard op de assembleepagina: welke vergaderingen verwerkt zijn, welke bijlagen ontbreken en welke namen aan geen profiel konden worden toegewezen. Wie in de verwerkte lijsten niet voorkomt, krijgt op zijn profiel die nulmeting met uitleg, geen leeg veld."
+    ],
+    "fr": [
+     "Pour les parlementaires, ce qu'ils font compte aussi, pas seulement ce qu'ils coûtent. Ce site publie donc le comportement de vote par député, mais uniquement là où l'assemblée publie elle-même une liste nominative par membre : les votes nominatifs avec un résultat par membre. Chaque liste nominative est recomptée nom par nom par rapport au résultat imprimé avant d'arriver sur le site. Les votes par assis et levé ou à main levée n'ont pas de résultat par membre et ne figurent pas ici.",
+     "Le site montre par vote la proposition, le résultat officiel et le vote du membre, avec la source. Aucun jugement n'y est attaché : le site dit pour ou contre quoi quelqu'un a voté et ne qualifie rien de bloqué ou d'empêché. La couverture est délibérément incomplète et est expliquée exactement par assemblée sur la page de l'assemblée : quelles séances sont traitées, quelles annexes manquent et quels noms n'ont pu être attribués à aucun profil. Celui qui n'apparaît pas dans les listes traitées voit ce résultat nul expliqué sur son profil, pas un champ vide."
+    ],
+    "de": [
+     "Bei Parlamentsmitgliedern zählt auch, was sie tun, nicht nur, was sie kosten. Diese Seite veröffentlicht daher das Abstimmungsverhalten pro Mitglied, aber nur dort, wo die Versammlung selbst eine Namensliste pro Mitglied veröffentlicht: namentliche Abstimmungen mit einem Ergebnis pro Mitglied. Jede Namensliste wird Name für Name gegen das gedruckte Ergebnis nachgezählt, bevor sie auf die Seite kommt. Abstimmungen durch Aufstehen oder Handzeichen haben kein Ergebnis pro Mitglied und stehen hier nicht.",
+     "Die Seite zeigt pro Abstimmung die Vorlage, das offizielle Ergebnis und die Stimme des Mitglieds, mit der Quelle. Daran ist kein Urteil geknüpft: Die Seite sagt, wofür oder wogegen jemand gestimmt hat, und bezeichnet nichts als blockiert oder verhindert. Die Abdeckung ist bewusst unvollständig und wird pro Versammlung auf der Versammlungsseite genau erklärt: welche Sitzungen verarbeitet sind, welche Anhänge fehlen und welche Namen keinem Profil zugeordnet werden konnten. Wer in den verarbeiteten Listen nicht vorkommt, erhält auf seinem Profil diese Nullmessung mit Erklärung, kein leeres Feld."
+    ],
+    "en": [
+     "For members of parliament, what they do also counts, not only what they cost. This site therefore publishes the voting record per member, but only where the assembly itself publishes a list of names per member: recorded votes with a result per member. Every list of names is recounted name by name against the printed result before it appears on the site. Votes by sitting and standing or by show of hands have no per-member result and do not appear here.",
+     "For each vote the site shows the proposal, the official result and the member's vote, with the source. No judgment is attached: the site says what someone voted for or against and does not label anything as blocked or stopped. Coverage is deliberately incomplete and is stated exactly per assembly on the assembly page: which sittings are processed, which annexes are missing and which names could not be assigned to a profile. Anyone who does not appear in the processed lists gets that zero measurement explained on their profile, not an empty field."
+    ]
+   }
+  },
+  {
    "body": {
     "de": [
      "Die tatsächlichen Ausführungskosten pro Minister sind heute für 0 der 50 Mandate doppelt belegt; Haushaltszahlen sind Untergrenzen. Die Gehälter der flämischen, wallonischen und der Regierung der Französischen Gemeinschaft sind nicht öffentlich, weil sie in nicht veröffentlichten Rundschreiben stehen oder nicht mit zwei übereinstimmenden Quellen belegbar sind. Für die fehlenden Kabinettszahlen laufen Öffentlichkeitsanfragen (Französische Gemeinschaft und Wallonien, versandt am 29. Dezember 2026, Antwortfrist 30 Tage). Die Parlamente, die Parteienfinanzierung, das Königshaus und die lokalen Mandatsträger sind noch nicht erfasst.",
@@ -221,6 +247,16 @@
      "fr": "Suite de la ronde de correction: emoji de statut auprès des promesses (👍🏻 réalisé, 👎🏻 non réalisé ou non tenu, ⏳ pas encore d'issue établie; dérivé automatiquement du label de statut étayé, sans jugement de la rédaction), une deuxième promesse plus lourde pour le Premier ministre De Wever (la règle de la pression fiscale de l'accord de gouvernement fédéral, p. 8), et le « i » d'info auprès des chiffres clés déplacé dans le coin supérieur droit de la carte chiffrée, avec un panneau ancré à droite qui reste entièrement dans l'écran même sur les téléphones étroits (360-390 px).",
      "de": "Fortsetzung der Korrekturrunde: Status-Emoji bei den Versprechen (👍🏻 umgesetzt, 👎🏻 nicht umgesetzt oder nicht eingehalten, ⏳ noch kein festgestellter Ausgang; automatisch aus dem belegten Statuslabel abgeleitet, kein Urteil der Redaktion), ein zweites, gewichtigeres Versprechen für Premierminister De Wever (die Steuerdruckregel aus dem föderalen Regierungsabkommen, S. 8), und das Info-«i» bei den Kernzahlen in die rechte obere Ecke der Zahlenkarte versetzt, mit einem rechts verankerten Panel, das auch auf schmalen Telefonen (360-390 px) vollständig im Bildschirm bleibt.",
      "en": "Continued correction round: status emoji next to the promises (👍🏻 delivered, 👎🏻 not delivered or not kept, ⏳ no established outcome yet; derived automatically from the sourced status label, not an editorial judgement), a second, heavier promise for Prime Minister De Wever (the tax-burden rule from the federal government agreement, p. 8), and the info 'i' next to the key figures moved to the top-right corner of the figure card, with a right-anchored panel that stays fully on screen even on narrow phones (360-390 px)."
+    }
+   },
+   {
+    "version": "1.5",
+    "date": "2026-12-29",
+    "note": {
+     "nl": "Datalaag Stemgedrag toegevoegd: naamstemmingen van de Kamer (PLEN 030, 072 en 079; 17 stemmingen) en eindstemmingen van het Vlaams Parlement (2 december 2026, stukken 1033, 1038 en 1044), per lid met bron, nageteld tegen de officiële uitslagen. Dekkingsverklaring en gaten (onder meer PLEN 151 en stuk 983) staan op de assembleepagina's en in dataset-stemgedrag.md.",
+     "fr": "Couche de données Votes ajoutée : votes nominatifs de la Chambre (PLEN 030, 072 et 079 ; 17 votes) et votes finaux du Parlement flamand (2 décembre 2026, documents 1033, 1038 et 1044), par membre avec source, recomptés par rapport aux résultats officiels. La déclaration de couverture et les lacunes (notamment PLEN 151 et le document 983) figurent sur les pages des assemblées et dans dataset-stemgedrag.md.",
+     "de": "Datenschicht Abstimmungsverhalten hinzugefügt: namentliche Abstimmungen der Kammer (PLEN 030, 072 und 079; 17 Abstimmungen) und Schlussabstimmungen des Flämischen Parlaments (2. Dezember 2026, Stücke 1033, 1038 und 1044), pro Mitglied mit Quelle, gegen die offiziellen Ergebnisse nachgezählt. Abdeckungserklärung und Lücken (unter anderem PLEN 151 und Stück 983) stehen auf den Versammlungsseiten und in dataset-stemgedrag.md.",
+     "en": "Voting record data layer added: recorded votes of the Chamber (PLEN 030, 072 and 079; 17 votes) and final votes of the Flemish Parliament (2 December 2026, documents 1033, 1038 and 1044), per member with source, recounted against the official results. The coverage statement and gaps (including PLEN 151 and document 983) are on the assembly pages and in dataset-stemgedrag.md."
     }
    }
   ],

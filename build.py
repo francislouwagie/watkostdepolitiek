@@ -62,6 +62,24 @@ def fmt_money(v):
     return "€ " + fmt_num(v)
 
 
+MONTHS = {
+    "nl": ["januari", "februari", "maart", "april", "mei", "juni", "juli",
+           "augustus", "september", "oktober", "november", "december"],
+    "fr": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet",
+           "août", "septembre", "octobre", "novembre", "décembre"],
+    "de": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli",
+           "August", "September", "Oktober", "November", "Dezember"],
+    "en": ["January", "February", "March", "April", "May", "June", "July",
+           "August", "September", "October", "November", "December"],
+}
+
+
+def fmt_date(iso, lang):
+    """'2025-02-06' -> '6 februari 2025' (per taal)."""
+    y, m, d = iso.split("-")
+    return f"{int(d)} {MONTHS[lang][int(m) - 1]} {y}"
+
+
 def esc(s):
     return html.escape(str(s), quote=True)
 
@@ -166,6 +184,16 @@ CAR_RECORDS = DIENSTWAGEN["records"]
 NEVENMANDATEN = load_json("nevenmandaten.json")
 CUMUL_RECORDS = NEVENMANDATEN["records"]
 CUMUL_OVERVIEW = NEVENMANDATEN["overview"]
+# Stemgedrag: alleen naamstemmingen met een door de assemblee zelf
+# gepubliceerde namenlijst (zie data/stemgedrag.json en
+# files/dataset-stemgedrag.md voor de dekkingsverklaring per assemblee).
+STEMGEDRAG = load_json("stemgedrag.json") if (DATA / "stemgedrag.json").exists() else {"assemblies": {}}
+VOTES_BY_ASSEMBLY = {a: v.get("votes", []) for a, v in STEMGEDRAG.get("assemblies", {}).items()}
+VOTES_BY_SLUG = {}
+for _asm, _votes in VOTES_BY_ASSEMBLY.items():
+    for _v in _votes:
+        for _slug, _own in _v["votes"].items():
+            VOTES_BY_SLUG.setdefault(_slug, []).append((_asm, _v, _own))
 # Portretfoto's (Wikimedia-hoofdbeelden) per slug; ontbreekt het bestand of
 # de slug, dan rendert de site een monogram (zie README, "Portretfoto's").
 PHOTOS = load_json("photos.json") if (DATA / "photos.json").exists() else {}
@@ -696,6 +724,116 @@ def render_cumul_overview(lang):
     return "\n".join(parts)
 
 
+def vote_word(value, lang):
+    return {"voor": t(lang, "votes_for"), "tegen": t(lang, "votes_against"),
+            "onthouding": t(lang, "votes_abstain")}[value]
+
+
+def vote_chip(value, lang):
+    cls = {"voor": "chip-voor", "tegen": "chip-tegen",
+           "onthouding": "chip-onthouding"}[value]
+    return f'<span class="chip {cls}">{esc(vote_word(value, lang))}</span>'
+
+
+def result_text(vote, lang):
+    r = vote["result"]
+    outcome = t(lang, "votes_outcome_" + vote["outcome"])
+    return (f'{r["voor"]} {esc(t(lang, "votes_for"))} · {r["tegen"]} {esc(t(lang, "votes_against"))} · '
+            f'{r["onthouding"]} {esc(t(lang, "votes_abstain"))} — {esc(outcome)}')
+
+
+def render_votes_section(person, lang, full):
+    """Blok 'Stemgedrag' op elk parlementsprofiel: alleen de verwerkte
+    naamstemmingen van de eigen assemblee, met de stem van dit lid, de
+    officiële uitslag en de bron per stemming. Wie in geen enkele verwerkte
+    lijst voorkomt, krijgt de eerlijke nulmeting met uitleg."""
+    asm = next((m["gov"] for m in person["mandates"] if m["gov"] in VOTES_BY_ASSEMBLY), None)
+    if not asm:
+        return ""
+    all_votes = sorted(VOTES_BY_ASSEMBLY[asm], key=lambda v: (v["date"], v["nr"]))
+    own = {v["id"]: own for a, v, own in VOTES_BY_SLUG.get(person["slug"], []) if a == asm}
+    cast = [v for v in all_votes if v["id"] in own]
+    n_cast = len(cast)
+    dist = {k: sum(1 for v in cast if own[v["id"]] == k) for k in ("voor", "tegen", "onthouding")}
+    period = ""
+    if all_votes:
+        period = f'{fmt_date(all_votes[0]["date"], lang)} – {fmt_date(all_votes[-1]["date"], lang)}'
+    parts = [f'<section class="votes"><h2>{esc(t(lang, "votes_section"))}</h2>']
+    parts.append(f'<p class="note">{len(all_votes)} {esc(t(lang, "votes_processed"))} · {esc(period)} · '
+                 f'{esc(t(lang, "votes_cast"))}: {n_cast} / {len(all_votes)} · '
+                 f'{esc(t(lang, "votes_for"))}: {dist["voor"]} · {esc(t(lang, "votes_against"))}: {dist["tegen"]} · '
+                 f'{esc(t(lang, "votes_abstain"))}: {dist["onthouding"]}</p>')
+    if not cast:
+        key = "votes_none_vp" if asm == "vlaamsparlement" else "votes_none_kamer"
+        parts.append(f'<p class="note">{esc(t(lang, key))}</p>')
+    else:
+        head = (f"<th>{esc(t(lang, 'votes_col_proposal'))}</th><th>{esc(t(lang, 'votes_col_own'))}</th>"
+                f"<th>{esc(t(lang, 'votes_col_result'))}</th><th>{esc(t(lang, 'sources'))}</th>")
+        trs = []
+        for v in cast:
+            trs.append("<tr>"
+                       f"<td><strong>{esc(v['title'])}</strong><br><span class='note'>{esc(v['kind'])} · {esc(v['doc'])} · {esc(fmt_date(v['date'], lang))}</span></td>"
+                       f"<td>{vote_chip(own[v['id']], lang)}</td>"
+                       f"<td>{esc(result_text(v, lang))}</td>"
+                       f"<td><a href=\"{esc(v['source_url'])}\" rel=\"noopener\">{esc(v['source_label'])}</a></td>"
+                       "</tr>")
+        parts.append(f"<table class='votes-table'><thead><tr>{head}</tr></thead>"
+                     f"<tbody>{''.join(trs)}</tbody></table>")
+    href = rel_href(full, LANG_PREFIX[lang] + f"regeringen/{asm}.html")
+    parts.append(f'<p class="note">{esc(t(lang, "votes_full_coverage"))}: '
+                 f'<a href="{href}">{esc(pick(GOV_BY_ID[asm]["name"], lang))}</a></p>')
+    parts.append("</section>")
+    return "\n".join(parts)
+
+
+def render_votes_overview(gov, lang):
+    """Overzichtsblok 'Stemgedrag' op de assembleepagina's: de volledige
+    dekkingsverklaring uit de dataset, de verwerkte stemmingen met bron en
+    de uitgebrachte stemmen per fractie (alleen leden met een profiel)."""
+    asm = gov["id"]
+    if asm not in VOTES_BY_ASSEMBLY:
+        return ""
+    data = STEMGEDRAG["assemblies"][asm]
+    all_votes = sorted(data["votes"], key=lambda v: (v["date"], v["nr"]))
+    parts = [f'<section class="votes-overview"><h2>{esc(t(lang, "votes_coverage_title"))}</h2>']
+    parts.append(f'<p>{esc(pick(data["coverage"], lang))}</p>')
+    head = (f"<th>{esc(t(lang, 'votes_col_proposal'))}</th><th>{esc(t(lang, 'votes_col_result'))}</th>"
+            f"<th>{esc(t(lang, 'sources'))}</th>")
+    trs = []
+    for v in all_votes:
+        trs.append("<tr>"
+                   f"<td><strong>{esc(v['title'])}</strong><br><span class='note'>{esc(v['kind'])} · {esc(v['doc'])} · {esc(fmt_date(v['date'], lang))}</span></td>"
+                   f"<td>{esc(result_text(v, lang))}</td>"
+                   f"<td><a href=\"{esc(v['source_url'])}\" rel=\"noopener\">{esc(v['source_label'])}</a></td>"
+                   "</tr>")
+    parts.append(f"<table class='votes-table'><thead><tr>{head}</tr></thead>"
+                 f"<tbody>{''.join(trs)}</tbody></table>")
+    # Uitgebrachte stemmen per fractie, alleen van leden met een profiel;
+    # de niet-gematchte namen staan in de dekkingsverklaring hierboven.
+    by_party = {}
+    for v in all_votes:
+        for slug, own in v["votes"].items():
+            p = PEOPLE_BY_SLUG.get(slug)
+            if not p:
+                continue
+            row = by_party.setdefault(p["party"], {"voor": 0, "tegen": 0, "onthouding": 0})
+            row[own] += 1
+    if by_party:
+        parts.append(f'<h3>{esc(t(lang, "votes_fractie_title"))}</h3>')
+        fhead = (f"<th>Fractie</th><th>{esc(t(lang, 'votes_for'))}</th>"
+                 f"<th>{esc(t(lang, 'votes_against'))}</th><th>{esc(t(lang, 'votes_abstain'))}</th>")
+        ftrs = []
+        for party in sorted(by_party, key=lambda x: -sum(by_party[x].values())):
+            r = by_party[party]
+            ftrs.append(f"<tr><td>{esc(party)}</td><td>{r['voor']}</td>"
+                        f"<td>{r['tegen']}</td><td>{r['onthouding']}</td></tr>")
+        parts.append(f"<table class='votes-table'><thead><tr>{fhead}</tr></thead>"
+                     f"<tbody>{''.join(ftrs)}</tbody></table>")
+        parts.append(f'<p class="note">{esc(t(lang, "votes_fractie_note"))}</p>')
+    parts.append("</section>")
+    return "\n".join(parts)
+
+
 def driver_context_html(person, gov_id, lang):
     """Vaste contextzin bij het kabinet: de chauffeur zit in de
     kabinetsloonkost (geen eigen kostenlijn, geen dubbele telling)."""
@@ -978,6 +1116,9 @@ def build_profile(person, lang):
     cumul = render_cumul_section(person, lang)
     if cumul:
         parts.append(cumul)
+    votes_sec = render_votes_section(person, lang, full)
+    if votes_sec:
+        parts.append(votes_sec)
     for m in person["mandates"]:
         sec = render_car_section(person, m["gov"], lang, full)
         if sec:
@@ -1044,6 +1185,9 @@ def build_government(gov, lang):
         # bezoekers niet verwachten dat een (oppositie)lid een belofte had
         # kunnen uitvoeren.
         parts.append(f'<div class="scope-note"><p>{esc(t(lang, "assembly_promises_note"))}</p></div>')
+        votes_ov = render_votes_overview(gov, lang)
+        if votes_ov:
+            parts.append(votes_ov)
     if gov.get("personal_total"):
         fed_info = info_details("info_federal", lang) if gov["id"] == "federaal" else ""
         parts.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_personal"))}</h2>'
@@ -1314,6 +1458,11 @@ section.package>h2,section.cabinet>h2,section.car>h2,section.cumul>h2,section.pr
 .chip-kind{background:#eee;color:#555}
 .chip-berekening{background:#e6e0f5;color:#3b2d6b}
 .chip-dubbelpet{background:#c8102e;color:#fff}
+.chip-voor{background:#dcefe0;color:#14532d}
+.chip-tegen{background:#fbe0d5;color:#7c2d12}
+.chip-onthouding{background:#e5e5e5;color:#444}
+.votes-table{font-size:.88rem}
+.table-scroll .votes-table{min-width:640px}
 .chip-meerderheid{background:#dde7f5;color:#1e3a5f}
 .chip-oppositie{background:#fbe0d5;color:#7c2d12}
 .chip-status{background:#eef2ee;color:#333}

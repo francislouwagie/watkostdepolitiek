@@ -350,10 +350,46 @@ of verzonnen gezicht.**
   geen hoofdbeeld van de persoon zelf; dat is een bronnengat, geen
   keuze om foto's weg te laten.
 
+## Stemgedraglaag (`data/stemgedrag.json`)
+
+- Gegenereerd door `parse_stemgedrag.py` (Kamer: downloadt de CRIV-bijlagen
+  en parseert de namenlijsten, vereist `pdftotext`; Vlaams Parlement: de
+  namenlijsten van de dossierpagina's zijn in het script overgeschreven).
+  De leesbare dataset met dekking en verificatie staat in
+  `../files/dataset-stemgedrag.md`.
+- Alleen naamstemmingen met een door de assemblee zelf gepubliceerde
+  namenlijst per lid. Elke lijst is naam per naam nageteld tegen de
+  gedrukte uitslag; stemmingen bij zitten en opstaan of handopsteking
+  hebben geen uitslag per lid en staan er niet in. Formulering is
+  neutraal: de site toont waar iemand voor of tegen stemde en
+  kwalificeert niets als "tegengehouden" of "geblokkeerd".
+- Dekking bij de lancering (29 december 2026): Kamer 17 naamstemmingen
+  (PLEN 030 van 6 februari 2025, PLEN 072 van 13 november 2025, PLEN 079
+  van 28 november 2025) en Vlaams Parlement 3 eindstemmingen (plenaire
+  vergadering van 2 december 2026, stukken 1033, 1038 en 1044). De
+  volledige dekkingsverklaring met de gaten (Kamer PLEN 081, PLEN 089 en
+  PLEN 151; Vlaams stuk 983) staat in de data zelf (`coverage` per
+  assemblee, vier talen) en wordt op de assembleepagina's getoond.
+- Kamer: 2.424 namen in de lijsten, 2.370 gematcht aan een profiel. Zeven
+  personen uit de bijlagen hebben geen profiel (ze staan niet in de
+  ledenlijst waarmee de site is opgebouwd): Alexander De Croo, Petra
+  De Sutter, Simon Dethier, Jeroen Soete, Joris Vandenbroucke, Tinne
+  Van der Straeten en Paul Van Tigchelt. Hun stemmen zitten in de
+  officiële uitslagen (`result` per stemming) maar in geen profiel;
+  daardoor kan de som over de profielen lager liggen dan de uitslag.
+  Vlaams Parlement: alle 318 namen gematcht.
+- Weergave: blok "Stemgedrag" op elk parlementsprofiel (totalen, eigen
+  stem per stemming met chip voor/tegen/onthouding, uitslag en bronlink;
+  leden zonder verwerkte stem krijgen de nulmeting met uitleg) en een
+  overzichtsblok op beide assembleepagina's (dekkingsverklaring,
+  stemmingentabel en uitgebrachte stemmen per fractie, ingedeeld volgens
+  de fractie zoals die vandaag op de site staat).
+
 ## Opnieuw bouwen
 
 ```
-python3 parse_cumul.py   # alleen nodig na een wijziging in de cumul-dataset
+python3 parse_cumul.py      # alleen nodig na een wijziging in de cumul-dataset
+python3 parse_stemgedrag.py # alleen nodig na een wijziging in de stemgedragbronnen
 python3 build.py
 ```
 

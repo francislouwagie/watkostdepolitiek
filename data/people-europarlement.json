@@ -1,0 +1,574 @@
+[
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: PfE (Patrioten für Europa)",
+     "en": "European group: PfE (Patriots for Europe)",
+     "fr": "Groupe européen : PfE (Patriotes pour l'Europe)",
+     "nl": "Europese fractie: PfE (Patriotten voor Europa)"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Gerolf Annemans",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "gerolf-annemans",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: EVP",
+     "en": "European group: EPP",
+     "fr": "Groupe européen : PPE",
+     "nl": "Europese fractie: EVP"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Pascal Arimont",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "CSP",
+  "slug": "pascal-arimont",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: EVP",
+     "en": "European group: EPP",
+     "fr": "Groupe européen : PPE",
+     "nl": "Europese fractie: EVP"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Wouter Beke",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "cd&v",
+  "slug": "wouter-beke",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: PfE (Patrioten für Europa)",
+     "en": "European group: PfE (Patriots for Europe)",
+     "fr": "Groupe européen : PfE (Patriotes pour l'Europe)",
+     "nl": "Europese fractie: PfE (Patriotten voor Europa)"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Barbara Bonte",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "barbara-bonte",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: The Left (Die Linke)",
+     "en": "European group: The Left",
+     "fr": "Groupe européen : The Left (La Gauche)",
+     "nl": "Europese fractie: The Left (Links)"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Marc Botenga",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "PVDA-PTB",
+  "slug": "marc-botenga",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: Grüne/EFA",
+     "en": "European group: Greens/EFA",
+     "fr": "Groupe européen : Verts/ALE",
+     "nl": "Europese fractie: Groenen/EVA"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Saskia Bricmont",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "Ecolo",
+  "slug": "saskia-bricmont",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: Renew Europe",
+     "en": "European group: Renew Europe",
+     "fr": "Groupe européen : Renew Europe",
+     "nl": "Europese fractie: Renew Europe"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Benoit Cassart",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "MR",
+  "slug": "benoit-cassart",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: S&D",
+     "en": "European group: S&D",
+     "fr": "Groupe européen : S&D",
+     "nl": "Europese fractie: S&D"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Estelle Ceulemans",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "PS",
+  "slug": "estelle-ceulemans",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: Renew Europe",
+     "en": "European group: Renew Europe",
+     "fr": "Groupe européen : Renew Europe",
+     "nl": "Europese fractie: Renew Europe"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Olivier Chastel",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "MR",
+  "slug": "olivier-chastel",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: S&D",
+     "en": "European group: S&D",
+     "fr": "Groupe européen : S&D",
+     "nl": "Europese fractie: S&D"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Elio Di Rupo",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "PS",
+  "slug": "elio-di-rupo",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: ECR",
+     "en": "European group: ECR",
+     "fr": "Groupe européen : ECR",
+     "nl": "Europese fractie: ECR"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Assita Kanko",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "N-VA",
+  "slug": "assita-kanko",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: The Left (Die Linke)",
+     "en": "European group: The Left",
+     "fr": "Groupe européen : The Left (La Gauche)",
+     "nl": "Europese fractie: The Left (Links)"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Rudi Kennes",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "Onafhankelijk",
+  "slug": "rudi-kennes",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: Grüne/EFA",
+     "en": "European group: Greens/EFA",
+     "fr": "Groupe européen : Verts/ALE",
+     "nl": "Europese fractie: Groenen/EVA"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Sara Matthieu",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "Groen",
+  "slug": "sara-matthieu",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: EVP",
+     "en": "European group: EPP",
+     "fr": "Groupe européen : PPE",
+     "nl": "Europese fractie: EVP"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Liesbet Sommen",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "cd&v",
+  "slug": "liesbet-sommen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: S&D",
+     "en": "European group: S&D",
+     "fr": "Groupe européen : S&D",
+     "nl": "Europese fractie: S&D"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Bruno Tobback",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "Vooruit",
+  "slug": "bruno-tobback",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: S&D",
+     "en": "European group: S&D",
+     "fr": "Groupe européen : S&D",
+     "nl": "Europese fractie: S&D"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Kathleen Van Brempt",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "Vooruit",
+  "slug": "kathleen-van-brempt",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: PfE (Patrioten für Europa)",
+     "en": "European group: PfE (Patriots for Europe)",
+     "fr": "Groupe européen : PfE (Patriotes pour l'Europe)",
+     "nl": "Europese fractie: PfE (Patriotten voor Europa)"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Tom Vandendriessche",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "tom-vandendriessche",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: ECR",
+     "en": "European group: ECR",
+     "fr": "Groupe européen : ECR",
+     "nl": "Europese fractie: ECR"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Kris Van Dijck",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "N-VA",
+  "slug": "kris-van-dijck",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: ECR",
+     "en": "European group: ECR",
+     "fr": "Groupe européen : ECR",
+     "nl": "Europese fractie: ECR"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Johan Van Overtveldt",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "N-VA",
+  "slug": "johan-van-overtveldt",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: Renew Europe",
+     "en": "European group: Renew Europe",
+     "fr": "Groupe européen : Renew Europe",
+     "nl": "Europese fractie: Renew Europe"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Hilde Vautmans",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "Anders.",
+  "slug": "hilde-vautmans",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: Renew Europe",
+     "en": "European group: Renew Europe",
+     "fr": "Groupe européen : Renew Europe",
+     "nl": "Europese fractie: Renew Europe"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Yvan Verougstraete",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "Les Engagés",
+  "slug": "yvan-verougstraete",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "gov": "europarlement",
+    "note": {
+     "de": "Europäische Fraktion: Renew Europe",
+     "en": "European group: Renew Europe",
+     "fr": "Groupe européen : Renew Europe",
+     "nl": "Europese fractie: Renew Europe"
+    },
+    "role": {
+     "de": "Mitglied des Europäischen Parlaments",
+     "en": "Member of the European Parliament",
+     "fr": "Député européen",
+     "nl": "Europees parlementslid"
+    }
+   }
+  ],
+  "name": "Sophie Wilmès",
+  "package": {
+   "gov": "europarlement"
+  },
+  "party": "MR",
+  "slug": "sophie-wilmes",
+  "type": "parlementslid"
+ }
+]

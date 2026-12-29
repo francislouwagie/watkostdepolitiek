@@ -241,6 +241,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Debby Burssens",
@@ -261,6 +277,22 @@
      "en": "Member of the Flemish Parliament",
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
     }
    }
   ],
@@ -409,6 +441,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Arnout Coel",
@@ -471,6 +519,22 @@
      "en": "Member of the Flemish Parliament",
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
     }
    }
   ],
@@ -598,6 +662,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Stijn De Roo",
@@ -724,6 +804,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Stephanie D'Hose",
@@ -744,6 +840,22 @@
      "en": "Member of the Flemish Parliament",
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
     }
    }
   ],
@@ -892,6 +1004,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Andries Gryffroy",
@@ -912,6 +1040,22 @@
      "en": "Member of the Flemish Parliament",
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
     }
    }
   ],
@@ -1228,6 +1372,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Nawal Maghroud",
@@ -1354,6 +1514,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Katrien Partyka",
@@ -1417,6 +1593,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Andy Pieters",
@@ -1459,6 +1651,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Jasper Pillen",
@@ -1479,6 +1687,22 @@
      "en": "Member of the Flemish Parliament",
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
     }
    }
   ],
@@ -1690,6 +1914,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Katia Segers",
@@ -1774,6 +2014,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Kristof Slagmulder",
@@ -1794,6 +2050,22 @@
      "en": "Member of the Flemish Parliament",
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
     }
    }
   ],
@@ -1899,6 +2171,22 @@
      "en": "Member of the Flemish Parliament",
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
     }
    }
   ],
@@ -2152,6 +2440,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Anke Van dermeersch",
@@ -2193,6 +2497,22 @@
      "en": "Member of the Flemish Parliament",
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
     }
    }
   ],
@@ -2299,6 +2619,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Karl Vanlouwe",
@@ -2383,6 +2719,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Peter Van Rompuy",
@@ -2404,6 +2756,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Griet Vanryckegem",
@@ -2424,6 +2792,22 @@
      "en": "Member of the Flemish Parliament",
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
     }
    }
   ],
@@ -2467,6 +2851,22 @@
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
     }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
    }
   ],
   "name": "Kris Verduyckt",
@@ -2508,6 +2908,22 @@
      "en": "Member of the Flemish Parliament",
      "fr": "Député au Parlement flamand",
      "nl": "Vlaams volksvertegenwoordiger"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
     }
    }
   ],

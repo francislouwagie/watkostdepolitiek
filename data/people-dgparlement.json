@@ -1,0 +1,545 @@
+[
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Elke Comoth",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "ProDG",
+  "slug": "elke-comoth",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Freddy Cremer",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "ProDG",
+  "slug": "freddy-cremer",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Kathy Elsen",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "ProDG",
+  "slug": "kathy-elsen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Ewald Gangolf",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "ProDG",
+  "slug": "ewald-gangolf",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "José Grommes",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "ProDG",
+  "slug": "jose-grommes",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Patrick Laschet",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "ProDG",
+  "slug": "patrick-laschet",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Karin Messerich",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "ProDG",
+  "slug": "karin-messerich",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Parlament der Deutschsprachigen Gemeinschaft bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Parlament der Deutschsprachigen Gemeinschaft, das seinem Gemeinschaftssenator eine eigene Pauschalentschädigung zahlt.",
+     "en": "Designated by the Parliament of the German-speaking Community. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Parliament of the German-speaking Community, which pays its community senator a flat-rate indemnity of its own.",
+     "fr": "Désigné par le Parlement de la Communauté germanophone. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement de la Communauté germanophone, qui paie à son sénateur de communauté une indemnité forfaitaire propre.",
+     "nl": "Aangewezen door het Parlement van de Duitstalige Gemeenschap. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Parlement van de Duitstalige Gemeenschap, dat zijn gemeenschapssenator een eigen forfaitaire vergoeding betaalt."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
+   }
+  ],
+  "name": "Liesa Scholzen",
+  "package": {
+   "gov": "dgparlement",
+   "tariff": "senator"
+  },
+  "party": "ProDG",
+  "slug": "liesa-scholzen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Patricia Creutz-Vilvoye",
+  "package": {
+   "gov": "dgparlement",
+   "tariff": "voorzitter"
+  },
+  "party": "CSP",
+  "slug": "patricia-creutz-vilvoye",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Marcel Henn",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "CSP",
+  "slug": "marcel-henn",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Stephanie Pauels",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "CSP",
+  "slug": "stephanie-pauels",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Etienne Simar",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "CSP",
+  "slug": "etienne-simar",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Lukas Teller",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "CSP",
+  "slug": "lukas-teller",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Michael Balter",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "Vivant",
+  "slug": "michael-balter",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Marco Hoffmann",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "Vivant",
+  "slug": "marco-hoffmann",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Elena Peters",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "Vivant",
+  "slug": "elena-peters",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Diana Stiel",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "Vivant",
+  "slug": "diana-stiel",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Lothar Faymonville",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "SP",
+  "slug": "lothar-faymonville",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Björn Klinkenberg",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "SP",
+  "slug": "bjorn-klinkenberg",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Charles Servaty",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "SP",
+  "slug": "charles-servaty",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Evelyn Jadin",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "PFF",
+  "slug": "evelyn-jadin",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Gerhard Löfgen",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "PFF",
+  "slug": "gerhard-lofgen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Frederik Wertz",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "PFF",
+  "slug": "frederik-wertz",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Fabienne Colling",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "Ecolo",
+  "slug": "fabienne-colling",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "dgparlement",
+    "role": {
+     "de": "Mitglied des Parlaments der Deutschsprachigen Gemeinschaft",
+     "en": "Member of the Parliament of the German-speaking Community",
+     "fr": "Membre du Parlement de la Communauté germanophone",
+     "nl": "Lid van het Parlement van de Duitstalige Gemeenschap"
+    }
+   }
+  ],
+  "name": "Andreas Jerusalem",
+  "package": {
+   "gov": "dgparlement"
+  },
+  "party": "Ecolo",
+  "slug": "andreas-jerusalem",
+  "type": "parlementslid"
+ }
+]

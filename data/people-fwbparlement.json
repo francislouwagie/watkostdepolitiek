@@ -1,0 +1,99 @@
+[
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Stéphanie Cortisse",
+  "package": {
+   "gov": "fwbparlement"
+  },
+  "party": "MR",
+  "slug": "stephanie-cortisse",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Ersel Kaynak",
+  "package": {
+   "gov": "fwbparlement"
+  },
+  "party": "PS",
+  "slug": "ersel-kaynak",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Parlament der Französischen Gemeinschaft bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Parlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "Designated by the Parliament of the French Community. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the parliament where this member is directly elected.",
+     "fr": "Désigné par le Parlement de la Fédération Wallonie-Bruxelles. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le parlement où ce membre est directement élu.",
+     "nl": "Aangewezen door het Parlement van de Franse Gemeenschap. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het parlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
+   }
+  ],
+  "name": "Hajib El Hajjaji",
+  "package": {
+   "gov": "fwbparlement"
+  },
+  "party": "Ecolo",
+  "slug": "hajib-el-hajjaji",
+  "type": "parlementslid"
+ }
+]

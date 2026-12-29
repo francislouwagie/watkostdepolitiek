@@ -1,0 +1,2837 @@
+[
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Leila Agic",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "leila-agic",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Fouad Ahidar",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Team Fouad Ahidar",
+  "slug": "fouad-ahidar",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Mustapha Akouz",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "mustapha-akouz",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Najima El Arbaoui",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Team Fouad Ahidar",
+  "slug": "najima-el-arbaoui",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Loubna Azghoud",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "loubna-azghoud",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Latifa Aït Baala",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "latifa-ait-baala",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Abdourahmane Baldé",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "abdourahmane-balde",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Clémentine Barzin",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "clementine-barzin",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Bruno Bauwens",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "bruno-bauwens",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Imane Belguenani",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Anders.",
+  "slug": "imane-belguenani",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Sofia Bennani",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Les Engagés",
+  "slug": "sofia-bennani",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Stijn Bex",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Groen",
+  "slug": "stijn-bex",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Mathias Vanden Borre",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "N-VA",
+  "slug": "mathias-vanden-borre",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Amin El Boujdaini",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "amin-el-boujdaini",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
+   }
+  ],
+  "name": "Bob De Brabandere",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "bob-de-brabandere",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Geoffroy Coomans de Brachène",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "geoffroy-coomans-de-brachene",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Jan Busselen",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PVDA",
+  "slug": "jan-busselen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Kristela Bytyçi",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "kristela-bytyci",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Martin Casier",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "martin-casier",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Angelina Chan",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "angelina-chan",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Bernard Clerfayt",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "DéFI",
+  "slug": "bernard-clerfayt",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Louis de Clippele",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "louis-de-clippele",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Marie Cruysmans",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Les Engagés",
+  "slug": "marie-cruysmans",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Aurélie Czekalski",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "aurelie-czekalski",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Francis Dagrin",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "francis-dagrin",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
+   }
+  ],
+  "name": "Benjamin Dalle",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "cd&v",
+  "slug": "benjamin-dalle",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Octave Daube",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "octave-daube",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Alain Deneef",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Les Engagés",
+  "slug": "alain-deneef",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Parlament der Französischen Gemeinschaft bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Parlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "Designated by the Parliament of the French Community. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the parliament where this member is directly elected.",
+     "fr": "Désigné par le Parlement de la Fédération Wallonie-Bruxelles. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le parlement où ce membre est directement élu.",
+     "nl": "Aangewezen door het Parlement van de Franse Gemeenschap. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het parlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
+   }
+  ],
+  "name": "Elhadj Moussa Diallo",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Les Engagés",
+  "slug": "elhadj-moussa-diallo",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Mihaela Drozd",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "mihaela-drozd",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Ibrahim Dönmez",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "ibrahim-donmez",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Isabelle Emmery",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "isabelle-emmery",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Sven Gatz",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Anders.",
+  "slug": "sven-gatz",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Marc-Jean Ghyssels",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "marc-jean-ghyssels",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Aline Godfrin",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "aline-godfrin",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Parlament der Französischen Gemeinschaft bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Parlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "Designated by the Parliament of the French Community. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the parliament where this member is directly elected.",
+     "fr": "Désigné par le Parlement de la Fédération Wallonie-Bruxelles. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le parlement où ce membre est directement élu.",
+     "nl": "Aangewezen door het Parlement van de Franse Gemeenschap. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het parlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
+   }
+  ],
+  "name": "Gaëtan Van Goidsenhoven",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "gaetan-van-goidsenhoven",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Flämischen Parlament bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Flämische Parlament.",
+     "en": "Designated by the Flemish Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Flemish Parliament.",
+     "fr": "Désigné par le Parlement flamand. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement flamand.",
+     "nl": "Aangewezen door het Vlaams Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Vlaams Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
+   }
+  ],
+  "name": "Celia Groothedde",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Groen",
+  "slug": "celia-groothedde",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Hanina El Hamamouchi",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "hanina-el-hamamouchi",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Sonja Hoylaerts",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Onafhankelijk",
+  "slug": "sonja-hoylaerts",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Jamal Ikazban",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "jamal-ikazban",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Cécile Jodogne",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "DéFI",
+  "slug": "cecile-jodogne",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Gladys Kazadi",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Les Engagés",
+  "slug": "gladys-kazadi",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Zakia Khattabi",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Ecolo",
+  "slug": "zakia-khattabi",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Von der französischen Sprachgruppe des Brüsseler Parlaments bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Brüsseler Parlament.",
+     "en": "Designated by the French language group of the Brussels Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Brussels Parliament.",
+     "fr": "Désigné par le groupe linguistique français du Parlement bruxellois. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement bruxellois.",
+     "nl": "Aangewezen door de Franse taalgroep van het Brussels Hoofdstedelijk Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Brussels Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
+   }
+  ],
+  "name": "Hasan Koyuncu",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "hasan-koyuncu",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Sadik Köksal",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "sadik-koksal",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Emel Köse",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Les Engagés",
+  "slug": "emel-kose",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Fadila Laanan",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "fadila-laanan",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Mounir Laarissi",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Les Engagés",
+  "slug": "mounir-laarissi",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Stéphanie Lange",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Les Engagés",
+  "slug": "stephanie-lange",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Ariane de Lobkowicz",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "ariane-de-lobkowicz",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Ismail Luahabi",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "ismail-luahabi",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Emile Luhahi",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Groen",
+  "slug": "emile-luhahi",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Ludivine de Magnanville",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "ludivine-de-magnanville",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Danaé Michaux Maimone",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "danae-michaux-maimone",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Fabian Maingain",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Onafhankelijk",
+  "slug": "fabian-maingain",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Joëlle Maison",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "DéFI",
+  "slug": "joelle-maison",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Bertin Mampaka Mankamba",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "bertin-mampaka-mankamba",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Alain Maron",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Ecolo",
+  "slug": "alain-maron",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Soulaimane El Mokadem",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "soulaimane-el-mokadem",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Oliver Rittweger de Moor",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "oliver-rittweger-de-moor",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Ilyas Mouani",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Vooruit.brussels",
+  "slug": "ilyas-mouani",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Kalvin Soiresse Njall",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Ecolo",
+  "slug": "kalvin-soiresse-njall",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Petya Obolensky",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "petya-obolensky",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Hennan Oflu",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "hennan-oflu",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Ilyas El Omari",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Team Fouad Ahidar",
+  "slug": "ilyas-el-omari",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Mohamed Ouriaghli",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "mohamed-ouriaghli",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Amélie Pans",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "amelie-pans",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Marisol Revelo Paredes",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "marisol-revelo-paredes",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Jonathan de Patoul",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "DéFI",
+  "slug": "jonathan-de-patoul",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Yannick Piquet",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "yannick-piquet",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Margaux De Ré",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Ecolo",
+  "slug": "margaux-de-re",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Françoise Schepmans",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "francoise-schepmans",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Matteo Segers",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Ecolo",
+  "slug": "matteo-segers",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Françoise De Smedt",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "francoise-de-smedt",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Pascal Smet",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Vooruit.brussels",
+  "slug": "pascal-smet",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Lotte Stoops",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Groen",
+  "slug": "lotte-stoops",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Farida Tahar",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Ecolo",
+  "slug": "farida-tahar",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Mehdi Talbi",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "mehdi-talbi",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Sevket Temiz",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "sevket-temiz",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Barbara Trachte",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "Ecolo",
+  "slug": "barbara-trachte",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Cécile Vainsel",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "cecile-vainsel",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Patricia Parga Vega",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "patricia-parga-vega",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Niederländische Sprachgruppe",
+     "en": "Dutch language group",
+     "fr": "Groupe linguistique néerlandais",
+     "nl": "Nederlandse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Gilles Verstraeten",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "N-VA",
+  "slug": "gilles-verstraeten",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Rudi Vervoort",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "rudi-vervoort",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   }
+  ],
+  "name": "Manon Vidal",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PTB",
+  "slug": "manon-vidal",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Olivier Willocx",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "olivier-willocx",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   }
+  ],
+  "name": "Yusuf Yildiz",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "yusuf-yildiz",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "fwbparlement",
+    "note": {
+     "de": "Die Französische Gemeinschaft zahlt für dieses Mandat nur eine zusätzliche Pauschale von 14 % (siehe das Paket des Parlaments der Französischen Gemeinschaft). Die eigentliche Vergütung läuft über das Regionalparlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "For this mandate the French Community pays only an additional flat-rate allowance of 14% (see the package of the Parliament of the French Community). The actual indemnity is paid by the regional parliament where this member is directly elected.",
+     "fr": "La Fédération Wallonie-Bruxelles ne paie pour ce mandat qu'un forfait complémentaire de 14 % (voir le paquet du Parlement de la Fédération Wallonie-Bruxelles). L'indemnité proprement dite passe par le parlement régional où ce membre est directement élu.",
+     "nl": "De Franse Gemeenschap betaalt voor dit mandaat alleen een aanvullend belastingvrij forfait van 14 procent (zie het pakket van het Parlement van de Franse Gemeenschap). De eigenlijke vergoeding loopt via het gewestparlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Französischen Gemeinschaft",
+     "en": "Member of the Parliament of the French Community",
+     "fr": "Député au Parlement de la Fédération Wallonie-Bruxelles",
+     "nl": "Lid van het Parlement van de Franse Gemeenschap"
+    }
+   },
+   {
+    "camp": "oppositie",
+    "gov": "senaat",
+    "note": {
+     "de": "Vom Parlament der Französischen Gemeinschaft bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Parlament, in dem dieses Mitglied direkt gewählt ist.",
+     "en": "Designated by the Parliament of the French Community. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the parliament where this member is directly elected.",
+     "fr": "Désigné par le Parlement de la Fédération Wallonie-Bruxelles. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le parlement où ce membre est directement élu.",
+     "nl": "Aangewezen door het Parlement van de Franse Gemeenschap. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het parlement waar dit lid rechtstreeks verkozen is."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
+   }
+  ],
+  "name": "Nadia El Yousfi",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "PS",
+  "slug": "nadia-el-yousfi",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "brusselsparlement",
+    "note": {
+     "de": "Französische Sprachgruppe",
+     "en": "French language group",
+     "fr": "Groupe linguistique français",
+     "nl": "Franse taalgroep"
+    },
+    "role": {
+     "de": "Mitglied des Parlaments der Region Brüssel-Hauptstadt",
+     "en": "Member of the Parliament of the Brussels-Capital Region",
+     "fr": "Député au Parlement de la Région de Bruxelles-Capitale",
+     "nl": "Lid van het Brussels Hoofdstedelijk Parlement"
+    }
+   },
+   {
+    "camp": "meerderheid",
+    "gov": "senaat",
+    "note": {
+     "de": "Von der französischen Sprachgruppe des Brüsseler Parlaments bestimmt. Der Senat zahlt den Gliedstaatensenatoren nichts zusätzlich (0 €); die Vergütung läuft über das Brüsseler Parlament.",
+     "en": "Designated by the French language group of the Brussels Parliament. The Senate pays federated-entity senators nothing extra (€0); the indemnity is paid by the Brussels Parliament.",
+     "fr": "Désigné par le groupe linguistique français du Parlement bruxellois. Le Sénat ne paie rien de plus aux sénateurs des entités fédérées (0 €) ; l'indemnité passe par le Parlement bruxellois.",
+     "nl": "Aangewezen door de Franse taalgroep van het Brussels Hoofdstedelijk Parlement. De Senaat betaalt deelstaatsenatoren niets extra (€ 0); de vergoeding loopt via het Brussels Parlement."
+    },
+    "role": {
+     "de": "Senator",
+     "en": "Senator",
+     "fr": "Sénateur",
+     "nl": "Senator"
+    }
+   }
+  ],
+  "name": "Anne-Charlotte d'Ursel",
+  "package": {
+   "gov": "brusselsparlement"
+  },
+  "party": "MR",
+  "slug": "anne-charlotte-d-ursel",
+  "type": "parlementslid"
+ }
+]

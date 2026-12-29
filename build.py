@@ -191,6 +191,7 @@ CUMUL_OVERVIEW = NEVENMANDATEN["overview"]
 NAMANDAAT = load_json("namandaat.json")
 BEVOLKING = load_json("bevolkingsgroepen.json") if (DATA / "bevolkingsgroepen.json").exists() else None
 KONINGSHUIS = load_json("koningshuis.json")
+FUNDING = load_json("partijfinanciering.json") if (DATA / "partijfinanciering.json").exists() else None
 STEMGEDRAG = load_json("stemgedrag.json") if (DATA / "stemgedrag.json").exists() else {"assemblies": {}}
 VOTES_BY_ASSEMBLY = {a: v.get("votes", []) for a, v in STEMGEDRAG.get("assemblies", {}).items()}
 VOTES_BY_SLUG = {}
@@ -363,6 +364,18 @@ def mandate_type(mandate):
         return "kamerlid"
     if gov == "vlaamsparlement":
         return "vlaams_volksvertegenwoordiger"
+    if gov == "senaat":
+        return "senator"
+    if gov == "waalsparlement":
+        return "waals_parlementslid"
+    if gov == "brusselsparlement":
+        return "brussels_parlementslid"
+    if gov == "fwbparlement":
+        return "fwb_parlementslid"
+    if gov == "dgparlement":
+        return "dg_parlementslid"
+    if gov == "europarlement":
+        return "europarlementslid"
     low = (mandate["role"].get("nl") or "").strip().lower()
     if low.startswith("eerste minister"):
         return "eerste_minister"
@@ -699,6 +712,11 @@ _MAP_HIGHLIGHT = {
     "vlaanderen": ("fl",), "vlaamsparlement": ("fl",),
     "wallonie": ("wa", "dg"), "brussel": ("br",),
     "fwb": ("wa", "dg", "br"), "dg": ("dg",),
+    # Uitbreiding 29 dec 2026 (ronde 3): de overige assemblees.
+    "senaat": ("fl", "wa", "dg", "br"),
+    "waalsparlement": ("wa", "dg"), "brusselsparlement": ("br",),
+    "fwbparlement": ("wa", "dg", "br"), "dgparlement": ("dg",),
+    "europarlement": ("fl", "wa", "dg", "br"),
 }
 
 
@@ -1181,6 +1199,8 @@ def active_section(path_in_lang):
         return "aftermandate"
     if path_in_lang.startswith("koningshuis"):
         return "royal"
+    if path_in_lang.startswith("partijfinanciering"):
+        return "partyfunding"
     if path_in_lang.startswith("methodologie"):
         return "methodology"
     if path_in_lang.startswith(("rapport", "voorbeeldrapport")):
@@ -1204,6 +1224,7 @@ def layout(lang, path_in_lang, title, body, description="", shop_script=False, b
         ("regeringen/kamer.html", "kamer", t(lang, "nav_kamer")),
         ("regeringen/vlaamsparlement.html", "vlaamsparlement", t(lang, "nav_vlaamsparlement")),
         ("koningshuis.html", "royal", t(lang, "nav_royal")),
+        ("partijfinanciering.html", "partyfunding", t(lang, "nav_partyfunding")),
         ("totaaloverzicht.html", "totals", t(lang, "nav_totals")),
         ("beloftes.html", "promises", t(lang, "nav_promises")),
         ("burgerkant.html", "citizen", t(lang, "nav_citizen")),
@@ -1301,7 +1322,12 @@ def render_package(person, lang):
         tariff = pkg_ref["tariff"]
         sal = tpl["salary_minister"] if tariff == "minister" else tpl["salary_sts"]
         rows.append((pick(tpl["salary_label"], lang), fmt_money(sal), t(lang, "per_year")))
-    for row in tpl["rows"]:
+    rows_src = tpl["rows"]
+    if gov == "dgparlement" and pkg_ref.get("tariff") and tpl.get("rows_" + pkg_ref["tariff"]):
+        # PDG: voorzitter en gemeenschapssenator hebben eigen forfaitaire
+        # rijen in plaats van het rekenvoorbeeld voor gewone leden.
+        rows_src = tpl["rows_" + pkg_ref["tariff"]]
+    for row in rows_src:
         if "amount_hoog" in row:
             amount = row["amount_hoog"] if pkg_ref.get("tariff") == "hoog" else row["amount_laag"]
         else:
@@ -1327,11 +1353,17 @@ def render_package(person, lang):
     elif gov == "dg":
         total = tpl["total"]
         conv = tpl["conversion"]
-    elif gov in ("kamer", "vlaamsparlement"):
+    elif gov in ("kamer", "vlaamsparlement", "senaat", "waalsparlement",
+                 "brusselsparlement", "fwbparlement", "europarlement"):
         # Parlementslaag: één pakket per assemblee, totaal per jaar plus
         # omrekening uit het pakket zelf (packages.json).
         total = tpl["total_year"]
         conv = tpl.get("conversion")
+    elif gov == "dgparlement":
+        tf = pkg_ref.get("tariff")
+        total = tpl.get("total_" + tf) if tf and tpl.get("total_" + tf) else tpl["total_year"]
+        conv = tpl.get("conversion")
+    pie_rendered = False
     if total is not None and not tpl.get("salary_not_public") and gov != "brussel":
         # Schijfdiagram van de pakketopbouw, direct na de tabel: alleen als
         # alle delen volledig gestaafd en op de pagina getoond zijn en hun
@@ -1339,7 +1371,12 @@ def render_package(person, lang):
         # Brussel is een maximumpakket; bij Vlaanderen, Wallonië en de FWB is
         # de wedde niet publiek — daar dus nooit een diagram.
         pie_parts = [(lbl, amt) for lbl, amt in year_parts if amt]
-        if pie_parts and abs(sum(a for _, a in pie_parts) - total) < 1:
+        # no_pie (PDG-rekenvoorbeeld): de onderdelen zijn wel gestaafd,
+        # maar het "totaal" is een voorbeeld, geen vast pakket — geen
+        # diagram en geen pictogram. Met een tarief (voorzitter/senator)
+        # geldt het forfaitaire totaal wel en rendert alles normaal.
+        no_pie = tpl.get("no_pie") and not pkg_ref.get("tariff")
+        if pie_parts and not no_pie and abs(sum(a for _, a in pie_parts) - total) < 1:
             parts.append(f'<h3>{esc(t(lang, "pie_package_title"))}</h3>')
             parts.append(pie_chart(pie_parts, lang))
             # Gebruiksgemakronde 29 dec 2026 (punt 5): direct onder het
@@ -1349,6 +1386,11 @@ def render_package(person, lang):
             # bij een niet-publieke wedde of een maximumpakket is er geen
             # hard totaal en dus ook geen pictogram.
             parts.append(workers_block(total, lang, "workers_package"))
+            pie_rendered = True
+    if total is not None and not pie_rendered and tpl.get("workers_without_pie"):
+        # Hard officieel totaal zonder publieke opsplitsing (Brussels
+        # Parlement, kadaster): wel het pictogramblok, geen diagram.
+        parts.append(workers_block(total, lang, "workers_package"))
     if total is not None:
         parts.append(
             f'<p class="package-total"><span class="chip chip-berekening">{esc(EXTRA["calculation"][lang])}</span> '
@@ -1385,9 +1427,48 @@ def member_key_figure(person, gov, lang):
         return f"{fmt_money(16525.80)} {t(lang, 'per_year')} · {notpub}"
     if gov == "dg":
         return f"{fmt_money(211320.57)} {t(lang, 'per_year')}"
-    if gov in ("kamer", "vlaamsparlement"):
+    if gov in ("kamer", "vlaamsparlement", "waalsparlement", "brusselsparlement",
+               "fwbparlement", "europarlement"):
         return f"{fmt_money(PACKAGES[gov]['total_year'])} {t(lang, 'per_year')}"
+    if gov == "dgparlement":
+        tpl = PACKAGES["dgparlement"]
+        tf = pkg.get("tariff")
+        if tf and tpl.get("total_" + tf):
+            return f"{fmt_money(tpl['total_' + tf])} {t(lang, 'per_year')}"
+        example = {"nl": "rekenvoorbeeld", "fr": "exemple de calcul",
+                   "de": "Rechenbeispiel", "en": "worked example"}[lang]
+        return f"{fmt_money(tpl['total_year'])} {t(lang, 'per_year')} · {example}"
+    if gov == "senaat":
+        if pkg["gov"] == "senaat":
+            return f"{fmt_money(PACKAGES['senaat']['total_year'])} {t(lang, 'per_year')}"
+        # Deelstaatsenator: de Senaat betaalt € 0 extra; toon het pakket
+        # van het eigen parlement van de senator.
+        own = own_package_total(person)
+        if own is not None:
+            return f"{fmt_money(own)} {t(lang, 'per_year')}"
+        return notpub
     return ""
+
+
+def own_package_total(person):
+    """Het jaartotaal van het eigen pakket van een persoon (voor kaarten
+    in een andere assemblee, bv. een deelstaatsenator op de Senaatspagina).
+    None waar het pakket geen hard totaal heeft (wedde niet publiek)."""
+    pkg = person["package"]
+    g = pkg["gov"]
+    tpl = PACKAGES[g]
+    if tpl.get("salary_not_public"):
+        return None
+    if g == "federaal":
+        return tpl["total_hoog"] if pkg.get("tariff") == "hoog" else tpl["total_laag"]
+    if g == "brussel":
+        return tpl["total_minister"] if pkg.get("tariff") == "minister" else tpl["total_sts"]
+    if g == "dg":
+        return tpl["total"]
+    if g == "dgparlement":
+        tf = pkg.get("tariff")
+        return tpl.get("total_" + tf) if tf and tpl.get("total_" + tf) else tpl["total_year"]
+    return tpl.get("total_year")
 
 
 # ------------------------------------------------------------------ pagina's
@@ -1730,12 +1811,21 @@ def party_cards_html(gov, lang, full):
         outline = (f' box-shadow:inset 0 0 0 1.5px {esc(info["strip_outline"])};'
                    if info.get("strip_outline") else "")
         visual = party_visual_html(g["party"], full)
+        if PACKAGES[gov["id"]].get("no_party_total"):
+            # Senaat en PDG: geen partijtotaal. In de Senaat worden alleen
+            # de tien gecoöpteerden door de Senaat betaald (de vijftig
+            # deelstaatsenatoren tellen bij hun eigen parlement); in de PDG
+            # verschilt het bedrag per lid. Een partijtotaal zou hier een
+            # verzonnen of misleidend cijfer zijn.
+            total_html = ""
+        else:
+            total_html = (f'<p class="key-figure">{fmt_money(party_total(gov["id"], len(g["members"])))} {esc(t(lang, "per_year"))}</p>'
+                          f'<p class="note">{esc(t(lang, "party_total_note"))}</p>')
         cards.append(f'<a class="card party-card" style="--party:{esc(info["color"])}" href="{href}">'
                      f'<span class="party-strip" style="background:{esc(info["color"])};{outline}"></span>'
                      f'<div class="party-card-main"><div class="party-card-text"><h3>{esc(g["party"])}</h3>'
                      f'<p class="party-meta">{len(g["members"])} {esc(t(lang, "seats"))}{chip}</p>'
-                     f'<p class="key-figure">{fmt_money(party_total(gov["id"], len(g["members"])))} {esc(t(lang, "per_year"))}</p>'
-                     f'<p class="note">{esc(t(lang, "party_total_note"))}</p></div>{visual}</div></a>')
+                     f'{total_html}</div>{visual}</div></a>')
     cards.append("</div>")
     return "\n".join(cards)
 
@@ -1825,18 +1915,30 @@ def build_party_page(gov, group, lang):
     parts.append(f"<h1>{esc(group['party'])}</h1>")
     parts.append(f'<p class="stats">{len(group["members"])} {esc(t(lang, "seats"))} · '
                  f'{esc(pick(gov["full_name"], lang))}{chip}</p>')
-    parts.append(f'<p class="party-total-line"><strong>{fmt_money(total)}</strong> {esc(t(lang, "per_year"))} '
-                 f'<span class="note">({esc(t(lang, "party_total_note"))}: '
-                 f'{len(group["members"])} × {fmt_money(per_member)})</span></p>')
+    if not PACKAGES[gov["id"]].get("no_party_total"):
+        parts.append(f'<p class="party-total-line"><strong>{fmt_money(total)}</strong> {esc(t(lang, "per_year"))} '
+                     f'<span class="note">({esc(t(lang, "party_total_note"))}: '
+                     f'{len(group["members"])} × {fmt_money(per_member)})</span></p>')
     parts.append(f'</div>{visual}</div>')
     credit = party_logo_credit_html(group["party"])
     if credit:
         parts.append(credit)
     parts.append("</div>")
-    # Gebruiksgemakronde 29 dec 2026 (punt 6): apart blok onder het
-    # partijtotaal met het aantal werkende burgers dat dit partijtotaal
-    # betaalt, als compact pictogramraster met het getal in tekst.
-    parts.append(workers_block(total, lang, "workers_party", grid=True))
+    if not PACKAGES[gov["id"]].get("no_party_total"):
+        # Gebruiksgemakronde 29 dec 2026 (punt 6): apart blok onder het
+        # partijtotaal met het aantal werkende burgers dat dit partijtotaal
+        # betaalt, als compact pictogramraster met het getal in tekst.
+        parts.append(workers_block(total, lang, "workers_party", grid=True))
+    if FUNDING and group["party"] in {p["party"] for p in FUNDING["parties"]}:
+        # Link naar de laag Partijfinanciering voor de partijen met een
+        # federale dotatie (boekjaar 2024).
+        fhref = rel_href(full, LANG_PREFIX[lang] + "partijfinanciering.html")
+        link_text = {"nl": "Deze partij ontving in 2024 ook een federale partijdotatie. Zie de pagina",
+                     "fr": "Ce parti a aussi reçu une dotation fédérale en 2024. Voir la page",
+                     "de": "Diese Partei erhielt 2024 auch eine föderale Parteidotation. Siehe die Seite",
+                     "en": "This party also received a federal party grant in 2024. See the page"}[lang]
+        parts.append(f'<p class="note">{esc(link_text)} '
+                     f'<a href="{fhref}">{esc(t(lang, "nav_partyfunding"))}</a>.</p>')
     parts.append('<div class="cards">')
     for p in group["members"]:
         parts.append(member_card(p, gov["id"], lang, full))
@@ -1884,7 +1986,17 @@ def build_totals(lang):
     parts = [f"<h1>{esc(t(lang, 'totals_title'))}</h1>", f'<p class="intro">{esc(pick(tot["intro"], lang))}</p>']
     rows = []
     cab_extra = {"vlaanderen": (41617000, "begroot")}
+    # Uitbreidingsronde 29 dec 2026: de nieuwe assemblees (Senaat en de
+    # deelparlementen) staan in een apart blok onder de hoofdtabel, met een
+    # eigen subtotaal. Het hoofdtotaal (combined_personal) blijft bewust
+    # ongewijzigd; of het wordt uitgebreid, beslist de gebruiker. Het
+    # Europees Parlement krijgt een eigen vermelding (EU-geld) en telt
+    # nergens mee in een Belgisch totaal.
+    new_asm_ids = ("senaat", "waalsparlement", "brusselsparlement",
+                   "fwbparlement", "dgparlement", "europarlement")
     for gov in GOVS:
+        if gov["id"] in new_asm_ids:
+            continue
         personal = ""
         if gov.get("personal_total"):
             personal = fmt_money(gov["personal_total"])
@@ -1911,6 +2023,49 @@ def build_totals(lang):
                     "en": "for Flanders, Wallonia and the French Community only the sourced flat-rate part counts; the salaries are not public. Brussels is a theoretical maximum. The federal cabinets cannot be added up and are missing from the cabinets column."}[lang] + "</p>")
     parts.append(f'<p>{esc(pick(tot["pct_note"], lang))}</p>')
     parts.append(f'<div class="scope-note"><p><em>{esc(pick(tot["scope_note"], lang))}</em></p></div>')
+    # Apart blok: de nieuwe assemblees met een eigen subtotaal. Het
+    # subtotaal is een berekening (som van de gestaafde of berekende
+    # pakketten per assemblee); het Parlement van de Duitstalige
+    # Gemeenschap heeft geen totaal per lid (het bedrag verschilt per lid)
+    # en telt niet mee in het subtotaal.
+    asm_heading = {"nl": "Senaat en deelparlementen (apart subtotaal)",
+                   "fr": "Sénat et parlements des entités fédérées (sous-total séparé)",
+                   "de": "Senat und Gliedstaatsparlamente (getrennte Zwischensumme)",
+                   "en": "Senate and federated-entity parliaments (separate subtotal)"}[lang]
+    asm_rows = []
+    asm_subtotal = 0.0
+    for gid in ("senaat", "waalsparlement", "brusselsparlement", "fwbparlement", "dgparlement"):
+        g = GOV_BY_ID[gid]
+        if g.get("personal_total"):
+            asm_subtotal += g["personal_total"]
+            cell = fmt_money(g["personal_total"])
+        else:
+            cell = "—"
+        asm_rows.append(f"<tr><td>{esc(pick(g['name'], lang))}</td><td class='num'>{cell}</td></tr>")
+    asm_note = {"nl": "Subtotaal van de assemblees waarvoor een totaal per lid gestaafd of berekend is: Senaat € 770.358,20 (alleen de tien gecoöpteerde senatoren; de vijftig deelstaatsenatoren tellen bij hun eigen parlementen), Waals Parlement € 11.555.379,00 (berekend pakket), Brussels Parlement € 13.517.954,57 (officieel kadastertotaal) en Parlement van de Franse Gemeenschap € 1.494.534,20 (alleen het aanvullende forfait van 14 procent, bovenop de Waalse en Brusselse pakketten). Het Parlement van de Duitstalige Gemeenschap heeft geen vast bedrag per lid en staat daarom als streepje. Dit subtotaal staat bewust apart van het hoofdtotaal hierboven.",
+                "fr": "Sous-total des assemblées pour lesquelles un total par membre est étayé ou calculé : Sénat 770.358,20 € (uniquement les dix sénateurs cooptés ; les cinquante sénateurs des entités fédérées comptent auprès de leurs propres parlements), Parlement wallon 11.555.379,00 € (paquet calculé), Parlement bruxellois 13.517.954,57 € (total officiel du cadastre) et Parlement de la Fédération Wallonie-Bruxelles 1.494.534,20 € (uniquement le forfait complémentaire de 14 %, en plus des paquets wallon et bruxellois). Le Parlement de la Communauté germanophone n'a pas de montant fixe par membre et figure donc avec un tiret. Ce sous-total est volontairement séparé du total principal ci-dessus.",
+                "de": "Zwischensumme der Versammlungen, für die eine Summe pro Mitglied belegt oder berechnet ist: Senat 770.358,20 € (nur die zehn kooptierten Senatoren; die fünfzig Gliedstaatensenatoren zählen bei ihren eigenen Parlamenten), Wallonisches Parlament 11.555.379,00 € (berechnetes Paket), Brüsseler Parlament 13.517.954,57 € (offizielle Katastersumme) und Parlament der Französischen Gemeinschaft 1.494.534,20 € (nur die zusätzliche Pauschale von 14 %, zusätzlich zu den wallonischen und Brüsseler Paketen). Das Parlament der Deutschsprachigen Gemeinschaft hat keinen festen Betrag pro Mitglied und steht daher mit einem Strich. Diese Zwischensumme steht bewusst getrennt von der obigen Hauptsumme.",
+                "en": "Subtotal of the assemblies for which a total per member is sourced or calculated: Senate €770,358.20 (only the ten co-opted senators; the fifty federated-entity senators are counted under their own parliaments), Parliament of Wallonia €11,555,379.00 (calculated package), Brussels Parliament €13,517,954.57 (official register total) and Parliament of the French Community €1,494,534.20 (only the additional 14% allowance, on top of the Walloon and Brussels packages). The Parliament of the German-speaking Community has no fixed amount per member and therefore shows a dash. This subtotal is deliberately separate from the main total above."}[lang]
+    parts.append(f'<section><h2>{esc(asm_heading)}</h2>'
+                 f"<table class='totals-table'><thead><tr><th></th>"
+                 f"<th>{esc(t(lang, 'gov_personal'))}</th></tr></thead>"
+                 f"<tbody>{''.join(asm_rows)}"
+                 f"<tr class='sum'><td>{esc(asm_heading)}</td>"
+                 f"<td class='num'>{fmt_money(asm_subtotal)}</td></tr></tbody></table>"
+                 f'<p class="note">{esc(asm_note)}</p></section>')
+    # Eigen vermelding: het Europees Parlement is Europees geld.
+    ep_full = LANG_PREFIX[lang] + "totaaloverzicht.html"
+    ep_href = rel_href(ep_full, LANG_PREFIX[lang] + "regeringen/europarlement.html")
+    ep_heading = {"nl": "Europees Parlement (Europees geld, niet in de Belgische totalen)",
+                  "fr": "Parlement européen (argent européen, pas dans les totaux belges)",
+                  "de": "Europäisches Parlament (europäisches Geld, nicht in den belgischen Summen)",
+                  "en": "European Parliament (European money, not in the Belgian totals)"}[lang]
+    ep_text = {"nl": "De 22 Belgische Europarlementsleden worden betaald uit de begroting van de Europese Unie: € 194.463,12 per lid per jaar aan vaste vergoedingen (berekening uit het eenvormige MEP-statuut, zonder dagvergoedingen en reiskosten). Dat bedrag is bewust nergens bij de Belgische totalen opgeteld. Zie de pagina ",
+               "fr": "Les 22 députés européens belges sont payés par le budget de l'Union européenne : 194.463,12 € par membre et par an d'indemnités fixes (calcul à partir du statut unique des députés, sans indemnités journalières ni frais de voyage). Ce montant n'est volontairement ajouté à aucun total belge. Voir la page ",
+               "de": "Die 22 belgischen Europaabgeordneten werden aus dem Haushalt der Europäischen Union bezahlt: 194.463,12 € pro Mitglied und Jahr an festen Vergütungen (Berechnung aus dem einheitlichen Abgeordnetenstatut, ohne Tagegelder und Reisekosten). Dieser Betrag ist bewusst zu keiner belgischen Summe addiert. Siehe die Seite ",
+               "en": "The 22 Belgian MEPs are paid from the budget of the European Union: €194,463.12 per member per year in fixed allowances (calculation from the single MEP statute, excluding daily allowances and travel costs). That amount is deliberately not added to any Belgian total. See the page "}[lang]
+    parts.append(f'<section><h2>{esc(ep_heading)}</h2><p>{esc(ep_text)}'
+                 f'<a href="{ep_href}">{esc(pick(GOV_BY_ID["europarlement"]["name"], lang))}</a>.</p></section>')
     parts.append(render_cumul_overview(lang))
     # Apart gelabeld blok: de pensioenen van gewezen leden horen NIET in
     # het hoofdtotaal hierboven (dat telt alleen de huidige mandatarissen);
@@ -1927,6 +2082,67 @@ def build_totals(lang):
                "en": "The pensions of former members run through the assemblies' own pension funds and are separate from the total above: the federal pension fund paid out €24,120,984 in pensions in 2024 (annual accounts). The full layer — severance allowances, the pension formula, the ceilings and the documented exceptions — is on the page "}[lang]
     parts.append(f'<section><h2>{esc(nm_heading)}</h2><p>{esc(nm_text)}'
                  f'<a href="{nm_href}">{esc(t(lang, "nav_after_mandate"))}</a>.</p></section>')
+    return "\n".join(parts)
+
+
+def build_partijfinanciering(lang):
+    """Pagina Partijfinanciering (uitbreidingsronde 29 dec 2026): de
+    federale dotaties per partij over boekjaar 2024 uit de financiële
+    verslagen van de partijen zelf (Kamer, DOC 56 0961/001-003, 3 juli
+    2025), per partij met het werkende-burgersblok, en de gewestelijke
+    bedragen per niveau apart — nooit ongemerkt opgeteld bij het federale
+    bedrag. De Kamer publiceert zelf geen tabel per partij."""
+    fd = FUNDING
+    full = LANG_PREFIX[lang] + "partijfinanciering.html"
+    fed_title = {"nl": "Federale dotaties per partij (boekjaar 2024)",
+                 "fr": "Dotations fédérales par parti (exercice 2024)",
+                 "de": "Föderale Dotationen pro Partei (Geschäftsjahr 2024)",
+                 "en": "Federal grants per party (financial year 2024)"}[lang]
+    lbl_kamer = {"nl": "Kamer", "fr": "Chambre", "de": "Kammer", "en": "Chamber"}[lang]
+    lbl_senaat = {"nl": "Senaat", "fr": "Sénat", "de": "Senat", "en": "Senate"}[lang]
+    parts = [f"<h1>{esc(t(lang, 'nav_partyfunding'))}</h1>",
+             f'<p class="intro">{esc(pick(fd["intro"], lang))}</p>']
+    parts.append(f'<section><h2>{esc(fed_title)}</h2><div class="cards">')
+    for p in fd["parties"]:
+        info = party_info(p["party"])
+        outline = (f' box-shadow:inset 0 0 0 1.5px {esc(info["strip_outline"])};'
+                   if info.get("strip_outline") else "")
+        visual = party_visual_html(p["party"], full)
+        breakdown = (f'{esc(lbl_kamer)} {fmt_money(p["kamer"])} · '
+                     f'{esc(lbl_senaat)} {fmt_money(p["senaat"])}')
+        note_html = (f'<p class="note">{esc(pick(p["note"], lang))}</p>'
+                     if p.get("note") else "")
+        parts.append(
+            f'<article class="card party-card" style="--party:{esc(info["color"])}">'
+            f'<span class="party-strip" style="background:{esc(info["color"])};{outline}"></span>'
+            f'<div class="party-card-main"><div class="party-card-text"><h3>{esc(p["party"])}</h3>'
+            f'<p class="key-figure">{fmt_money(p["total"])} {esc(t(lang, "per_year"))}</p>'
+            f'<p class="note">{breakdown}</p>{note_html}'
+            f'<p class="note">{esc(p["source"])}</p></div>{visual}</div>'
+            f'{workers_block(p["total"], lang, "workers_funding", grid=True)}</article>')
+    parts.append("</div>")
+    parts.append(f'<p class="note">{esc(pick(fd["federal_note"], lang))}</p>')
+    parts.append(f'<p>{esc(pick(fd["formula"], lang))}</p></section>')
+    reg_title = {"nl": "Gewestelijke financiering (apart per niveau, niet optellen)",
+                 "fr": "Financement régional (séparé par niveau, ne pas additionner)",
+                 "de": "Regionale Finanzierung (getrennt pro Ebene, nicht addieren)",
+                 "en": "Regional funding (separate per level, do not add up)"}[lang]
+    parts.append(f'<section><h2>{esc(reg_title)}</h2>'
+                 f'<p>{esc(pick(fd["regional_intro"], lang))}</p>')
+    for key in ("vlaams", "gewesten", "fwb_fracties"):
+        blk = fd["regional"][key]
+        parts.append(f'<h3>{esc(pick(blk["title"], lang))}</h3>')
+        trs = "".join(
+            f"<tr><td>{esc(r['party'])}</td><td class='num'>{fmt_money(r['amount'])}</td></tr>"
+            for r in blk["rows"])
+        parts.append(f"<table class='package-table'>{trs}</table>")
+        parts.append(f'<p class="note">{esc(pick(blk["note"], lang))}</p>')
+    parts.append("</section>")
+    gaps_title = {"nl": "Wat wij nog niet weten", "fr": "Ce que nous ne savons pas encore",
+                  "de": "Was wir noch nicht wissen", "en": "What we do not know yet"}[lang]
+    parts.append(f'<section><h2>{esc(gaps_title)}</h2>'
+                 f'<p>{esc(pick(fd["gaps"], lang))}</p></section>')
+    parts.append(sources_html(fd.get("sources")))
     return "\n".join(parts)
 
 
@@ -2226,9 +2442,16 @@ def kh_member_card(m, lang):
     else:
         head = (f'<h3><a href="{href}">{esc(m["name"])}</a></h3>'
                 f'<p class="role">{esc(pick(m["role"], lang))}</p>')
+    # Gebruiksgemakronde 29 dec 2026 (punt 8): ook bij het Koningshuis het
+    # aantal werkende burgers dat het begrotingsbedrag 2026 betaalt, als
+    # pictogramblok (compact raster, zoals op de partijpagina's), gelabeld
+    # als berekening op dezelfde basis van € 41.616.
+    wb = (workers_block(m["workers_amount"], lang, "workers_royal", grid=True)
+          if m.get("workers_amount") else "")
     return (f'<article class="card">{head}'
             f'<p class="key-figure">{esc(pick(amt["label"], lang))}: '
             f'{esc(amt["amount"])}</p>{kh_badge(amt.get("status"), lang)}'
+            f'{wb}'
             f'<p><a class="more" href="{href}">{esc(t(lang, "view_profile"))}</a></p>'
             f'{credit_line}</article>')
 
@@ -2299,6 +2522,11 @@ def build_royal_profile(member, lang):
         parts.append(kh_warn_bar(lang))
     parts.append(f'<section><h2>{esc(t(lang, "kh_amounts_heading"))}</h2>')
     parts += [kh_amount_html(a, lang) for a in member["amounts"]]
+    # Punt 8 (zie kh_member_card): het werkende-burgersblok hoort ook op
+    # het profiel, direct onder de bedragen waarop het berekend is.
+    if member.get("workers_amount"):
+        parts.append(workers_block(member["workers_amount"], lang,
+                                   "workers_royal", grid=True))
     parts.append("</section>")
     parts += kh_render_blocks(member["blocks"], lang)
     parts.append(f'<p class="note"><a href="{rel_href(full, over)}">'
@@ -2950,6 +3178,9 @@ def main():
             write_page(lang, f"koningshuis/{member['slug']}.html", member["name"],
                        build_royal_profile(member, lang))
         write_page(lang, "beloftes.html", t(lang, "nav_promises"), build_promises(lang))
+        if FUNDING:
+            write_page(lang, "partijfinanciering.html", t(lang, "nav_partyfunding"),
+                       build_partijfinanciering(lang))
         write_page(lang, "methodologie.html", t(lang, "methodology_title"), build_methodology(lang))
         write_page(lang, "rapport.html", t(lang, "shop_title"), build_shop_page(lang),
                    shop_script=True)

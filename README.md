@@ -203,6 +203,58 @@ Waar ze verschijnen:
   werknemersbijdragen € 8.725, werkgeversbijdragen € 16.959; veld
   `worker_components` in `data/pages.json`).
 
+## Ontwerp (Apple-stijl, herstyling 29 december 2026)
+
+De site volgt een vast, Apple-geïnspireerd designsysteem dat volledig in
+de `CSS`-string van `build.py` staat (geen JavaScript, geen externe
+bibliotheken):
+
+- **Vorm**: grote afgeronde hoeken overal (kaarten en secties 20px,
+  knoppen en chips als pilvorm), zachte gelaagde schaduwen, royale
+  witruimte, systeemsans (SF Pro/Helvetica-stapel) met strakke
+  letterhiërarchie.
+- **Kleur**: bijna-zwart (`#1d1d1f`) en rood (`#c8102e`, helder rood
+  `#ed2939`) als basis, geel (`#fdda24`) als schaars accent; achtergrond
+  lichtgrijs (`#f5f5f7`) met witte oppervlakken. Onder de kopbalk loopt
+  overal een dunne Belgische driekleurenbalk (zwart-geel-rood).
+- **Navigatie**: sticky bovenbalk met frosted-glass-effect, woordmerk
+  links, de hoofdsecties als pillinks (Start, Regeringen, Kamer, Vlaams
+  Parlement, Totaaloverzicht, Beloftes, Burgerkant, Methodologie) met de
+  actieve sectie zwart gemarkeerd, en de taalkeuze (NL/FR/DE/EN) rechts
+  als pillinks. Op mobiel schuift het menu horizontaal en breekt de balk
+  netjes om.
+- Alle bestaande elementen zijn mee herstyled en blijven functioneel:
+  prijsbalkjes (rode verloopvulling, pilvorm), schijfdiagrammen,
+  wagenminiaturen (nog steeds maximaal 3 cm breed), statuschips,
+  goudkleurige nota- en weigeringsblokken en de cumul-tabellen.
+
+## Portretfoto's (`data/photos.json`, `assets/people/`)
+
+Elke persoon heeft op het profiel een groot afgerond portret en op de
+overzichtskaarten een kleine ronde avatar. Daarvoor geldt één harde
+regel: **alleen echte foto's van de persoon zelf, nooit een gegenereerd
+of verzonnen gezicht.**
+
+- Bron is uitsluitend het Wikidata/Wikipedia-hoofdbeeld van die persoon
+  (P18, of het hoofdbeeld van het Wikipedia-artikel als P18 ontbreekt),
+  opgehaald met `fetch_photos.py`. Identiteit wordt geverifieerd vóór
+  opname: exacte naamsovereenkomst plus politicus én een Belgische band
+  op het Wikidata-item (beroep/beschrijving/nationaliteit/mandaat). Bij
+  twijfel over identiteit of bruikbaarheid (bv. een groepsfoto waarop de
+  persoon niet duidelijk het onderwerp is): geen foto.
+- `data/photos.json` legt per foto vast: bestand, Commons-bronpagina,
+  fotograaf/auteur (`credit`), licentie en Wikidata-id. Op het profiel
+  staat de bronvermelding onder de foto; de bestanden staan lokaal in
+  `assets/people/` en worden door `build.py` mee naar `dist/` gekopieerd.
+- Waar geen bruikbare echte foto bestaat, rendert de site een monogram:
+  de initialen van de persoon in geel op bijna-zwart met een rode
+  onderrand (de Belgische kleuren).
+- Stand 29 december 2026, na drie ophaalpassen met dezelfde strenge
+  regels: **192 van de 320 personen hebben een echte foto, 128 hebben
+  een monogram.** Voor de 128 bestaat er op Wikidata/Wikipedia eenvoudig
+  geen hoofdbeeld van de persoon zelf; dat is een bronnengat, geen
+  keuze om foto's weg te laten.
+
 ## Opnieuw bouwen
 
 ```

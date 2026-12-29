@@ -14,6 +14,7 @@ Uitvoer: dist/ met NL als referentie en fr/, de/, en/ als taalstructuren.
 """
 import html
 import json
+import math
 import posixpath
 import re
 from pathlib import Path
@@ -345,6 +346,42 @@ def gold_block_html(which, lang):
     gb = PAGES["gold_blocks"][which]
     return (f'<div class="gold-block"><h3>◆ {esc(pick(gb["title"], lang))}</h3>'
             f'<p>{esc(pick(gb["text"], lang))}</p></div>')
+
+
+# ------------------------------------------------------- schijfdiagrammen
+PIE_COLORS = ["#7a1f1f", "#b8860b", "#1e3a5f", "#14532d", "#3b2d6b", "#7c2d12", "#5a5a5a"]
+
+
+def pie_chart(parts, lang):
+    """Inline SVG-schijfdiagram (viewBox 0 0 200 200) met legende.
+    parts: lijst van (label, bedrag) met bedrag > 0. De legende toont per
+    deel het kleurvakje, het label, het bedrag (fmt_money) en het
+    procentuele aandeel, berekend uit dezelfde getallen als de schijven.
+    Alleen statische SVG: geen JavaScript, geen externe bibliotheken."""
+    total = sum(amount for _, amount in parts)
+    slices = []
+    if len(parts) == 1:
+        slices.append(f'<circle cx="100" cy="100" r="100" fill="{PIE_COLORS[0]}"/>')
+    else:
+        angle = -90.0
+        for i, (_, amount) in enumerate(parts):
+            sweep = amount / total * 360.0
+            a1 = math.radians(angle)
+            a2 = math.radians(angle + sweep)
+            x1, y1 = 100 + 100 * math.cos(a1), 100 + 100 * math.sin(a1)
+            x2, y2 = 100 + 100 * math.cos(a2), 100 + 100 * math.sin(a2)
+            large = 1 if sweep > 180 else 0
+            slices.append(
+                f'<path d="M 100 100 L {x1:.2f} {y1:.2f} A 100 100 0 {large} 1 {x2:.2f} {y2:.2f} Z" '
+                f'fill="{PIE_COLORS[i % len(PIE_COLORS)]}" stroke="#fff" stroke-width="1.5"/>')
+            angle += sweep
+    legend = []
+    for i, (label, amount) in enumerate(parts):
+        pct = fmt_num(amount / total * 100, 1)
+        legend.append(f'<li><span class="pie-swatch" style="background:{PIE_COLORS[i % len(PIE_COLORS)]}"></span>'
+                      f'{esc(label)} — {fmt_money(amount)} ({pct}%)</li>')
+    return (f'<div class="pie"><svg viewBox="0 0 200 200" role="img">{"".join(slices)}</svg>'
+            f'<ul class="pie-legend">{"".join(legend)}</ul></div>')
 
 
 # ------------------------------------------------------- dienstwagenlaag
@@ -723,6 +760,7 @@ def render_package(person, lang):
     if tpl.get("salary_not_public"):
         parts.append(f'<p class="salary-not-public"><strong>{esc(t(lang, "salary_not_public"))}</strong></p>')
     rows = []
+    year_parts = []
     if gov == "brussel":
         tariff = pkg_ref["tariff"]
         sal = tpl["salary_minister"] if tariff == "minister" else tpl["salary_sts"]
@@ -735,6 +773,7 @@ def render_package(person, lang):
         per = t(lang, "per_month") if row["per"] == "maand" else t(lang, "per_year")
         note = f' <span class="row-note">{esc(pick(row["note"], lang))}</span>' if row.get("note") else ""
         rows.append((esc(pick(row["label"], lang)) + note, fmt_money(amount), per))
+        year_parts.append((pick(row["label"], lang), amount * 12 if row["per"] == "maand" else amount))
     if rows:
         trs = "".join(f"<tr><td>{lbl}</td><td class='num'>{amt}</td><td>{per}</td></tr>"
                       for lbl, amt, per in rows)
@@ -757,6 +796,16 @@ def render_package(person, lang):
         # omrekening uit het pakket zelf (packages.json).
         total = tpl["total_year"]
         conv = tpl.get("conversion")
+    if total is not None and not tpl.get("salary_not_public") and gov != "brussel":
+        # Schijfdiagram van de pakketopbouw, direct na de tabel: alleen als
+        # alle delen volledig gestaafd en op de pagina getoond zijn en hun
+        # som op het getoonde totaal uitkomt (zie README, "Schijfdiagrammen").
+        # Brussel is een maximumpakket; bij Vlaanderen, Wallonië en de FWB is
+        # de wedde niet publiek — daar dus nooit een diagram.
+        pie_parts = [(lbl, amt) for lbl, amt in year_parts if amt]
+        if pie_parts and abs(sum(a for _, a in pie_parts) - total) < 1:
+            parts.append(f'<h3>{esc(t(lang, "pie_package_title"))}</h3>')
+            parts.append(pie_chart(pie_parts, lang))
     if total is not None:
         parts.append(
             f'<p class="package-total"><span class="chip chip-berekening">{esc(EXTRA["calculation"][lang])}</span> '
@@ -894,6 +943,18 @@ def build_government(gov, lang):
         parts.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_cabinets"))}</h2>'
                      f'<p class="big-number">{fmt_money(gov["cabinet_total"])}</p>'
                      f'<p class="note">{esc(pick(gov["cabinet_total_note"], lang))}</p></div>')
+    if gov["id"] == "dg":
+        # Verhoudingsdiagram persoonlijke pakketten / kabinetten: alleen bij
+        # de DG zijn beide zijden volledige, gestaafde totalen; bij de andere
+        # regeringen is minstens één zijde een forfait, maximum of enveloppe
+        # en zou een schijf een verhouding suggereren die er niet is (zie
+        # README, "Schijfdiagrammen"). Het DG-kabinettentotaal (€ 3.463.361,42,
+        # loonkosten 2025 van alle kabinetten samen, dubbel gestaafd via het
+        # antwoord op vraag nr. 125 in het Parlement van de DG, 10 maart 2026)
+        # staat als getal in de datasets, niet als veld in governments.json.
+        parts.append(f'<h2>{esc(t(lang, "pie_gov_title"))}</h2>')
+        parts.append(pie_chart([(t(lang, "gov_personal"), gov["personal_total"]),
+                                (t(lang, "gov_cabinets"), 3463361.42)], lang))
     if gov.get("gold_block"):
         parts.append(gold_block_html(gov["gold_block"], lang))
     fleet = render_fleet(gov["id"], lang, full)
@@ -987,7 +1048,9 @@ def build_citizen(lang):
     parts.append(f"<table>{rows}</table>")
     parts.append(f'<p class="note">{esc(pick(bc["total_note"], lang))}</p></section>')
     parts.append(f'<section><h2>{esc(pick(bc["per_citizen_title"], lang))}</h2><p>{esc(pick(bc["per_citizen_text"], lang))}</p></section>')
+    worker_pie = pie_chart([(pick(c["label"], lang), c["amount"]) for c in bc["worker_components"]], lang)
     parts.append(f'<section><h2>{esc(pick(bc["worker_title"], lang))}</h2><p>{esc(pick(bc["worker_text"], lang))}</p>'
+                 f'{worker_pie}'
                  f'<p class="note">{esc(pick(bc["worker_note"], lang))}</p></section>')
     parts.append(f'<section><h2>{esc(pick(bc["vat_title"], lang))}</h2><p>{esc(pick(bc["vat_text"], lang))}</p></section>')
     parts.append(f'<section><h2>{esc(pick(bc["conv_title"], lang))}</h2><p>{esc(pick(bc["conv_intro"], lang))}</p>')
@@ -1138,6 +1201,10 @@ blockquote{border-left:3px solid var(--accent);margin:12px 0;padding:4px 14px;ba
 .cumul-overview{margin-top:36px}
 .chips-inline .chip{vertical-align:middle}
 .double-hat{background:#fdf3f3;border:1px solid #e5c5c5;border-radius:6px;padding:8px 12px}
+.pie{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start;margin:12px 0}
+.pie svg{width:180px;height:180px;flex:0 0 auto}
+.pie-legend{list-style:none;padding:0;margin:0}
+.pie-swatch{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:8px}
 @media (max-width:600px){.lang-switch{float:none;display:block;margin-top:6px}}
 """
 

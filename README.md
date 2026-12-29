@@ -175,6 +175,34 @@ volgens deel 5 van de dataset:
   maar worden nergens getoond. Dit moet in een vervolgronde in de
   dataset zelf worden rechtgezet, niet in de bouw.
 
+## Schijfdiagrammen
+
+De site toont schijfdiagrammen (inline SVG via `pie_chart` in `build.py`,
+zonder JavaScript of externe bibliotheken) volgens één vaste regel: een
+diagram verschijnt alleen als alle delen volledig gestaafd zijn én op de
+pagina zelf als bedragen worden getoond, en de som van de delen moet op
+het getoonde totaal uitkomen. Geen diagram dus bij maximumpakketten
+(Brussel) of waar de wedde niet publiek is (Vlaanderen, Wallonië en de
+Franse Gemeenschap: daar toont de tabel alleen het forfaitaire deel).
+Een verhoudingsdiagram persoonlijk/kabinet verschijnt alleen waar beide
+zijden volledige totalen zijn; vandaag is dat alleen de Duitstalige
+Gemeenschap. Bij de andere regeringen is minstens één zijde een forfait,
+een maximum of een enveloppe en zou een schijf een verhouding suggereren
+die er niet is.
+
+Waar ze verschijnen:
+
+- Op de profielen, direct na de pakkettabel ("Opbouw van het pakket"):
+  federale ministers (hoog en laag tarief), de vier DG-ministers en alle
+  Kamerleden en Vlaamse parlementsleden. De delen zijn dezelfde
+  jaarbedragen als de tabel (maandbedragen × 12, nulbedragen weggelaten).
+- Op de regeringspagina van de Duitstalige Gemeenschap: persoonlijke
+  pakketten (€ 845.282,28) tegenover kabinetten (€ 3.463.361,42).
+- Op de burgerkantpagina, in de werknemerssectie: de opbouw van de
+  € 41.616 per gemiddelde werknemer (personenbelasting € 15.932,
+  werknemersbijdragen € 8.725, werkgeversbijdragen € 16.959; veld
+  `worker_components` in `data/pages.json`).
+
 ## Opnieuw bouwen
 
 ```

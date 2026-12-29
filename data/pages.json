@@ -200,6 +200,35 @@
    "fr": "TVA et accises: environ 4.100 euros par habitant",
    "nl": "Btw en accijnzen: ongeveer € 4.100 per inwoner"
   },
+  "worker_components": [
+   {
+    "amount": 15932,
+    "label": {
+     "de": "Einkommensteuer",
+     "en": "Personal income tax",
+     "fr": "Impôt des personnes physiques",
+     "nl": "Personenbelasting"
+    }
+   },
+   {
+    "amount": 8725,
+    "label": {
+     "de": "Arbeitnehmerbeiträge",
+     "en": "Employee contributions",
+     "fr": "Cotisations du travailleur",
+     "nl": "Werknemersbijdragen"
+    }
+   },
+   {
+    "amount": 16959,
+    "label": {
+     "de": "Arbeitgeberbeiträge",
+     "en": "Employer contributions",
+     "fr": "Cotisations patronales",
+     "nl": "Werkgeversbijdragen"
+    }
+   }
+  ],
   "worker_note": {
    "de": "Zwei Vorbehalte. Der Durchschnittslohn steht in zwei OECD-Publikationen mit einem leicht unterschiedlichen Betrag (62.348 Euro in Taxing Wages gegenüber 61.747 Euro in der Earnings Database); wir rechnen mit dem Taxing-Wages-Lohn, weil die Keilprozente zu diesem Lohnbegriff gehören, und der Unterschied ändert kein gerundetes Ergebnis. Und dies ist ein Modellprofil, kein Durchschnitt dessen, was alle Arbeitnehmer wirklich zahlen: Für einen Einverdiener mit zwei Kindern sinkt der Keil auf 36,9%.",
    "en": "Two caveats. The average wage appears in two OECD publications with a slightly different amount (€62,348 in Taxing Wages versus €61,747 in the Earnings Database); we calculate with the Taxing Wages wage, because the wedge percentages belong to that wage concept, and the difference changes no rounded outcome. And this is a model profile, not an average of what all employees actually pay: for a single-earner couple with two children the wedge drops to 36.9%.",

@@ -18,8 +18,8 @@ website/
     governments.json  de zes regeringen plus de twee assemblees (Kamer en
                       Vlaams Parlement, type "assemblee"): intro's, totalen, blokken
     pages.json        totaaloverzicht, burgerkant, gouden blokjes (4 talen)
-    dienstwagen.json  dienstwagenlaag: gebruiksstatus, wagenkost, chauffeurs,
-                      vlootblokken en de vergelijking (zie sectie hieronder)
+    dienstwagen.json  dienstwagenlaag: gebruiksstatus, wagenkost, chauffeurs
+                      en vlootblokken (zie sectie hieronder)
     nevenmandaten.json  nevenmandatenlaag (cumul): per regeringslid de
                       aangegeven nevenmandaten met statuslabels, plus het
                       overzichtsblok (zie sectie hieronder); wordt uit
@@ -94,27 +94,39 @@ telling, dus bewust géén chauffeursbedrag per minister).
   (aanvulling op de vaste chauffeurs-contextzin uit `i18n.json`, met aantal
   en bron, getoond bij het kabinetsblok).
 - `fleet`: per regering het blok "Wagenpark en chauffeurs" op de
-  regeringspagina (items zoals bij de kabinetten), met twee speciale items:
-  `{"refusal": true}` (weigeringsnota) en `{"compare": true}` (vergelijkend
-  overzicht, alleen federaal).
+  regeringspagina (items zoals bij de kabinetten), met één speciaal item:
+  `{"refusal": true}` (weigeringsnota). Het blok toont alleen de
+  tekstuele vlootcontext en totalen plus die nota. De wagens zelf staan
+  **alleen op de profielen**: het vroegere vergelijkende overzicht met
+  wagenkaarten per minister op de federale regeringspagina was een
+  dubbele weergave en is op vraag van de gebruiker verwijderd
+  (29 december 2026).
 - `compare`: alle gedocumenteerde ministerwagens met een maandlease,
   gerangschikt van duur naar goedkoop; `compare_purchase` staat apart
-  (een aankoop past niet in de maandschaal).
+  (een aankoop past niet in de maandschaal). Deze arrays blijven als
+  dataspiegel in het bestand staan, maar worden sinds 29 december 2026
+  nergens meer gerenderd (zie de verwijdering hierboven).
 - `scale_max_month`: de ene gedeelde schaal van alle wagenbalkjes op de
   site (nu 2599.89, de Audi Q7 van Francken = 100%). Elk balkje toont het
   maand- én jaarbedrag (jaar = maand × 12, een berekening). Komt er een
   duurder gedocumenteerde wagen, dan alleen dit getal aanpassen en herbouwen.
 - `scale_min_month`: de laagste gedocumenteerde lease (nu 1424.63, de Volvo
-  XC90 van Van Peteghem). Samen met `scale_max_month` bepaalt dit het
-  **kleurverloop** van de balkjes (gebruikersvraag 29 december 2026): de
+  XC90 van Van Peteghem). Samen met `scale_max_month` bepaalt dit de
+  **kleurcodering** van de balkjes (gebruikersvraag 29 december 2026): de
   balkkleur volgt de positie van de prijs binnen dit bereik, met een
-  vloeiende HSL-interpolatie van groen (hue 120, goedkoopste) via geel en
+  HSL-interpolatie van groen (hue 120, goedkoopste) via geel en
   oranje naar rood (hue 0, duurste) — zie `lease_color()` in `build.py`.
-  Alleen de kleur verandert; lengte en bedrag blijven de gedeelde schaal
-  volgen. De duurste balk is dus die van Francken (rood), niet die van
-  Vandenbroucke, zoals de gebruiker aanvankelijk veronderstelde. Bij het
-  vlootoverzicht staat een legenda (`.color-legend` + i18n-sleutels
-  `color_scale_low/high/note`) die het verloop uitlegt.
+  Elke balk krijgt bewust één **effen** kleur, geen gradient, zodat er
+  geen twijfel is over de kleur van een balk (gebruikersmelding
+  29 december 2026: met de vroegere twee-stop-gradient leken alle
+  balken rood). Alleen de kleur verandert; lengte en bedrag blijven de
+  gedeelde schaal volgen. De duurste balk is dus die van Francken
+  (rood), niet die van Vandenbroucke, zoals de gebruiker aanvankelijk
+  veronderstelde. De uitlegzin bij het verloop (i18n-sleutel
+  `color_scale_note`, vier talen) staat als kleine noot onder het balkje
+  op elk profiel met een gedocumenteerde lease; de vroegere legenda bij
+  het vlootoverzicht (`.color-legend`) is samen met dat overzicht
+  verdwenen.
 - **Weigeringsnota** (`pages.json` → `driver_refusal`, vier talen): "Wat
   kost een chauffeur? De regering wil het niet zeggen". De kost per
   chauffeur wordt uitdrukkelijk niet meegedeeld om privacyredenen (antwoord
@@ -294,7 +306,7 @@ opgelost in `build.py` (niet per pagina):
   (`.table-scroll`), de cumul-tabel krijgt een minimumbreedte zodat ze
   schuift in plaats van te pletten, `html,body{overflow-x:clip}` als
   vangnet, lange bron-URL's breken af (`overflow-wrap:anywhere`), en
-  flexrijen (wagenvergelijking, profielkop) breken netjes om. Bij de
+  flexrijen (wagenblok, profielkop) breken netjes om. Bij de
   verificatie: 0 ongewrappte tabellen en 0 elementen die structureel
   breder zijn dan hun container, op alle paginatypes.
 - **Beloftes aangevuld (batch 3)**: 36 van de 46 regeringsleden hadden

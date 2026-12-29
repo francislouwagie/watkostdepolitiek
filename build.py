@@ -621,6 +621,11 @@ def render_package(person, lang):
     elif gov == "dg":
         total = tpl["total"]
         conv = tpl["conversion"]
+    elif gov in ("kamer", "vlaamsparlement"):
+        # Parlementslaag: één pakket per assemblee, totaal per jaar plus
+        # omrekening uit het pakket zelf (packages.json).
+        total = tpl["total_year"]
+        conv = tpl.get("conversion")
     if total is not None:
         parts.append(
             f'<p class="package-total"><span class="chip chip-berekening">{esc(EXTRA["calculation"][lang])}</span> '
@@ -657,6 +662,8 @@ def member_key_figure(person, gov, lang):
         return f"{fmt_money(16525.80)} {t(lang, 'per_year')} · {notpub}"
     if gov == "dg":
         return f"{fmt_money(211320.57)} {t(lang, 'per_year')}"
+    if gov in ("kamer", "vlaamsparlement"):
+        return f"{fmt_money(PACKAGES[gov]['total_year'])} {t(lang, 'per_year')}"
     return ""
 
 

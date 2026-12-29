@@ -66,6 +66,46 @@
      "fr": "Les cabinets des cinq gouvernements d'entités fédérées ensemble (113.015.361 euros par an)",
      "nl": "De kabinetten van de vijf deelregeringen samen (€ 113.015.361 per jaar)"
     }
+   },
+   {
+    "citizens": "6,7 — afgerond 7",
+    "employees": "3,6 — afgerond 4",
+    "what": {
+     "de": "Persönliches Paket eines Parlamentsmitglieds, Kammer oder Flämisches Parlament (147.958 Euro pro Jahr)",
+     "en": "Personal package of a member of parliament, Chamber or Flemish Parliament (€147,958 per year)",
+     "fr": "Package personnel d'un parlementaire, Chambre ou Parlement flamand (147.958 euros par an)",
+     "nl": "Persoonlijk pakket van een parlementslid, Kamer of Vlaams Parlement (€ 147.958 per jaar)"
+    }
+   },
+   {
+    "citizens": "afgerond 1.005",
+    "employees": "533,3 — afgerond 533",
+    "what": {
+     "de": "Alle 150 Kammermitglieder zusammen (22.193.723 Euro pro Jahr)",
+     "en": "All 150 members of the Chamber together (€22,193,723 per year)",
+     "fr": "Les 150 députés de la Chambre ensemble (22.193.723 euros par an)",
+     "nl": "Alle 150 Kamerleden samen (€ 22.193.723 per jaar)"
+    }
+   },
+   {
+    "citizens": "afgerond 831",
+    "employees": "440,9 — afgerond 441",
+    "what": {
+     "de": "Alle 124 flämischen Abgeordneten zusammen (18.346.811 Euro pro Jahr)",
+     "en": "All 124 members of the Flemish Parliament together (€18,346,811 per year)",
+     "fr": "Les 124 députés flamands ensemble (18.346.811 euros par an)",
+     "nl": "Alle 124 Vlaamse volksvertegenwoordigers samen (€ 18.346.811 per jaar)"
+    }
+   },
+   {
+    "citizens": "afgerond 1.836",
+    "employees": "974,2 — afgerond 974",
+    "what": {
+     "de": "Die beiden Parlamente zusammen, 274 Mitglieder (40.540.533 Euro pro Jahr)",
+     "en": "The two parliaments together, 274 members (€40,540,533 per year)",
+     "fr": "Les deux parlements ensemble, 274 membres (40.540.533 euros par an)",
+     "nl": "De twee parlementen samen, 274 leden (€ 40.540.533 per jaar)"
+    }
    }
   ],
   "conv_title": {
@@ -179,6 +219,30 @@
    "nl": "De gemiddelde werknemer: € 41.616 per jaar"
   }
  },
+ "driver_refusal": {
+  "short": {
+   "de": "Was ein föderaler Fahrer kostet, teilt die Regierung ausdrücklich nicht mit — „aus Gründen des Datenschutzes“ (Antwort von Minister Gilkinet, 2023) — während die Zahl von 33 Privatfahrern bekannt ist. Darum steht hier kein Fahrerbetrag: Das Gehalt steckt in der Lohnmasse des Kabinetts.",
+   "en": "The government expressly refuses to disclose what a federal driver costs — \"for privacy reasons\" (answer by Minister Gilkinet, 2023) — while the number of 33 private drivers is known. That is why no driver amount appears here: the salary sits inside the cabinet wage bill.",
+   "fr": "Le gouvernement refuse expressément de communiquer le coût d'un chauffeur fédéral — « pour des raisons de vie privée » (réponse du ministre Gilkinet, 2023) — alors que le nombre de 33 chauffeurs privés est, lui, connu. Aucun montant de chauffeur ne figure donc ici : le traitement est compris dans la masse salariale du cabinet.",
+   "nl": "Wat een federale chauffeur kost, deelt de regering uitdrukkelijk niet mee — \"om redenen van privacy\" (antwoord van minister Gilkinet, 2023) — terwijl het aantal van 33 privéchauffeurs wél bekend is. Daarom staat hier geen chauffeursbedrag: de wedde zit in de kabinetsloonmassa."
+  },
+  "source": {
+   "label": "Antwoord op vraag nr. 1632, Kamer, bulletin B115, 10 juli 2023",
+   "url": "https://www.dekamer.be/kvvcr/showpage.cfm?section=qrva&language=nl&cfm=qrvaXml.cfm?legislat=55&dossierID=55-b114-1184-1632-2022202320475.xml"
+  },
+  "text": {
+   "de": "Dass 33 Privatfahrer für die föderale Regierung fahren, ist bekannt (PVDA-Anfrage, September 2026). Was ein einzelner Fahrer kostet, wird ausdrücklich nicht mitgeteilt: Minister Gilkinet antwortete 2023 auf eine parlamentarische Frage, dass „der pro Fahrer ausgezahlte Betrag aus Gründen des Datenschutzes nicht mitgeteilt wird“. Die Gehälter der Fahrer stecken in der Lohnmasse der Kabinette; einen Betrag pro Fahrer oder pro Minister veröffentlichen wir daher nicht — weil die Regierung ihn selbst nicht veröffentlicht.",
+   "en": "That 33 private drivers serve the federal government is known (PVDA request, September 2026). What a single driver costs is expressly not disclosed: in 2023 Minister Gilkinet answered a parliamentary question by saying that \"the amount paid per driver is not disclosed for privacy reasons\". The drivers' salaries sit inside the cabinets' wage bill; we therefore publish no amount per driver or per minister — because the government does not publish it itself.",
+   "fr": "On sait que 33 chauffeurs privés roulent pour le gouvernement fédéral (demande du PVDA, septembre 2026). Ce qu'un chauffeur coûte, en revanche, n'est expressément pas communiqué : le ministre Gilkinet a répondu en 2023 à une question parlementaire que « le montant versé par chauffeur n'est pas communiqué pour des raisons de vie privée ». Les traitements des chauffeurs figurent dans la masse salariale des cabinets ; nous ne publions donc aucun montant par chauffeur ou par ministre — parce que le gouvernement ne le publie pas lui-même.",
+   "nl": "Dat er 33 privéchauffeurs voor de federale regering rijden, is bekend (PVDA-opvraging, september 2026). Wat één chauffeur kost, wordt uitdrukkelijk niet meegedeeld: minister Gilkinet antwoordde in 2023 op een parlementaire vraag dat \"het bedrag dat per chauffeur uitgekeerd wordt, om redenen van privacy niet wordt meegedeeld\". De wedden van de chauffeurs zitten in de kabinetsloonmassa van de kabinetten; een bedrag per chauffeur of per minister publiceren wij dus niet — omdat de regering het zelf niet publiceert."
+  },
+  "title": {
+   "de": "Was kostet ein Fahrer? Die Regierung will es nicht sagen",
+   "en": "What does a driver cost? The government won't say",
+   "fr": "Combien coûte un chauffeur ? Le gouvernement refuse de le dire",
+   "nl": "Wat kost een chauffeur? De regering wil het niet zeggen"
+  }
+ },
  "gold_blocks": {
   "fwb": {
    "text": {
@@ -210,58 +274,34 @@
   }
  },
  "totals": {
-  "combined_all": 120191108,
+  "combined_all": 160731641.52,
   "combined_cabinets": 113015361.42,
-  "combined_personal": 7175747,
+  "combined_personal": 47716280.1,
   "intro": {
-   "de": "Was kosten die sechs Regierungen Belgiens zusammen, soweit das heute mit zwei Quellen belegbar ist? Diese Übersicht zählt nur, was belegt ist. Wo ein Gehalt nicht öffentlich ist, steht kein Betrag, sondern ein Vermerk; wir ergänzen nichts mit Schätzungen.",
-   "en": "What do Belgium's six governments cost together, insofar as that can be sourced twice today? This overview counts only what is sourced. Where a salary is not public there is no amount but a note; we fill nothing in with estimates.",
-   "fr": "Que coûtent ensemble les six gouvernements de Belgique, pour autant que ce soit étayable aujourd'hui par deux sources? Ce relevé ne compte que ce qui est étayé. Là où un traitement n'est pas public, il n'y a pas de montant mais une mention; nous ne complétons rien par des estimations.",
-   "nl": "Wat kosten de zes regeringen van België samen, voor zover dat vandaag met twee bronnen te staven is? Dit overzicht telt alleen wat gestaafd is. Waar een wedde niet publiek is, staat er geen bedrag maar een vermelding; wij vullen niets aan met schattingen."
+   "de": "Was kosten die sechs Regierungen und die beiden größten Parlamente Belgiens zusammen, soweit sich das heute mit zwei Quellen belegen lässt? Diese Übersicht zählt nur, was belegt ist. Wo ein Gehalt nicht öffentlich ist, steht kein Betrag, sondern ein Vermerk; wir ergänzen nichts mit Schätzungen.",
+   "en": "What do Belgium's six governments and two largest parliaments cost together, insofar as that can be sourced twice today? This overview counts only what is sourced. Where a salary is not public there is no amount but a note; we fill nothing in with estimates.",
+   "fr": "Que coûtent ensemble les six gouvernements et les deux plus grands parlements de Belgique, pour autant que cela puisse être étayé par deux sources aujourd'hui? Cet aperçu ne compte que ce qui est étayé. Là où un traitement n'est pas public, il n'y a pas de montant mais une mention; nous ne complétons rien par des estimations.",
+   "nl": "Wat kosten de zes regeringen en de twee grootste parlementen van België samen, voor zover dat vandaag met twee bronnen te staven is? Dit overzicht telt alleen wat gestaafd is. Waar een wedde niet publiek is, staat er geen bedrag maar een vermelding; wij vullen niets aan met schattingen."
   },
   "pct": {
-   "all_esr": "0,044%",
-   "all_oecd": "0,046%",
+   "all_esr": "0,058%",
+   "all_oecd": "0,062%",
    "cabinets_esr": "0,041%",
    "cabinets_oecd": "0,043%",
-   "personal_esr": "0,0026%",
-   "personal_oecd": "0,0027%"
+   "personal_esr": "0,017%",
+   "personal_oecd": "0,018%"
   },
   "pct_note": {
-   "de": "Als Anteil an den gesamten Steuer- und Beitragseinnahmen aller belgischen Behörden 2024 (261,1 Milliarden Euro laut OECD; 276,0 Milliarden laut ESVG-Zählung). Anders gesagt: Von jeder Million Euro an Steuern und Beiträgen gehen ungefähr 460 Euro an die hier gezählten Regierungsposten zusammen.",
-   "en": "As a share of the total tax and contribution revenue of all Belgian authorities in 2024 (€261.1 billion according to the OECD; €276.0 billion according to the ESA count). In other words: of every €1 million in taxes and contributions, about €460 goes to the government items counted here.",
-   "fr": "En part des recettes totales de taxes et cotisations de toutes les autorités belges en 2024 (261,1 milliards d'euros selon l'OCDE; 276,0 milliards selon le SEC). Autrement dit: sur chaque million d'euros de taxes et cotisations, environ 460 euros vont aux postes gouvernementaux comptés ici.",
-   "nl": "Als aandeel van de totale belasting- en bijdrageopbrengst van alle Belgische overheden samen in 2024 (€ 261,1 miljard volgens de OESO; € 276,0 miljard volgens de ESR-telling). Anders gezegd: van elke € 1 miljoen aan belastingen en bijdragen gaat ongeveer € 460 naar de hier getelde regeringsposten samen."
+   "de": "Als Anteil an den gesamten Steuer- und Beitragseinnahmen aller belgischen Behörden 2024 (261,1 Milliarden Euro laut OECD; 276,0 Milliarden laut ESVG-Zählung). Die persönlichen Pakete der Regierungen und der beiden Parlamente zusammen (47,7 Millionen Euro) sind 0,018 Prozent dieser Einnahmen; die belegten Kabinette der Teilregierungen (113,0 Millionen) 0,043 Prozent; alles zusammen (160,7 Millionen) 0,062 Prozent. Anders gesagt: Von jeder Million Euro an Steuern und Beiträgen gehen ungefähr 616 Euro an alles hier Gezählte. Beachten Sie den Teilzähler: Bei den Regierungen zählt nur der belegte Teil (die Gehälter von Flandern, Wallonien und der Französischen Gemeinschaft sind nicht öffentlich, Brüssel ist ein Maximum, die föderalen Kabinette fehlen); die Pakete der 274 Parlamentsmitglieder sind dagegen vollständig belegt.",
+   "en": "As a share of the total tax and contribution revenue of all Belgian authorities in 2024 (€261.1 billion according to the OECD; €276.0 billion according to the ESA count). The personal packages of the governments and the two parliaments together (€47.7 million) are 0.018 per cent of that revenue; the sourced cabinets of the federated governments (€113.0 million) 0.043 per cent; everything together (€160.7 million) 0.062 per cent. In other words: of every €1 million in taxes and contributions, about €616 goes to everything counted here. Note the partial counter: for the governments only the sourced part counts (the salaries of Flanders, Wallonia and the French Community are not public, Brussels is a maximum, the federal cabinets are missing); the packages of the 274 members of parliament, by contrast, are fully sourced.",
+   "fr": "En part des recettes totales de taxes et cotisations de toutes les autorités belges en 2024 (261,1 milliards d'euros selon l'OCDE; 276,0 milliards selon le comptage SEC). Les packages personnels des gouvernements et des deux parlements ensemble (47,7 millions d'euros) représentent 0,018 % de ces recettes; les cabinets étayés des gouvernements d'entités fédérées (113,0 millions) 0,043 %; le tout ensemble (160,7 millions) 0,062 %. Autrement dit: sur chaque million d'euros de taxes et cotisations, environ 616 euros vont à tout ce qui est compté ici. Attention au compteur partiel: pour les gouvernements, seule la partie étayée compte (les traitements de la Flandre, de la Wallonie et de la Fédération Wallonie-Bruxelles ne sont pas publics, Bruxelles est un maximum, les cabinets fédéraux manquent); les packages des 274 parlementaires sont en revanche entièrement étayés.",
+   "nl": "Als aandeel van de totale belasting- en bijdrageopbrengst van alle Belgische overheden samen in 2024 (€ 261,1 miljard volgens de OESO; € 276,0 miljard volgens de ESR-telling). De persoonlijke pakketten van de regeringen én de twee parlementen samen (€ 47,7 miljoen) zijn 0,018 procent van die opbrengst; de gestaafde kabinetten van de deelregeringen (€ 113,0 miljoen) 0,043 procent; alles samen (€ 160,7 miljoen) 0,062 procent. Anders gezegd: van elke € 1 miljoen aan belastingen en bijdragen gaat ongeveer € 616 naar alles wat hier geteld is. Let op de deelteller: bij de regeringen telt alleen het gestaafde deel mee (de wedden van Vlaanderen, Wallonië en de Franse Gemeenschap zijn niet publiek, Brussel is een maximum, de federale kabinetten ontbreken); de pakketten van de 274 parlementsleden zijn daarentegen volledig gestaafd."
   },
   "scope_note": {
-   "de": "Diese Übersicht deckt nur die Regierungen, und selbst die nicht vollständig: Die föderalen Kabinette fehlen (nur 6 der 15 Minister haben eine Kabinettszahl aus zwei Publikationen, mit unterschiedlichen Definitionen, also nicht addierbar) und die Gehälter von Flandern, Wallonien und der Französischen Gemeinschaft sind nicht öffentlich. Die gesamte Politik — Parlamente, Parteienfinanzierung, Königshaus und alle lokalen Mandatsträger — ist noch nicht erfasst. Wer mit diesen Prozentsätzen als „Kosten der Politik“ winkt, sagt etwas Falsches: Dies sind die Kosten der teilweise erfassten Regierungen allein.",
-   "en": "This overview covers only the governments, and even those incompletely: the federal cabinets are missing (only 6 of the 15 ministers have a cabinet figure from two publications, with differing definitions, so not addable) and the salaries of Flanders, Wallonia and the French Community are not public. Total politics — parliaments, party financing, the royal house and all local office-holders — has not yet been mapped. Waving these percentages around as \"the cost of politics\" would be wrong: this is the cost of the partly mapped governments only.",
-   "fr": "Ce relevé ne couvre que les gouvernements, et même pas entièrement: les cabinets fédéraux manquent (seuls 6 des 15 ministres ont un chiffre de cabinet issu de deux publications, avec des définitions différentes, donc non additionnables) et les traitements de la Flandre, de la Wallonie et de la Fédération Wallonie-Bruxelles ne sont pas publics. La politique totale — parlements, financement des partis, maison royale et tous les mandataires locaux — n'est pas encore cartographiée. Brandir ces pourcentages comme «le coût de la politique» serait inexact: c'est le coût des seuls gouvernements, partiellement cartographiés.",
-   "nl": "Dit overzicht dekt alleen de regeringen, en zelfs die niet volledig: de federale kabinetten ontbreken (maar 6 van de 15 ministers hebben een kabinetscijfer uit twee publicaties, met verschillende definities, dus niet optelbaar) en de wedden van Vlaanderen, Wallonië en de Franse Gemeenschap zijn niet publiek. De totale politiek — parlementen, partijfinanciering, het koningshuis en alle lokale mandatarissen — is nog niet in kaart gebracht. Wie met deze percentages zwaait als \"de kost van de politiek\", zegt iets onjuist: dit is de kost van de deels in kaart gebrachte regeringen alleen."
-  }
- },
- "driver_refusal": {
-  "title": {
-   "nl": "Wat kost een chauffeur? De regering wil het niet zeggen",
-   "fr": "Combien coûte un chauffeur ? Le gouvernement refuse de le dire",
-   "de": "Was kostet ein Fahrer? Die Regierung will es nicht sagen",
-   "en": "What does a driver cost? The government won't say"
-  },
-  "text": {
-   "nl": "Dat er 33 privéchauffeurs voor de federale regering rijden, is bekend (PVDA-opvraging, september 2026). Wat één chauffeur kost, wordt uitdrukkelijk niet meegedeeld: minister Gilkinet antwoordde in 2023 op een parlementaire vraag dat \"het bedrag dat per chauffeur uitgekeerd wordt, om redenen van privacy niet wordt meegedeeld\". De wedden van de chauffeurs zitten in de kabinetsloonmassa van de kabinetten; een bedrag per chauffeur of per minister publiceren wij dus niet — omdat de regering het zelf niet publiceert.",
-   "fr": "On sait que 33 chauffeurs privés roulent pour le gouvernement fédéral (demande du PVDA, septembre 2026). Ce qu'un chauffeur coûte, en revanche, n'est expressément pas communiqué : le ministre Gilkinet a répondu en 2023 à une question parlementaire que « le montant versé par chauffeur n'est pas communiqué pour des raisons de vie privée ». Les traitements des chauffeurs figurent dans la masse salariale des cabinets ; nous ne publions donc aucun montant par chauffeur ou par ministre — parce que le gouvernement ne le publie pas lui-même.",
-   "de": "Dass 33 Privatfahrer für die föderale Regierung fahren, ist bekannt (PVDA-Anfrage, September 2026). Was ein einzelner Fahrer kostet, wird ausdrücklich nicht mitgeteilt: Minister Gilkinet antwortete 2023 auf eine parlamentarische Frage, dass „der pro Fahrer ausgezahlte Betrag aus Gründen des Datenschutzes nicht mitgeteilt wird“. Die Gehälter der Fahrer stecken in der Lohnmasse der Kabinette; einen Betrag pro Fahrer oder pro Minister veröffentlichen wir daher nicht — weil die Regierung ihn selbst nicht veröffentlicht.",
-   "en": "That 33 private drivers serve the federal government is known (PVDA request, September 2026). What a single driver costs is expressly not disclosed: in 2023 Minister Gilkinet answered a parliamentary question by saying that \"the amount paid per driver is not disclosed for privacy reasons\". The drivers' salaries sit inside the cabinets' wage bill; we therefore publish no amount per driver or per minister — because the government does not publish it itself."
-  },
-  "short": {
-   "nl": "Wat een federale chauffeur kost, deelt de regering uitdrukkelijk niet mee — \"om redenen van privacy\" (antwoord van minister Gilkinet, 2023) — terwijl het aantal van 33 privéchauffeurs wél bekend is. Daarom staat hier geen chauffeursbedrag: de wedde zit in de kabinetsloonmassa.",
-   "fr": "Le gouvernement refuse expressément de communiquer le coût d'un chauffeur fédéral — « pour des raisons de vie privée » (réponse du ministre Gilkinet, 2023) — alors que le nombre de 33 chauffeurs privés est, lui, connu. Aucun montant de chauffeur ne figure donc ici : le traitement est compris dans la masse salariale du cabinet.",
-   "de": "Was ein föderaler Fahrer kostet, teilt die Regierung ausdrücklich nicht mit — „aus Gründen des Datenschutzes“ (Antwort von Minister Gilkinet, 2023) — während die Zahl von 33 Privatfahrern bekannt ist. Darum steht hier kein Fahrerbetrag: Das Gehalt steckt in der Lohnmasse des Kabinetts.",
-   "en": "The government expressly refuses to disclose what a federal driver costs — \"for privacy reasons\" (answer by Minister Gilkinet, 2023) — while the number of 33 private drivers is known. That is why no driver amount appears here: the salary sits inside the cabinet wage bill."
-  },
-  "source": {
-   "label": "Antwoord op vraag nr. 1632, Kamer, bulletin B115, 10 juli 2023",
-   "url": "https://www.dekamer.be/kvvcr/showpage.cfm?section=qrva&language=nl&cfm=qrvaXml.cfm?legislat=55&dossierID=55-b114-1184-1632-2022202320475.xml"
+   "de": "Diese Übersicht deckt die sechs Regierungen und zwei Parlamente (die Kammer und das Flämische Parlament), und selbst die nicht vollständig: Die föderalen Kabinette fehlen (nur 6 der 15 Minister haben eine Kabinettszahl aus zwei Publikationen, mit unterschiedlichen Definitionen, also nicht addierbar) und die Gehälter von Flandern, Wallonien und der Französischen Gemeinschaft sind nicht öffentlich. Der Rest der Politik — der Senat und die anderen Parlamente, die Parteienfinanzierung, das Königshaus und alle lokalen Mandatsträger — ist noch nicht erfasst. Wer mit diesen Prozentsätzen als 'die Kosten der Politik' wedelt, sagt etwas Unrichtiges: Dies sind die Kosten dessen, was bisher belegt erfasst wurde.",
+   "en": "This overview covers the six governments and two parliaments (the Chamber and the Flemish Parliament), and even those not completely: the federal cabinets are missing (only 6 of the 15 ministers have a cabinet figure from two publications, with different definitions, so they cannot be added up) and the salaries of Flanders, Wallonia and the French Community are not public. The rest of politics — the Senate and the other parliaments, party financing, the royal house and all local office holders — has not yet been mapped. Waving these percentages around as 'the cost of politics' would be wrong: this is the cost of what has been mapped with sourcing so far.",
+   "fr": "Cet aperçu couvre les six gouvernements et deux parlements (la Chambre et le Parlement flamand), et même ceux-là pas complètement: les cabinets fédéraux manquent (seuls 6 des 15 ministres ont un chiffre de cabinet issu de deux publications, avec des définitions différentes, donc non additionnables) et les traitements de la Flandre, de la Wallonie et de la Fédération Wallonie-Bruxelles ne sont pas publics. Le reste de la politique — le Sénat et les autres parlements, le financement des partis, la maison royale et tous les mandataires locaux — n'est pas encore cartographié. Brandir ces pourcentages comme 'le coût de la politique' serait inexact: c'est le coût de ce qui a été cartographié avec étayage jusqu'ici.",
+   "nl": "Dit overzicht dekt de zes regeringen en twee parlementen (de Kamer en het Vlaams Parlement), en zelfs die niet volledig: de federale kabinetten ontbreken (maar 6 van de 15 ministers hebben een kabinetscijfer uit twee publicaties, met verschillende definities, dus niet optelbaar) en de wedden van Vlaanderen, Wallonië en de Franse Gemeenschap zijn niet publiek. De rest van de politiek — de Senaat en de andere parlementen, de partijfinanciering, het koningshuis en alle lokale mandatarissen — is nog niet in kaart gebracht. Wie met deze percentages zwaait als 'de kost van de politiek', zegt iets onjuist: dit is de kost van wat tot nu toe gestaafd in kaart is gebracht."
   }
  }
 }

@@ -60,5 +60,26 @@ blockquote{border-left:3px solid var(--accent);margin:12px 0;padding:4px 14px;ba
 .site-footer a{color:var(--accent)}
 .mandates{list-style:none;padding:0}
 .mandates li{margin:6px 0}
+.car-line{font-size:1.05rem}
+.car-split{color:var(--muted)}
+.car-visual{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap;margin:12px 0}
+.car-figure{margin:0;flex:0 0 auto}
+.car-figure img{width:3cm;max-width:3cm;height:auto;display:block;border:1px solid var(--line);border-radius:4px}
+.car-figure figcaption{font-size:.72rem;color:var(--muted);width:3cm;max-width:3cm;margin-top:4px;line-height:1.35}
+.car-figure figcaption a{color:var(--muted)}
+.car-info{flex:1;min-width:240px}
+.car-model{margin:.1em 0 .4em}
+.price-bar{margin:6px 0}
+.price-track{background:#eee;border-radius:4px;height:18px;max-width:520px}
+.price-fill{background:var(--accent);height:100%;border-radius:4px 0 0 4px}
+.price-amounts{font-weight:bold;margin:.3em 0}
+.refusal-block{background:var(--gold-bg);border:2px solid var(--gold);border-radius:6px;padding:14px 18px;margin:22px 0}
+.refusal-block h3{color:var(--gold);margin-top:0}
+.fleet{margin-top:28px}
+.compare-row{display:flex;gap:16px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.compare-main{flex:1;min-width:240px}
+.compare-head{margin:.1em 0 .3em}
+.driver-context{border-left:3px solid var(--accent);padding-left:10px}
+.chips-inline .chip{vertical-align:middle}
 .double-hat{background:#fdf3f3;border:1px solid #e5c5c5;border-radius:6px;padding:8px 12px}
 @media (max-width:600px){.lang-switch{float:none;display:block;margin-top:6px}}

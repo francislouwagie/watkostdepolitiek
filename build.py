@@ -347,6 +347,36 @@ def is_mp(person):
     return any(m.get("camp") for m in person.get("mandates", []))
 
 
+def mandate_type(mandate):
+    """Leid het mandaattype af uit de overheidslaag en de Nederlandse
+    role-tekst van het mandaat. Het type bepaalt welke uitleg de info-'i'
+    naast de mandaatregel op het profiel toont (sleutel
+    'mandate_info_<type>' in i18n.json). De classificatie steunt alleen op
+    de functietitels die al in de data staan; er wordt geen enkele
+    bevoegdheid bijverzonnen. Een rol die in geen type past, laat de bouw
+    bewust falen in plaats van een profiel zonder uitleg op te leveren."""
+    gov = mandate["gov"]
+    if gov == "kamer":
+        return "kamerlid"
+    if gov == "vlaamsparlement":
+        return "vlaams_volksvertegenwoordiger"
+    low = (mandate["role"].get("nl") or "").strip().lower()
+    if low.startswith("eerste minister"):
+        return "eerste_minister"
+    if "vice-eersteminister" in low:
+        return "vice_eersteminister"
+    if low.startswith("minister-president"):
+        return "minister_president"
+    if low.startswith(("viceminister-president", "vicepresident",
+                        "vice-president", "eerste vice-president")):
+        return "viceminister_president"
+    if "staatssecretaris" in low:
+        return "staatssecretaris"
+    if low.startswith("minister"):
+        return "minister"
+    raise ValueError(f"Onbekend mandaattype voor rol {mandate['role']!r} ({gov})")
+
+
 # ------------------------------------------------------- partijen (assemblees)
 def party_slug(party):
     """URL-veilige slug voor een partijnaam ('Les Engagés' -> 'les-engages',
@@ -1362,7 +1392,17 @@ def build_profile(person, lang, secs=None):
         gov = GOV_BY_ID[m["gov"]]
         href = rel_href(full, LANG_PREFIX[lang] + f"regeringen/{m['gov']}.html")
         note = f'<br><span class="note">{esc(pick(m["note"], lang))}</span>' if m.get("note") else ""
-        parts.append(f'<li><a href="{href}">{esc(pick(gov["name"], lang))}</a>: {esc(pick(m["role"], lang))}{camp_chip(m, lang)}{note}</li>')
+        # Mandaatregel met info-'i' (gebruiker, 29 december 2026): elk
+        # mandaat wordt in de profielkop expliciet benoemd als
+        # "Mandaat: <functie>", met daarnaast een uitklapbare uitleg van
+        # wat dat mandaattype inhoudt en waarvoor het dient. De 'i' staat
+        # als eerste element in het item, zoals bij de kerncijferkaarten:
+        # het icoon lijnt rechtsboven uit en het paneel klapt in de stroom
+        # open, zonder iets te overlappen.
+        info = info_details(f"mandate_info_{mandate_type(m)}", lang, "right")
+        parts.append(f'<li>{info}<strong>{esc(t(lang, "mandate_label"))}:</strong> '
+                     f'{esc(pick(m["role"], lang))} · <a href="{href}">{esc(pick(gov["name"], lang))}</a>'
+                     f'{camp_chip(m, lang)}{note}</li>')
     parts.append("</ul>")
     parts.append("</div></div>")
     # "Rapport op maat": eerst het vinkje voor het volledige profiel

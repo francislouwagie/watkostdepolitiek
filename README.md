@@ -351,6 +351,36 @@ opgelost in `build.py` (niet per pagina):
   "Beloftes en statussen" (versielogboek 1.4). Telling bij invoering:
   10× 👍🏻, 3× 👎🏻, 87× ⏳.
 
+## Mandaatregel op elk profiel (29 december 2026)
+
+Op vraag van de gebruiker ("Telkens wat ze doen, welk mandaat ze
+uitvoeren … Met i en uitleg waarvoor ze dient") toont de kop van elk
+profiel per mandaat een vaste regel **"Mandaat: <functie>"**, gevolgd
+door de regering of assemblee als link en het kampetiket waar dat
+bestaat. De functietekst is de `role` uit de people-data, ongewijzigd
+overgenomen. Naast de regel staat dezelfde CSS-only info-"i" als bij
+de kerncijfers (`info_details()`, variant `right`, als eerste element
+van het mandaatitem zodat het paneel in de stroom openklapt), met een
+feitelijke, neutrale uitleg van wat dat mandaattype inhoudt en
+waarvoor het dient — nooit een oordeel over de persoon.
+
+Het mandaattype wordt in `build.py` afgeleid door `mandate_type()`:
+uitsluitend uit de overheidslaag (Kamer → `kamerlid`, Vlaams
+Parlement → `vlaams_volksvertegenwoordiger`) en de Nederlandse
+role-tekst (eerste minister, vice-eersteminister, minister-president,
+viceminister-president in alle schrijfwijzen, gewestelijk
+staatssecretaris, minister). Een rol die in geen type past, laat de
+bouw falen in plaats van een profiel zonder uitleg op te leveren.
+Teksten: sleutel `mandate_label` en `mandate_info_<type>` in
+`data/i18n.json`, in vier talen. Verdeling bij invoering (324
+mandaten van 320 personen): 1 eerste minister, 5
+vice-eersteministers, 5 minister-presidenten, 8
+viceminister-presidenten, 28 ministers, 3 gewestelijke
+staatssecretarissen, 150 Kamerleden en 124 Vlaamse
+volksvertegenwoordigers. Geverifieerd: alle 320 profielen hebben in
+NL en FR per mandaat de regel met de functietekst uit de data plus
+het juiste uitlegpaneel; 1.424 pagina's, 0 gebroken interne links.
+
 ## Portretfoto's (`data/photos.json`, `assets/people/`)
 
 Elke persoon heeft op het profiel een groot afgerond portret en op de

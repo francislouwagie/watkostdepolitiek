@@ -31,6 +31,20 @@
      "credit": "Alexander Migl",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_DSC_7423.jpg"
+    },
+    "emission": {
+     "norm": "Euro 6e",
+     "basis": "Voor de huidige uitvoering van dit model (facelift, modeljaar 2025) geeft de fabrikant Euro 6e op, voor de mild-hybride B5 én de plug-in-hybride T8. Bouwjaar en motorisatie van de concrete wagen zijn niet publiek.",
+     "sources": [
+      {
+       "label": "Volvo Cars, specificaties XC90 (huidige uitvoering): 'Environmental Classification, Euro 6e'",
+       "url": "https://www.volvocars.com/uk/cars/xc90/specifications/"
+      },
+      {
+       "label": "Volvo Cars, specificaties XC90 hybrid (T8): 'Environmental Classification, Euro 6e'",
+       "url": "https://www.volvocars.com/uk/cars/xc90-hybrid/specifications/"
+      }
+     ]
     }
    }
   },
@@ -108,6 +122,20 @@
      "credit": "Alexander Migl",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:Audi_A6_C8_Avant_50_TDI_Quattro_IMG_0910.jpg"
+    },
+    "emission": {
+     "norm": "Euro 6d-ISC-FCM / Euro 6e",
+     "basis": "Dit model uit 2023 valt precies over een faceliftgrens heen: exemplaren van vóór de facelift (productie tot mei 2023) hebben emissienorm Euro 6d-ISC-FCM, exemplaren van na de facelift (productie vanaf juni 2023) Euro 6e. Welke van de twee deze concrete wagen is, is niet publiek; wij kiezen niet en tonen beide.",
+     "sources": [
+      {
+       "label": "Typecatalogus auto-data.net, Audi A6 Avant (C8) 50 TFSI e (2021-2023): 'Euro 6d-ISC-FCM'",
+       "url": "https://www.auto-data.net/en/audi-a6-avant-c8-50-tfsi-e-299hp-plug-in-hybrid-quattro-ultra-s-tronic-42728"
+      },
+      {
+       "label": "Audi MediaCenter, technisch gegevensblad A6 Avant 50 TFSI e (facelift, status 29 augustus 2024): 'Emission standard Euro 6e'",
+       "url": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/1246/file_en/7f0e26cb609abb21d456aa30f2b5848e537f3391/eTD-Audi-A6-Avant-50-TFSIe-quattro-S_tronic-195kW_220kW_240829.pdf?1725009815&disposition=attachment"
+      }
+     ]
     }
    },
    "drivers": {
@@ -144,7 +172,17 @@
       "label": "Antwoord op vraag Hedebouw nr. 1409, Kamer, bulletin B113, 7 juni 2023",
       "url": "https://www.dekamer.be/kvvcr/showpage.cfm?section=qrva&language=nl&cfm=qrvaXml.cfm?legislat=55&dossierID=55-B110-1240-1409-2022202319630.xml"
      }
-    ]
+    ],
+    "emission": {
+     "norm": "Euro 6d",
+     "basis": "De officiële prijslijst van de fabrikant voor modeljaar 2022 geeft voor dit model Euro 6d op voor alle drie de motorisaties (B5 en B6 mild-hybrid, T8 plug-in-hybrid).",
+     "sources": [
+      {
+       "label": "Volvo Cars, prijslijst XC90 modeljaar 2022 (1 januari 2022): 'Emissienorm EURO 6d' voor B5, B6 en T8",
+       "url": "https://eu-central-1-shared-euc1-02.graphassets.com/Aahkb81q5S8mONK2LAmqgz/xHl2k0krQeKGCdHD4lWQ"
+      }
+     ]
+    }
    },
    "drivers": {
     "text": "4 chauffeurs in het kabinet, waarvan 2 ter beschikking van de minister (2023, gedateerd).",
@@ -185,6 +223,20 @@
      "credit": "Alexander Migl",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:2025_Audi_Q7_(4M)_DSC_7492.jpg"
+    },
+    "emission": {
+     "norm": "Euro 6e",
+     "basis": "Voor de huidige generatie van dit model (facelift 2024) geven de technische gegevensbladen van de fabrikant Euro 6e op, voor de 45 TDI (diesel) én de 55 TFSI (benzine). Bouwjaar en motorisatie van de concrete wagen zijn niet publiek.",
+     "sources": [
+      {
+       "label": "Audi MediaCenter, technisch gegevensblad Q7 45 TDI quattro (status 6 september 2024): 'Emission standard Euro 6e'",
+       "url": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/54/file_en/6b09d1f63510412fbdf99cd29cd68b1d0b9cc0b4/eTD-Audi-Q7-SUV-45-TDI-quattro-tiptronic-170kW-MHEV-7-seats_240906.pdf?1725880721&"
+      },
+      {
+       "label": "Audi MediaCenter, technisch gegevensblad Q7 55 TFSI quattro (status 6 september 2024): 'Emission standard Euro 6e'",
+       "url": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/936/file_en/b9a2b988f92292c9fc34d688ac4ce69ed2ba412e/eTD-Audi-Q7-SUV-55-TFSI-quattro-tiptronic-250kW-MHEV-5-seats_240906.pdf?1725880725&disposition=attachment"
+      }
+     ]
     }
    },
    "drivers": {
@@ -275,6 +327,16 @@
      "credit": "Alexander-93",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:DS_7_(2022)_IMG_9962.jpg"
+    },
+    "emission": {
+     "not_sourced": true,
+     "basis": "Voor dit model is geen emissienorm bij de fabrikant of in officiële voertuigdata gevonden. Typecatalogi vermelden Euro 6d-ISC voor de facelift van 2022 (en Euro 6d-TEMP voor de eerdere Crossback), maar dat is geen officiële bevestiging; daarom tonen wij geen norm.",
+     "sources": [
+      {
+       "label": "Typecatalogus auto-data.net, DS 7 (facelift 2022) E-TENSE: 'Emission standard, Euro 6d-ISC' (alleen catalogus, geen fabrikantbron)",
+       "url": "https://www.auto-data.net/en/compare?carId1=46550&carId2=&carId3="
+      }
+     ]
     }
    },
    "drivers": {
@@ -317,6 +379,15 @@
      "credit": "Alexander-93",
      "license": "CC BY-SA 4.0",
      "page": "https://commons.wikimedia.org/wiki/File:Audi_Q8_e-tron_55_quattro_1X7A6921.jpg"
+    },
+    "emission": {
+     "electric": true,
+     "sources": [
+      {
+       "label": "Audi, persbericht Q8 e-tron: 'all-electric models' (Q8 50 e-tron, Q8 55 e-tron, SQ8 e-tron)",
+       "url": "https://www.audi.com/en/the-audi-q8-e-tron-until-2025-15069/increased-efficiency-and-range-sharpened-design-the-new-audi-q8-e-tron-15070"
+      }
+     ]
     }
    },
    "drivers": {
@@ -357,7 +428,17 @@
       "label": "PVDA-opvraging, september 2026, via Plenair.be (Dossier Wetstraat), 29 november 2026",
       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02KdRL19cAnw64iSEFtLysiTTHszk4VdgBf69aM1piDAmyD3mpvndmy5BVCDBMck4Ml&id=61596847297787"
      }
-    ]
+    ],
+    "emission": {
+     "norm": "Euro 6d-ISC-FCM",
+     "basis": "Het technische gegevensblad van de fabrikant voor dit model vermeldt Euro 6d-ISC-FCM ('Euro-6d-ISC-FCM') voor beide plug-in-motorisaties, de 50 TFSI e en de 55 TFSI e; die norm gold voor deze generatie ook in 2023.",
+     "sources": [
+      {
+       "label": "Audi, technisch gegevensblad Q5 TFSI e: 'Emissions standard Euro-6d-ISC-FCM' (50 en 55 TFSI e)",
+       "url": "https://media.audi.com/is/content/audi/nemo/ee/Mudelikataloogid/tehniline_info/Tehniline_info_Q5_TFSI_e.pdf"
+      }
+     ]
+    }
    },
    "drivers": {
     "text": "Alleen de minister heeft een chauffeur (2025).",
@@ -614,7 +695,11 @@
       "label": "Antwoord, Parlement van Wallonië (zie toelichting)",
       "url": "https://www.parlement-wallonie.be/content/print.php?print=interp-questions-voir.php&iddoc=145077&type=32"
      }
-    ]
+    ],
+    "emission": {
+     "not_sourced": true,
+     "basis": "Het model van deze wagen is niet publiek; de emissienorm is daarom niet te staven."
+    }
    }
   },
   "jacqueline-galant|wallonie": {

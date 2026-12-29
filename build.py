@@ -189,6 +189,7 @@ CUMUL_OVERVIEW = NEVENMANDATEN["overview"]
 # gepubliceerde namenlijst (zie data/stemgedrag.json en
 # files/dataset-stemgedrag.md voor de dekkingsverklaring per assemblee).
 NAMANDAAT = load_json("namandaat.json")
+BEVOLKING = load_json("bevolkingsgroepen.json") if (DATA / "bevolkingsgroepen.json").exists() else None
 KONINGSHUIS = load_json("koningshuis.json")
 STEMGEDRAG = load_json("stemgedrag.json") if (DATA / "stemgedrag.json").exists() else {"assemblies": {}}
 VOTES_BY_ASSEMBLY = {a: v.get("votes", []) for a, v in STEMGEDRAG.get("assemblies", {}).items()}
@@ -618,6 +619,109 @@ def pie_chart(parts, lang):
             f'<ul class="pie-legend">{"".join(legend)}</ul></div>')
 
 
+# ------------------------------------------- werkende-burgerspictogrammen
+# Gebruiksgemakronde 29 december 2026 (punten 5, 4b en 6): bedragen worden
+# ook uitgedrukt in "werkende burgers": het aantal gemiddelde werknemers
+# wier totale jaarlijkse belastingen en bijdragen (de basis van de
+# burgerkant: € 41.616 per jaar) gelijkstaat aan het bedrag. Altijd een
+# berekening, altijd met het chip-label "Berekening" en de basis erbij,
+# en altijd icoon én cijfer samen. Alleen inline SVG in de huisstijl,
+# geen emoji als UI-icoon en geen scripts.
+WORKER_BASIS = 41616
+
+_PERSON_INNER = ('<circle cx="12" cy="7" r="3.6"/>'
+                 '<path d="M4.8 20.6c.8-3.9 3.7-6 7.2-6s6.4 2.1 7.2 6z"/>')
+_CLIP_N = [0]
+
+
+def person_icon(frac=1.0):
+    """Eén persoonsicoontje (inline SVG). frac=1: volledig ingekleurd.
+    frac<1: één icoontje dat voor dat deel is ingekleurd (bij de
+    dienstwagens, waar de jaarlease kleiner is dan één gemiddelde
+    werknemer); nooit afronden naar een heel icoontje."""
+    if frac >= 1.0:
+        return (f'<svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true">'
+                f'<g fill="#c8102e">{_PERSON_INNER}</g></svg>')
+    _CLIP_N[0] += 1
+    cid = f"pf{_CLIP_N[0]}"
+    return (f'<svg class="person-icon" viewBox="0 0 24 24" aria-hidden="true">'
+            f'<defs><clipPath id="{cid}"><rect x="0" y="0" '
+            f'width="{24 * frac:.2f}" height="24"/></clipPath></defs>'
+            f'<g fill="#ddd8d0">{_PERSON_INNER}</g>'
+            f'<g fill="#c8102e" clip-path="url(#{cid})">{_PERSON_INNER}</g></svg>')
+
+
+def workers_block(amount_year, lang, text_key, grid=False):
+    """Rij hele persoonsicoontjes voor een jaartotaal: aantal =
+    totaal / € 41.616, afgerond op hele personen, met de telling in
+    tekst erbij en de basis als noot. grid=True geeft het compacte
+    raster van de partijpagina's (grote aantallen)."""
+    n = int(math.floor(amount_year / WORKER_BASIS + 0.5))
+    if n < 1:
+        return ""
+    icons = "".join(person_icon() for _ in range(n))
+    cls = "worker-icons grid" if grid else "worker-icons"
+    label = t(lang, text_key).format(n=fmt_num(n))
+    return (f'<div class="workers"><p class="workers-line">'
+            f'<span class="chip chip-berekening">{esc(EXTRA["calculation"][lang])}</span> '
+            f'<strong>{esc(label)}</strong></p>'
+            f'<div class="{cls}" role="img" aria-label="{esc(label)}">{icons}</div>'
+            f'<p class="note">{esc(t(lang, "workers_basis"))}</p></div>')
+
+
+def car_workers_html(lease_month, lang):
+    """Bij een dienstwagen: de jaarlijkse leasekost als fractie van één
+    gemiddelde werknemer — één gedeeltelijk ingekleurd icoontje met het
+    decimale cijfer ernaast (bv. 0,75), nooit afgerond naar 1."""
+    frac = lease_month * 12 / WORKER_BASIS
+    label = t(lang, "workers_car").format(n=fmt_num(frac, 2))
+    return (f'<div class="car-workers">{person_icon(frac)}'
+            f'<p class="car-workers-text"><span class="chip chip-berekening">'
+            f'{esc(EXTRA["calculation"][lang])}</span> <strong>{esc(label)}</strong><br>'
+            f'<span class="note">{esc(t(lang, "workers_car_note"))}</span></p></div>')
+
+
+# --------------------------------------------------------- kaartjes België
+# Gebruiksgemakronde 29 december 2026 (punt 3): op elke regeringskaart
+# van de startpagina een klein schematisch kaartje van België met alleen
+# het eigen gebied ingekleurd. Eenvoudige gewestgrenzen (Vlaanderen,
+# Wallonië, Brussel als stip, de Duitstalige Gemeenschap als strook langs
+# de oostgrens), statische inline SVG, geen kaartdienst, geen scripts.
+_MAP_FL = ("M46 52 L84 40 L118 48 L168 36 L222 40 L252 58 L262 84 L220 102 "
+           "L186 96 L160 98 L155 110 L133 110 L126 100 L100 106 L68 116 "
+           "L34 126 L26 100 L30 80 Z")
+_MAP_WA = ("M34 126 L68 116 L100 106 L126 100 L133 110 L155 110 L160 98 "
+           "L186 96 L220 102 L262 84 L276 94 L264 128 L276 164 L250 206 "
+           "L206 184 L162 192 L118 182 L70 172 L40 146 Z")
+_MAP_DG = "M260 100 L272 106 L264 130 L270 152 L258 146 L254 120 Z"
+_MAP_HIGHLIGHT = {
+    "federaal": ("fl", "wa", "dg", "br"), "kamer": ("fl", "wa", "dg", "br"),
+    "vlaanderen": ("fl",), "vlaamsparlement": ("fl",),
+    "wallonie": ("wa", "dg"), "brussel": ("br",),
+    "fwb": ("wa", "dg", "br"), "dg": ("dg",),
+}
+
+
+def belgium_map_svg(gov_id, lang):
+    """Schematisch België-kaartje: het gebied van deze regering in het
+    huisrood, de rest lichtgrijs. Het Waals Gewest omvat territoriaal ook
+    het Duitstalige gebied; vandaar dat 'wallonie' beide delen kleurt
+    (zonder scheidingslijn ertussen)."""
+    hl = _MAP_HIGHLIGHT.get(gov_id, ())
+
+    def fill(key):
+        return "#c8102e" if key in hl else "#e4e1da"
+
+    dg_stroke = "#fff" if fill("dg") != fill("wa") else "none"
+    return (f'<svg class="be-map" viewBox="0 0 320 240" role="img" '
+            f'aria-label="{esc(t(lang, "map_aria"))}">'
+            f'<path d="{_MAP_FL}" fill="{fill("fl")}" stroke="#fff" stroke-width="2"/>'
+            f'<path d="{_MAP_WA}" fill="{fill("wa")}" stroke="#fff" stroke-width="2"/>'
+            f'<path d="{_MAP_DG}" fill="{fill("dg")}" stroke="{dg_stroke}" stroke-width="2"/>'
+            f'<circle cx="144" cy="101" r="6.5" fill="{fill("br")}" '
+            f'stroke="#fff" stroke-width="2"/></svg>')
+
+
 # ------------------------------------------------------- dienstwagenlaag
 def lease_color(amount_month):
     """Kleurcodering op vraag van de gebruiker: de goedkoopste
@@ -686,6 +790,38 @@ def refusal_block_html(lang, short=False):
             f'{esc(src["label"])}</a></li></ul></div>')
 
 
+def car_emission_html(car, lang):
+    """Emissienormlijn bij een gedocumenteerde wagen (gebruiksgemakronde
+    29 december 2026, punt 4): de Euro-norm van het model, gestaafd met
+    fabrikantgegevens of officiële voertuigdata (data/dienstwagen.json,
+    veld 'emission'). Volledig elektrisch: geen norm van toepassing.
+    Niet te staven (geen fabrikantbron, of het model is niet publiek):
+    expliciet 'Niet gestaafd' in plaats van een geraden norm. Valt het
+    model over een faceliftgrens met twee normen, dan staan beide in het
+    normveld en legt de basistekst uit dat wij niet kiezen."""
+    em = car.get("emission")
+    if not em:
+        return ""
+    label = esc(t(lang, "emission_label"))
+    parts = []
+    if em.get("electric"):
+        parts.append(f'<p class="car-emission">{label}: '
+                     f'<strong>{esc(t(lang, "emission_electric"))}</strong></p>')
+    elif em.get("not_sourced"):
+        parts.append(f'<p class="car-emission">{label}: '
+                     f'<strong>{esc(t(lang, "emission_not_sourced"))}</strong></p>')
+    elif em.get("norm"):
+        parts.append(f'<p class="car-emission">{label}: '
+                     f'<strong>{esc(em["norm"])}</strong></p>')
+    if lang != "nl" and em.get("basis"):
+        parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
+    if em.get("basis"):
+        parts.append(f'<p class="note">{md_inline(em["basis"])}</p>')
+    if em.get("sources"):
+        parts.append(sources_html(em["sources"]))
+    return "\n".join(parts)
+
+
 def render_car_section(person, gov_id, lang, full):
     """Lijn A (gebruiksstatus) en lijn B (gedocumenteerde wagenkost als
     balkje) voor één mandaat. Nooit samengevoegd, nooit bij het pakket
@@ -729,6 +865,11 @@ def render_car_section(person, gov_id, lang, full):
         elif car.get("purchase"):
             inner.append(f'<p class="price-amounts">{esc(t(lang, "purchase_heading"))}: '
                          f'{fmt_money(car["purchase"])} ({esc(t(lang, "purchase_once"))})</p>')
+        em_html = car_emission_html(car, lang)
+        if em_html:
+            inner.append(em_html)
+        if car.get("lease_month"):
+            inner.append(car_workers_html(car["lease_month"], lang))
         if lang != "nl" and car.get("text"):
             inner.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
         if car.get("text"):
@@ -1201,6 +1342,13 @@ def render_package(person, lang):
         if pie_parts and abs(sum(a for _, a in pie_parts) - total) < 1:
             parts.append(f'<h3>{esc(t(lang, "pie_package_title"))}</h3>')
             parts.append(pie_chart(pie_parts, lang))
+            # Gebruiksgemakronde 29 dec 2026 (punt 5): direct onder het
+            # diagram het aantal werkende burgers dat dit pakket betaalt,
+            # als pictogramrij met de telling in tekst. Alleen hier, waar
+            # het diagram bestaat (federaal, DG, Kamer, Vlaams Parlement):
+            # bij een niet-publieke wedde of een maximumpakket is er geen
+            # hard totaal en dus ook geen pictogram.
+            parts.append(workers_block(total, lang, "workers_package"))
     if total is not None:
         parts.append(
             f'<p class="package-total"><span class="chip chip-berekening">{esc(EXTRA["calculation"][lang])}</span> '
@@ -1685,6 +1833,10 @@ def build_party_page(gov, group, lang):
     if credit:
         parts.append(credit)
     parts.append("</div>")
+    # Gebruiksgemakronde 29 dec 2026 (punt 6): apart blok onder het
+    # partijtotaal met het aantal werkende burgers dat dit partijtotaal
+    # betaalt, als compact pictogramraster met het getal in tekst.
+    parts.append(workers_block(total, lang, "workers_party", grid=True))
     parts.append('<div class="cards">')
     for p in group["members"]:
         parts.append(member_card(p, gov["id"], lang, full))
@@ -1709,7 +1861,9 @@ def build_home(lang):
     parts.append(f'<section><h2 class="flag-title">{esc(t(lang, "home_governments"))}</h2><div class="cards">')
     for gov in GOVS:
         href = rel_href(full, LANG_PREFIX[lang] + f"regeringen/{gov['id']}.html")
-        parts.append(f'<a class="card gov-card" href="{href}"><h3>{esc(pick(gov["name"], lang))}</h3>'
+        parts.append(f'<a class="card gov-card" href="{href}">'
+                     f'<div class="gov-map">{belgium_map_svg(gov["id"], lang)}</div>'
+                     f'<h3>{esc(pick(gov["name"], lang))}</h3>'
                      f'<p>{gov["mandates"]} {esc(t(lang, "mandates"))} · {gov["persons"]} {esc(t(lang, "persons"))}</p></a>')
     parts.append("</div></section>")
     # Apart blok, buiten de kerncijfers en de regeringstotalen: de laag
@@ -1776,6 +1930,86 @@ def build_totals(lang):
     return "\n".join(parts)
 
 
+def build_citizen_groups(lang):
+    """Blok 'Wie draagt het land' op de burgerkant (gebruiksgemakronde
+    29 dec 2026, punt 7): de omvang van vier bevolkingsgroepen —
+    werkenden, kinderen en schoolgaanden, gepensioneerden, werklozen —
+    voor België en per gewest, elk cijfer met bron en peildatum uit
+    data/bevolkingsgroepen.json. Bovenaan één koppercentage per gebied:
+    het aandeel werkenden in de totale bevolking, een berekening uit de
+    gestaafde cijfers in dit blok. Bestaat een uitsplitsing per gewest
+    voor een groep niet, dan toont de tabel een streepje en zegt de noot
+    onder de tabel dat expliciet; er wordt niets geschat of verdeeld."""
+    bc = PAGES["burgerkant"]["groups"]
+    terrs = ("be", "vl", "wa", "br")
+    parts = [f'<section><h2>{esc(pick(bc["heading"], lang))}</h2>',
+             f'<p>{esc(pick(bc["intro"], lang))}</p>']
+    emp = next(gr for gr in BEVOLKING["groups"] if gr["key"] == "werkenden")
+    cards = []
+    for terr in terrs:
+        pop = BEVOLKING["population"][terr]["value"]
+        pct = emp["values"][terr]["value"] / pop * 100
+        cards.append(f'<div class="groups-pct"><p class="big-number">{fmt_num(pct, 1)}%</p>'
+                     f'<p><strong>{esc(pick(bc["territories"][terr], lang))}</strong><br>'
+                     f'{esc(pick(bc["pct_sub"], lang))}</p></div>')
+    parts.append(f'<div class="groups-pcts">{"".join(cards)}</div>')
+    parts.append(f'<p class="note"><span class="chip chip-berekening">'
+                 f'{esc(EXTRA["calculation"][lang])}</span> '
+                 f'{esc(pick(bc["pct_note"], lang))}</p>')
+    pop0 = BEVOLKING["population"]["be"]
+    parts.append(f'<p class="note">{esc(t(lang, "as_of"))}: {esc(pop0["as_of"])}</p>')
+    parts.append(sources_html([pop0["source"]]))
+    hdr = bc["table_headers"]
+    th = "".join(f"<th>{esc(pick(hdr[k], lang))}</th>" for k in ("group",) + terrs)
+    rows = []
+    for gr in BEVOLKING["groups"]:
+        cells = [f"<td>{esc(pick(gr['label'], lang))}</td>"]
+        for terr in terrs:
+            v = gr["values"].get(terr)
+            if not v:
+                cells.append("<td class='num'>—</td>")
+            else:
+                num = ("± " if v.get("approx") else "") + fmt_num(v["value"])
+                cells.append(f"<td class='num'>{num}</td>")
+        rows.append("<tr>" + "".join(cells) + "</tr>")
+    parts.append(f"<table><thead><tr>{th}</tr></thead><tbody>{''.join(rows)}</tbody></table>")
+    missing = [gr for gr in BEVOLKING["groups"]
+               if any(t not in gr["values"] for t in terrs)]
+    for gr in missing:
+        parts.append(f'<p class="note">{esc(pick(gr["label"], lang))}: '
+                     f'{esc(pick(bc["missing_note"], lang))}</p>')
+    for gr in BEVOLKING["groups"]:
+        parts.append(f'<h3>{esc(pick(gr["label"], lang))}</h3>')
+        parts.append(f'<p>{esc(pick(gr["definition"], lang))}</p>')
+        seen = []
+        for terr in terrs:
+            v = gr["values"].get(terr)
+            if not v:
+                continue
+            key = (v["source"]["label"], v["as_of"])
+            if key in seen:
+                continue
+            seen.append(key)
+            parts.append(f'<p class="note">{esc(t(lang, "as_of"))}: {esc(v["as_of"])}</p>')
+            parts.append(sources_html([v["source"]]))
+        if gr.get("school"):
+            sh = bc["school_headers"]
+            sth = "".join(f"<th>{esc(pick(sh[k], lang))}</th>" for k in ("community", "pupils", "year"))
+            srows = []
+            for s in gr["school"]:
+                num = ("± " if s.get("approx") else "") + fmt_num(s["value"])
+                srows.append(f"<tr><td>{esc(pick(s['community'], lang))}</td>"
+                             f"<td class='num'>{num}</td><td>{esc(s['as_of'])}</td></tr>")
+            parts.append(f"<table><thead><tr>{sth}</tr></thead>"
+                         f"<tbody>{''.join(srows)}</tbody></table>")
+            parts.append(f'<p class="note">{esc(pick(bc["school_note"], lang))}</p>')
+            for s in gr["school"]:
+                parts.append(sources_html([s["source"]]))
+    parts.append(f'<p class="note">{esc(pick(bc["note"], lang))}</p>')
+    parts.append("</section>")
+    return "\n".join(parts)
+
+
 def build_citizen(lang):
     bc = PAGES["burgerkant"]
     parts = [f"<h1>{esc(t(lang, 'citizen_title'))}</h1>", f'<p class="intro">{esc(pick(bc["intro"], lang))}</p>']
@@ -1799,6 +2033,8 @@ def build_citizen(lang):
     tot = PAGES["totals"]
     parts.append(f'<section><p>{esc(pick(tot["pct_note"], lang))}</p>'
                  f'<div class="scope-note"><p><em>{esc(pick(tot["scope_note"], lang))}</em></p></div></section>')
+    if BEVOLKING:
+        parts.append(build_citizen_groups(lang))
     parts.append(f'<section><h2>{esc(t(lang, "sources"))}</h2>{sources_html(bc["sources"])}</section>')
     return "\n".join(parts)
 
@@ -1949,19 +2185,52 @@ def kh_amount_html(a, lang):
             f'<span class="per">{esc(per)}</span></div>{detail}</div>')
 
 
+def kh_photo_html(m, lang, full):
+    """Groot portret van het lid van het Koningshuis op zijn profiel:
+    echte foto (Wikimedia-hoofdbeeld, data/koningshuis.json veld
+    'photo'), met fotograaf en licentie als bijschrift, zoals
+    portrait_html bij de gewone profielen. Zonder foto: leeg (de
+    profielkop valt dan terug op het monogram)."""
+    ph = m.get("photo")
+    if not ph:
+        return ""
+    src = rel_href(full, ph["file"])
+    credit = (f'{esc(t(lang, "photo_credit"))}: '
+              f'<a href="{esc(ph["page"])}" rel="noopener">'
+              f'{esc(ph.get("credit") or "Wikimedia Commons")}</a>'
+              f' / Wikimedia Commons / {esc(ph.get("license", ""))}')
+    return (f'<figure class="portrait"><img src="{src}" alt="{esc(m["name"])}" '
+            f'loading="lazy"><figcaption class="photo-credit">{credit}</figcaption></figure>')
+
+
 def kh_member_card(m, lang):
-    """Kaart op de overzichtspagina: het dubbel gecontroleerde
+    """Kaart op de overzichtspagina: foto (gebruiksgemakronde 29 dec
+    2026, punt 2), naam, rol en het dubbel gecontroleerde
     begrotingsbedrag 2026 als kerncijfer, met zijn statuslabel."""
     amt = next((a for a in m["amounts"] if "2026" in pick(a["label"], "nl")),
                m["amounts"][0])
-    href = rel_href(LANG_PREFIX[lang] + "koningshuis.html",
-                    LANG_PREFIX[lang] + f"koningshuis/{m['slug']}.html")
-    return (f'<article class="card"><h3><a href="{href}">{esc(m["name"])}</a></h3>'
-            f'<p class="role">{esc(pick(m["role"], lang))}</p>'
+    full = LANG_PREFIX[lang] + "koningshuis.html"
+    href = rel_href(full, LANG_PREFIX[lang] + f"koningshuis/{m['slug']}.html")
+    ph = m.get("photo")
+    head = ""
+    credit_line = ""
+    if ph:
+        src = rel_href(full, ph["file"])
+        head = (f'<div class="card-head"><img class="avatar" src="{src}" alt="" loading="lazy">'
+                f'<div class="card-head-text"><h3><a href="{href}">{esc(m["name"])}</a></h3>'
+                f'<p class="role">{esc(pick(m["role"], lang))}</p></div></div>')
+        credit_line = (f'<p class="photo-credit-sm">{esc(t(lang, "photo_credit"))}: '
+                       f'<a href="{esc(ph["page"])}" rel="noopener">'
+                       f'{esc(ph.get("credit") or "Wikimedia Commons")}</a>'
+                       f' / Wikimedia Commons / {esc(ph.get("license", ""))}</p>')
+    else:
+        head = (f'<h3><a href="{href}">{esc(m["name"])}</a></h3>'
+                f'<p class="role">{esc(pick(m["role"], lang))}</p>')
+    return (f'<article class="card">{head}'
             f'<p class="key-figure">{esc(pick(amt["label"], lang))}: '
             f'{esc(amt["amount"])}</p>{kh_badge(amt.get("status"), lang)}'
             f'<p><a class="more" href="{href}">{esc(t(lang, "view_profile"))}</a></p>'
-            f"</article>")
+            f'{credit_line}</article>')
 
 
 def build_royal_overview(lang):
@@ -2016,10 +2285,12 @@ def build_royal_profile(member, lang):
     full = LANG_PREFIX[lang] + f"koningshuis/{member['slug']}.html"
     over = LANG_PREFIX[lang] + "koningshuis.html"
     letter = member["slug"][0].upper()
+    photo = kh_photo_html(member, lang, full)
+    head_visual = photo if photo else (
+        f'<div class="portrait monogram" aria-hidden="true">{esc(letter)}</div>')
     parts = [f'<p class="back-link"><a href="{rel_href(full, over)}">← '
              f'{esc(t(lang, "kh_back"))}</a></p>',
-             f'<div class="profile-head"><div class="portrait monogram" '
-             f'aria-hidden="true">{esc(letter)}</div>'
+             f'<div class="profile-head">{head_visual}'
              f'<div class="profile-title"><h1>{esc(member["name"])}</h1>'
              f'<p class="role">{esc(pick(member["role"], lang))}</p></div></div>']
     has_niet = (any(a.get("status") == "niet" for a in member["amounts"])
@@ -2299,6 +2570,23 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .report-toc,.report-prices{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:18px 26px;margin:18px 0}
 .report-toc h2,.report-prices h2{margin-top:.2em}
 @media print{.site-header,.site-footer,.no-print,.shop-pick,.cart-link,.shop-limit-banner{display:none!important}body{background:#fff}main.wrap{padding-top:0}.report-cover,.report-toc,.report-prices,section.package,section.cabinet,section.car,section.cumul,section.promises,section.controversies{box-shadow:none;border:1px solid var(--line)}}
+.gov-map{margin:0 0 10px}
+.gov-map .be-map{width:118px;height:auto;display:block}
+.workers{margin:14px 0;padding:14px 16px;background:var(--chip);border-radius:16px}
+.workers-line{margin:.1em 0 .4em}
+.worker-icons{display:flex;flex-wrap:wrap;gap:3px;margin:6px 0}
+.worker-icons .person-icon{width:21px;height:21px;flex:0 0 auto}
+.worker-icons.grid{gap:2px}
+.worker-icons.grid .person-icon{width:14px;height:14px}
+.car-workers{display:flex;gap:12px;align-items:flex-start;margin:10px 0}
+.car-workers .person-icon{width:30px;height:30px;flex:0 0 auto}
+.car-workers-text{margin:0}
+.car-emission{font-size:1.02rem;margin:.7em 0 .2em}
+.photo-credit-sm{font-size:.72rem;color:var(--muted);margin:.5em 0 0}
+.photo-credit-sm a{color:var(--muted)}
+.groups-pcts{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin:16px 0}
+.groups-pct{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:18px 20px}
+.groups-pct .big-number{color:var(--red)}
 """
 
 

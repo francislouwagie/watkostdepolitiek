@@ -270,7 +270,14 @@
     "fr": "Roi des Belges — liste civile",
     "nl": "Koning der Belgen — civiele lijst"
    },
-   "slug": "filip"
+   "slug": "filip",
+   "photo": {
+    "file": "assets/royals/filip.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Visit_of_King_Philippe_I_of_Belgium_to_Ghent_European_Youth_Capital_on_25_April_2024_-_EU2024BE_240425_Visit_of_His_Majesty_the_King_to_Ghent_European_Youth_Capital_Ghent_JNZT_0038_%2853678212165%29.jpg",
+    "credit": "Belgian Presidency of the Council of the EU 2024 from Belgium",
+    "license": "CC BY 2.0",
+    "wikidata": "Q155004"
+   }
   },
   {
    "amounts": [
@@ -514,7 +521,14 @@
     "fr": "Roi ayant abdiqué (2013) — dotation",
     "nl": "Koning die troonsafstand deed (2013) — dotatie"
    },
-   "slug": "albert-ii"
+   "slug": "albert-ii",
+   "photo": {
+    "file": "assets/royals/albert-ii.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Albert_II%2C_King_of_Belgium.jpg",
+    "credit": "Υπουργείο Εξωτερικών",
+    "license": "CC BY-SA 2.0",
+    "wikidata": "Q3911"
+   }
   },
   {
    "amounts": [
@@ -699,7 +713,14 @@
     "fr": "Princesse — dotation (mesure transitoire)",
     "nl": "Prinses — dotatie (overgangsmaatregel)"
    },
-   "slug": "astrid"
+   "slug": "astrid",
+   "photo": {
+    "file": "assets/royals/astrid.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fumio_Kishida_and_Princess_Astrid_of_Belgium_at_the_Kantei_in_2022_%281%29_%28cropped%29.jpg",
+    "credit": "内閣官房内閣広報室",
+    "license": "CC BY 4.0",
+    "wikidata": "Q170194"
+   }
   },
   {
    "amounts": [
@@ -1027,7 +1048,14 @@
     "fr": "Prince — dotation (mesure transitoire)",
     "nl": "Prins — dotatie (overgangsmaatregel)"
    },
-   "slug": "laurent"
+   "slug": "laurent",
+   "photo": {
+    "file": "assets/royals/laurent.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Laurent_of_Belgium_%282021%29.jpg",
+    "credit": "Joost Pauwels",
+    "license": "CC0",
+    "wikidata": "Q700152"
+   }
   }
  ],
  "no_dotation_heading": {

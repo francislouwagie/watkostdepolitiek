@@ -1,0 +1,260 @@
+{
+ "population": {
+  "be": {
+   "value": 11825551,
+   "as_of": "1 januari 2025",
+   "source": {
+    "label": "Statbel, be.STAT: totale residerende bevolking voor België en gewesten, 2016-2026",
+    "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=1b9e219b-0387-4a70-880a-dc5eccaa244c"
+   }
+  },
+  "vl": {
+   "value": 6864766,
+   "as_of": "1 januari 2025",
+   "source": {
+    "label": "Statbel, be.STAT: totale residerende bevolking voor België en gewesten, 2016-2026",
+    "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=1b9e219b-0387-4a70-880a-dc5eccaa244c"
+   }
+  },
+  "wa": {
+   "value": 3704990,
+   "as_of": "1 januari 2025",
+   "source": {
+    "label": "Statbel, be.STAT: totale residerende bevolking voor België en gewesten, 2016-2026",
+    "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=1b9e219b-0387-4a70-880a-dc5eccaa244c"
+   }
+  },
+  "br": {
+   "value": 1255795,
+   "as_of": "1 januari 2025",
+   "source": {
+    "label": "Statbel, be.STAT: totale residerende bevolking voor België en gewesten, 2016-2026",
+    "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=1b9e219b-0387-4a70-880a-dc5eccaa244c"
+   }
+  }
+ },
+ "groups": [
+  {
+   "key": "werkenden",
+   "label": {
+    "nl": "Werkende burgers",
+    "fr": "Travailleurs",
+    "de": "Erwerbstätige",
+    "en": "Working citizens"
+   },
+   "definition": {
+    "nl": "Personen van 15 jaar en ouder die werken (ILO-definitie), geteld naar hun woonplaats, jaargemiddelde 2025 uit de Enquête naar de Arbeidskrachten (EAK) van Statbel.",
+    "fr": "Personnes de 15 ans et plus qui travaillent (définition de l'OIT), comptées selon leur lieu de résidence, moyenne annuelle 2025 de l'Enquête sur les forces de travail (EFT) de Statbel.",
+    "de": "Personen ab 15 Jahren, die arbeiten (ILO-Definition), gezählt nach ihrem Wohnort, Jahresdurchschnitt 2025 aus der Arbeitskräfteerhebung (AKE) von Statbel.",
+    "en": "Persons aged 15 and over who work (ILO definition), counted by place of residence, annual average 2025 from Statbel's Labour Force Survey (LFS)."
+   },
+   "values": {
+    "be": {
+     "value": 5146639,
+     "as_of": "jaargemiddelde 2025",
+     "source": {
+      "label": "view.brussels (Actiris), 'De Brusselse arbeidsmarkt', tabel B.1.1: werkende beroepsbevolking 15+ naar woonplaats, 2025 (brondata: Statbel, Enquête naar de Arbeidskrachten)",
+      "url": "https://www.actiris.brussels/Media/wg2l2kkj/2026-05-werkende-beroepsbevolking-en-interne-werkgelegenheid.pdf"
+     }
+    },
+    "vl": {
+     "value": 3143395,
+     "as_of": "jaargemiddelde 2025",
+     "source": {
+      "label": "view.brussels (Actiris), 'De Brusselse arbeidsmarkt', tabel B.1.1: werkende beroepsbevolking 15+ naar woonplaats, 2025 (brondata: Statbel, Enquête naar de Arbeidskrachten)",
+      "url": "https://www.actiris.brussels/Media/wg2l2kkj/2026-05-werkende-beroepsbevolking-en-interne-werkgelegenheid.pdf"
+     }
+    },
+    "wa": {
+     "value": 1489125,
+     "as_of": "jaargemiddelde 2025",
+     "source": {
+      "label": "view.brussels (Actiris), 'De Brusselse arbeidsmarkt', tabel B.1.1: werkende beroepsbevolking 15+ naar woonplaats, 2025 (brondata: Statbel, Enquête naar de Arbeidskrachten)",
+      "url": "https://www.actiris.brussels/Media/wg2l2kkj/2026-05-werkende-beroepsbevolking-en-interne-werkgelegenheid.pdf"
+     }
+    },
+    "br": {
+     "value": 514119,
+     "as_of": "jaargemiddelde 2025",
+     "source": {
+      "label": "view.brussels (Actiris), 'De Brusselse arbeidsmarkt', tabel B.1.1: werkende beroepsbevolking 15+ naar woonplaats, 2025 (brondata: Statbel, Enquête naar de Arbeidskrachten)",
+      "url": "https://www.actiris.brussels/Media/wg2l2kkj/2026-05-werkende-beroepsbevolking-en-interne-werkgelegenheid.pdf"
+     }
+    }
+   }
+  },
+  {
+   "key": "kinderen",
+   "label": {
+    "nl": "Kinderen (0-17 jaar)",
+    "fr": "Enfants (0-17 ans)",
+    "de": "Kinder (0-17 Jahre)",
+    "en": "Children (aged 0-17)"
+   },
+   "definition": {
+    "nl": "Inwoners jonger dan 18 jaar, op 1 januari 2026. De schoolgaanden staan hieronder apart: onderwijs is een bevoegdheid van de gemeenschappen, dus die cijfers bestaan per gemeenschap en niet per gewest, en de gemeenschappen publiceren niet over hetzelfde schooljaar.",
+    "fr": "Habitants de moins de 18 ans, au 1er janvier 2026. Les élèves figurent séparément ci-dessous: l'enseignement est une compétence des communautés, donc ces chiffres existent par communauté et non par région, et les communautés ne publient pas sur la même année scolaire.",
+    "de": "Einwohner unter 18 Jahren, am 1. Januar 2026. Die Schüler stehen unten gesondert: Bildung ist eine Zuständigkeit der Gemeinschaften, daher gibt es diese Zahlen pro Gemeinschaft und nicht pro Region, und die Gemeinschaften veröffentlichen nicht über dasselbe Schuljahr.",
+    "en": "Residents under 18, on 1 January 2026. Pupils are listed separately below: education is a community competence, so those figures exist per community and not per region, and the communities do not publish on the same school year."
+   },
+   "values": {
+    "be": {
+     "value": 2304673,
+     "as_of": "1 januari 2026",
+     "source": {
+      "label": "Statbel, be.STAT: bevolking per geslacht en leeftijdsgroep, België 2026 (minder dan 18 jaar)",
+      "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=161080d2-d411-4e40-9a0f-a27db5e2b6e1"
+     }
+    },
+    "vl": {
+     "value": 1312237,
+     "as_of": "1 januari 2026",
+     "source": {
+      "label": "Statbel, be.STAT: bevolking per geslacht en leeftijdsgroep, België 2026 (minder dan 18 jaar)",
+      "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=161080d2-d411-4e40-9a0f-a27db5e2b6e1"
+     }
+    },
+    "wa": {
+     "value": 728982,
+     "as_of": "1 januari 2026",
+     "source": {
+      "label": "Statbel, be.STAT: bevolking per geslacht en leeftijdsgroep, België 2026 (minder dan 18 jaar)",
+      "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=161080d2-d411-4e40-9a0f-a27db5e2b6e1"
+     }
+    },
+    "br": {
+     "value": 263454,
+     "as_of": "1 januari 2026",
+     "source": {
+      "label": "Statbel, be.STAT: bevolking per geslacht en leeftijdsgroep, België 2026 (minder dan 18 jaar)",
+      "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=161080d2-d411-4e40-9a0f-a27db5e2b6e1"
+     }
+    }
+   },
+   "school": [
+    {
+     "community": {
+      "nl": "Vlaamse Gemeenschap",
+      "fr": "Communauté flamande",
+      "de": "Flämische Gemeinschaft",
+      "en": "Flemish Community"
+     },
+     "value": 1215200,
+     "approx": true,
+     "as_of": "schooljaar 2025-2026",
+     "source": {
+      "label": "Statistiek Vlaanderen / Vlaams Ministerie van Onderwijs en Vorming, schoolbevolking basis- en secundair onderwijs (kleuter ±256.900, lager ±456.400, secundair ±501.900; afgerond op honderdtallen)",
+      "url": "https://www.vlaanderen.be/statistiek-vlaanderen/onderwijs-en-vorming/schoolbevolking-basis-en-secundair-onderwijs"
+     }
+    },
+    {
+     "community": {
+      "nl": "Franse Gemeenschap",
+      "fr": "Communauté française",
+      "de": "Französische Gemeinschaft",
+      "en": "French Community"
+     },
+     "value": 885496,
+     "approx": true,
+     "as_of": "schooljaar 2023-2024",
+     "source": {
+      "label": "Fédération Wallonie-Bruxelles, Les Indicateurs de l'enseignement 2025: gewoon onderwijs 848.805 (kleuter 164.870, lager 311.838, secundair 372.097) plus buitengewoon onderwijs 36.691; het totaal is de som van die gepubliceerde componenten",
+      "url": "https://www.udec.be/indicateurs-de-lenseignement-fwb/"
+     }
+    },
+    {
+     "community": {
+      "nl": "Duitstalige Gemeenschap",
+      "fr": "Communauté germanophone",
+      "de": "Deutschsprachige Gemeinschaft",
+      "en": "German-speaking Community"
+     },
+     "value": 12916,
+     "as_of": "schooljaar 2025-2026",
+     "source": {
+      "label": "Ostbelgien Statistik (Ministerium der Deutschsprachigen Gemeinschaft), Schülerzahlen: Kindergarten 2.851, Primarschule 5.161, Sekundarschule 4.584, Förderschule 320; het totaal is de som van die gepubliceerde componenten",
+      "url": "http://ostbelgienstatistik.be/Desktopdefault.aspx/tabid-3115/5056_read-75701/"
+     }
+    }
+   ]
+  },
+  {
+   "key": "gepensioneerden",
+   "label": {
+    "nl": "Gepensioneerden",
+    "fr": "Pensionnés",
+    "de": "Pensionierte",
+    "en": "Pensioners"
+   },
+   "definition": {
+    "nl": "Personen die een wettelijk pensioen ontvangen, alle stelsels samen (werknemers, zelfstandigen en ambtenaren), in januari 2025. Alleen voor het werknemers- en zelfstandigenstelsel publiceert de Federale Pensioendienst een exact aantal: 2.449.233 pensioengerechtigden in januari 2025. Een uitsplitsing van de gepensioneerden per gewest publiceert de FPD niet; daarom staat hier alleen het Belgische cijfer.",
+    "fr": "Personnes qui reçoivent une pension légale, tous régimes confondus (salariés, indépendants et fonctionnaires), en janvier 2025. Pour les seuls régimes des salariés et des indépendants, le Service fédéral des Pensions publie un nombre exact: 2.449.233 bénéficiaires en janvier 2025. Le SFP ne publie pas de répartition des pensionnés par région; seul le chiffre belge figure donc ici.",
+    "de": "Personen, die eine gesetzliche Pension erhalten, alle Systeme zusammen (Arbeitnehmer, Selbständige und Beamte), im Januar 2025. Nur für die Systeme der Arbeitnehmer und Selbständigen veröffentlicht der Föderale Pensionsdienst eine exakte Zahl: 2.449.233 Berechtigte im Januar 2025. Eine Aufschlüsselung der Pensionierten nach Region veröffentlicht der FPD nicht; darum steht hier nur die belgische Zahl.",
+    "en": "Persons receiving a statutory pension, all schemes combined (employees, self-employed and civil servants), in January 2025. For the employee and self-employed schemes alone, the Federal Pensions Service publishes an exact number: 2,449,233 beneficiaries in January 2025. The FPS does not publish a breakdown of pensioners by region; that is why only the Belgian figure appears here."
+   },
+   "values": {
+    "be": {
+     "value": 2670000,
+     "approx": true,
+     "as_of": "januari 2025",
+     "source": {
+      "label": "PensionStat.be (Federale Pensioendienst, RSVZ en Sigedis), kerncijfers wettelijk pensioen: '2,67 miljoen mensen ontvingen in januari 2025 een wettelijk pensioen'",
+      "url": "https://www.pensionstat.be/nl/kerncijfers/wettelijk-pensioen/gepensioneerden"
+     }
+    }
+   }
+  },
+  {
+   "key": "werklozen",
+   "label": {
+    "nl": "Werklozen (ILO)",
+    "fr": "Chômeurs (OIT)",
+    "de": "Arbeitslose (ILO)",
+    "en": "Unemployed (ILO)"
+   },
+   "definition": {
+    "nl": "Werklozen volgens de ILO-definitie, van 15 tot 64 jaar, naar woonplaats, jaargemiddelde 2025 (EAK). Het Waalse aantal is exact gepubliceerd door IWEPS. De andere aantallen zijn berekend uit Statbel-componenten (beroepsbevolking min werkenden) en staan daarom als benadering; dezelfde rekenwijze wijkt voor Wallonië slechts 0,1% af van het exact gepubliceerde cijfer. Dit zijn de werklozen uit de enquête, niet de uitkeringsgerechtigden van de RVA.",
+    "fr": "Chômeurs selon la définition de l'OIT, de 15 à 64 ans, selon le lieu de résidence, moyenne annuelle 2025 (EFT). Le nombre wallon est publié exactement par l'IWEPS. Les autres nombres sont calculés à partir de composantes de Statbel (population active moins travailleurs) et sont donc des approximations; appliquée à la Wallonie, la même méthode ne s'écarte que de 0,1% du chiffre publié exactement. Il s'agit des chômeurs de l'enquête, pas des bénéficiaires de l'ONEM.",
+    "de": "Arbeitslose nach der ILO-Definition, von 15 bis 64 Jahren, nach Wohnort, Jahresdurchschnitt 2025 (AKE). Die wallonische Zahl ist von IWEPS exakt veröffentlicht. Die anderen Zahlen sind aus Statbel-Komponenten berechnet (Erwerbsbevölkerung minus Erwerbstätige) und stehen darum als Näherung; dieselbe Rechenweise weicht für Wallonien nur um 0,1% von der exakt veröffentlichten Zahl ab. Dies sind die Arbeitslosen aus der Erhebung, nicht die Leistungsberechtigten des LfA (RVA).",
+    "en": "Unemployed under the ILO definition, aged 15 to 64, by place of residence, annual average 2025 (LFS). The Walloon number is published exactly by IWEPS. The other numbers are calculated from Statbel components (labour force minus employed) and are therefore approximations; applied to Wallonia, the same method deviates by only 0.1% from the exactly published figure. These are the survey's unemployed, not the benefit recipients of the RVA/ONEM."
+   },
+   "values": {
+    "be": {
+     "value": 336800,
+     "approx": true,
+     "as_of": "jaargemiddelde 2025",
+     "source": {
+      "label": "Statbel, be.STAT (EAK, jaargemiddelde 2025): bevolking 15-64, inactieven en werkgelegenheidsgraad per gewest; het aantal werklozen is hieruit berekend (beroepsbevolking min werkenden)",
+      "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=6e7d620a-5968-4439-bb14-9b810de0aa96"
+     }
+    },
+    "vl": {
+     "value": 138800,
+     "approx": true,
+     "as_of": "jaargemiddelde 2025",
+     "source": {
+      "label": "Statbel, be.STAT (EAK, jaargemiddelde 2025): bevolking 15-64, inactieven en werkgelegenheidsgraad per gewest; het aantal werklozen is hieruit berekend (beroepsbevolking min werkenden)",
+      "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=6e7d620a-5968-4439-bb14-9b810de0aa96"
+     }
+    },
+    "wa": {
+     "value": 124583,
+     "as_of": "jaargemiddelde 2025",
+     "source": {
+      "label": "IWEPS, structuur van de activiteit van de Waalse bevolking (bron: Statbel, EAK 2025): 124.583 ILO-werklozen van 15-64 jaar",
+      "url": "https://www.iweps.be/indicateur-statistique/structure-dactivite-de-population-wallonne/"
+     }
+    },
+    "br": {
+     "value": 73400,
+     "approx": true,
+     "as_of": "jaargemiddelde 2025",
+     "source": {
+      "label": "Statbel, be.STAT (EAK, jaargemiddelde 2025): bevolking 15-64, inactieven en werkgelegenheidsgraad per gewest; het aantal werklozen is hieruit berekend (beroepsbevolking min werkenden)",
+      "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=6e7d620a-5968-4439-bb14-9b810de0aa96"
+     }
+    }
+   }
+  }
+ ]
+}

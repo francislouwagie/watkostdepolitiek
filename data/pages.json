@@ -246,6 +246,128 @@
    "en": "The average employee: €41,616 per year",
    "fr": "Le travailleur moyen: 41.616 euros par an",
    "nl": "De gemiddelde werknemer: € 41.616 per jaar"
+  },
+  "groups": {
+   "heading": {
+    "nl": "Wie draagt het land",
+    "fr": "Qui porte le pays",
+    "de": "Wer das Land trägt",
+    "en": "Who carries the country"
+   },
+   "intro": {
+    "nl": "Hoeveel mensen werken er, hoeveel zijn er kind, gepensioneerd of werkloos? Die verhoudingen zijn de noemer achter alle bedragen op deze site: ze tonen door hoeveel mensen de kosten worden gedragen. Elk cijfer komt van een officiële bron en draagt zijn peildatum; wat berekend is, is als berekening gelabeld.",
+    "fr": "Combien de personnes travaillent, combien sont enfants, pensionnées ou au chômage? Ces proportions sont le dénominateur de tous les montants de ce site: elles montrent par combien de personnes les coûts sont portés. Chaque chiffre vient d'une source officielle et porte sa date de référence; ce qui est calculé est étiqueté comme calcul.",
+    "de": "Wie viele Menschen arbeiten, wie viele sind Kinder, pensioniert oder arbeitslos? Diese Verhältnisse sind der Nenner hinter allen Beträgen auf dieser Seite: Sie zeigen, von wie vielen Menschen die Kosten getragen werden. Jede Zahl stammt aus einer offiziellen Quelle und trägt ihr Stichdatum; was berechnet ist, ist als Berechnung gekennzeichnet.",
+    "en": "How many people work, how many are children, pensioners or unemployed? Those proportions are the denominator behind every amount on this site: they show by how many people the costs are carried. Every figure comes from an official source and carries its reference date; what is calculated is labelled as a calculation."
+   },
+   "pct_sub": {
+    "nl": "van de bevolking werkt en draagt zo de economie, de onkosten en de regering",
+    "fr": "de la population travaille et porte ainsi l'économie, les dépenses et le gouvernement",
+    "de": "der Bevölkerung arbeitet und trägt so die Wirtschaft, die Ausgaben und die Regierung",
+    "en": "of the population works and so carries the economy, the costs and the government"
+   },
+   "pct_note": {
+    "nl": "Het percentage is het aantal werkende burgers (15 jaar en ouder, jaargemiddelde 2025) gedeeld door de totale bevolking (1 januari 2025) van hetzelfde gebied.",
+    "fr": "Le pourcentage est le nombre de travailleurs (15 ans et plus, moyenne annuelle 2025) divisé par la population totale (1er janvier 2025) du même territoire.",
+    "de": "Der Prozentsatz ist die Zahl der Erwerbstätigen (ab 15 Jahren, Jahresdurchschnitt 2025) geteilt durch die Gesamtbevölkerung (1. Januar 2025) desselben Gebiets.",
+    "en": "The percentage is the number of working citizens (aged 15 and over, annual average 2025) divided by the total population (1 January 2025) of the same territory."
+   },
+   "territories": {
+    "be": {
+     "nl": "België",
+     "fr": "Belgique",
+     "de": "Belgien",
+     "en": "Belgium"
+    },
+    "vl": {
+     "nl": "Vlaams Gewest",
+     "fr": "Région flamande",
+     "de": "Flämische Region",
+     "en": "Flemish Region"
+    },
+    "wa": {
+     "nl": "Waals Gewest",
+     "fr": "Région wallonne",
+     "de": "Wallonische Region",
+     "en": "Walloon Region"
+    },
+    "br": {
+     "nl": "Brussels Hoofdstedelijk Gewest",
+     "fr": "Région de Bruxelles-Capitale",
+     "de": "Region Brüssel-Hauptstadt",
+     "en": "Brussels-Capital Region"
+    }
+   },
+   "table_headers": {
+    "group": {
+     "nl": "Groep",
+     "fr": "Groupe",
+     "de": "Gruppe",
+     "en": "Group"
+    },
+    "be": {
+     "nl": "België",
+     "fr": "Belgique",
+     "de": "Belgien",
+     "en": "Belgium"
+    },
+    "vl": {
+     "nl": "Vlaanderen",
+     "fr": "Flandre",
+     "de": "Flandern",
+     "en": "Flanders"
+    },
+    "wa": {
+     "nl": "Wallonië",
+     "fr": "Wallonie",
+     "de": "Wallonien",
+     "en": "Wallonia"
+    },
+    "br": {
+     "nl": "Brussel",
+     "fr": "Bruxelles",
+     "de": "Brüssel",
+     "en": "Brussels"
+    }
+   },
+   "missing_note": {
+    "nl": "voor deze groep publiceert de officiële bron geen uitsplitsing per gewest; alleen het Belgische cijfer bestaat.",
+    "fr": "pour ce groupe, la source officielle ne publie pas de répartition par région; seul le chiffre belge existe.",
+    "de": "für diese Gruppe veröffentlicht die offizielle Quelle keine Aufschlüsselung nach Region; nur die belgische Zahl existiert.",
+    "en": "for this group the official source publishes no breakdown by region; only the Belgian figure exists."
+   },
+   "school_headers": {
+    "community": {
+     "nl": "Gemeenschap",
+     "fr": "Communauté",
+     "de": "Gemeinschaft",
+     "en": "Community"
+    },
+    "pupils": {
+     "nl": "Schoolgaanden",
+     "fr": "Élèves",
+     "de": "Schüler",
+     "en": "Pupils"
+    },
+    "year": {
+     "nl": "Schooljaar",
+     "fr": "Année scolaire",
+     "de": "Schuljahr",
+     "en": "School year"
+    }
+   },
+   "school_note": {
+    "nl": "Schoolgaanden in het kleuter-, lager en secundair onderwijs, gewoon en buitengewoon samen. Er staat geen landelijk totaal: de drie gemeenschappen tellen niet over hetzelfde schooljaar, dus tellen wij hun cijfers niet op.",
+    "fr": "Élèves de l'enseignement maternel, primaire et secondaire, ordinaire et spécialisé ensemble. Il n'y a pas de total national: les trois communautés ne comptent pas sur la même année scolaire, donc nous n'additionnons pas leurs chiffres.",
+    "de": "Schüler im Kindergarten, in der Primar- und Sekundarschule, Regel- und Förderunterricht zusammen. Es gibt keine Landessumme: Die drei Gemeinschaften zählen nicht über dasselbe Schuljahr, darum addieren wir ihre Zahlen nicht.",
+    "en": "Pupils in nursery, primary and secondary education, mainstream and special needs together. There is no national total: the three communities do not count over the same school year, so we do not add their figures together."
+   },
+   "note": {
+    "nl": "De groepen overlappen deels en tellen dus niet op tot de totale bevolking: wie werkt, kan daarnaast een pensioen ontvangen, en een schoolgaande kan een studentenjob hebben. De definities verschillen ook per groep (werkenden vanaf 15 jaar, werklozen van 15 tot 64 jaar), omdat elke officiële bron haar eigen afbakening gebruikt; die staat bij elke groep vermeld.",
+    "fr": "Les groupes se recouvrent en partie et ne s'additionnent donc pas jusqu'à la population totale: qui travaille peut aussi recevoir une pension, et un élève peut avoir un job d'étudiant. Les définitions diffèrent aussi par groupe (travailleurs dès 15 ans, chômeurs de 15 à 64 ans), parce que chaque source officielle utilise sa propre délimitation; elle est indiquée pour chaque groupe.",
+    "de": "Die Gruppen überschneiden sich zum Teil und addieren sich darum nicht zur Gesamtbevölkerung: Wer arbeitet, kann daneben eine Pension erhalten, und ein Schüler kann einen Studentenjob haben. Die Definitionen unterscheiden sich auch pro Gruppe (Erwerbstätige ab 15 Jahren, Arbeitslose von 15 bis 64 Jahren), weil jede offizielle Quelle ihre eigene Abgrenzung verwendet; sie steht bei jeder Gruppe.",
+    "en": "The groups partly overlap and therefore do not add up to the total population: someone who works may also receive a pension, and a pupil may have a student job. The definitions also differ per group (working from age 15, unemployed aged 15 to 64), because each official source uses its own delimitation; it is stated with each group."
+   }
   }
  },
  "driver_refusal": {

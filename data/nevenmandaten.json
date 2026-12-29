@@ -673,80 +673,137 @@
     }
    ]
   },
-  "barbara-de-radigues-de-chenneviere": {
-   "closing": "bezoldigde nevenmandaten 2024: 3, waarvan nog actief op peildatum: 0 bevestigd.",
-   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/37068-barbara-de-radigues-de-chenneviere.php",
+  "ans-persoons": {
+   "closing": "bezoldigde nevenmandaten 2024: 0 — de federale verklaring 2026 (referentiejaar 2024) vermeldt naast het staatssecretarisambt geen enkel nevenmandaat, ambt of beroep. Haar laatste bezoldigde nevenmandaten (schepen en politieraadslid Stad Brussel, bestuurder UVC Brugmann) eindigden in 2023.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/13323-ans-persoons.php",
    "gap": null,
    "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
    "intro": [],
-   "intro_note": null,
-   "matched": false,
-   "name": "Barbara de Radiguès de Chennevière",
+   "intro_note": "Federale verklaring 2026, referentiejaar 2024. Die verklaring bevat naast haar staatssecretarisambt in de regering-Vervoort III (€ 107.000,00 exact — hoofdambt, conform de opdracht uitgesloten) geen enkel ander mandaat, ambt of beroep. Haar laatste bezoldigde nevenmandaten staan in de verklaring over 2023 en eindigden allemaal in 2023, toen zij Brussels staatssecretaris werd; de regels hieronder dragen daarom het referentiejaar 2023.",
+   "matched": true,
+   "name": "Ans Persoons",
    "notes": [],
    "ref_year": 2024,
    "rows": [
     {
-     "amount": "€ 50.318,69",
-     "amount_raw": "€ 50.318,69",
-     "end": "feb 2026",
-     "org": "Parlement van het Brussels Hoofdstedelijk Gewest",
+     "amount": "€ 59.400–118.798",
+     "amount_raw": "€ 59.400–118.798",
+     "end": "23 juni 2023",
+     "org": "Stad Brussel",
      "paid": "ja",
      "paid_raw": "ja",
-     "period": "25 jun 2024 – geen einde",
-     "role": "Parlementslid (parlementair mandaat)",
+     "period": "– 23 jun 2023",
+     "role": "Schepen (Stedenbouw en Openbare Ruimte, Nederlandstalige aangelegenheden)",
      "sources": [
       {
-       "label": "nl.wikipedia.org",
-       "url": "https://nl.wikipedia.org/wiki/Barbara_de_Radigu%C3%A8s"
+       "label": "fr.wikipedia.org",
+       "url": "https://fr.wikipedia.org/wiki/Ans_Persoons"
       }
      ],
      "status": "beeindigd",
-     "status_text": "beëindigd bij staatssecretariaat (feb 2026)",
+     "status_text": "beëindigd 23 juni 2023, bij haar aantreden als Brussels staatssecretaris",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 1–5.939",
+     "amount_raw": "€ 1–5.939",
+     "end": "23 juni 2023",
+     "org": "Stad Brussel",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 23 jun 2023",
+     "role": "Lid van de politieraad",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd 23 juni 2023",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 1–5.939",
+     "amount_raw": "€ 1–5.939",
+     "end": "4 september 2023",
+     "org": "UVC Brugmann",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 4 sep 2023",
+     "role": "Lid van de raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd 4 september 2023",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "audrey-henry": {
+   "closing": "bezoldigde nevenmandaten 2024: 3 regels, alle drie ambten of een commissielidmaatschap uit haar periode als federaal ambtenaar en kabinetsmedewerker (geen bestuursmandaten); waarvan nog actief op peildatum: 0 bevestigd — het commissielidmaatschap eindigde in 2024, de twee ambten gingen vooraf aan haar burgemeesterschap van Schaarbeek (mei 2025) en haar staatssecretariaat (14 feb 2026).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/27078-audrey-henry.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "Federale verklaring 2026, referentiejaar 2024. In 2024 was zij geen politiek mandataris, maar federaal ambtenaar en kabinetsmedewerker; de drie regels hieronder zijn de ambten en het commissielidmaatschap uit die verklaring. Haar burgemeesterschap van Schaarbeek (eedaflegging 21 mei 2025, dus buiten het referentiejaar) en haar staatssecretariaat (vanaf 14 februari 2026) staan niet in de verklaring 2024 en daarom niet in de tabel.",
+   "matched": true,
+   "name": "Audrey Henry",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 61.302–122.602",
+     "amount_raw": "€ 61.302–122.602",
+     "end": null,
+     "org": "Federale regering, Middenstand, Zelfstandigen, KMO's en Landbouw, Institutionele Hervormingen en Democratische Vernieuwing (kabinet-Clarinval)",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums in aangifte",
+     "role": "Medewerker belast met het uitbrengen van adviezen over het beleid, de politieke strategie en de communicatie van de ministeriële kabinetten",
+     "sources": [
+      {
+       "label": "mr.be",
+       "url": "https://www.mr.be/en/le-mr/nos-elus/audrey-henry"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd; de functie ging vooraf aan haar burgemeesterschap van Schaarbeek (mei 2025)",
      "verification": "dubbel"
     },
     {
      "amount": "€ 12.262–61.301",
      "amount_raw": "€ 12.262–61.301",
-     "end": "30 nov 2024",
-     "org": "Commune de Saint-Gilles (Sint-Gillis)",
+     "end": null,
+     "org": "FOD Binnenlandse Zaken",
      "paid": "ja",
      "paid_raw": "ja",
-     "period": "– 30 nov 2024",
-     "role": "Schepen (mobiliteit, netheid, energie)",
-     "sources": [],
-     "status": "beeindigd",
-     "status_text": "beëindigd 30 nov 2024 (einde legislatuur)",
+     "period": "geen datums in aangifte",
+     "role": "Attaché",
+     "sources": [
+      {
+       "label": "audreyhenry.be",
+       "url": "https://www.audreyhenry.be/biographie/"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
      "verification": "dubbel"
     },
     {
      "amount": "€ 1–6.129",
      "amount_raw": "€ 1–6.129",
      "end": null,
-     "org": "Commune de Saint-Gilles (Sint-Gillis)",
+     "org": "FOD Justitie",
      "paid": "ja",
      "paid_raw": "ja",
-     "period": "vanaf 1 dec 2024 – geen einde",
-     "role": "Lid van de gemeenteraad",
-     "single": "aangifte",
-     "sources": [],
-     "status": "stand",
-     "status_text": "stand 2024 — niet bevestigd",
-     "verification": "een-bron"
-    },
-    {
-     "amount": null,
-     "amount_raw": "—",
-     "end": null,
-     "org": "Conseil bruxellois de coordination sociopolitique (CBCS), asbl; Inter-environnement Bruxelles, asbl; Le p'tit ciné, asbl; World Cleanup Day Belgium, asbl",
-     "paid": "nee",
-     "paid_raw": "nee",
-     "period": "—",
-     "role": "Lid raad van bestuur",
-     "single": "aangifte",
-     "sources": [],
-     "status": "stand",
-     "status_text": "stand 2024 — niet bevestigd",
-     "verification": "een-bron"
+     "period": "geen datums in aangifte 2024",
+     "role": "Lid van de Kansspelcommissie",
+     "sources": [
+      {
+       "label": "gamingcommission.be",
+       "url": "https://www.gamingcommission.be/sites/default/files/2025-10/2024-KSC_Jaarverslag-FR_0.pdf"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd in de loop van 2024 (geen exacte einddatum in de bronnen)",
+     "verification": "dubbel"
     }
    ]
   },
@@ -3627,84 +3684,6 @@
      "status": "beeindigd",
      "status_text": "beëindigd bij ministersambt (feb 2025)",
      "verification": "dubbel"
-    }
-   ]
-  },
-  "sven-gatz": {
-   "closing": "bezoldigde nevenmandaten 2024: 1 (het parlementslidmaatschap), waarvan nog actief op peildatum: 0; alle andere nevenmandaten in de verklaring 2024 zijn onbezoldigd.",
-   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/10495-sven-gatz.php",
-   "gap": null,
-   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
-   "intro": [],
-   "intro_note": null,
-   "matched": false,
-   "name": "Sven Gatz",
-   "notes": [],
-   "ref_year": 2024,
-   "rows": [
-    {
-     "amount": "€ 50.318,69",
-     "amount_raw": "€ 50.318,69",
-     "end": "feb 2026",
-     "org": "Parlement van het Brussels Hoofdstedelijk Gewest",
-     "paid": "ja",
-     "paid_raw": "ja",
-     "period": "25 jun 2024 – geen einde in aangifte",
-     "role": "Parlementslid (parlementair mandaat)",
-     "sources": [
-      {
-       "label": "nl.wikipedia.org",
-       "url": "https://nl.wikipedia.org/wiki/Sven_Gatz"
-      }
-     ],
-     "status": "beeindigd",
-     "status_text": "beëindigd bij ministerschap (feb 2026)",
-     "verification": "dubbel"
-    },
-    {
-     "amount": null,
-     "amount_raw": "—",
-     "end": null,
-     "org": "Parlement van het Brussels Hoofdstedelijk Gewest",
-     "paid": "nee",
-     "paid_raw": "nee",
-     "period": "geen datums",
-     "role": "Voorzitter van een vaste commissie",
-     "single": "aangifte",
-     "sources": [],
-     "status": "stand",
-     "status_text": "stand 2024",
-     "verification": "een-bron"
-    },
-    {
-     "amount": null,
-     "amount_raw": "—",
-     "end": null,
-     "org": "Gatz Sven, société de personnes à responsabilité limitée (SPRL)",
-     "paid": "nee",
-     "paid_raw": "nee (onbezoldigd in aangifte)",
-     "period": "vanaf 20 aug 2020 – geen einde",
-     "role": "Bestuurder (eigen vennootschap)",
-     "single": "aangifte",
-     "sources": [],
-     "status": "stand",
-     "status_text": "stand 2024 — niet bevestigd; geen onafhankelijke bevestiging gevonden (geen KBO-detail geopend)",
-     "verification": "een-bron"
-    },
-    {
-     "amount": null,
-     "amount_raw": "—",
-     "end": null,
-     "org": "De Muze van Meise vzw (voorzitter); deMens.nu – Unie Vrijzinnige Verenigingen vzw; Katholiek Onderwijs Vlaanderen vzw; KVS – Koninklijke Vlaamse Schouwburg vzw; Oud-parlementsleden van het Vlaams Parlement vzw; Vlaams Audiovisueel Fonds vzw",
-     "paid": "nee",
-     "paid_raw": "nee",
-     "period": "—",
-     "role": "Bestuurslid / voorzitter",
-     "single": "aangifte",
-     "sources": [],
-     "status": "stand",
-     "status_text": "stand 2024 — niet bevestigd",
-     "verification": "een-bron"
     }
    ]
   },

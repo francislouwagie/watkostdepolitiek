@@ -189,6 +189,7 @@ CUMUL_OVERVIEW = NEVENMANDATEN["overview"]
 # gepubliceerde namenlijst (zie data/stemgedrag.json en
 # files/dataset-stemgedrag.md voor de dekkingsverklaring per assemblee).
 NAMANDAAT = load_json("namandaat.json")
+KONINGSHUIS = load_json("koningshuis.json")
 STEMGEDRAG = load_json("stemgedrag.json") if (DATA / "stemgedrag.json").exists() else {"assemblies": {}}
 VOTES_BY_ASSEMBLY = {a: v.get("votes", []) for a, v in STEMGEDRAG.get("assemblies", {}).items()}
 VOTES_BY_SLUG = {}
@@ -1037,6 +1038,8 @@ def active_section(path_in_lang):
         return "citizen"
     if path_in_lang.startswith("na-het-mandaat"):
         return "aftermandate"
+    if path_in_lang.startswith("koningshuis"):
+        return "royal"
     if path_in_lang.startswith("methodologie"):
         return "methodology"
     if path_in_lang.startswith(("rapport", "voorbeeldrapport")):
@@ -1059,6 +1062,7 @@ def layout(lang, path_in_lang, title, body, description="", shop_script=False, b
         ("regeringen/federaal.html", "governments", t(lang, "nav_governments")),
         ("regeringen/kamer.html", "kamer", t(lang, "nav_kamer")),
         ("regeringen/vlaamsparlement.html", "vlaamsparlement", t(lang, "nav_vlaamsparlement")),
+        ("koningshuis.html", "royal", t(lang, "nav_royal")),
         ("totaaloverzicht.html", "totals", t(lang, "nav_totals")),
         ("beloftes.html", "promises", t(lang, "nav_promises")),
         ("burgerkant.html", "citizen", t(lang, "nav_citizen")),
@@ -1854,6 +1858,180 @@ def build_after_mandate(lang):
     return "\n".join(parts)
 
 
+# --------------------------------------------------------- "Koningshuis"
+def kh_badge(status, lang):
+    """Statuslabel van de laag 'Koningshuis', letterlijk uit de dataset
+    (files/dataset-koningshuis.md): 'dubbel' = dubbel gecontroleerd
+    (groene chip, de gewone projectstandaard); 'niet' = NIET dubbel
+    gecontroleerd, met de opvallende waarschuwingsbadge die de gebruiker
+    uitdrukkelijk eiste (29 december 2026: 'dit moet zeer duidelijk zijn
+    dat dit niet dubbel gechecked is')."""
+    if status == "dubbel":
+        return f' <span class="chip chip-dubbel">{esc(t(lang, "kh_status_dubbel"))}</span>'
+    if status == "niet":
+        return (f' <span class="warn-badge">⚠ '
+                f'{esc(t(lang, "kh_status_niet"))}</span>')
+    return ""
+
+
+def kh_kind_chip(kind, lang):
+    """Aardlabel (wettelijk vastgelegd, hard cijfer, begrotingscijfer,
+    schatting, zelf bekendgemaakt) uit de dataset, als chip."""
+    if not kind:
+        return ""
+    return f' <span class="chip chip-kind">{esc(t(lang, "kh_kind_" + kind))}</span>'
+
+
+def kh_warn_bar(lang):
+    """De algemene waarschuwingsbalk van de laag 'Koningshuis': bovenaan
+    de overzichtspagina, opnieuw boven de delen met niet-dubbel-
+    gecontroleerde cijfers, en bovenaan elk profiel dat zulke cijfers
+    bevat."""
+    return (f'<div class="warn-bar" role="note">⚠ '
+            f'{esc(pick(KONINGSHUIS["warn_bar"], lang))}</div>')
+
+
+def kh_table_html(tbl, lang):
+    heads = tbl["headers"].get(lang) or tbl["headers"]["nl"]
+    rows = tbl["rows"].get(lang) or tbl["rows"]["nl"]
+    th = "".join(f"<th>{esc(h)}</th>" for h in heads)
+    trs = "".join("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in r) + "</tr>"
+                  for r in rows)
+    return (f'{kh_badge(tbl.get("status"), lang)}'
+            f"<table><thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table>")
+
+
+def kh_render_blocks(blocks, lang):
+    """Blokken van de laag 'Koningshuis' (zelfde schema als 'Na het
+    mandaat', plus een status per blok of tabel en after_paras). Een blok
+    met status 'niet' krijgt een amberkleurig kader én de badge in de
+    kop, zodat de waarschuwing niet te missen is."""
+    parts = []
+    for b in blocks:
+        if b.get("warn_before"):
+            parts.append(kh_warn_bar(lang))
+        heading = esc(pick(b["heading"], lang))
+        chips = kh_badge(b.get("status"), lang) + kh_kind_chip(b.get("kind"), lang)
+        if b["level"] == 2:
+            inner = [f"<h2>{heading}{chips}</h2>"]
+        else:
+            inner = [f"<h3>{heading}{chips}</h3>"]
+        paras = b.get("paras") or {}
+        for para in paras.get(lang) or paras.get("nl", []):
+            inner.append(f"<p>{esc(para)}</p>")
+        if b.get("table"):
+            inner.append(kh_table_html(b["table"], lang))
+        after = b.get("after_paras") or {}
+        for para in after.get(lang) or after.get("nl", []):
+            inner.append(f"<p>{esc(para)}</p>")
+        if b.get("note"):
+            inner.append(f'<p class="note"><em>{esc(pick(b["note"], lang))}</em></p>')
+        if b.get("style") == "scope":
+            parts.append('<div class="scope-note">' + "\n".join(inner) + "</div>")
+        elif b.get("status") == "niet":
+            parts.append('<section class="kh-warn">' + "\n".join(inner) + "</section>")
+        else:
+            parts.append("<section>" + "\n".join(inner) + "</section>")
+    return parts
+
+
+def kh_amount_html(a, lang):
+    cls = "kh-amount niet" if a.get("status") == "niet" else "kh-amount"
+    per = pick(a["per"], lang) if a.get("per") else ""
+    detail = (f'<p class="dtl">{esc(pick(a["detail"], lang))}</p>'
+              if a.get("detail") else "")
+    return (f'<div class="{cls}"><span class="lbl">{esc(pick(a["label"], lang))}</span>'
+            f'{kh_badge(a.get("status"), lang)}{kh_kind_chip(a.get("kind"), lang)}'
+            f'<div class="amt">{esc(a["amount"])} '
+            f'<span class="per">{esc(per)}</span></div>{detail}</div>')
+
+
+def kh_member_card(m, lang):
+    """Kaart op de overzichtspagina: het dubbel gecontroleerde
+    begrotingsbedrag 2026 als kerncijfer, met zijn statuslabel."""
+    amt = next((a for a in m["amounts"] if "2026" in pick(a["label"], "nl")),
+               m["amounts"][0])
+    href = rel_href(LANG_PREFIX[lang] + "koningshuis.html",
+                    LANG_PREFIX[lang] + f"koningshuis/{m['slug']}.html")
+    return (f'<article class="card"><h3><a href="{href}">{esc(m["name"])}</a></h3>'
+            f'<p class="role">{esc(pick(m["role"], lang))}</p>'
+            f'<p class="key-figure">{esc(pick(amt["label"], lang))}: '
+            f'{esc(amt["amount"])}</p>{kh_badge(amt.get("status"), lang)}'
+            f'<p><a class="more" href="{href}">{esc(t(lang, "view_profile"))}</a></p>'
+            f"</article>")
+
+
+def build_royal_overview(lang):
+    """Overzichtspagina 'Koningshuis': per lid de dotatie of civiele
+    lijst, wie geen dotatie heeft, de totalen (alleen gesplitst, nooit
+    één schoon totaal), de kosten rond het koningshuis, de Koninklijke
+    Schenking, de bezittingen en de belastingen. Alle inhoud komt uit
+    data/koningshuis.json, dat op zijn beurt uitsluitend de
+    onderzoeksdataset volgt, statussen inbegrepen."""
+    kh = KONINGSHUIS
+    parts = [f"<h1>{esc(t(lang, 'nav_royal'))}</h1>",
+             f'<p class="intro">{esc(pick(kh["intro"], lang))}</p>',
+             kh_warn_bar(lang),
+             f'<section><h2>{esc(pick(kh["members_heading"], lang))}</h2>',
+             '<div class="cards">']
+    parts += [kh_member_card(m, lang) for m in kh["members"]]
+    parts.append("</div></section>")
+    inner = [f"<h2>{esc(pick(kh['no_dotation_heading'], lang))}</h2>"]
+    for p in kh["no_dotation"]:
+        inner.append(f"<h3>{esc(p['name'])}{kh_badge(p.get('status'), lang)}</h3>")
+        paras = p["paras"]
+        for para in paras.get(lang) or paras.get("nl", []):
+            inner.append(f"<p>{esc(para)}</p>")
+    parts.append("<section>" + "\n".join(inner) + "</section>")
+    # Totalen: alleen gesplitst. Het dubbel gecontroleerde deel en het
+    # niet-dubbel-gecontroleerde deel staan in aparte kaders met hun
+    # eigen label; er wordt nergens een samengesteld totaal getoond.
+    tot = kh["totals"]
+    parts.append(f'<section><h2>{esc(pick(tot["heading"], lang))}</h2>'
+                 f'<p>{esc(pick(tot["intro"], lang))}</p><div class="kh-totals">')
+    for key in ("dubbel", "dubbel2026", "niet"):
+        e = tot[key]
+        status = "niet" if key == "niet" else "dubbel"
+        parts.append(
+            f'<div class="kh-total {status}"><strong>{esc(pick(e["label"], lang))}</strong>'
+            f'{kh_badge(status, lang)}<div class="amt">{esc(e["amount"])}</div>'
+            f'<p class="dtl">{esc(pick(e["detail"], lang))}</p></div>')
+    parts.append('</div>'
+                 f'<p class="note"><em>{esc(pick(tot["note"], lang))}</em></p></section>')
+    parts += kh_render_blocks(kh["blocks"], lang)
+    parts.append(f'<section><h2>{esc(t(lang, "sources"))}</h2>'
+                 f'{nm_sources_html(kh["sources"])}</section>')
+    return "\n".join(parts)
+
+
+def build_royal_profile(member, lang):
+    """Profielpagina per dotatiegerechtigde: bedragen met statuslabels,
+    daarna de gedocumenteerde blokken van dat lid. Bevat het profiel
+    niet-dubbel-gecontroleerde cijfers, dan staat de waarschuwingsbalk
+    ook hier bovenaan."""
+    kh = KONINGSHUIS
+    full = LANG_PREFIX[lang] + f"koningshuis/{member['slug']}.html"
+    over = LANG_PREFIX[lang] + "koningshuis.html"
+    letter = member["slug"][0].upper()
+    parts = [f'<p class="back-link"><a href="{rel_href(full, over)}">← '
+             f'{esc(t(lang, "kh_back"))}</a></p>',
+             f'<div class="profile-head"><div class="portrait monogram" '
+             f'aria-hidden="true">{esc(letter)}</div>'
+             f'<div class="profile-title"><h1>{esc(member["name"])}</h1>'
+             f'<p class="role">{esc(pick(member["role"], lang))}</p></div></div>']
+    has_niet = (any(a.get("status") == "niet" for a in member["amounts"])
+                or any(b.get("status") == "niet" for b in member["blocks"]))
+    if has_niet:
+        parts.append(kh_warn_bar(lang))
+    parts.append(f'<section><h2>{esc(t(lang, "kh_amounts_heading"))}</h2>')
+    parts += [kh_amount_html(a, lang) for a in member["amounts"]]
+    parts.append("</section>")
+    parts += kh_render_blocks(member["blocks"], lang)
+    parts.append(f'<p class="note"><a href="{rel_href(full, over)}">'
+                 f'{esc(t(lang, "kh_sources_note"))}</a></p>')
+    return "\n".join(parts)
+
+
 def build_promises(lang):
     parts = [f"<h1>{esc(t(lang, 'nav_promises'))}</h1>", f'<p class="intro">{esc(t(lang, "promises_intro"))}</p>',
              f'<p class="note">{esc(t(lang, "status_emoji_note"))}</p>']
@@ -2000,6 +2178,20 @@ section.package>h2,section.cabinet>h2,section.car>h2,section.cumul>h2,section.pr
 .chip-gat{background:#e5e5e5;color:#444}
 .chip-gemengd{background:#dde7f5;color:#1e3a5f}
 .chip-kind{background:#eee;color:#555}
+.warn-bar{background:#b45309;color:#fff;border-radius:16px;padding:15px 20px;margin:20px 0;font-weight:600;box-shadow:var(--shadow)}
+.warn-badge{display:inline-block;background:#b45309;color:#fff;font-size:.74rem;font-weight:800;padding:3px 10px;border-radius:999px;margin-right:6px;text-transform:uppercase;letter-spacing:.03em;vertical-align:middle;white-space:nowrap}
+section.kh-warn{background:#fdf6ec;border:1.5px solid #b45309;border-radius:20px;box-shadow:var(--shadow);padding:6px 26px 18px;margin:22px 0}
+.kh-amount{background:var(--surface);border-radius:16px;box-shadow:var(--shadow);padding:14px 18px;margin:12px 0}
+.kh-amount.niet{background:#fdf6ec;border:1.5px solid #b45309}
+.kh-amount .amt{font-size:1.45rem;font-weight:800;margin:.15em 0}
+.kh-amount .per{font-size:.95rem;font-weight:600;color:var(--muted)}
+.kh-amount .lbl{font-weight:700}
+.kh-amount .dtl,.kh-total .dtl{color:var(--muted);font-size:.92rem;margin:.3em 0 0}
+.kh-totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:16px 0}
+.kh-total{border-radius:18px;padding:16px 20px;box-shadow:var(--shadow);background:var(--surface)}
+.kh-total.dubbel{background:#eef7f0;border:1.5px solid #14532d}
+.kh-total.niet{background:#fdf6ec;border:1.5px solid #b45309}
+.kh-total .amt{font-size:1.6rem;font-weight:800;margin:.15em 0}
 .chip-berekening{background:#e6e0f5;color:#3b2d6b}
 .chip-dubbelpet{background:#c8102e;color:#fff}
 .chip-voor{background:#dcefe0;color:#14532d}
@@ -2462,6 +2654,10 @@ def main():
         write_page(lang, "totaaloverzicht.html", t(lang, "totals_title"), build_totals(lang))
         write_page(lang, "burgerkant.html", t(lang, "citizen_title"), build_citizen(lang))
         write_page(lang, "na-het-mandaat.html", t(lang, "nav_after_mandate"), build_after_mandate(lang))
+        write_page(lang, "koningshuis.html", t(lang, "nav_royal"), build_royal_overview(lang))
+        for member in KONINGSHUIS["members"]:
+            write_page(lang, f"koningshuis/{member['slug']}.html", member["name"],
+                       build_royal_profile(member, lang))
         write_page(lang, "beloftes.html", t(lang, "nav_promises"), build_promises(lang))
         write_page(lang, "methodologie.html", t(lang, "methodology_title"), build_methodology(lang))
         write_page(lang, "rapport.html", t(lang, "shop_title"), build_shop_page(lang),

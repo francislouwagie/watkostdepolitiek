@@ -679,6 +679,56 @@ van De Croo's extra).
   `nm_sources_html()` linkt alleen waar een URL in de data staat en
   verzint er geen bij.
 
+## Koningshuis (`data/koningshuis.json`, gebruiker 29 december 2026)
+
+Eigen sectie `koningshuis.html` plus een profielpagina per
+dotatiegerechtigde (`koningshuis/filip.html`, `albert-ii.html`,
+`astrid.html`, `laurent.html`), in de navigatie als knop "Koningshuis"
+direct na "Vlaams Parlement", methodologie **v2.1**. Inhoud uitsluitend
+uit de onderzoeksdataset `files/dataset-koningshuis.md`; er is niets
+bijverzonnen en niets uit de "bewust geschrapt"-lijst van de dataset
+overgenomen.
+
+- **Verscherpte regel van de gebruiker:** "geen roddelpagina maar een
+  harde factcheckerpagina". Roddelpers, societybladen, commerciële
+  vermogensschattingen en partijcommunicatie zijn volledig uitgesloten
+  als bron. Elk cijfer draagt de status van de dataset: **dubbel
+  gecontroleerd** (groene chip, de gewone projectstandaard) of **NIET
+  dubbel gecontroleerd** (opvallende amberkleurige `warn-badge` bij het
+  cijfer zelf, amberkleurig kader rond het blok, plus een algemene
+  waarschuwingsbalk `warn-bar` bovenaan de overzichtspagina, opnieuw
+  boven de delen "Kosten" en "Bezittingen", en bovenaan elk profiel dat
+  zulke cijfers bevat — alleen het profiel van prinses Astrid heeft er
+  geen, omdat daar niets onder de waarschuwing valt).
+- **Per lid:** basisbedrag (wetten van 27 november 2013), bedragen 2025
+  en 2026 met uitsplitsing bezoldiging/werking, wettelijke basis.
+  Koning Filip heeft als enige ook een NIET-bedrag (civiele lijst 2014,
+  één bron). Voor Mathilde, Paola en Elisabeth staat uitdrukkelijk dat
+  zij geen eigen dotatie hebben; het circulerende bedrag van ± € 920.000
+  voor Elisabeth wordt als onjuist weerlegd (geen wettelijke grondslag).
+- **Totalen alleen gesplitst:** dubbel gecontroleerd deel € 17.193.000
+  (begroting 2025; voor 2026 € 17.621.000 als eigen optelling) apart van
+  het niet-dubbel-gecontroleerde programma-30/6-totaal € 26.382.000.
+  Er wordt nergens een samengesteld monarchietotaal getoond. Het
+  hoofdtotaal van de site is niet gewijzigd.
+- **Kosten:** VDKP-reeks 2020–2024 dubbel gecontroleerd (2024:
+  € 20.925.030, werkelijke kosten); Regie-, Defensie- en andere
+  departementale bedragen uit programma 30/6 telkens NIET (één bron);
+  gevelrenovatie Koninklijk Paleis (± € 6 mln) dubbel; VIP-vloot alleen
+  als context, nooit als koninklijke kost; historische schattingen
+  (Matthijs; Senaatsvoorstel 2010) NIET en naast elkaar.
+- **Bezittingen:** alleen wat de dataset als gedocumenteerd bestempelt
+  (bestaan Châteauneuf-de-Grasse en ALPA-eigendom dubbel; prijzen NIET;
+  Fons Pereos dubbel, bedrag niet publiek; GRECT-netwerk dubbel, de
+  aandeelhoudersketen NIET met beide lezingen naast elkaar). Apart
+  scope-blok: het privévermogen van elk lid is **niet publiek** — er
+  bestaat voor het koningshuis geen mandaten- of vermogensaangifte
+  (lacune in de wet van 2 mei 1995).
+- **Belastingen:** personenbelasting op het bezoldigingsdeel van de
+  dotaties sinds 2014 (dubbel); geen personenbelasting op de civiele
+  lijst (dubbel); de erfbelastingvrijstelling is Nederlands recht
+  (art. 40 NL-Grondwet), niet Belgisch (dubbel, als correctie).
+
 ## Lanceerlijst (door de gebruiker zelf te doen)
 
 1. **GitHub-repository aanmaken** (bv. `watkostdepolitiek-website`) en de map

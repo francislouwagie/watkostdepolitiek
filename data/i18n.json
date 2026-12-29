@@ -195,7 +195,19 @@
   "nm_kind_doc": "Offizielles Dokument, über die Presse",
   "nm_kind_zelf": "Selbst bekannt gegeben",
   "nm_kind_partij": "Parteiberechnung (Schätzung, Untergrenze)",
-  "nm_kind_nietpubliek": "Nicht öffentlich"
+  "nm_kind_nietpubliek": "Nicht öffentlich",
+  "nav_royal": "Königshaus",
+  "kh_status_dubbel": "Doppelt geprüft",
+  "kh_status_niet": "Nicht doppelt geprüft",
+  "kh_status_nietpubliek": "Nicht öffentlich",
+  "kh_kind_wettelijk": "Gesetzlich festgelegt",
+  "kh_kind_hard": "Belegte Zahl",
+  "kh_kind_begroting": "Haushaltszahl",
+  "kh_kind_schatting": "Schätzung",
+  "kh_kind_zelf": "Selbst bekannt gegeben",
+  "kh_amounts_heading": "Zivilliste und Dotationen",
+  "kh_back": "Zurück zur Übersicht Königshaus",
+  "kh_sources_note": "Alle Quellen für diese Schicht sind auf der Übersichtsseite des Königshauses gesammelt."
  },
  "en": {
   "all_promises": "All promises",
@@ -393,7 +405,19 @@
   "nm_kind_doc": "Official document, via the press",
   "nm_kind_zelf": "Self-disclosed",
   "nm_kind_partij": "Party calculation (estimate, lower bound)",
-  "nm_kind_nietpubliek": "Not public"
+  "nm_kind_nietpubliek": "Not public",
+  "nav_royal": "Royal House",
+  "kh_status_dubbel": "Double-checked",
+  "kh_status_niet": "Not double-checked",
+  "kh_status_nietpubliek": "Not public",
+  "kh_kind_wettelijk": "Set by law",
+  "kh_kind_hard": "Substantiated figure",
+  "kh_kind_begroting": "Budget figure",
+  "kh_kind_schatting": "Estimate",
+  "kh_kind_zelf": "Self-disclosed",
+  "kh_amounts_heading": "Civil list and grants",
+  "kh_back": "Back to the Royal House overview",
+  "kh_sources_note": "All sources for this layer are collected on the Royal House overview page."
  },
  "fr": {
   "all_promises": "Toutes les promesses",
@@ -591,7 +615,19 @@
   "nm_kind_doc": "Document officiel, via la presse",
   "nm_kind_zelf": "Déclaré par l'intéressé",
   "nm_kind_partij": "Calcul de parti (estimation, limite inférieure)",
-  "nm_kind_nietpubliek": "Non public"
+  "nm_kind_nietpubliek": "Non public",
+  "nav_royal": "Maison royale",
+  "kh_status_dubbel": "Doublement vérifié",
+  "kh_status_niet": "Non doublement vérifié",
+  "kh_status_nietpubliek": "Non public",
+  "kh_kind_wettelijk": "Fixé par la loi",
+  "kh_kind_hard": "Chiffre étayé",
+  "kh_kind_begroting": "Chiffre budgétaire",
+  "kh_kind_schatting": "Estimation",
+  "kh_kind_zelf": "Déclaré par l’intéressé",
+  "kh_amounts_heading": "Liste civile et dotations",
+  "kh_back": "Retour à l’aperçu de la Maison royale",
+  "kh_sources_note": "Toutes les sources de cette couche sont rassemblées sur la page d’aperçu de la Maison royale."
  },
  "nl": {
   "all_promises": "Alle beloftes",
@@ -789,6 +825,18 @@
   "nm_kind_doc": "Officieel document, via de pers",
   "nm_kind_zelf": "Zelf bekendgemaakt",
   "nm_kind_partij": "Partijberekening (schatting, ondergrens)",
-  "nm_kind_nietpubliek": "Niet publiek"
+  "nm_kind_nietpubliek": "Niet publiek",
+  "nav_royal": "Koningshuis",
+  "kh_status_dubbel": "Dubbel gecontroleerd",
+  "kh_status_niet": "Niet dubbel gecontroleerd",
+  "kh_status_nietpubliek": "Niet publiek",
+  "kh_kind_wettelijk": "Wettelijk vastgelegd",
+  "kh_kind_hard": "Hard cijfer",
+  "kh_kind_begroting": "Begrotingscijfer",
+  "kh_kind_schatting": "Schatting",
+  "kh_kind_zelf": "Zelf bekendgemaakt",
+  "kh_amounts_heading": "Civiele lijst en dotaties",
+  "kh_back": "Terug naar het overzicht Koningshuis",
+  "kh_sources_note": "Alle bronnen voor deze laag staan bij elkaar op de overzichtspagina van het Koningshuis."
  }
 }

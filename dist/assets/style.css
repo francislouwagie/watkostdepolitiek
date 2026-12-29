@@ -105,6 +105,20 @@ section.package>h2,section.cabinet>h2,section.car>h2,section.cumul>h2,section.pr
 .chip-gat{background:#e5e5e5;color:#444}
 .chip-gemengd{background:#dde7f5;color:#1e3a5f}
 .chip-kind{background:#eee;color:#555}
+.warn-bar{background:#b45309;color:#fff;border-radius:16px;padding:15px 20px;margin:20px 0;font-weight:600;box-shadow:var(--shadow)}
+.warn-badge{display:inline-block;background:#b45309;color:#fff;font-size:.74rem;font-weight:800;padding:3px 10px;border-radius:999px;margin-right:6px;text-transform:uppercase;letter-spacing:.03em;vertical-align:middle;white-space:nowrap}
+section.kh-warn{background:#fdf6ec;border:1.5px solid #b45309;border-radius:20px;box-shadow:var(--shadow);padding:6px 26px 18px;margin:22px 0}
+.kh-amount{background:var(--surface);border-radius:16px;box-shadow:var(--shadow);padding:14px 18px;margin:12px 0}
+.kh-amount.niet{background:#fdf6ec;border:1.5px solid #b45309}
+.kh-amount .amt{font-size:1.45rem;font-weight:800;margin:.15em 0}
+.kh-amount .per{font-size:.95rem;font-weight:600;color:var(--muted)}
+.kh-amount .lbl{font-weight:700}
+.kh-amount .dtl,.kh-total .dtl{color:var(--muted);font-size:.92rem;margin:.3em 0 0}
+.kh-totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:16px 0}
+.kh-total{border-radius:18px;padding:16px 20px;box-shadow:var(--shadow);background:var(--surface)}
+.kh-total.dubbel{background:#eef7f0;border:1.5px solid #14532d}
+.kh-total.niet{background:#fdf6ec;border:1.5px solid #b45309}
+.kh-total .amt{font-size:1.6rem;font-weight:800;margin:.15em 0}
 .chip-berekening{background:#e6e0f5;color:#3b2d6b}
 .chip-dubbelpet{background:#c8102e;color:#fff}
 .chip-voor{background:#dcefe0;color:#14532d}

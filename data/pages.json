@@ -1,0 +1,267 @@
+{
+ "burgerkant": {
+  "conv_headers": {
+   "citizens": {
+    "de": "In durchschnittlichen Bürgern",
+    "en": "In average citizens",
+    "fr": "En citoyens moyens",
+    "nl": "In gemiddelde burgers"
+   },
+   "employees": {
+    "de": "In durchschnittlichen Arbeitnehmern",
+    "en": "In average employees",
+    "fr": "En travailleurs moyens",
+    "nl": "In gemiddelde werknemers"
+   },
+   "what": {
+    "de": "Kosten pro Jahr",
+    "en": "Cost per year",
+    "fr": "Coût par an",
+    "nl": "Kost per jaar"
+   }
+  },
+  "conv_intro": {
+   "de": "Umrechnungen (Berechnungen) auf zwei Rechenbasen: 41.616 Euro an Steuern und Beiträgen pro durchschnittlichem Arbeitnehmer und Jahr, und 22.080 Euro Gesamteinnahmen pro Einwohner und Jahr (OECD-Zählung). Der Vergleich ist ein Größenordnungsvergleich, keine buchhalterische Deckung.",
+   "en": "Conversions (calculations) on two bases: €41,616 in taxes and contributions per average employee per year, and €22,080 in total revenue per inhabitant per year (OECD count). The comparison is one of orders of magnitude, not accounting coverage.",
+   "fr": "Conversions (calculs) sur deux bases: 41.616 euros de taxes et cotisations par travailleur moyen et par an, et 22.080 euros de recettes totales par habitant et par an (comptage OCDE). La comparaison est une comparaison d'ordre de grandeur, pas une couverture comptable.",
+   "nl": "Omrekeningen (berekeningen) op twee rekenbasissen: € 41.616 aan belastingen en bijdragen per gemiddelde werknemer per jaar, en € 22.080 aan totale opbrengst per inwoner per jaar (OESO-telling). De vergelijking is een ordegrootte-vergelijking, geen boekhoudkundige dekking."
+  },
+  "conv_rows": [
+   {
+    "citizens": "afgerond 13",
+    "employees": "6,8 — afgerond 7",
+    "what": {
+     "de": "Persönliches Paket eines föderalen Ministers (282.682 Euro pro Jahr)",
+     "en": "Personal package of a federal minister (€282,682 per year)",
+     "fr": "Package personnel d'un ministre fédéral (282.682 euros par an)",
+     "nl": "Persoonlijk pakket van een federale minister (€ 282.682 per jaar)"
+    }
+   },
+   {
+    "citizens": "afgerond 13",
+    "employees": "6,9 — afgerond 7",
+    "what": {
+     "de": "Persönliches Paket des Premierministers oder eines Vizepremiers (287.398 Euro pro Jahr)",
+     "en": "Personal package of the Prime Minister or a Deputy Prime Minister (€287,398 per year)",
+     "fr": "Package personnel du Premier ministre ou d'un vice-Premier ministre (287.398 euros par an)",
+     "nl": "Persoonlijk pakket van de premier of een vicepremier (€ 287.398 per jaar)"
+    }
+   },
+   {
+    "citizens": "afgerond 193",
+    "employees": "102,6 — afgerond 103",
+    "what": {
+     "de": "Alle 15 föderalen Minister zusammen (4.268.526 Euro pro Jahr)",
+     "en": "All 15 federal ministers together (€4,268,526 per year)",
+     "fr": "Les 15 ministres fédéraux ensemble (4.268.526 euros par an)",
+     "nl": "Alle 15 federale ministers samen (€ 4.268.526 per jaar)"
+    }
+   },
+   {
+    "citizens": "afgerond 5.000",
+    "employees": "2.715,7 — afgerond 2.700",
+    "what": {
+     "de": "Die Kabinette der fünf Teilregierungen zusammen (113.015.361 Euro pro Jahr)",
+     "en": "The cabinets of the five federated governments together (€113,015,361 per year)",
+     "fr": "Les cabinets des cinq gouvernements d'entités fédérées ensemble (113.015.361 euros par an)",
+     "nl": "De kabinetten van de vijf deelregeringen samen (€ 113.015.361 per jaar)"
+    }
+   }
+  ],
+  "conv_title": {
+   "de": "Wie viele durchschnittliche Arbeitnehmer — und wie viele Bürger — finanzieren was?",
+   "en": "How many average employees — and how many citizens — finance what?",
+   "fr": "Combien de travailleurs moyens — et combien de citoyens — financent quoi?",
+   "nl": "Wat financiert hoeveel gemiddelde werknemers — en hoeveel burgers?"
+  },
+  "intro": {
+   "de": "Jeder Kostenseite steht jemand gegenüber, der zahlt. Diese Seite zeigt die andere Seite: was die Bürger zusammen aufbringen, was ein durchschnittlicher Arbeitnehmer abführt, und wie viele durchschnittliche Arbeitnehmer oder Bürger ein Minister oder ein Kabinett „kostet“, wenn man die Beträge nebeneinander legt. Alle Umrechnungen sind Berechnungen auf belegten Bestandteilen und werden so gekennzeichnet.",
+   "en": "Behind every cost there is someone who pays. This page shows the other side: what citizens bring in together, what an average employee pays, and how many average employees or citizens a minister or a cabinet \"costs\" when you place the amounts side by side. All conversions are calculations on sourced components and are labelled as such.",
+   "fr": "En face de chaque coût, il y a quelqu'un qui paie. Cette page montre l'autre côté: ce que les citoyens rapportent ensemble, ce qu'un travailleur moyen verse, et combien de travailleurs ou de citoyens moyens «coûtent» un ministre ou un cabinet quand on place les montants côte à côte. Toutes les conversions sont des calculs sur des éléments étayés et sont étiquetées comme tels.",
+   "nl": "Tegenover elke kost staat iemand die betaalt. Deze pagina toont de andere kant: wat brengen de burgers samen op, wat draagt een gemiddelde werknemer af, en hoeveel gemiddelde werknemers of burgers een minister of een kabinet \"kosten\" als je de bedragen naast elkaar legt. Alle omrekeningen zijn berekeningen op gestaafde onderdelen en worden zo gelabeld."
+  },
+  "per_citizen_text": {
+   "de": "Belgien zählte 11.825.551 Einwohner am 1. Januar 2025 (Statbel, doppelt belegt). Die Gesamteinnahmen geteilt durch diese Zahl ergibt die durchschnittliche Abgabe pro Bürger: 22.080 Euro pro Einwohner und Jahr nach OECD-Zählung und 23.339 Euro nach ESVG-Zählung (Berechnung). Das ist ein Verteilungsmaßstab: Auch Kinder und Pensionierte werden mitgezählt, niemand zahlt buchstäblich diesen Betrag. Wer nur auf Arbeitende schauen will, nimmt den durchschnittlichen Arbeitnehmer unten.",
+   "en": "Belgium had 11,825,551 inhabitants on 1 January 2025 (Statbel, doubly sourced). Total revenue divided by that number gives the average contribution per citizen: €22,080 per inhabitant per year on the OECD count and €23,339 on the ESA count (calculation). That is a distribution yardstick: children and pensioners are counted too; nobody literally pays this amount. To look at workers only, see the average employee below.",
+   "fr": "La Belgique comptait 11.825.551 habitants au 1er janvier 2025 (Statbel, doublement étayé). Les recettes totales divisées par ce nombre donnent la contribution moyenne par citoyen: 22.080 euros par habitant et par an selon le comptage OCDE et 23.339 euros selon le comptage SEC (calcul). C'est une mesure de répartition: les enfants et les pensionnés sont aussi comptés, personne ne paie littéralement ce montant. Pour ne regarder que les travailleurs, voyez le travailleur moyen ci-dessous.",
+   "nl": "België telde 11.825.551 inwoners op 1 januari 2025 (Statbel, dubbel gestaafd). De totale opbrengst gedeeld door dat aantal geeft de gemiddelde afdracht per burger: € 22.080 per inwoner per jaar op de OESO-telling en € 23.339 op de ESR-telling (berekening). Dat is een verdelingsmaatstaf: ook kinderen en gepensioneerden worden meegeteld, niemand betaalt letterlijk dit bedrag. Wie alleen naar werkenden wil kijken, neemt de gemiddelde werknemer hieronder."
+  },
+  "per_citizen_title": {
+   "de": "Pro Einwohner und pro Arbeitnehmer",
+   "en": "Per inhabitant and per employee",
+   "fr": "Par habitant et par travailleur",
+   "nl": "Per inwoner en per werknemer"
+  },
+  "sources": [
+   {
+    "label": "OESO, Revenue Statistics 2026, landennota België (december 2026)",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/revenue-statistics-2026-country-notes_a5402936/belgium_97bd6e2d/6dc35410-en.pdf"
+   },
+   {
+    "label": "OESO, Taxing Wages 2026, landennota België (gegevens 2025)",
+    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/04/taxing-wages-2026-country-notes_491a0e97/belgium_2c42d1fc/f118830f-en.pdf"
+   },
+   {
+    "label": "Onder de loep, onafhankelijke Belgische doorlichting van de OESO-cijfers (december 2026)",
+    "url": "https://onderdeloep.be/belasting-op-arbeid-belgie/"
+   },
+   {
+    "label": "Statbel, bevolking op 1 januari 2025 (11.825.551 inwoners)",
+    "url": "https://statbel.fgov.be/nl/nieuws"
+   },
+   {
+    "label": "Denktank Minerva, analyse op basis van NBB.Stat (ESR-totalen 2024)",
+    "url": "https://denktankminerva.be/en-francais/recettes-en-baisse-deficits-en-hausse-les-revenus-de-letat-et-de-la-securite-sociale-entre-2014-et-2029/"
+   },
+   {
+    "label": "FOD Financiën, ontvangstenoverzicht 2024",
+    "url": "https://fin.belgium.be/sites/default/files/media/documents/Ontvangsten.pdf"
+   }
+  ],
+  "total_note": {
+   "de": "Die Differenz von ungefähr 15 Milliarden Euro steckt hauptsächlich in den zugerechneten Sozialbeiträgen und einigen Posten, die die OECD anders bucht. Eine dritte Beobachtung im selben ESVG-System (Eurostat, 31. Oktober 2025) gab 45,1% des BIP; die Bandbreite beträgt also 44,5 bis 45,1%. Teilposten (OECD): Personensteuer 73.706 Millionen; Sozialbeiträge 80.588 Millionen; Mehrwertsteuer 37.298 Millionen; Akzisen 11.404 Millionen.",
+   "en": "The difference of about €15 billion lies mainly in imputed social contributions and a few items the OECD books differently. A third observation within the same ESA system (Eurostat, 31 October 2025) gave 45.1% of GDP; the range is therefore 44.5 to 45.1%. Components (OECD): personal income tax €73,706 million; social contributions €80,588 million; VAT €37,298 million; excise duties €11,404 million.",
+   "fr": "La différence d'environ 15 milliards d'euros tient principalement aux cotisations sociales imputées et à quelques postes que l'OCDE comptabilise autrement. Une troisième observation dans le même système SEC (Eurostat, 31 octobre 2025) donnait 45,1% du PIB; la fourchette est donc de 44,5 à 45,1%. Postes détaillés (OCDE): impôt des personnes physiques 73.706 millions; cotisations sociales 80.588 millions; TVA 37.298 millions; accises 11.404 millions.",
+   "nl": "Het verschil van ongeveer € 15 miljard zit hoofdzakelijk in de toegerekende sociale bijdragen en enkele posten die de OESO anders boekt. Een derde waarneming binnen hetzelfde ESR-systeem (Eurostat, 31 oktober 2025) gaf 45,1% van het bbp; als bandbreedte geldt dus 44,5 tot 45,1%. Deelposten (OESO): personenbelasting € 73.706 miljoen; sociale bijdragen € 80.588 miljoen; btw € 37.298 miljoen; accijnzen € 11.404 miljoen."
+  },
+  "total_rows": [
+   {
+    "share": "42,1% van het bbp",
+    "system": "OESO (Revenue Statistics)",
+    "total": "€ 261.110 miljoen"
+   },
+   {
+    "share": "44,5% van het bbp",
+    "system": "ESR (Eurostat / INR, incl. toegerekende sociale bijdragen)",
+    "total": "€ 275.996 miljoen"
+   }
+  ],
+  "total_text": {
+   "de": "Alle Steuern und Sozialbeiträge aller belgischen Behörden zusammen (föderal, Gemeinschaften, Regionen, lokale Behörden und Sozialversicherung) für 2024, das letzte abgeschlossene Jahr. Es gibt zwei offizielle Messlatten, und sie geben nicht dieselbe Summe, weil sie nicht exakt dieselben Posten zählen. Gemäß unserer Widerspruchsregel wählen wir nicht und mitteln wir nicht: Beide stehen hier, mit ihrer Definition.",
+   "en": "All taxes and social contributions of all Belgian authorities together (federal, communities, regions, local authorities and social security) for 2024, the last completed year. There are two official yardsticks and they do not give the same total, because they do not count exactly the same items. Under our contradiction rule we neither choose nor average: both are shown here, with their definition.",
+   "fr": "Toutes les taxes et cotisations sociales de toutes les autorités belges ensemble (fédéral, communautés, régions, pouvoirs locaux et sécurité sociale) pour 2024, la dernière année clôturée. Il existe deux étalons officiels et ils ne donnent pas le même total, car ils ne comptent pas exactement les mêmes postes. Conformément à notre règle de contradiction, nous ne choisissons pas et ne moyennons pas: les deux figurent ici, avec leur définition.",
+   "nl": "Alle belastingen en sociale bijdragen van alle Belgische overheden samen (federaal, gemeenschappen, gewesten, lokale overheden en sociale zekerheid) voor 2024, het laatste afgesloten jaar. Er bestaan twee officiële meetlatten en ze geven niet hetzelfde totaal, omdat ze niet exact dezelfde posten meetellen. Conform onze tegenstrijdigheidsregel kiezen wij niet en middelen wij niet: beide staan hier, met hun definitie."
+  },
+  "total_title": {
+   "de": "Die Gesamteinnahmen aller Bürger zusammen (2024)",
+   "en": "The total revenue from all citizens together (2024)",
+   "fr": "Les recettes totales de tous les citoyens ensemble (2024)",
+   "nl": "De totale opbrengst van alle burgers samen (2024)"
+  },
+  "vat_text": {
+   "de": "Die Mehrwertsteuer brachte 2024 37.298 Millionen Euro laut OECD und 37.513,6 Millionen laut FÖD Finanzen (Kassenbasis) — zwei Publikationen, Zahlen nicht identisch. Die Akzisen: 11.404 Millionen (OECD) gegenüber ungefähr 11.130 Millionen (FÖD Finanzen). Pro Einwohner (Berechnung, auf den OECD-Summen): Mehrwertsteuer 3.154 Euro und Akzisen 964 Euro, zusammen gerundet 4.100 Euro pro Jahr. Das ist die gesamte Konsumsteuer des Landes geteilt durch alle Einwohner — eine durchschnittliche Last pro Kopf, keine Messung dessen, was ein konkreter Haushalt an der Kasse zahlt. Einen Betrag pro Haushalt berechnen wir bewusst nicht: Dafür fehlt eine doppelt belegte Zurechnung.",
+   "en": "VAT yielded €37,298 million in 2024 according to the OECD and €37,513.6 million according to the FPS Finance (cash basis) — two publications, figures not identical. Excise duties: €11,404 million (OECD) versus about €11,130 million (FPS Finance). Per inhabitant (calculation, on the OECD totals): VAT €3,154 and excises €964, together about €4,100 per year rounded. That is the country's total consumption tax divided by all inhabitants — an average burden per head, not a measurement of what a specific household pays at the checkout. We deliberately do not calculate an amount per household: a doubly-sourced attribution is lacking.",
+   "fr": "La TVA a rapporté en 2024 37.298 millions d'euros selon l'OCDE et 37.513,6 millions selon le SPF Finances (base caisse) — deux publications, chiffres non identiques. Les accises: 11.404 millions (OCDE) contre environ 11.130 millions (SPF Finances). Par habitant (calcul, sur les totaux OCDE): TVA 3.154 euros et accises 964 euros, ensemble environ 4.100 euros par an, arrondi. C'est la taxe totale sur la consommation du pays divisée par tous les habitants — une charge moyenne par tête, pas une mesure de ce qu'un ménage concret paie à la caisse. Nous ne calculons délibérément pas de montant par ménage: une imputation doublement étayée fait défaut.",
+   "nl": "De btw bracht in 2024 € 37.298 miljoen op volgens de OESO en € 37.513,6 miljoen volgens de FOD Financiën (kasbasis) — twee publicaties, cijfers niet identiek. De accijnzen: € 11.404 miljoen (OESO) tegenover ongeveer € 11.130 miljoen (FOD Financiën). Per inwoner (berekening, op de OESO-totalen): btw € 3.154 en accijnzen € 964, samen afgerond € 4.100 per jaar. Dat is de totale consumptiebelasting van het land gedeeld door alle inwoners — een gemiddelde last per hoofd, geen meting van wat een concreet huishouden aan de kassa betaalt. Een bedrag per huishouden berekenen wij bewust niet: daarvoor ontbreekt een dubbel gestaafde toerekening."
+  },
+  "vat_title": {
+   "de": "Mehrwertsteuer und Akzisen: ungefähr 4.100 Euro pro Einwohner",
+   "en": "VAT and excise duties: about €4,100 per inhabitant",
+   "fr": "TVA et accises: environ 4.100 euros par habitant",
+   "nl": "Btw en accijnzen: ongeveer € 4.100 per inwoner"
+  },
+  "worker_note": {
+   "de": "Zwei Vorbehalte. Der Durchschnittslohn steht in zwei OECD-Publikationen mit einem leicht unterschiedlichen Betrag (62.348 Euro in Taxing Wages gegenüber 61.747 Euro in der Earnings Database); wir rechnen mit dem Taxing-Wages-Lohn, weil die Keilprozente zu diesem Lohnbegriff gehören, und der Unterschied ändert kein gerundetes Ergebnis. Und dies ist ein Modellprofil, kein Durchschnitt dessen, was alle Arbeitnehmer wirklich zahlen: Für einen Einverdiener mit zwei Kindern sinkt der Keil auf 36,9%.",
+   "en": "Two caveats. The average wage appears in two OECD publications with a slightly different amount (€62,348 in Taxing Wages versus €61,747 in the Earnings Database); we calculate with the Taxing Wages wage, because the wedge percentages belong to that wage concept, and the difference changes no rounded outcome. And this is a model profile, not an average of what all employees actually pay: for a single-earner couple with two children the wedge drops to 36.9%.",
+   "fr": "Deux réserves. Le salaire moyen figure dans deux publications de l'OCDE avec un montant légèrement différent (62.348 euros dans Taxing Wages contre 61.747 euros dans la base Earnings); nous calculons avec le salaire Taxing Wages, parce que les pourcentages du coin y correspondent, et la différence ne change aucun résultat arrondi. Et ceci est un profil modèle, pas une moyenne de ce que tous les travailleurs paient réellement: pour un ménage à un revenu avec deux enfants, le coin tombe à 36,9%.",
+   "nl": "Twee kanttekeningen. Het gemiddelde loon staat in twee OESO-publicaties met een licht verschillend bedrag (€ 62.348 in Taxing Wages tegenover € 61.747 in de Earnings Database); wij rekenen met het Taxing Wages-loon, omdat de wigpercentages bij dat loonbegrip horen, en het verschil verandert geen enkele afgeronde uitkomst. En dit is een modelprofiel, geen gemiddelde van wat alle werknemers echt betalen: voor een eenverdiener met twee kinderen zakt de wig naar 36,9%."
+  },
+  "worker_text": {
+   "de": "Die OECD vergleicht Länder mit einem Modellprofil: ein alleinstehender Arbeitnehmer ohne Kinder zum Durchschnittslohn. Für Belgien beträgt die Steuer- und Abgabenlast 52,5% der gesamten Lohnkosten in 2025 (52,4% in 2024) — die höchste der 38 OECD-Länder; der OECD-Durchschnitt ist 35,1%. In Euro (Berechnung auf den OECD-Bestandteilen, bei einem durchschnittlichen Bruttojahreslohn von 62.348 Euro): Personensteuer 15.932 Euro, Arbeitnehmerbeiträge 8.725 Euro (zusammen 24.657 Euro auf Arbeitnehmerseite), Arbeitgeberbeiträge 16.959 Euro — zusammen 41.616 Euro pro durchschnittlichem Arbeitnehmer und Jahr, bei gesamten Lohnkosten von 79.307 Euro und einem Nettolohn von 37.691 Euro. Kontrolle: 41.616 geteilt durch 79.307 ist exakt 52,5%.",
+   "en": "The OECD compares countries using a model profile: a single employee without children on the average wage. For Belgium the tax wedge is 52.5% of total labour cost in 2025 (52.4% in 2024) — the highest of the 38 OECD countries; the OECD average is 35.1%. In euros (calculation on the OECD components, at an average gross annual wage of €62,348): personal income tax €15,932, employee contributions €8,725 (together €24,657 on the employee side), employer contributions €16,959 — together €41,616 per average employee per year, on a total labour cost of €79,307 and a net wage of €37,691. Check: €41,616 divided by €79,307 is exactly 52.5%.",
+   "fr": "L'OCDE compare les pays avec un profil modèle: un travailleur célibataire sans enfants au salaire moyen. Pour la Belgique, le coin fiscal s'élève à 52,5% du coût salarial total en 2025 (52,4% en 2024) — le plus élevé des 38 pays de l'OCDE; la moyenne OCDE est de 35,1%. En euros (calcul sur les composantes OCDE, pour un salaire annuel brut moyen de 62.348 euros): impôt des personnes physiques 15.932 euros, cotisations du travailleur 8.725 euros (ensemble 24.657 euros côté travailleur), cotisations patronales 16.959 euros — ensemble 41.616 euros par travailleur moyen et par an, sur un coût salarial total de 79.307 euros et un salaire net de 37.691 euros. Contrôle: 41.616 divisé par 79.307 fait exactement 52,5%.",
+   "nl": "De OESO vergelijkt landen met een modelprofiel: een alleenstaande werknemer zonder kinderen aan het gemiddelde loon. Voor België bedraagt de belastingwig 52,5% van de totale loonkost in 2025 (52,4% in 2024) — de hoogste van de 38 OESO-landen; het OESO-gemiddelde is 35,1%. In euro's (berekening op de OESO-onderdelen, bij een gemiddeld bruto jaarloon van € 62.348): personenbelasting € 15.932, werknemersbijdragen € 8.725 (samen € 24.657 aan werknemerszijde), werkgeversbijdragen € 16.959 — samen € 41.616 per gemiddelde werknemer per jaar, op een totale loonkost van € 79.307 en een nettoloon van € 37.691. Controle: € 41.616 gedeeld door € 79.307 is exact 52,5%."
+  },
+  "worker_title": {
+   "de": "Der durchschnittliche Arbeitnehmer: 41.616 Euro pro Jahr",
+   "en": "The average employee: €41,616 per year",
+   "fr": "Le travailleur moyen: 41.616 euros par an",
+   "nl": "De gemiddelde werknemer: € 41.616 per jaar"
+  }
+ },
+ "gold_blocks": {
+  "fwb": {
+   "text": {
+    "de": "Der tatsächliche Verbrauch der Kabinettskredite pro Minister der Französischen Gemeinschaft steht in Berichten, die jedes Regierungsmitglied alle vier Monate dem Rechnungshof übermittelt (Artikel 77 der Geschäftsordnung des Parlaments der Französischen Gemeinschaft), aber diese Berichte sind nicht öffentlich. Am 29. Dezember 2026 haben wir sie beim Kabinett der Ministerpräsidentin Degryse für die sechs Minister angefragt, gestützt auf das Dekret vom 22. Dezember 1994 über die Öffentlichkeit der Verwaltung. Die Antwortfrist beträgt 30 Tage. Sobald die Zahlen eingegangen sind und doppelt belegt werden können, stehen sie hier.",
+    "en": "The actual consumption of cabinet credits per French Community minister is recorded in reports that each government member sends to the Court of Audit every four months (Article 77 of the French Community Parliament's rules), but those reports are not public. On 29 December 2026 we requested them from the cabinet of Minister-President Degryse for the six ministers, under the decree of 22 December 1994 on public access to administrative documents. The reply deadline is 30 days. As soon as the figures arrive and can be doubly sourced, they will appear here.",
+    "fr": "La consommation réelle des crédits de cabinet par ministre de la Fédération Wallonie-Bruxelles figure dans des rapports que chaque membre du gouvernement transmet tous les quatre mois à la Cour des comptes (article 77 du règlement du Parlement de la Fédération), mais ces rapports ne sont pas publics. Le 29 décembre 2026, nous les avons demandés au cabinet de la ministre-présidente Degryse pour les six ministres, sur la base du décret du 22 décembre 1994 relatif à la publicité de l'administration. Le délai de réponse est de 30 jours. Dès que les chiffres seront reçus et pourront être doublement étayés, ils figureront ici.",
+    "nl": "De werkelijke consumptie van de kabinetskredieten per minister van de Franse Gemeenschap staat in rapporten die elk regeringslid om de vier maanden aan het Rekenhof bezorgt (artikel 77 van het reglement van het Parlement van de Franse Gemeenschap), maar die rapporten zijn niet publiek. Op 29 december 2026 hebben wij ze bij het kabinet van minister-president Degryse opgevraagd voor de zes ministers, op grond van het decreet van 22 december 1994 over de openbaarheid van bestuur. De antwoordtermijn bedraagt 30 dagen. Zodra de cijfers binnen zijn en dubbel gestaafd kunnen worden, komen ze hier te staan."
+   },
+   "title": {
+    "de": "Zahlen angefragt",
+    "en": "Figures requested",
+    "fr": "Chiffres demandés",
+    "nl": "Cijfers aangevraagd"
+   }
+  },
+  "wallonie": {
+   "text": {
+    "de": "Die tatsächlichen Kabinettskosten pro wallonischem Minister sind nirgends öffentlich. Am 29. Dezember 2026 haben wir beim SePAC, dem gemeinsamen Dienst, der für alle wallonischen Kabinette die Bezüge auszahlt und die Entwicklungstabellen pro Kabinett erstellt, den tatsächlichen Personalstand per 31. Dezember 2025 und die tatsächlichen Kabinettskosten 2025 pro Kabinett angefragt, gestützt auf das Dekret vom 30. März 1995 über die Öffentlichkeit der Verwaltung. Die Antwortfrist beträgt 30 Tage. Sobald die Zahlen eingegangen sind und doppelt belegt werden können, stehen sie hier.",
+    "en": "The actual cabinet cost per Walloon minister is published nowhere. On 29 December 2026 we asked SePAC, the shared service that pays the salaries of all Walloon cabinets and draws up the per-cabinet evolution tables, for the actual staffing on 31 December 2025 and the actual 2025 cabinet cost per cabinet, under the decree of 30 March 1995 on public access to administrative documents. The reply deadline is 30 days. As soon as the figures arrive and can be doubly sourced, they will appear here.",
+    "fr": "Le coût réel des cabinets par ministre wallon n'est publié nulle part. Le 29 décembre 2026, nous avons demandé au SePAC, le service commun qui liquide les rémunérations de tous les cabinets wallons et établit les tableaux d'évolution par cabinet, l'effectif réel au 31 décembre 2025 et le coût réel 2025 par cabinet, sur la base du décret du 30 mars 1995 relatif à la publicité de l'administration. Le délai de réponse est de 30 jours. Dès que les chiffres seront reçus et pourront être doublement étayés, ils figureront ici.",
+    "nl": "De werkelijke kabinetskost per Waalse minister staat nergens in het openbaar. Op 29 december 2026 hebben wij bij het SePAC, de gemeenschappelijke dienst die voor alle Waalse kabinetten de bezoldigingen liquideert en de evolutietabellen per kabinet opstelt, de werkelijke bezetting per 31 december 2025 en de werkelijke kabinetskost 2025 per kabinet opgevraagd, op grond van het decreet van 30 maart 1995 over de openbaarheid van bestuur. De antwoordtermijn bedraagt 30 dagen. Zodra de cijfers binnen zijn en dubbel gestaafd kunnen worden, komen ze hier te staan."
+   },
+   "title": {
+    "de": "Zahlen angefragt",
+    "en": "Figures requested",
+    "fr": "Chiffres demandés",
+    "nl": "Cijfers aangevraagd"
+   }
+  }
+ },
+ "totals": {
+  "combined_all": 120191108,
+  "combined_cabinets": 113015361.42,
+  "combined_personal": 7175747,
+  "intro": {
+   "de": "Was kosten die sechs Regierungen Belgiens zusammen, soweit das heute mit zwei Quellen belegbar ist? Diese Übersicht zählt nur, was belegt ist. Wo ein Gehalt nicht öffentlich ist, steht kein Betrag, sondern ein Vermerk; wir ergänzen nichts mit Schätzungen.",
+   "en": "What do Belgium's six governments cost together, insofar as that can be sourced twice today? This overview counts only what is sourced. Where a salary is not public there is no amount but a note; we fill nothing in with estimates.",
+   "fr": "Que coûtent ensemble les six gouvernements de Belgique, pour autant que ce soit étayable aujourd'hui par deux sources? Ce relevé ne compte que ce qui est étayé. Là où un traitement n'est pas public, il n'y a pas de montant mais une mention; nous ne complétons rien par des estimations.",
+   "nl": "Wat kosten de zes regeringen van België samen, voor zover dat vandaag met twee bronnen te staven is? Dit overzicht telt alleen wat gestaafd is. Waar een wedde niet publiek is, staat er geen bedrag maar een vermelding; wij vullen niets aan met schattingen."
+  },
+  "pct": {
+   "all_esr": "0,044%",
+   "all_oecd": "0,046%",
+   "cabinets_esr": "0,041%",
+   "cabinets_oecd": "0,043%",
+   "personal_esr": "0,0026%",
+   "personal_oecd": "0,0027%"
+  },
+  "pct_note": {
+   "de": "Als Anteil an den gesamten Steuer- und Beitragseinnahmen aller belgischen Behörden 2024 (261,1 Milliarden Euro laut OECD; 276,0 Milliarden laut ESVG-Zählung). Anders gesagt: Von jeder Million Euro an Steuern und Beiträgen gehen ungefähr 460 Euro an die hier gezählten Regierungsposten zusammen.",
+   "en": "As a share of the total tax and contribution revenue of all Belgian authorities in 2024 (€261.1 billion according to the OECD; €276.0 billion according to the ESA count). In other words: of every €1 million in taxes and contributions, about €460 goes to the government items counted here.",
+   "fr": "En part des recettes totales de taxes et cotisations de toutes les autorités belges en 2024 (261,1 milliards d'euros selon l'OCDE; 276,0 milliards selon le SEC). Autrement dit: sur chaque million d'euros de taxes et cotisations, environ 460 euros vont aux postes gouvernementaux comptés ici.",
+   "nl": "Als aandeel van de totale belasting- en bijdrageopbrengst van alle Belgische overheden samen in 2024 (€ 261,1 miljard volgens de OESO; € 276,0 miljard volgens de ESR-telling). Anders gezegd: van elke € 1 miljoen aan belastingen en bijdragen gaat ongeveer € 460 naar de hier getelde regeringsposten samen."
+  },
+  "scope_note": {
+   "de": "Diese Übersicht deckt nur die Regierungen, und selbst die nicht vollständig: Die föderalen Kabinette fehlen (nur 6 der 15 Minister haben eine Kabinettszahl aus zwei Publikationen, mit unterschiedlichen Definitionen, also nicht addierbar) und die Gehälter von Flandern, Wallonien und der Französischen Gemeinschaft sind nicht öffentlich. Die gesamte Politik — Parlamente, Parteienfinanzierung, Königshaus und alle lokalen Mandatsträger — ist noch nicht erfasst. Wer mit diesen Prozentsätzen als „Kosten der Politik“ winkt, sagt etwas Falsches: Dies sind die Kosten der teilweise erfassten Regierungen allein.",
+   "en": "This overview covers only the governments, and even those incompletely: the federal cabinets are missing (only 6 of the 15 ministers have a cabinet figure from two publications, with differing definitions, so not addable) and the salaries of Flanders, Wallonia and the French Community are not public. Total politics — parliaments, party financing, the royal house and all local office-holders — has not yet been mapped. Waving these percentages around as \"the cost of politics\" would be wrong: this is the cost of the partly mapped governments only.",
+   "fr": "Ce relevé ne couvre que les gouvernements, et même pas entièrement: les cabinets fédéraux manquent (seuls 6 des 15 ministres ont un chiffre de cabinet issu de deux publications, avec des définitions différentes, donc non additionnables) et les traitements de la Flandre, de la Wallonie et de la Fédération Wallonie-Bruxelles ne sont pas publics. La politique totale — parlements, financement des partis, maison royale et tous les mandataires locaux — n'est pas encore cartographiée. Brandir ces pourcentages comme «le coût de la politique» serait inexact: c'est le coût des seuls gouvernements, partiellement cartographiés.",
+   "nl": "Dit overzicht dekt alleen de regeringen, en zelfs die niet volledig: de federale kabinetten ontbreken (maar 6 van de 15 ministers hebben een kabinetscijfer uit twee publicaties, met verschillende definities, dus niet optelbaar) en de wedden van Vlaanderen, Wallonië en de Franse Gemeenschap zijn niet publiek. De totale politiek — parlementen, partijfinanciering, het koningshuis en alle lokale mandatarissen — is nog niet in kaart gebracht. Wie met deze percentages zwaait als \"de kost van de politiek\", zegt iets onjuist: dit is de kost van de deels in kaart gebrachte regeringen alleen."
+  }
+ },
+ "driver_refusal": {
+  "title": {
+   "nl": "Wat kost een chauffeur? De regering wil het niet zeggen",
+   "fr": "Combien coûte un chauffeur ? Le gouvernement refuse de le dire",
+   "de": "Was kostet ein Fahrer? Die Regierung will es nicht sagen",
+   "en": "What does a driver cost? The government won't say"
+  },
+  "text": {
+   "nl": "Dat er 33 privéchauffeurs voor de federale regering rijden, is bekend (PVDA-opvraging, september 2026). Wat één chauffeur kost, wordt uitdrukkelijk niet meegedeeld: minister Gilkinet antwoordde in 2023 op een parlementaire vraag dat \"het bedrag dat per chauffeur uitgekeerd wordt, om redenen van privacy niet wordt meegedeeld\". De wedden van de chauffeurs zitten in de kabinetsloonmassa van de kabinetten; een bedrag per chauffeur of per minister publiceren wij dus niet — omdat de regering het zelf niet publiceert.",
+   "fr": "On sait que 33 chauffeurs privés roulent pour le gouvernement fédéral (demande du PVDA, septembre 2026). Ce qu'un chauffeur coûte, en revanche, n'est expressément pas communiqué : le ministre Gilkinet a répondu en 2023 à une question parlementaire que « le montant versé par chauffeur n'est pas communiqué pour des raisons de vie privée ». Les traitements des chauffeurs figurent dans la masse salariale des cabinets ; nous ne publions donc aucun montant par chauffeur ou par ministre — parce que le gouvernement ne le publie pas lui-même.",
+   "de": "Dass 33 Privatfahrer für die föderale Regierung fahren, ist bekannt (PVDA-Anfrage, September 2026). Was ein einzelner Fahrer kostet, wird ausdrücklich nicht mitgeteilt: Minister Gilkinet antwortete 2023 auf eine parlamentarische Frage, dass „der pro Fahrer ausgezahlte Betrag aus Gründen des Datenschutzes nicht mitgeteilt wird“. Die Gehälter der Fahrer stecken in der Lohnmasse der Kabinette; einen Betrag pro Fahrer oder pro Minister veröffentlichen wir daher nicht — weil die Regierung ihn selbst nicht veröffentlicht.",
+   "en": "That 33 private drivers serve the federal government is known (PVDA request, September 2026). What a single driver costs is expressly not disclosed: in 2023 Minister Gilkinet answered a parliamentary question by saying that \"the amount paid per driver is not disclosed for privacy reasons\". The drivers' salaries sit inside the cabinets' wage bill; we therefore publish no amount per driver or per minister — because the government does not publish it itself."
+  },
+  "short": {
+   "nl": "Wat een federale chauffeur kost, deelt de regering uitdrukkelijk niet mee — \"om redenen van privacy\" (antwoord van minister Gilkinet, 2023) — terwijl het aantal van 33 privéchauffeurs wél bekend is. Daarom staat hier geen chauffeursbedrag: de wedde zit in de kabinetsloonmassa.",
+   "fr": "Le gouvernement refuse expressément de communiquer le coût d'un chauffeur fédéral — « pour des raisons de vie privée » (réponse du ministre Gilkinet, 2023) — alors que le nombre de 33 chauffeurs privés est, lui, connu. Aucun montant de chauffeur ne figure donc ici : le traitement est compris dans la masse salariale du cabinet.",
+   "de": "Was ein föderaler Fahrer kostet, teilt die Regierung ausdrücklich nicht mit — „aus Gründen des Datenschutzes“ (Antwort von Minister Gilkinet, 2023) — während die Zahl von 33 Privatfahrern bekannt ist. Darum steht hier kein Fahrerbetrag: Das Gehalt steckt in der Lohnmasse des Kabinetts.",
+   "en": "The government expressly refuses to disclose what a federal driver costs — \"for privacy reasons\" (answer by Minister Gilkinet, 2023) — while the number of 33 private drivers is known. That is why no driver amount appears here: the salary sits inside the cabinet wage bill."
+  },
+  "source": {
+   "label": "Antwoord op vraag nr. 1632, Kamer, bulletin B115, 10 juli 2023",
+   "url": "https://www.dekamer.be/kvvcr/showpage.cfm?section=qrva&language=nl&cfm=qrvaXml.cfm?legislat=55&dossierID=55-b114-1184-1632-2022202320475.xml"
+  }
+ }
+}

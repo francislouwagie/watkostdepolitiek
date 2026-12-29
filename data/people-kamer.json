@@ -1,0 +1,3152 @@
+[
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Staf Aerts",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Ecolo-Groen",
+  "slug": "staf-aerts",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Meyrem Almaci",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Ecolo-Groen",
+  "slug": "meyrem-almaci",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Khalil Aouasti",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "khalil-aouasti",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Daniel Bacquelaine",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "daniel-bacquelaine",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Hugues Bayet",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "hugues-bayet",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Jeroen Bergers",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "jeroen-bergers",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Jan Bertels",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vooruit",
+  "slug": "jan-bertels",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Alexia Bertrand",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Anders.",
+  "slug": "alexia-bertrand",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Kemal Bilmez",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "kemal-bilmez",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Christophe Bombled",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "christophe-bombled",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Georges-Louis Bouchez",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "georges-louis-bouchez",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Nabil Boukili",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "nabil-boukili",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Katleen Bury",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "katleen-bury",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Peter Buysrogge",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "peter-buysrogge",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Ridouane Chahid",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "ridouane-chahid",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Steven Coenegrachts",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Anders.",
+  "slug": "steven-coenegrachts",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Hervé Cornillie",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "herve-cornillie",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Philippe Courard",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "philippe-courard",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Dorien Cuylaerts",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "dorien-cuylaerts",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Greet Daems",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "greet-daems",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Nele Daenen",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vooruit",
+  "slug": "nele-daenen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Frédéric Daerden",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "frederic-daerden",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Roberto D'Amico",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "roberto-d-amico",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Charlotte Deborsu",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "charlotte-deborsu",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Jean-Marie Dedecker",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Onafhankelijk",
+  "slug": "jean-marie-dedecker",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Ludivine Dedonder",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "ludivine-dedonder",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Irina De Knop",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Anders.",
+  "slug": "irina-de-knop",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Catherine Delcourt",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "catherine-delcourt",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Michel De Maegd",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "michel-de-maegd",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Eva Demesmaeker",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "eva-demesmaeker",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Franky Demon",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "cd&v",
+  "slug": "franky-demon",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Kathleen Depoorter",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "kathleen-depoorter",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Ortwin Depoortere",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "ortwin-depoortere",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Pierre-Yves Dermagne",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "pierre-yves-dermagne",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Peter De Roover",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "peter-de-roover",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Caroline Désir",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "caroline-desir",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "François De Smet",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "DéFI",
+  "slug": "francois-de-smet",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Maaike De Vreese",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "maaike-de-vreese",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Sophie De Wit",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "sophie-de-wit",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Kim De Witte",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "kim-de-witte",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Christoph D'Haese",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "christoph-d-haese",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Marijke Dillen",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "marijke-dillen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Sandro Di Nunzio",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Anders.",
+  "slug": "sandro-di-nunzio",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Xavier Dubois",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "xavier-dubois",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Denis Ducarme",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "denis-ducarme",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Anthony Dufrane",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "anthony-dufrane",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Natalie Eggermont",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "natalie-eggermont",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Achraf El Yakhloufi",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vooruit",
+  "slug": "achraf-el-yakhloufi",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Nawal Farih",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "cd&v",
+  "slug": "nawal-farih",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Gilles Foret",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "gilles-foret",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Luc Frank",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "luc-frank",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Michael Freilich",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "michael-freilich",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Katja Gabriëls",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Anders.",
+  "slug": "katja-gabriels",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Jean-François Gatelier",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "jean-francois-gatelier",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Tine Gielis",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "cd&v",
+  "slug": "tine-gielis",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Frieda Gijbels",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "frieda-gijbels",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Philippe Goffin",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "philippe-goffin",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Leentje Grillaert",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "cd&v",
+  "slug": "leentje-grillaert",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Youssef Handichi",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "youssef-handichi",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Isabelle Hansez",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "isabelle-hansez",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Raoul Hedebouw",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "raoul-hedebouw",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Serge Hiligsmann",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "serge-hiligsmann",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Claire Hugon Lecharlier",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Ecolo-Groen",
+  "slug": "claire-hugon-lecharlier",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Britt Huybrechts",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "britt-huybrechts",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Farah Jacquet",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "farah-jacquet",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Pierre Jadoul",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "pierre-jadoul",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Dieter Keuten",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "dieter-keuten",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Pierre Kompany",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "pierre-kompany",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Christophe Lacroix",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "christophe-lacroix",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Fatima Lamarti",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vooruit",
+  "slug": "fatima-lamarti",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Annick Lambrecht",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vooruit",
+  "slug": "annick-lambrecht",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Nahima Lanjri",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "cd&v",
+  "slug": "nahima-lanjri",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Stéphane Lasseaux",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "stephane-lasseaux",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Dimitri Legasse",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "dimitri-legasse",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Marc Lejeune",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "marc-lejeune",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Benoît Lutgen",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "benoit-lutgen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Paul Magnette",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "paul-magnette",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Sammy Mahdi",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "cd&v",
+  "slug": "sammy-mahdi",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Rajae Maouane",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Ecolo-Groen",
+  "slug": "rajae-maouane",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Julien Matagne",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "julien-matagne",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Steven Matheï",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "cd&v",
+  "slug": "steven-mathei",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Sofie Merckx",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "sofie-merckx",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Peter Mertens",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "peter-mertens",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Koen Metsu",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "koen-metsu",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Brent Meuleman",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vooruit",
+  "slug": "brent-meuleman",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Marie Meunier",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "marie-meunier",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Mathieu Michel",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "mathieu-michel",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Kurt Moons",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "kurt-moons",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Nadia Moscufo",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "nadia-moscufo",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Lydia Mutyebele Ngoi",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "lydia-mutyebele-ngoi",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Nathalie Muylle",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "cd&v",
+  "slug": "nathalie-muylle",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Ismaël Nuino",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "ismael-nuino",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Arthur Orlians",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Anders.",
+  "slug": "arthur-orlians",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Funda Oru",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vooruit",
+  "slug": "funda-oru",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Barbara Pas",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "barbara-pas",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Lotte Peeters",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "lotte-peeters",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Benoît Piedboeuf",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "benoit-piedboeuf",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Anne Pirson",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "anne-pirson",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Annick Ponthier",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "annick-ponthier",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Patrick Prévot",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "patrick-prevot",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Carmen Ramlot",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "carmen-ramlot",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Wouter Raskin",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "wouter-raskin",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Kurt Ravyts",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "kurt-ravyts",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Florence Reuter",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "florence-reuter",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Julien Ribaudo",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "julien-ribaudo",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Axel Ronse",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "axel-ronse",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Darya Safai",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "darya-safai",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Jessy Salenbien",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vooruit",
+  "slug": "jessy-salenbien",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Ellen Samyn",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "ellen-samyn",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Sarah Schlitz",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Ecolo-Groen",
+  "slug": "sarah-schlitz",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Vincent Scourneau",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "vincent-scourneau",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Oskar Seuntjens",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vooruit",
+  "slug": "oskar-seuntjens",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Dominiek Sneppe",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "dominiek-sneppe",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Werner Somers",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "werner-somers",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Niels Tas",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vooruit",
+  "slug": "niels-tas",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Julie Taton",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "julie-taton",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Sophie Thémont",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "sophie-themont",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Éric Thiébaut",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PS",
+  "slug": "eric-thiebaut",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Robin Tonniau",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "robin-tonniau",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Aurore Tourneur",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Les Engagés",
+  "slug": "aurore-tourneur",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Frank Troosters",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "frank-troosters",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Lieve Truyman",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "lieve-truyman",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Francesca Van Belleghem",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "francesca-van-belleghem",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Dieter Vanbesien",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Ecolo-Groen",
+  "slug": "dieter-vanbesien",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Victoria Vandeberg",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "MR",
+  "slug": "victoria-vandeberg",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Matti Vandemaele",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Ecolo-Groen",
+  "slug": "matti-vandemaele",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Annik Van den Bosch",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "annik-van-den-bosch",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Koen Van den Heuvel",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "cd&v",
+  "slug": "koen-van-den-heuvel",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Steven Vandeput",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "steven-vandeput",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Wim Van der Donckt",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "wim-van-der-donckt",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Kjell Vander Elst",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Anders.",
+  "slug": "kjell-vander-elst",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Stefaan Van Hecke",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Ecolo-Groen",
+  "slug": "stefaan-van-hecke",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Alexander Van Hoecke",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "alexander-van-hoecke",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Els Van Hoof",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "cd&v",
+  "slug": "els-van-hoof",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Phaedra Van Keymolen",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "cd&v",
+  "slug": "phaedra-van-keymolen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Reccino Van Lommel",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "reccino-van-lommel",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Jeroen Van Lysebettens",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Ecolo-Groen",
+  "slug": "jeroen-van-lysebettens",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Vincent Van Quickenborne",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Anders.",
+  "slug": "vincent-van-quickenborne",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Katrijn van Riet",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "katrijn-van-riet",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Anja Vanrobaeys",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vooruit",
+  "slug": "anja-vanrobaeys",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Sam Van Rooy",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "sam-van-rooy",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Kristien Van Vaerenbergh",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "kristien-van-vaerenbergh",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Kristien Verbelen",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "kristien-verbelen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Lode Vereeck",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "lode-vereeck",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Charlotte Verkeyn",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "charlotte-verkeyn",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Wouter Vermeersch",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vlaams Belang",
+  "slug": "wouter-vermeersch",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Axel Weydts",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vooruit",
+  "slug": "axel-weydts",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Bert Wollants",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "N-VA",
+  "slug": "bert-wollants",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Ayse Yigit",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "PVDA-PTB",
+  "slug": "ayse-yigit",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "kamer",
+    "role": {
+     "de": "Mitglied der Abgeordnetenkammer",
+     "en": "Member of the Chamber of Representatives",
+     "fr": "Député à la Chambre",
+     "nl": "Kamerlid"
+    }
+   }
+  ],
+  "name": "Alain Yzermans",
+  "package": {
+   "gov": "kamer"
+  },
+  "party": "Vooruit",
+  "slug": "alain-yzermans",
+  "type": "parlementslid"
+ }
+]

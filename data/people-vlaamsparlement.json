@@ -1,0 +1,2606 @@
+[
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Hannes Anaf",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "hannes-anaf",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Michiel Awouters",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "michiel-awouters",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Roosmarijn Beckers",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "roosmarijn-beckers",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Simon Bekaert",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "simon-bekaert",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Fourat Ben Chikha",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Groen",
+  "slug": "fourat-ben-chikha",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Adeline Blancquaert",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "adeline-blancquaert",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Hans Bonte",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "hans-bonte",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Robrecht Bothuyne",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "robrecht-bothuyne",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Inge Brocken",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "inge-brocken",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Filip Brusselmans",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "filip-brusselmans",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Gilles Bultinck",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "gilles-bultinck",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Debby Burssens",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "PVDA",
+  "slug": "debby-burssens",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Yves Buysse",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "yves-buysse",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Kim Buyst",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Groen",
+  "slug": "kim-buyst",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Jurgen Callaerts",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "jurgen-callaerts",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "An Christiaens",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "an-christiaens",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Bart Claes",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "bart-claes",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Mieke Claes",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "mieke-claes",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Mercina Claesen",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "mercina-claesen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Arnout Coel",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "arnout-coel",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Gaby Colebunders",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "PVDA",
+  "slug": "gaby-colebunders",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Koen Daniëls",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "koen-daniels",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Johan Deckmyn",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "johan-deckmyn",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Kris Declercq",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "kris-declercq",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Gijs Degrande",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "gijs-degrande",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Eva De Bleeker",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Anders.",
+  "slug": "eva-de-bleeker",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Kurt De Loor",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "kurt-de-loor",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Immanuel De Reuse",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "immanuel-de-reuse",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Stijn De Roo",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "stijn-de-roo",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Dries Devillé",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "dries-deville",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Filip Dewinter",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "filip-dewinter",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Line De Witte",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "PVDA",
+  "slug": "line-de-witte",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Jos D'Haese",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "PVDA",
+  "slug": "jos-d-haese",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Guy D'haeseleer",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "guy-d-haeseleer",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Stephanie D'Hose",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Anders.",
+  "slug": "stephanie-d-hose",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Manu Diericx",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "manu-diericx",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Koen Dillen",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "koen-dillen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Bart Dochy",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "bart-dochy",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Frédéric Erens",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "frederic-erens",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Hiba Faraji",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "hiba-faraji",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Hannelore Goeman",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "hannelore-goeman",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Karolien Grosemans",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "karolien-grosemans",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Andries Gryffroy",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "andries-gryffroy",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Marc Hendrickx",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "marc-hendrickx",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "An Hermans",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "an-hermans",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Liesbeth Homans",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "liesbeth-homans",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Aimen Horch",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Groen",
+  "slug": "aimen-horch",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Katrien Houtmeyers",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "katrien-houtmeyers",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Chris Janssens",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "chris-janssens",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Bram Jaques",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Groen",
+  "slug": "bram-jaques",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Sofie Joosen",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "sofie-joosen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "M'Hamed Kasmi",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Team Fouad Ahidar",
+  "slug": "m-hamed-kasmi",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Egbert Lachaert",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Onafhankelijk",
+  "slug": "egbert-lachaert",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Jan Laeremans",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "jan-laeremans",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Tom Lamont",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "tom-lamont",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Sander Loones",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "sander-loones",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Dominiek Lootens-Stael",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "dominiek-lootens-stael",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Bert Maertens",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "bert-maertens",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Nawal Maghroud",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "nawal-maghroud",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Ilse Malfroot",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "ilse-malfroot",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Sofie Mertens",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "sofie-mertens",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Philippe Muyters",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "philippe-muyters",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Nadia Naji",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Groen",
+  "slug": "nadia-naji",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Tom Ongena",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Anders.",
+  "slug": "tom-ongena",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Katrien Partyka",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "katrien-partyka",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Lydia Peeters",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Anders.",
+  "slug": "lydia-peeters",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Freya Perdaens",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "freya-perdaens",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Andy Pieters",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "andy-pieters",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Leo Pieters",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "leo-pieters",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Jasper Pillen",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Anders.",
+  "slug": "jasper-pillen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Eva Platteau",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Groen",
+  "slug": "eva-platteau",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Kris Poelaert",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "kris-poelaert",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Els Robeyns",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "els-robeyns",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Tomas Roggeman",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "tomas-roggeman",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Conner Rousseau",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "conner-rousseau",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Gwendolyn Rutten",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Anders.",
+  "slug": "gwendolyn-rutten",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Eva Ryde",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "eva-ryde",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Carmen Ryheul",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "carmen-ryheul",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Mieke Schauvliege",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Groen",
+  "slug": "mieke-schauvliege",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Katrien Schryvers",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "katrien-schryvers",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Katia Segers",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "katia-segers",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Tom Seurs",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "tom-seurs",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Stefaan Sintobin",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "stefaan-sintobin",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Frederik Sioen",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "frederik-sioen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Kristof Slagmulder",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "kristof-slagmulder",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Klaas Slootmans",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "klaas-slootmans",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Sarah Smeyers",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "sarah-smeyers",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Nadia Sminate",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "nadia-sminate",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Els Sterckx",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "els-sterckx",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Sarah T'Joens",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "sarah-t-joens",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Ine Tombeur",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "ine-tombeur",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Lise Vandecasteele",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "PVDA",
+  "slug": "lise-vandecasteele",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Bogdan Vanden Berghe",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Groen",
+  "slug": "bogdan-vanden-berghe",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Ilona Vandenberghe",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "PVDA",
+  "slug": "ilona-vandenberghe",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Stephanie Vanden Eede",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "stephanie-vanden-eede",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Amina Vandenheuvel",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "PVDA",
+  "slug": "amina-vandenheuvel",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Maurits Vande Reyde",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Onafhankelijk",
+  "slug": "maurits-vande-reyde",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Toon Vandeurzen",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "toon-vandeurzen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Onno Vandewalle",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "PVDA",
+  "slug": "onno-vandewalle",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Loes Vandromme",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "loes-vandromme",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Freya Van den Bossche",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "freya-van-den-bossche",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Freija Van den Driessche",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "freija-van-den-driessche",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Anke Van dermeersch",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "anke-van-dermeersch",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Lien Van Dooren",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "lien-van-dooren",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Raf Van Gestel",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "PVDA",
+  "slug": "raf-van-gestel",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Tom Van Grieken",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "tom-van-grieken",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Tina Van Havere",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "tina-van-havere",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Hans Vanhoof",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "hans-vanhoof",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Sanne Van Looy",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "sanne-van-looy",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Karl Vanlouwe",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "karl-vanlouwe",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Paul Van Miert",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "paul-van-miert",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Mien Van Olmen",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "mien-van-olmen",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Bart Van Opstal",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "bart-van-opstal",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Peter Van Rompuy",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "peter-van-rompuy",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Griet Vanryckegem",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "N-VA",
+  "slug": "griet-vanryckegem",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Kelly Van Tendeloo",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "kelly-van-tendeloo",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Jeremie Vaneeckhout",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Groen",
+  "slug": "jeremie-vaneeckhout",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Kris Verduyckt",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "kris-verduyckt",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Marianne Verhaert",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Anders.",
+  "slug": "marianne-verhaert",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Wim Verheyden",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "wim-verheyden",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Bieke Verlinden",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "bieke-verlinden",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Brecht Warnez",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "cd&v",
+  "slug": "brecht-warnez",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "meerderheid",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Gianna Werbrouck",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vooruit",
+  "slug": "gianna-werbrouck",
+  "type": "parlementslid"
+ },
+ {
+  "mandates": [
+   {
+    "camp": "oppositie",
+    "gov": "vlaamsparlement",
+    "role": {
+     "de": "Mitglied des Flämischen Parlaments",
+     "en": "Member of the Flemish Parliament",
+     "fr": "Député au Parlement flamand",
+     "nl": "Vlaams volksvertegenwoordiger"
+    }
+   }
+  ],
+  "name": "Suzy Wouters",
+  "package": {
+   "gov": "vlaamsparlement"
+  },
+  "party": "Vlaams Belang",
+  "slug": "suzy-wouters",
+  "type": "parlementslid"
+ }
+]

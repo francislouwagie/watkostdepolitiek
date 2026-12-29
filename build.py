@@ -1,0 +1,1022 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+WatKostDePolitiek.be — statische sitegenerator (alleen Python-standaardbibliotheek).
+
+Structuur:
+  data/*.json   alle cijfers en teksten (gescheiden van de presentatie)
+  ../../files/  de gestaafde datasets; beloftes en controverses worden hieruit
+                rechtstreeks geparst, niet overgetypt
+  dist/         de gegenereerde, volledig statische site (deploybaar naar Vercel)
+
+Bouw:  python3 build.py
+Uitvoer: dist/ met NL als referentie en fr/, de/, en/ als taalstructuren.
+"""
+import html
+import json
+import posixpath
+import re
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+DATA = BASE / "data"
+FILES = BASE.parent / "files"
+DIST = BASE / "dist"
+
+LANGS = ["nl", "fr", "de", "en"]
+LANG_PREFIX = {"nl": "", "fr": "fr/", "de": "de/", "en": "en/"}
+LANG_NAME = {"nl": "NL", "fr": "FR", "de": "DE", "en": "EN"}
+
+# Extra vaste strings die niet in i18n.json staan (bewust klein gehouden).
+EXTRA = {
+    "paid_by": {
+        "wallonie": {"nl": "Betaald door: het Waals Gewest", "fr": "Payé par: la Région wallonne", "de": "Bezahlt von: der Wallonischen Region", "en": "Paid by: the Walloon Region"},
+        "fwb": {"nl": "Betaald door: de Franse Gemeenschap", "fr": "Payé par: la Fédération Wallonie-Bruxelles", "de": "Bezahlt von: der Französischen Gemeinschaft", "en": "Paid by: the French Community"},
+    },
+    "package_of": {"nl": "Persoonlijk pakket", "fr": "Package personnel", "de": "Persönliches Paket", "en": "Personal package"},
+    "cabinet_of": {"nl": "Kabinet", "fr": "Cabinet", "de": "Kabinett", "en": "Cabinet"},
+    "calculation": {"nl": "Berekening", "fr": "Calcul", "de": "Berechnung", "en": "Calculation"},
+    "gov_total_label": {"nl": "Totaal voor deze regering", "fr": "Total pour ce gouvernement", "de": "Summe für diese Regierung", "en": "Total for this government"},
+}
+
+
+def load_json(name):
+    with open(DATA / name, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def fmt_num(v, force_dec=None):
+    """Nederlandse getalnotatie: 282682 -> '282.682'; 1041.15 -> '1.041,15'."""
+    if v is None:
+        return ""
+    dec = force_dec
+    if dec is None:
+        dec = 2 if isinstance(v, float) and v != int(v) else (2 if isinstance(v, float) else 0)
+    s = f"{v:,.{dec}f}"  # Engels gegroepeerd, daarna omzetten
+    s = s.replace(",", " ").replace(".", ",").replace(" ", ".")
+    return s
+
+
+def fmt_money(v):
+    return "€ " + fmt_num(v)
+
+
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+
+def md_inline(text):
+    """Minimale inline-markdown: **vet**, *cursief*, [label](url). Eerst escapen."""
+    s = esc(text)
+    s = re.sub(r"\[([^\]]+)\]\(([^)]+)\)",
+               lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', s)
+    s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"(?<!\w)\*([^*\n]+)\*(?!\w)", r"<em>\1</em>", s)
+    return s
+
+
+def md_block(md):
+    """Kleine markdown-naar-HTML-converter voor de dataset-secties
+    (paragrafen, citaten, lijsten, tabellen, koppen, vet/cursief/links)."""
+    lines = md.split("\n")
+    out, para, lst, quote, table = [], [], [], [], []
+
+    def flush_para():
+        if para:
+            out.append("<p>" + md_inline(" ".join(x.strip() for x in para)) + "</p>")
+            para.clear()
+
+    def flush_list():
+        if lst:
+            out.append("<ul>" + "".join(f"<li>{md_inline(x)}</li>" for x in lst) + "</ul>")
+            lst.clear()
+
+    def flush_quote():
+        if quote:
+            out.append("<blockquote>" + "".join(f"<p>{md_inline(x)}</p>" for x in quote) + "</blockquote>")
+            quote.clear()
+
+    def flush_table():
+        if table:
+            rows = []
+            for r in table:
+                cells = [c.strip() for c in r.strip().strip("|").split("|")]
+                rows.append(cells)
+            if len(rows) >= 2 and set(rows[1][0]) <= set("-: "):
+                head, body = rows[0], rows[2:]
+            else:
+                head, body = None, rows
+            h = "<table>"
+            if head:
+                h += "<thead><tr>" + "".join(f"<th>{md_inline(c)}</th>" for c in head) + "</tr></thead>"
+            h += "<tbody>"
+            for r in body:
+                h += "<tr>" + "".join(f"<td>{md_inline(c)}</td>" for c in r) + "</tr>"
+            h += "</tbody></table>"
+            out.append(h)
+            table.clear()
+
+    def flush_all():
+        flush_para(); flush_list(); flush_quote(); flush_table()
+
+    for line in lines:
+        stripped = line.strip()
+        if stripped.startswith("|") and stripped.endswith("|"):
+            flush_para(); flush_list(); flush_quote()
+            table.append(stripped)
+            continue
+        flush_table()
+        if stripped.startswith(">"):
+            flush_para(); flush_list()
+            quote.append(stripped.lstrip(">").strip())
+            continue
+        flush_quote()
+        if stripped.startswith("### "):
+            flush_para(); flush_list()
+            out.append(f"<h4>{md_inline(stripped[4:])}</h4>")
+        elif stripped.startswith("## "):
+            flush_para(); flush_list()
+            out.append(f"<h3>{md_inline(stripped[3:])}</h3>")
+        elif re.match(r"^(-{3,}|\*{3,}|_{3,})$", stripped):
+            flush_para(); flush_list()
+        elif stripped.startswith("- "):
+            flush_para()
+            lst.append(stripped[2:])
+        elif re.match(r"^\d+\.\s", stripped):
+            flush_para()
+            lst.append(re.sub(r"^\d+\.\s", "", stripped))
+        elif stripped == "":
+            flush_para(); flush_list()
+        else:
+            para.append(stripped)
+    flush_all()
+    return "\n".join(out)
+
+
+# ---------------------------------------------------------------- data laden
+I18N = load_json("i18n.json")
+PACKAGES = load_json("packages.json")["packages"]
+GOVS = load_json("governments.json")["governments"]
+GOV_BY_ID = {g["id"]: g for g in GOVS}
+PAGES = load_json("pages.json")
+METHOD = load_json("methodology.json")
+DIENSTWAGEN = load_json("dienstwagen.json")
+CAR_RECORDS = DIENSTWAGEN["records"]
+
+PEOPLE = []
+for f in sorted(DATA.glob("people-*.json")):
+    PEOPLE += load_json(f.name)
+PEOPLE_BY_SLUG = {p["slug"]: p for p in PEOPLE}
+PEOPLE_BY_NAME = {p["name"]: p for p in PEOPLE}
+GOV_ORDER = ["federaal", "vlaanderen", "wallonie", "brussel", "fwb", "dg"]
+
+
+def t(lang, key):
+    return I18N[lang][key]
+
+
+def pick(obj, lang):
+    """Haal de taalversie uit een {nl,fr,de,en}-veld; val terug op nl."""
+    if isinstance(obj, dict):
+        return obj.get(lang) or obj.get("nl") or ""
+    return obj or ""
+
+
+# ------------------------------------------------------------- beloftes parsen
+SKIP_SECTIONS = ("Overzicht", "Wat niet lukte", "Gevonden", "Wat niet gevonden",
+                 "Telling", "Hardst aantoonbaar")
+
+
+def parse_promises():
+    promises = []
+    jobs = [("b1", FILES / "dataset-beloftes-regeerakkoord.md"),
+            ("b2", FILES / "dataset-beloftes-batch2-verstreken-deadlines.md")]
+    for batch, path in jobs:
+        text = path.read_text(encoding="utf-8")
+        chunks = re.split(r"\n(?=## )", text)
+        for chunk in chunks:
+            m = re.match(r"## (\d+)\.\s*(.+)", chunk)
+            if not m:
+                continue
+            title = m.group(2).strip()
+            if title.startswith(SKIP_SECTIONS):
+                continue
+            body = chunk[m.end():].strip()
+            # verwijder een eventueel volgend H1-blok (batch 1: "# Wat niet lukte")
+            body = re.split(r"\n# ", body)[0].strip()
+            minister = ""
+            mm = re.search(r"\*\*Verantwoordelijke minister:\*\*\s*([^(.\n]+)", body)
+            if mm:
+                minister = mm.group(1).strip().rstrip(",")
+            status = ""
+            ms = re.search(r"\*\*Status:\s*(.+?)\*\*", body)
+            if ms:
+                status = ms.group(1).strip()
+            else:
+                ms2 = re.search(r"\*\*Status:\*\*\s*(.+)", body)
+                if ms2:
+                    status = ms2.group(1).strip()
+            deadline = ""
+            md_ = re.search(r"\*\*Beloofde deadline:\*\*\s*(.+)", body)
+            if md_:
+                deadline = md_.group(1).strip()
+            # meta-regels uit de body halen (staan in de kaartkop); in batch 2
+            # staat het officiële bewijs op dezelfde regel als de status, dus
+            # daar alleen het vette statusdeel weghalen, niet de hele regel.
+            body_clean = re.sub(r"\*\*Verantwoordelijke minister:\*\*.*\n?", "", body)
+            body_clean = re.sub(r"^\*\*Status:\*\*.*\n?", "", body_clean, flags=re.M)
+            body_clean = re.sub(r"\*\*Status:\s*.+?\*\*", "", body_clean)
+            body_clean = re.sub(r"\*\*Beloofde deadline:\*\*.*\n?", "", body_clean)
+            person = PEOPLE_BY_NAME.get(minister)
+            promises.append({
+                "batch": batch,
+                "num": int(m.group(1)),
+                "anchor": f"belofte-{batch}-{m.group(1)}",
+                "title": title,
+                "minister": minister,
+                "slug": person["slug"] if person else None,
+                "status": status,
+                "deadline": deadline,
+                "body_md": body_clean,
+            })
+    return promises
+
+
+PROMISES = parse_promises()
+PROMISES_BY_SLUG = {}
+for pr in PROMISES:
+    if pr["slug"]:
+        PROMISES_BY_SLUG.setdefault(pr["slug"], []).append(pr)
+
+
+def parse_controversies():
+    text = (FILES / "dataset-controverses-verlinden.md").read_text(encoding="utf-8")
+    text = text.split("\n## Niet opgenomen")[0]
+    chunks = re.split(r"\n(?=### )", text)
+    cases = []
+    for chunk in chunks:
+        m = re.match(r"### ((?:A|B)\d+)\.\s*(.+)", chunk)
+        if not m:
+            continue
+        body = chunk[m.end():].strip()
+        body = re.sub(r"^## Deel.*$", "", body, flags=re.M)
+        cases.append({"code": m.group(1), "title": m.group(2).strip(), "body_md": body})
+    return cases
+
+
+CONTROVERSIES = parse_controversies()
+
+
+# ------------------------------------------------------------------- helpers
+def rel_href(current_full, target_full):
+    start = posixpath.dirname(current_full) or "."
+    return posixpath.relpath(target_full, start)
+
+
+def label_chip(item, lang):
+    lab = item.get("label")
+    if not lab:
+        return ""
+    return f'<span class="chip chip-{lab}">{esc(t(lang, "label_" + lab))}</span>'
+
+
+def kind_chip(item, lang):
+    kind = item.get("kind")
+    if not kind:
+        return ""
+    return f'<span class="chip chip-kind">{esc(t(lang, "kind_" + kind))}</span>'
+
+
+def camp_chip(mandate, lang):
+    """Meerderheid/oppositie-etiket bij een parlementair mandaat (ontwerpregel
+    parlementslaag: de parlementaire rol wordt expliciet vermeld)."""
+    camp = mandate.get("camp")
+    if camp == "meerderheid":
+        return f' <span class="chip chip-meerderheid">{esc(t(lang, "camp_majority"))}</span>'
+    if camp == "oppositie":
+        return f' <span class="chip chip-oppositie">{esc(t(lang, "camp_opposition"))}</span>'
+    return ""
+
+
+def is_mp(person):
+    """Parlementslid (geen uitvoerende macht): expliciet veld in de data, of
+    een mandaat met een camp-vermelding (meerderheid/oppositie)."""
+    if person.get("type") == "parlementslid":
+        return True
+    return any(m.get("camp") for m in person.get("mandates", []))
+
+
+def sources_html(sources):
+    if not sources:
+        return ""
+    items = "".join(
+        f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["label"])}</a></li>'
+        for s in sources)
+    return f'<ul class="sources">{items}</ul>'
+
+
+def render_item(item, lang):
+    """Render een kabinet-/inhoudsblok met stavingslabel, aard, tekst/tabel en bronnen."""
+    parts = ['<div class="fact">']
+    chips = label_chip(item, lang) + kind_chip(item, lang)
+    if chips:
+        parts.append(f'<div class="chips">{chips}</div>')
+    if lang != "nl" and (item.get("text") or item.get("notes") or item.get("table")):
+        parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
+    if item.get("text"):
+        parts.append(f"<p>{md_inline(item['text'])}</p>")
+    if item.get("table"):
+        tbl = item["table"]
+        h = '<table><thead><tr>' + "".join(f"<th>{md_inline(c)}</th>" for c in tbl["headers"]) + "</tr></thead><tbody>"
+        for row in tbl["rows"]:
+            h += "<tr>" + "".join(f"<td>{md_inline(c)}</td>" for c in row) + "</tr>"
+        parts.append(h + "</tbody></table>")
+    for note in item.get("notes", []):
+        parts.append(f'<p class="note">{md_inline(note)}</p>')
+    parts.append(sources_html(item.get("sources")))
+    parts.append("</div>")
+    return "\n".join(parts)
+
+
+def gold_block_html(which, lang):
+    gb = PAGES["gold_blocks"][which]
+    return (f'<div class="gold-block"><h3>◆ {esc(pick(gb["title"], lang))}</h3>'
+            f'<p>{esc(pick(gb["text"], lang))}</p></div>')
+
+
+# ------------------------------------------------------- dienstwagenlaag
+def price_bar(amount_month, lang):
+    """Klein prijsbalkje op de ene gedeelde schaal van de hele site:
+    100% = scale_max_month (de duurste gedocumenteerde ministerwagen).
+    Het jaarbedrag is een berekening (maand × 12), geen nieuw feit."""
+    pct = amount_month / DIENSTWAGEN["scale_max_month"] * 100
+    return (f'<div class="price-bar"><div class="price-track">'
+            f'<div class="price-fill" style="width:{pct:.1f}%"></div></div>'
+            f'<p class="price-amounts">{esc(t(lang, "lease_label"))}: {fmt_money(amount_month)} '
+            f'{esc(t(lang, "per_month"))} · {fmt_money(round(amount_month * 12, 2))} '
+            f'{esc(t(lang, "per_year"))}</p></div>')
+
+
+def car_figure(image, model, lang, current_full):
+    """Miniatuur (max. 3 cm via CSS) van het gedocumenteerde model, met
+    onderschrift dat het een modelbeeld is en de beeldbron uit de data."""
+    src = rel_href(current_full, image["file"])
+    cap = (f'{esc(t(lang, "model_image"))}: {esc(model)} — {esc(t(lang, "not_actual_car"))}.')
+    credit = (f'{esc(t(lang, "photo_credit"))}: <a href="{esc(image["page"])}" rel="noopener">'
+              f'{esc(image["credit"])}</a> / Wikimedia Commons / {esc(image["license"])}')
+    return (f'<figure class="car-figure"><img src="{src}" alt="{esc(model)}" loading="lazy">'
+            f'<figcaption>{cap}<br>{credit}</figcaption></figure>')
+
+
+def status_word(rec, field, lang):
+    v = rec.get(field)
+    if v == "ja":
+        return t(lang, "car_yes")
+    if v == "nee":
+        return t(lang, "car_no")
+    if v == "formatie":
+        return t(lang, "driver_formation")
+    if v == "een-bron":
+        return t(lang, "car_yes")
+    return t(lang, "car_unknown")
+
+
+def refusal_block_html(lang, short=False):
+    """Uitgelichte nota (stijl van de gouden blokjes): de federale regering
+    deelt de kost per chauffeur uitdrukkelijk niet mee (Gilkinet, 2023)."""
+    rb = PAGES["driver_refusal"]
+    body = pick(rb["short"] if short else rb["text"], lang)
+    src = rb["source"]
+    return (f'<div class="refusal-block"><h3>◆ {esc(pick(rb["title"], lang))}</h3>'
+            f'<p>{esc(body)}</p>'
+            f'<ul class="sources"><li><a href="{esc(src["url"])}" rel="noopener">'
+            f'{esc(src["label"])}</a></li></ul></div>')
+
+
+def render_car_section(person, gov_id, lang, full):
+    """Lijn A (gebruiksstatus) en lijn B (gedocumenteerde wagenkost als
+    balkje) voor één mandaat. Nooit samengevoegd, nooit bij het pakket
+    opgeteld: de wagen is een werkingskost van het kabinet."""
+    rec = CAR_RECORDS.get(f"{person['slug']}|{gov_id}")
+    if not rec:
+        return ""
+    gov = GOV_BY_ID[gov_id]
+    parts = [f'<section class="car"><h2>{esc(t(lang, "car_section"))} — {esc(pick(gov["name"], lang))}</h2>']
+    chips = label_chip(rec, lang)
+    word = {"ja": t(lang, "car_yes"), "nee": t(lang, "car_no")}.get(
+        rec["status"], t(lang, "car_unknown"))
+    parts.append(f'<p class="car-line">{esc(t(lang, "car_line"))}: <strong>{esc(word)}</strong>'
+                 + (f' <span class="chips-inline">{chips}</span>' if chips else "") + "</p>")
+    if rec.get("car_status") != rec.get("driver_status"):
+        parts.append(f'<p class="car-split">{esc(t(lang, "car_only"))}: '
+                     f'{esc(status_word(rec, "car_status", lang))} · '
+                     f'{esc(t(lang, "driver_only"))}: '
+                     f'{esc(status_word(rec, "driver_status", lang))}</p>')
+    if lang != "nl" and rec.get("detail"):
+        parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
+    if rec.get("detail"):
+        parts.append(f"<p>{md_inline(rec['detail'])}</p>")
+    if rec.get("peildatum"):
+        parts.append(f'<p class="note">{esc(t(lang, "as_of"))}: {esc(rec["peildatum"])}</p>')
+    car = rec.get("car")
+    if car:
+        parts.append(f'<h3>{esc(t(lang, "car_cost_heading"))}</h3>')
+        visual, inner = [], []
+        if car.get("image") and car.get("model"):
+            visual.append(car_figure(car["image"], car["model"], lang, full))
+        if car.get("model"):
+            inner.append(f'<p class="car-model"><strong>{esc(car["model"])}</strong></p>')
+        else:
+            inner.append(f'<p class="car-model"><em>{esc(t(lang, "model_unknown"))}</em></p>')
+        if car.get("lease_month"):
+            inner.append(price_bar(car["lease_month"], lang))
+            if car.get("vat"):
+                inner.append(f'<p class="note">{esc(car["vat"])}</p>')
+        elif car.get("purchase"):
+            inner.append(f'<p class="price-amounts">{esc(t(lang, "purchase_heading"))}: '
+                         f'{fmt_money(car["purchase"])} ({esc(t(lang, "purchase_once"))})</p>')
+        if lang != "nl" and car.get("text"):
+            inner.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
+        if car.get("text"):
+            inner.append(f"<p>{md_inline(car['text'])}</p>")
+        if car.get("variant"):
+            inner.append(f'<p class="note">{md_inline(car["variant"])}</p>')
+        inner.append(f'<p class="note">{esc(t(lang, "car_cost_note"))}</p>')
+        inner.append(sources_html(car.get("sources")))
+        visual.append('<div class="car-info">' + "\n".join(inner) + "</div>")
+        parts.append('<div class="car-visual">' + "\n".join(visual) + "</div>")
+    parts.append(sources_html(rec.get("sources")))
+    if gov_id == "federaal":
+        parts.append(refusal_block_html(lang, short=True))
+    parts.append("</section>")
+    return "\n".join(parts)
+
+
+def driver_context_html(person, gov_id, lang):
+    """Vaste contextzin bij het kabinet: de chauffeur zit in de
+    kabinetsloonkost (geen eigen kostenlijn, geen dubbele telling)."""
+    rec = CAR_RECORDS.get(f"{person['slug']}|{gov_id}")
+    if not rec or not rec.get("drivers"):
+        return ""
+    d = rec["drivers"]
+    txt = f'<p class="note driver-context">{esc(t(lang, "driver_context"))}'
+    if lang != "nl":
+        txt += f' <em>{esc(t(lang, "translation_pending"))}</em>'
+    txt += f' {md_inline(d["text"])}</p>'
+    return txt + sources_html(d.get("sources"))
+
+
+def compare_html(lang, full):
+    """Vergelijkend overzicht: alle gedocumenteerde ministerwagens op
+    dezelfde schaal, duurste eerst, met miniatuur waar het model vaststaat."""
+    parts = [f'<div class="compare"><h3>{esc(t(lang, "compare_heading"))}</h3>']
+    for e in DIENSTWAGEN["compare"]:
+        parts.append('<div class="compare-row">')
+        if e.get("image") and e.get("model"):
+            parts.append(car_figure(e["image"], e["model"], lang, full))
+        href = rel_href(full, LANG_PREFIX[lang] + f"politici/{e['slug']}.html")
+        model = esc(e["model"]) if e.get("model") else f'<em>{esc(t(lang, "model_unknown"))}</em>'
+        parts.append('<div class="compare-main">')
+        parts.append(f'<p class="compare-head"><a href="{href}"><strong>{esc(e["name"])}</strong></a>'
+                     f' — {model}</p>')
+        parts.append(price_bar(e["lease_month"], lang))
+        notes = [e["vat"]] if e.get("vat") else []
+        if e.get("note"):
+            notes.append(e["note"])
+        if notes:
+            if lang != "nl":
+                parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
+            parts.append(f'<p class="note">{" · ".join(esc(n) for n in notes)}</p>')
+        parts.append("</div></div>")
+    pu = DIENSTWAGEN["compare_purchase"]
+    parts.append(f'<h4>{esc(t(lang, "purchase_heading"))}</h4>')
+    parts.append('<div class="compare-row">')
+    if pu.get("image"):
+        parts.append(car_figure(pu["image"], pu["model"], lang, full))
+    href = rel_href(full, LANG_PREFIX[lang] + f"politici/{pu['slug']}.html")
+    parts.append(f'<div class="compare-main"><p class="compare-head"><a href="{href}">'
+                 f'<strong>{esc(pu["name"])}</strong></a> — {esc(pu["model"])}</p>'
+                 f'<p class="price-amounts">{fmt_money(pu["purchase"])} '
+                 f'({esc(t(lang, "purchase_once"))})</p>')
+    if lang != "nl":
+        parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
+    parts.append(f'<p class="note">{esc(pu["note"])}</p></div></div>')
+    parts.append(f'<p class="note">{esc(t(lang, "scale_note"))}</p>')
+    parts.append("</div>")
+    return "\n".join(parts)
+
+
+def render_fleet(gov_id, lang, full):
+    items = DIENSTWAGEN["fleet"].get(gov_id)
+    if not items:
+        return ""
+    parts = [f'<section class="fleet"><h2>{esc(t(lang, "fleet_heading"))}</h2>']
+    for item in items:
+        if item.get("refusal"):
+            parts.append(refusal_block_html(lang))
+        elif item.get("compare"):
+            parts.append(compare_html(lang, full))
+        else:
+            parts.append(render_item(item, lang))
+    parts.append("</section>")
+    return "\n".join(parts)
+
+
+# ------------------------------------------------------------------- layout
+def layout(lang, path_in_lang, title, body, description=""):
+    full = LANG_PREFIX[lang] + path_in_lang
+    css = rel_href(full, "assets/style.css")
+    nav = [
+        ("index.html", t(lang, "nav_home")),
+        ("regeringen/federaal.html", t(lang, "nav_governments")),
+        ("totaaloverzicht.html", t(lang, "nav_totals")),
+        ("beloftes.html", t(lang, "nav_promises")),
+        ("burgerkant.html", t(lang, "nav_citizen")),
+        ("methodologie.html", t(lang, "nav_methodology")),
+    ]
+    nav_html = "".join(
+        f'<a href="{rel_href(full, LANG_PREFIX[lang] + href)}">{esc(label)}</a>'
+        for href, label in nav)
+    switcher = " · ".join(
+        f'<a href="{rel_href(full, LANG_PREFIX[l2] + path_in_lang)}">{LANG_NAME[l2]}</a>'
+        for l2 in LANGS)
+    mail = ("mailto:melding@watkostdepolitiek.be"
+            "?subject=" + html.escape(f"Melding mogelijke fout — {title}", quote=True))
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)} — WatKostDePolitiek.be</title>
+<meta name="description" content="{esc(description or t(lang, 'tagline'))}">
+<link rel="stylesheet" href="{css}">
+</head>
+<body>
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="{rel_href(full, LANG_PREFIX[lang] + 'index.html')}">WatKostDePolitiek.be</a>
+<nav class="main-nav">{nav_html}</nav>
+<div class="lang-switch">{switcher}</div>
+</div>
+</header>
+<main class="wrap">
+{body}
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p>{esc(t(lang, 'footer_note'))}</p>
+<p>{esc(t(lang, 'peildatum'))} · <a class="report" href="{mail}">{esc(t(lang, 'report_error'))}</a></p>
+<!-- Meldadres is een placeholder; definitief adres nog te bepalen door de gebruiker. -->
+</div>
+</footer>
+</body>
+</html>
+"""
+
+
+def write_page(lang, path_in_lang, title, body, description=""):
+    out = DIST / LANG_PREFIX[lang] / path_in_lang
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(layout(lang, path_in_lang, title, body, description), encoding="utf-8")
+
+
+# --------------------------------------------------------------- pakket render
+def render_package(person, lang):
+    pkg_ref = person["package"]
+    gov = pkg_ref["gov"]
+    tpl = PACKAGES[gov]
+    parts = [f'<section class="package"><h2>{esc(t(lang, "personal_package"))} — {esc(pick(GOV_BY_ID[gov]["name"], lang))}</h2>']
+    parts.append(f'<p>{esc(pick(tpl["intro"], lang))}</p>')
+    if pkg_ref.get("paid_by"):
+        parts.append(f'<p class="paid-by"><strong>{esc(EXTRA["paid_by"][pkg_ref["paid_by"]][lang])}</strong></p>')
+    if tpl.get("salary_not_public"):
+        parts.append(f'<p class="salary-not-public"><strong>{esc(t(lang, "salary_not_public"))}</strong></p>')
+    rows = []
+    if gov == "brussel":
+        tariff = pkg_ref["tariff"]
+        sal = tpl["salary_minister"] if tariff == "minister" else tpl["salary_sts"]
+        rows.append((pick(tpl["salary_label"], lang), fmt_money(sal), t(lang, "per_year")))
+    for row in tpl["rows"]:
+        if "amount_hoog" in row:
+            amount = row["amount_hoog"] if pkg_ref.get("tariff") == "hoog" else row["amount_laag"]
+        else:
+            amount = row["amount"]
+        per = t(lang, "per_month") if row["per"] == "maand" else t(lang, "per_year")
+        note = f' <span class="row-note">{esc(pick(row["note"], lang))}</span>' if row.get("note") else ""
+        rows.append((esc(pick(row["label"], lang)) + note, fmt_money(amount), per))
+    if rows:
+        trs = "".join(f"<tr><td>{lbl}</td><td class='num'>{amt}</td><td>{per}</td></tr>"
+                      for lbl, amt, per in rows)
+        parts.append(f"<table class='package-table'>{trs}</table>")
+    total = None
+    conv = None
+    if gov == "federaal":
+        total = tpl["total_hoog"] if pkg_ref.get("tariff") == "hoog" else tpl["total_laag"]
+        conv = tpl["conversion_hoog"] if pkg_ref.get("tariff") == "hoog" else tpl["conversion_laag"]
+    elif gov in ("vlaanderen", "wallonie", "fwb"):
+        total = tpl["total_year"]
+    elif gov == "brussel":
+        total = tpl["total_minister"] if pkg_ref["tariff"] == "minister" else tpl["total_sts"]
+        conv = tpl["conversion_minister"] if pkg_ref["tariff"] == "minister" else tpl["conversion_sts"]
+    elif gov == "dg":
+        total = tpl["total"]
+        conv = tpl["conversion"]
+    if total is not None:
+        parts.append(
+            f'<p class="package-total"><span class="chip chip-berekening">{esc(EXTRA["calculation"][lang])}</span> '
+            f'{esc(pick(tpl["total_label"], lang))}: <strong>{fmt_money(total)}</strong> {esc(t(lang, "per_year"))}</p>')
+        parts.append(f'<p class="note">{esc(pick(tpl["total_note"], lang))}</p>')
+    if conv:
+        parts.append(f'<p class="conversion">{esc(t(lang, "conversion_line").format(n=fmt_num(conv["employees"], 1)))}</p>')
+    if person.get("package_note"):
+        parts.append(f'<p class="note">{esc(pick(person["package_note"], lang))}</p>')
+    parts.append(sources_html(tpl.get("sources")))
+    parts.append("</section>")
+    return "\n".join(parts)
+
+
+def member_key_figure(person, gov, lang):
+    """Kerncijfer op een ledenkaart van een regeringspagina."""
+    pkg = person["package"]
+    notpub = t(lang, "salary_not_public")
+    if gov == "federaal":
+        tot = PACKAGES["federaal"]["total_hoog"] if pkg["tariff"] == "hoog" else PACKAGES["federaal"]["total_laag"]
+        return f"{fmt_money(tot)} {t(lang, 'per_year')}"
+    if gov == "vlaanderen":
+        return f"{fmt_money(13386.24)} {t(lang, 'per_year')} · {notpub}"
+    if gov == "wallonie":
+        return f"{fmt_money(16525.80)} {t(lang, 'per_year')} · {notpub}"
+    if gov == "brussel":
+        tot = PACKAGES["brussel"]["total_minister"] if pkg["tariff"] == "minister" else PACKAGES["brussel"]["total_sts"]
+        return f"{fmt_money(tot)} {t(lang, 'per_year')}"
+    if gov == "fwb":
+        if person["slug"] == "boris-dillies":
+            return t(lang, "double_hat")
+        if person["slug"] == "yves-coppieters":
+            return f"{fmt_money(16525.80)} {t(lang, 'per_year')} · {notpub}"
+        return f"{fmt_money(16525.80)} {t(lang, 'per_year')} · {notpub}"
+    if gov == "dg":
+        return f"{fmt_money(211320.57)} {t(lang, 'per_year')}"
+    return ""
+
+
+# ------------------------------------------------------------------ pagina's
+def build_profile(person, lang):
+    full = LANG_PREFIX[lang] + f"politici/{person['slug']}.html"
+    parts = [f"<h1>{esc(person['name'])}</h1>"]
+    parts.append(f'<p class="party">{esc(person["party"])}</p>')
+    if person.get("double_hat"):
+        parts.append(f'<p class="double-hat"><span class="chip chip-dubbelpet">{esc(t(lang, "double_hat"))}</span> {esc(t(lang, "counted_once"))}</p>')
+    parts.append('<ul class="mandates">')
+    for m in person["mandates"]:
+        gov = GOV_BY_ID[m["gov"]]
+        href = rel_href(full, LANG_PREFIX[lang] + f"regeringen/{m['gov']}.html")
+        note = f'<br><span class="note">{esc(pick(m["note"], lang))}</span>' if m.get("note") else ""
+        parts.append(f'<li><a href="{href}">{esc(pick(gov["name"], lang))}</a>: {esc(pick(m["role"], lang))}{camp_chip(m, lang)}{note}</li>')
+    parts.append("</ul>")
+    parts.append(render_package(person, lang))
+    for m in person["mandates"]:
+        sec = render_car_section(person, m["gov"], lang, full)
+        if sec:
+            parts.append(sec)
+    for m in person["mandates"]:
+        items = person.get("cabinets", {}).get(m["gov"], [])
+        if not items:
+            continue
+        parts.append(f'<section class="cabinet"><h2>{esc(t(lang, "cabinet"))} — {esc(pick(GOV_BY_ID[m["gov"]]["name"], lang))}</h2>')
+        parts.append(f'<p class="note">{esc(t(lang, "kind_note"))}</p>')
+        dctx = driver_context_html(person, m["gov"], lang)
+        if dctx:
+            parts.append(dctx)
+        for item in items:
+            parts.append(render_item(item, lang))
+        parts.append("</section>")
+    if is_mp(person):
+        # Ontwerpregel parlementslaag (gebruiker, 29 dec 2026): parlementsleden
+        # zijn geen uitvoerende macht en krijgen dus GEEN persoonlijke
+        # beloftescore of -afrekening; die blijft voorbehouden aan ministers en
+        # regeringen. Op het profiel staat alleen de verklarende nota, plus
+        # eventuele beloftes op partijniveau als die laag in de data bestaat
+        # (persoon["party_promises"], met ankers op de beloftespagina).
+        parts.append(f'<section class="promises"><h2>{esc(t(lang, "promises_section"))}</h2>')
+        parts.append(f'<p class="note">{esc(t(lang, "mp_promises_note"))}</p>')
+        for pp in person.get("party_promises", []):
+            href = rel_href(full, LANG_PREFIX[lang] + "beloftes.html") + f"#{pp['anchor']}"
+            parts.append(f'<div class="promise-card"><a href="{href}"><strong>{esc(pick(pp["title"], lang))}</strong></a>'
+                         f'<br><span class="chip chip-status">{esc(person["party"])}</span></div>')
+        parts.append("</section>")
+    else:
+        prs = PROMISES_BY_SLUG.get(person["slug"], [])
+        parts.append(f'<section class="promises"><h2>{esc(t(lang, "promises_section"))}</h2>')
+        if prs:
+            for pr in prs:
+                href = rel_href(full, LANG_PREFIX[lang] + "beloftes.html") + f"#{pr['anchor']}"
+                dl = f' · {esc(t(lang, "promise_deadline"))}: {esc(pr["deadline"])}' if pr["deadline"] else ""
+                parts.append(f'<div class="promise-card"><a href="{href}"><strong>{esc(pr["title"])}</strong></a>'
+                             f'<br><span class="chip chip-status">{esc(t(lang, "promise_status"))}: {esc(pr["status"])}</span>{dl}</div>')
+        else:
+            parts.append(f'<p class="note">{esc(t(lang, "no_promises"))}</p>')
+        parts.append("</section>")
+    if person.get("controversies"):
+        parts.append(f'<section class="controversies"><h2>{esc(t(lang, "controversies_section"))}</h2>')
+        parts.append(f'<p>{esc(t(lang, "controversies_intro"))}</p>')
+        if lang != "nl":
+            parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
+        for case in CONTROVERSIES:
+            parts.append(f'<article class="case"><h3>{esc(case["code"])}. {esc(case["title"])}</h3>')
+            parts.append(md_block(case["body_md"]))
+            parts.append("</article>")
+        parts.append("</section>")
+    return "\n".join(parts)
+
+
+def build_government(gov, lang):
+    full = LANG_PREFIX[lang] + f"regeringen/{gov['id']}.html"
+    parts = [f"<h1>{esc(pick(gov['full_name'], lang))}</h1>"]
+    parts.append(f'<p class="intro">{esc(pick(gov["intro"], lang))}</p>')
+    parts.append(f'<p class="stats">{gov["mandates"]} {esc(t(lang, "mandates"))} · {gov["persons"]} {esc(t(lang, "persons"))}</p>')
+    if gov.get("type") == "assemblee":
+        # Ontwerpregel parlementslaag: op de overzichtspagina van een assemblee
+        # staat expliciet dat er geen persoonlijke beloftescore is, zodat
+        # bezoekers niet verwachten dat een (oppositie)lid een belofte had
+        # kunnen uitvoeren.
+        parts.append(f'<div class="scope-note"><p>{esc(t(lang, "assembly_promises_note"))}</p></div>')
+    if gov.get("personal_total"):
+        parts.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_personal"))}</h2>'
+                     f'<p class="big-number">{fmt_money(gov["personal_total"])}</p>'
+                     f'<p class="note">{esc(pick(gov["personal_total_note"], lang))}</p></div>')
+    if gov.get("forfait_total_year"):
+        parts.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_personal"))}</h2>'
+                     f'<p class="big-number">{fmt_money(gov["forfait_total_year"])}</p>'
+                     f'<p class="note">{esc(pick(gov["forfait_total_note"], lang))}</p></div>')
+    if gov.get("cabinet_total"):
+        parts.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_cabinets"))}</h2>'
+                     f'<p class="big-number">{fmt_money(gov["cabinet_total"])}</p>'
+                     f'<p class="note">{esc(pick(gov["cabinet_total_note"], lang))}</p></div>')
+    if gov.get("gold_block"):
+        parts.append(gold_block_html(gov["gold_block"], lang))
+    fleet = render_fleet(gov["id"], lang, full)
+    if fleet:
+        parts.append(fleet)
+    members = [p for p in PEOPLE if any(m["gov"] == gov["id"] for m in p["mandates"])]
+    members.sort(key=lambda p: GOV_ORDER.index(gov["id"]) * 0 + [m["gov"] for m in p["mandates"]].index(gov["id"]) if False else 0)
+    # volgorde zoals in de datasets: sorteer op de volgorde waarin personen zijn ingelezen
+    ordered = [p for p in PEOPLE if p in members]
+    parts.append('<div class="cards">')
+    for p in ordered:
+        href = rel_href(full, LANG_PREFIX[lang] + f"politici/{p['slug']}.html")
+        mandate = next(m for m in p["mandates"] if m["gov"] == gov["id"])
+        role = mandate["role"]
+        hat = f' <span class="chip chip-dubbelpet">{esc(t(lang, "double_hat"))}</span>' if p.get("double_hat") else ""
+        parts.append(f'<article class="card"><h3><a href="{href}">{esc(p["name"])}</a></h3>'
+                     f'<p class="party">{esc(p["party"])}{hat}</p>'
+                     f'<p class="role">{esc(pick(role, lang))}{camp_chip(mandate, lang)}</p>'
+                     f'<p class="key-figure">{esc(member_key_figure(p, gov["id"], lang))}</p>'
+                     f'<a class="more" href="{href}">{esc(t(lang, "view_profile"))}</a></article>')
+    parts.append("</div>")
+    for item in gov.get("blocks", []):
+        parts.append(render_item(item, lang))
+    return "\n".join(parts)
+
+
+def build_home(lang):
+    full = LANG_PREFIX[lang] + "index.html"
+    parts = [f"<h1>WatKostDePolitiek.be</h1>", f'<p class="tagline">{esc(t(lang, "tagline"))}</p>',
+             f'<p class="intro">{esc(t(lang, "home_intro"))}</p>']
+    parts.append(f'<section><h2>{esc(t(lang, "home_highlights"))}</h2><div class="cards">')
+    hl = [
+        (fmt_money(4268526), t(lang, "hl_federal")),
+        (fmt_money(113015361.42), t(lang, "hl_cabinets")),
+        ("€ 261,1 – 276,0 " + ("miljard" if lang == "nl" else "bn"), t(lang, "hl_revenue")),
+        (fmt_money(41616), t(lang, "hl_worker")),
+    ]
+    for big, small in hl:
+        parts.append(f'<article class="card highlight"><p class="big-number">{esc(big)}</p><p>{esc(small)}</p></article>')
+    parts.append("</div></section>")
+    parts.append(f'<section><h2>{esc(t(lang, "home_governments"))}</h2><div class="cards">')
+    for gov in GOVS:
+        href = rel_href(full, LANG_PREFIX[lang] + f"regeringen/{gov['id']}.html")
+        parts.append(f'<article class="card"><h3><a href="{href}">{esc(pick(gov["name"], lang))}</a></h3>'
+                     f'<p>{gov["mandates"]} {esc(t(lang, "mandates"))} · {gov["persons"]} {esc(t(lang, "persons"))}</p></article>')
+    parts.append("</div></section>")
+    return "\n".join(parts)
+
+
+def build_totals(lang):
+    tot = PAGES["totals"]
+    parts = [f"<h1>{esc(t(lang, 'totals_title'))}</h1>", f'<p class="intro">{esc(pick(tot["intro"], lang))}</p>']
+    rows = []
+    cab_extra = {"vlaanderen": (41617000, "begroot")}
+    for gov in GOVS:
+        personal = ""
+        if gov.get("personal_total"):
+            personal = fmt_money(gov["personal_total"])
+        elif gov.get("forfait_total_year"):
+            personal = fmt_money(gov["forfait_total_year"]) + " *"
+        cab = ""
+        if gov.get("cabinet_total"):
+            cab = fmt_money(gov["cabinet_total"])
+        elif gov["id"] in cab_extra:
+            cab = fmt_money(cab_extra[gov["id"]][0])
+        else:
+            cab = "—"
+        rows.append(f"<tr><td>{esc(pick(gov['name'], lang))}</td><td class='num'>{personal}</td><td class='num'>{cab}</td></tr>")
+    parts.append("<table class='totals-table'><thead><tr><th></th>"
+                 f"<th>{esc(t(lang, 'gov_personal'))}</th><th>{esc(t(lang, 'gov_cabinets'))}</th></tr></thead>"
+                 f"<tbody>{''.join(rows)}"
+                 f"<tr class='sum'><td>{esc(t(lang, 'gov_total_row'))}</td>"
+                 f"<td class='num'>{fmt_money(tot['combined_personal'])}</td>"
+                 f"<td class='num'>{fmt_money(tot['combined_cabinets'])}</td></tr></tbody></table>")
+    parts.append(f'<p class="note">* {esc(t(lang, "salary_not_public"))} — '
+                 + {"nl": "voor Vlaanderen, Wallonië en de Franse Gemeenschap telt alleen het gestaafde forfaitaire deel mee; de wedden zijn niet publiek. Brussel is een theoretisch maximum. De federale kabinetten zijn niet optelbaar en ontbreken in de kabinettenkolom.",
+                    "fr": "pour la Flandre, la Wallonie et la Fédération Wallonie-Bruxelles, seule la partie forfaitaire étayée compte; les traitements ne sont pas publics. Bruxelles est un maximum théorique. Les cabinets fédéraux ne sont pas additionnables et manquent dans la colonne des cabinets.",
+                    "de": "für Flandern, Wallonien und die Französische Gemeinschaft zählt nur der belegte Pauschalteil; die Gehälter sind nicht öffentlich. Brüssel ist ein theoretisches Maximum. Die föderalen Kabinette sind nicht addierbar und fehlen in der Kabinettsspalte.",
+                    "en": "for Flanders, Wallonia and the French Community only the sourced flat-rate part counts; the salaries are not public. Brussels is a theoretical maximum. The federal cabinets cannot be added up and are missing from the cabinets column."}[lang] + "</p>")
+    parts.append(f'<p>{esc(pick(tot["pct_note"], lang))}</p>')
+    parts.append(f'<div class="scope-note"><p><em>{esc(pick(tot["scope_note"], lang))}</em></p></div>')
+    return "\n".join(parts)
+
+
+def build_citizen(lang):
+    bc = PAGES["burgerkant"]
+    parts = [f"<h1>{esc(t(lang, 'citizen_title'))}</h1>", f'<p class="intro">{esc(pick(bc["intro"], lang))}</p>']
+    parts.append(f'<section><h2>{esc(pick(bc["total_title"], lang))}</h2><p>{esc(pick(bc["total_text"], lang))}</p>')
+    rows = "".join(f"<tr><td>{esc(r['system'])}</td><td class='num'>{esc(r['total'])}</td><td>{esc(r['share'])}</td></tr>" for r in bc["total_rows"])
+    parts.append(f"<table>{rows}</table>")
+    parts.append(f'<p class="note">{esc(pick(bc["total_note"], lang))}</p></section>')
+    parts.append(f'<section><h2>{esc(pick(bc["per_citizen_title"], lang))}</h2><p>{esc(pick(bc["per_citizen_text"], lang))}</p></section>')
+    parts.append(f'<section><h2>{esc(pick(bc["worker_title"], lang))}</h2><p>{esc(pick(bc["worker_text"], lang))}</p>'
+                 f'<p class="note">{esc(pick(bc["worker_note"], lang))}</p></section>')
+    parts.append(f'<section><h2>{esc(pick(bc["vat_title"], lang))}</h2><p>{esc(pick(bc["vat_text"], lang))}</p></section>')
+    parts.append(f'<section><h2>{esc(pick(bc["conv_title"], lang))}</h2><p>{esc(pick(bc["conv_intro"], lang))}</p>')
+    hdr = bc["conv_headers"]
+    rows = "".join(
+        f"<tr><td>{esc(pick(r['what'], lang))}</td><td>{esc(r['employees'])}</td><td>{esc(r['citizens'])}</td></tr>"
+        for r in bc["conv_rows"])
+    parts.append(f"<table><thead><tr><th>{esc(pick(hdr['what'], lang))}</th><th>{esc(pick(hdr['employees'], lang))}</th>"
+                 f"<th>{esc(pick(hdr['citizens'], lang))}</th></tr></thead><tbody>{rows}</tbody></table></section>")
+    tot = PAGES["totals"]
+    parts.append(f'<section><p>{esc(pick(tot["pct_note"], lang))}</p>'
+                 f'<div class="scope-note"><p><em>{esc(pick(tot["scope_note"], lang))}</em></p></div></section>')
+    parts.append(f'<section><h2>{esc(t(lang, "sources"))}</h2>{sources_html(bc["sources"])}</section>')
+    return "\n".join(parts)
+
+
+def build_promises(lang):
+    parts = [f"<h1>{esc(t(lang, 'nav_promises'))}</h1>", f'<p class="intro">{esc(t(lang, "promises_intro"))}</p>']
+    if lang != "nl":
+        parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
+    for pr in PROMISES:
+        parts.append(f'<article class="promise" id="{pr["anchor"]}">')
+        parts.append(f"<h2>{esc(pr['title'])}</h2>")
+        meta = []
+        if pr["slug"]:
+            full = LANG_PREFIX[lang] + "beloftes.html"
+            href = rel_href(full, LANG_PREFIX[lang] + f"politici/{pr['slug']}.html")
+            meta.append(f'{esc(t(lang, "promise_minister"))}: <a href="{href}">{esc(pr["minister"])}</a>')
+        elif pr["minister"]:
+            meta.append(f'{esc(t(lang, "promise_minister"))}: {esc(pr["minister"])}')
+        meta.append(f'{esc(t(lang, "promise_status"))}: <strong>{esc(pr["status"])}</strong>')
+        if pr["deadline"]:
+            meta.append(f'{esc(t(lang, "promise_deadline"))}: {esc(pr["deadline"])}')
+        parts.append(f'<p class="promise-meta">{" · ".join(meta)}</p>')
+        parts.append(md_block(pr["body_md"]))
+        parts.append("</article>")
+    return "\n".join(parts)
+
+
+def build_methodology(lang):
+    parts = [f"<h1>{esc(t(lang, 'methodology_title'))}</h1>"]
+    for sec in METHOD["sections"]:
+        parts.append(f'<section><h2>{esc(pick(sec["heading"], lang))}</h2>')
+        for para in sec["body"][lang] if isinstance(sec["body"], dict) and lang in sec["body"] else sec["body"]["nl"]:
+            parts.append(f"<p>{esc(para)}</p>")
+        parts.append("</section>")
+    vl = METHOD["version_log"]
+    parts.append(f'<section><h2>{esc(pick(vl["title"], lang))}</h2><table>')
+    for e in vl["entries"]:
+        parts.append(f"<tr><td>{esc(e['version'])}</td><td>{esc(e['date'])}</td><td>{esc(pick(e['note'], lang))}</td></tr>")
+    parts.append("</table></section>")
+    return "\n".join(parts)
+
+
+CSS = """
+:root{--ink:#1a1a1a;--muted:#5a5a5a;--line:#ddd;--accent:#7a1f1f;--gold:#b8860b;--gold-bg:#fdf6dd;--chip:#eee}
+*{box-sizing:border-box}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);margin:0;line-height:1.55;background:#fff}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+.site-header{border-bottom:2px solid var(--ink);padding:14px 0 10px;margin-bottom:24px}
+.brand{font-size:1.35rem;font-weight:bold;color:var(--ink);text-decoration:none}
+.main-nav{margin-top:8px}
+.main-nav a{margin-right:16px;color:var(--accent);text-decoration:none;font-family:Helvetica,Arial,sans-serif;font-size:.92rem}
+.main-nav a:hover{text-decoration:underline}
+.lang-switch{float:right;font-family:Helvetica,Arial,sans-serif;font-size:.85rem;color:var(--muted)}
+h1{font-size:1.9rem;line-height:1.2;margin:.2em 0 .3em}
+h2{font-size:1.3rem;margin-top:1.6em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+.tagline{font-style:italic;color:var(--muted);font-size:1.1rem}
+.intro{font-size:1.05rem}
+.party{font-family:Helvetica,Arial,sans-serif;font-weight:bold;color:var(--accent);margin:.2em 0}
+.role{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:16px 0}
+.card{border:1px solid var(--line);border-radius:6px;padding:14px}
+.card h3{margin:.1em 0 .3em;font-size:1.05rem}
+.card h3 a{color:var(--ink)}
+.key-figure{font-weight:bold}
+.big-number{font-size:1.7rem;font-weight:bold;margin:.1em 0}
+.gov-total{border-left:4px solid var(--accent);padding:4px 0 4px 14px;margin:18px 0}
+.gold-block{background:var(--gold-bg);border:2px solid var(--gold);border-radius:6px;padding:14px 18px;margin:22px 0}
+.gold-block h3{color:var(--gold);margin-top:0}
+.fact{border:1px solid var(--line);border-radius:6px;padding:12px 16px;margin:12px 0}
+.chips{margin-bottom:6px}
+.chip{display:inline-block;font-family:Helvetica,Arial,sans-serif;font-size:.72rem;font-weight:bold;padding:2px 8px;border-radius:10px;background:var(--chip);margin-right:6px}
+.chip-dubbel{background:#dcefe0;color:#14532d}
+.chip-een-bron{background:#fdf0d5;color:#7c4a03}
+.chip-niet-identiek{background:#fbe0d5;color:#7c2d12}
+.chip-gat{background:#e5e5e5;color:#444}
+.chip-gemengd{background:#dde7f5;color:#1e3a5f}
+.chip-kind{background:#eee;color:#555}
+.chip-berekening{background:#e6e0f5;color:#3b2d6b}
+.chip-dubbelpet{background:#7a1f1f;color:#fff}
+.chip-meerderheid{background:#dde7f5;color:#1e3a5f}
+.chip-oppositie{background:#fbe0d5;color:#7c2d12}
+.chip-status{background:#eef2ee;color:#333}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#f6f6f6}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.sum{font-weight:bold;background:#f6f6f6}
+.note,.row-note{color:var(--muted);font-size:.9rem}
+.translation-note{color:var(--muted)}
+blockquote{border-left:3px solid var(--accent);margin:12px 0;padding:4px 14px;background:#fafafa;font-style:italic}
+.sources{font-size:.85rem;color:var(--muted)}
+.sources a{color:var(--muted)}
+.package-total{font-size:1.1rem}
+.salary-not-public{font-size:1.15rem}
+.conversion{font-style:italic}
+.promise{border-top:2px solid var(--ink);margin-top:28px;padding-top:8px}
+.promise-meta{font-family:Helvetica,Arial,sans-serif;font-size:.9rem;color:var(--muted)}
+.promise-card{border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin:10px 0}
+.case{border-top:1px solid var(--line);margin-top:20px}
+.scope-note{border:1px solid var(--line);background:#fafafa;padding:10px 16px;border-radius:6px}
+.site-footer{border-top:2px solid var(--ink);margin-top:40px;padding:16px 0 30px;color:var(--muted);font-size:.9rem}
+.site-footer a{color:var(--accent)}
+.mandates{list-style:none;padding:0}
+.mandates li{margin:6px 0}
+.car-line{font-size:1.05rem}
+.car-split{color:var(--muted)}
+.car-visual{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap;margin:12px 0}
+.car-figure{margin:0;flex:0 0 auto}
+.car-figure img{width:3cm;max-width:3cm;height:auto;display:block;border:1px solid var(--line);border-radius:4px}
+.car-figure figcaption{font-size:.72rem;color:var(--muted);width:3cm;max-width:3cm;margin-top:4px;line-height:1.35}
+.car-figure figcaption a{color:var(--muted)}
+.car-info{flex:1;min-width:240px}
+.car-model{margin:.1em 0 .4em}
+.price-bar{margin:6px 0}
+.price-track{background:#eee;border-radius:4px;height:18px;max-width:520px}
+.price-fill{background:var(--accent);height:100%;border-radius:4px 0 0 4px}
+.price-amounts{font-weight:bold;margin:.3em 0}
+.refusal-block{background:var(--gold-bg);border:2px solid var(--gold);border-radius:6px;padding:14px 18px;margin:22px 0}
+.refusal-block h3{color:var(--gold);margin-top:0}
+.fleet{margin-top:28px}
+.compare-row{display:flex;gap:16px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.compare-main{flex:1;min-width:240px}
+.compare-head{margin:.1em 0 .3em}
+.driver-context{border-left:3px solid var(--accent);padding-left:10px}
+.chips-inline .chip{vertical-align:middle}
+.double-hat{background:#fdf3f3;border:1px solid #e5c5c5;border-radius:6px;padding:8px 12px}
+@media (max-width:600px){.lang-switch{float:none;display:block;margin-top:6px}}
+"""
+
+
+def main():
+    if DIST.exists():
+        import shutil
+        shutil.rmtree(DIST)
+    (DIST / "assets").mkdir(parents=True)
+    (DIST / "assets" / "style.css").write_text(CSS, encoding="utf-8")
+    src_assets = BASE / "assets"
+    if src_assets.exists():
+        import shutil
+        for f in sorted(src_assets.rglob("*")):
+            if f.is_file():
+                dest = DIST / "assets" / f.relative_to(src_assets)
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(f, dest)
+    for lang in LANGS:
+        write_page(lang, "index.html", t(lang, "nav_home"), build_home(lang))
+        write_page(lang, "totaaloverzicht.html", t(lang, "totals_title"), build_totals(lang))
+        write_page(lang, "burgerkant.html", t(lang, "citizen_title"), build_citizen(lang))
+        write_page(lang, "beloftes.html", t(lang, "nav_promises"), build_promises(lang))
+        write_page(lang, "methodologie.html", t(lang, "methodology_title"), build_methodology(lang))
+        for gov in GOVS:
+            write_page(lang, f"regeringen/{gov['id']}.html", pick(gov["full_name"], lang),
+                       build_government(gov, lang))
+        for person in PEOPLE:
+            write_page(lang, f"politici/{person['slug']}.html", person["name"],
+                       build_profile(person, lang))
+    print(f"Klaar: {len(PEOPLE)} personen, {sum(len(p['mandates']) for p in PEOPLE)} mandaten, "
+          f"{len(PROMISES)} beloftes, {len(CONTROVERSIES)} controverses, talen: {', '.join(LANGS)}")
+
+
+if __name__ == "__main__":
+    main()

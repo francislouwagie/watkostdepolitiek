@@ -68,10 +68,14 @@ website/
   de vermelding dat de vertaling volgt — liever dat dan een onnauwkeurige
   vertaling van bewijstekst.
 - **Beveiliging (uit het beveiligingsplan).** Volledig statisch; geen
-  formulieren of dataopslag; de meldknop per pagina is een `mailto:` naar
+  formulieren of serveropslag; de meldknop per pagina is een `mailto:` naar
   `melding@watkostdepolitiek.be` — **placeholder, definitief adres nog te
-  bepalen**. `vercel.json` zet beveiligingsheaders (o.a. CSP zonder scripts,
-  X-Frame-Options DENY). Wijzigingen aan cijfers lopen alleen via `data/`
+  bepalen**. `vercel.json` zet beveiligingsheaders (CSP met
+  `script-src 'self'`, X-Frame-Options DENY). De site was volledig
+  scriptvrij; sinds "Rapport op maat" (zie de gelijknamige sectie hieronder)
+  draait op de profiel-, shop- en rapportpagina's één eigen script van de
+  site zelf — een bewuste, afgebakende uitzondering, ook zo gedocumenteerd
+  in de methodologie (v1.7). Wijzigingen aan cijfers lopen alleen via `data/`
   en een nieuwe bouw, zodat de Git-geschiedenis de versiehistoriek is.
 
 ## Dienstwagenlaag (`data/dienstwagen.json`)
@@ -417,8 +421,9 @@ python3 parse_stemgedrag.py # alleen nodig na een wijziging in de stemgedragbron
 python3 build.py
 ```
 
-Genereert `dist/` opnieuw (1.416 HTML-pagina's: 354 per taal) en print de
-tellingen ter controle: 320 personen, 324 mandaten, 22 beloftes, 5 controverses.
+Genereert `dist/` opnieuw (1.424 HTML-pagina's: 356 per taal) en print de
+tellingen ter controle: 320 personen, 324 mandaten, 100 beloftes,
+5 controverses, 1.381 shopcatalogusregels.
 De parlementslaag (Kamer 150 + Vlaams Parlement 124, toegevoegd op
 29 december 2026) zit in `data/people-kamer.json` en
 `data/people-vlaamsparlement.json`; de generator leest alle `people-*.json`
@@ -465,6 +470,73 @@ logo op Commons en krijgt een lettertegel "TFA" in een neutrale kleur;
 Onafhankelijk krijgt bewust geen logo of tegel, alleen de grijze strook.
 Er wordt nooit een logo verzonnen of nagetekend. In `build.py`:
 `party_info()`, `party_visual_html()`, `party_logo_credit_html()`.
+
+## Rapport op maat (shop, gebruiker 29 december 2026)
+
+Bezoekers stellen zelf een rapport samen uit de blokken van de site en
+kopen zo het gemak van de bundel; alle inhoud blijft gratis op de site
+staan. De functie bestond eerst als prototype in de testsite en is op vraag
+van de gebruiker naar de productiesite verhuisd, als shop met winkelmandje.
+
+- **Prijsmodel (door de gebruiker beslist).** Compact stuk € 0,25
+  (dienststwagenblokken en belofteskaarten), uitgebreid stuk € 0,49 (pakket,
+  kabinet, nevenmandaten, stemgedrag, controverses), minimum € 4,95 en
+  maximum € 19,95 per rapport. "Volledige profiel" kost de som van de
+  blokprijzen van die persoon en sluit losse blokken van dezelfde persoon
+  uit (en omgekeerd). Alle prijzen staan in centen in `build.py`
+  (`SHOP_PRICE_CENTS`, `SHOP_MIN_CENTS`, `SHOP_MAX_CENTS`); de
+  prijsopbouw op de shoppagina en in het rapport past de minimum- en
+  maximumregel toe.
+- **Betalen is nog niet actief.** De betaalknop op de shoppagina is
+  zichtbaar maar uitgeschakeld, met die vermelding erbij. Stripe en de
+  overstap naar Vercel Pro komen in een latere ronde; selectie, mandje en
+  voorbeeldrapport werken nu al volledig in een gewone browser.
+- **Techniek.** `build.py` rendert de profielblokken één keer
+  (`profile_sections()`) en gebruikt ze dubbel: op de profielpagina, met een
+  aanvinkbalkje "In mijn rapport" erboven (`shop_pick_html()`), en in de
+  shopdata. Per persoon en taal schrijft de bouw
+  `dist/assets/shop/<taal>/<slug>.json` (per blok titel, formaat, prijs en
+  de volledige inhoud; relatieve links zijn met `reroot_html()` herschreven
+  naar de rapportpagina aan de taalwortel). Eén taal-onafhankelijke
+  catalogus `dist/assets/shop/catalog.json` (1.381 regels: 1.061 blokken +
+  320 volledige profielen, titels in vier talen) voedt het mandje. Blok-ID's
+  zijn taal-onafhankelijk (`<slug>:<blok>`), dus een selectie in het
+  Nederlands telt ook in het Frans. De shopdata weegt samen ± 14,4 MB
+  (1.280 JSON-bestanden); `shop.js` zelf is 12,2 KB.
+- **Selectie en privacy.** De selectie staat uitsluitend in de
+  `localStorage` van de bezoeker (sleutel `wkdp-cart-v1`, een geordende
+  lijst van blok-ID's), blijft dus staan tijdens het navigeren en bij een
+  later bezoek, en wordt nooit naar een server gestuurd. Zonder
+  localStorage (bv. strikte privacymodus) werkt de selectie alleen binnen
+  de sessie niet pagina-overschrijdend. Er is geen tracking.
+- **Het enige script.** `assets/shop.js` (door `build.py` gegenereerd uit
+  `SHOP_JS_TEMPLATE`, met de vertalingen uit `i18n.json` erin) laadt alleen
+  op de profielpagina's, `rapport.html` en `voorbeeldrapport.html`; alle
+  andere pagina's blijven scriptvrij. De CSP in `vercel.json` is daarom van
+  `script-src 'none'` naar `script-src 'self'` gegaan: alleen scripts van
+  de eigen oorsprong mogen draaien, nog steeds geen enkel script van
+  derden. Het mandicoon staat in de navigatie van elke pagina; de
+  live teller erop wordt bijgewerkt op de pagina's waar het script laadt
+  en blijft elders verborgen (nooit een fout aantal). Deze uitzondering
+  staat ook in de methodologie op de site zelf (sectie "Rapport op maat",
+  versielogboek v1.7).
+- **Voorbeeldrapport.** `voorbeeldrapport.html` stelt in de browser het
+  rapport samen: voorblad (titel, datum, prototypemelding), inhoudsopgave
+  in de gekozen volgorde, elk blok volledig met bronnen en peildatums, en
+  achteraan de prijsopbouw per stuk. "Volledige profiel" klapt daar uit tot
+  alle blokken van die persoon in profielvolgorde. De pagina is printbaar
+  (printknop; de print-CSS verbergt navigatie, voettekst en vinkjes).
+- **Verificatie (29 december 2026).** 1.424 pagina's, 30.356 interne links
+  gecontroleerd, 0 gebroken; shop.js op exact 1.288 bedoelde pagina's en op
+  0 andere; mandicoon op alle pagina's; 5.524 vinkjes op 1.280
+  profielpagina's, elk met het juiste formaat en de juiste prijs; alle
+  1.516 relatieve links in de rapportblokken opgelost vanuit de
+  rapportpagina in de vier talen. Het script is functioneel getest in Node
+  met een gestubde DOM (32 controles): vinkjes en de wisselwerking met
+  "volledige profiel", de mandteller, verwijderen en leegmaken, de
+  prijsopbouw in drie gevallen (alleen minimum: € 0,25 → € 4,95; normaal:
+  € 5,90 → € 5,90; boven maximum: € 20,09 → € 19,95) en de rapportopbouw in
+  NL en FR.
 
 ## Lanceerlijst (door de gebruiker zelf te doen)
 

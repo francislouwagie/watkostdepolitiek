@@ -12,6 +12,7 @@
 <div class="wrap header-in">
 <a class="brand" href="index.html">WatKost<span class="brand-red">DePolitiek</span>.be</a>
 <nav class="main-nav"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="regeringen/federaal.html">Governments</a><a class="nav-link" href="regeringen/kamer.html">Chamber</a><a class="nav-link" href="regeringen/vlaamsparlement.html">Flemish Parliament</a><a class="nav-link" href="totaaloverzicht.html">Totals overview</a><a class="nav-link" href="beloftes.html">Promises</a><a class="nav-link" href="burgerkant.html">The citizen side</a><a class="nav-link active" href="methodologie.html">Methodology</a></nav>
+<a class="cart-link" href="rapport.html" aria-label="Cart: your tailored report" title="Tailored report"><svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20.4" r="1.5"/><circle cx="18.6" cy="20.4" r="1.5"/><path d="M2.6 3.2h2.1l2.5 12.3a1.8 1.8 0 0 0 1.8 1.5h8.6a1.8 1.8 0 0 0 1.8-1.4L21.4 7H6"/></svg><span class="cart-count" data-cart-count hidden>0</span></a>
 <div class="lang-switch"><a class="lang-link" href="../methodologie.html">NL</a><a class="lang-link" href="../fr/methodologie.html">FR</a><a class="lang-link" href="../de/methodologie.html">DE</a><a class="lang-link active" href="methodologie.html">EN</a></div>
 </div>
 <div class="tricolor" aria-hidden="true"></div>
@@ -47,6 +48,10 @@
 <p>The actual execution cost per minister is currently doubly sourced for 0 of the 50 mandates; budget figures are floors. The salaries of the Flemish, Walloon and French Community governments are not public, because they are laid down in unpublished circulars or cannot be sourced with two agreeing sources. Public-access requests are running for the missing cabinet figures (French Community and Wallonia, sent on 29 December 2026, 30-day reply deadline). The parliaments, party financing, the royal house and local office-holders have not yet been mapped.</p>
 <p>Reference date of all figures on this site: 29 December 2026, unless a different date is stated next to the figure itself.</p>
 </section>
+<section><h2>Tailored report: one script, deliberately fenced in</h2>
+<p>Visitors can tick blocks on the profiles and compile their own report from them (&#x27;Tailored report&#x27;). To do that, one script of this site itself (assets/shop.js) runs on the profile pages, the shop page and the report page. All other pages remain completely script-free, no third-party scripts are loaded and there is no tracking; the site&#x27;s security rules therefore only allow scripts from its own origin.</p>
+<p>The selection is stored only in the visitor&#x27;s browser (localStorage) and is not sent to any server. The prices are set by us: € 0.25 for a compact item, € 0.49 for a detailed item, with a minimum of € 4.95 and a maximum of € 19.95 per report. Payment is not active yet; the sample report is a prototype without payment. All content of a report is also available for free on the site; the report only bundles what the visitor chooses, with the same sources and reference dates.</p>
+</section>
 <section><h2>Version log</h2><div class="table-scroll"><table>
 <tr><td>1.0</td><td>2026-12-28</td><td>First version of the methodology: two-source rule, sourcing labels, verbatim promises, statuses only on official documents, visible corrections.</td></tr>
 <tr><td>1.1</td><td>2026-12-29</td><td>Contradiction rule added: where supplied data conflict, we publish all variants side by side with an italic note and source; we never choose and never average.</td></tr>
@@ -55,6 +60,7 @@
 <tr><td>1.4</td><td>2026-12-29</td><td>Continued correction round: status emoji next to the promises (👍🏻 delivered, 👎🏻 not delivered or not kept, ⏳ no established outcome yet; derived automatically from the sourced status label, not an editorial judgement), a second, heavier promise for Prime Minister De Wever (the tax-burden rule from the federal government agreement, p. 8), and the info &#x27;i&#x27; next to the key figures moved to the top-right corner of the figure card, with a right-anchored panel that stays fully on screen even on narrow phones (360-390 px).</td></tr>
 <tr><td>1.5</td><td>2026-12-29</td><td>Voting record data layer added: recorded votes of the Chamber (PLEN 030, 072 and 079; 17 votes) and final votes of the Flemish Parliament (2 December 2026, documents 1033, 1038 and 1044), per member with source, recounted against the official results. The coverage statement and gaps (including PLEN 151 and document 983) are on the assembly pages and in dataset-stemgedrag.md.</td></tr>
 <tr><td>1.6</td><td>2026-12-29</td><td>Layout of the parliaments changed, no figures: the assembly pages of the Chamber and the Flemish Parliament now show one button per party with the party name, seat count, camp (majority or opposition) and the party total. That total is the sum of the personal packages of all members of that party in that assembly (seat count × €147,958.15), and the party totals add up exactly, per assembly, to the assembly total already on the site (Chamber €22,193,722.50; Flemish Parliament €18,346,810.60). Members are listed per party on a dedicated party page, alphabetically by surname; independent members are grouped on their own page.</td></tr>
+<tr><td>1.7</td><td>2026-12-29</td><td>New feature, no figures changed: &#x27;Tailored report&#x27; is now on the real site too. Visitors tick blocks on the profiles (compact item € 0.25, detailed item € 0.49, minimum € 4.95 and maximum € 19.95 per report) and build their own report in a shopping cart; the sample report shows the chosen blocks in full, with sources and reference dates. Payment is not active yet (prototype). For this, one script of the site itself runs on the profile, shop and report pages; the rest of the site remains script-free and the selection stays in the visitor&#x27;s browser (see the new methodology section).</td></tr>
 </table></div></section>
 </main>
 <footer class="site-footer">
@@ -64,5 +70,6 @@
 <!-- Meldadres is een placeholder; definitief adres nog te bepalen door de gebruiker. -->
 </div>
 </footer>
+
 </body>
 </html>

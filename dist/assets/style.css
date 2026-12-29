@@ -174,3 +174,34 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .pie-swatch{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px}
 @media (max-width:760px){.header-in{flex-wrap:wrap;gap:8px 14px}.main-nav{order:3;flex:1 1 100%}.lang-switch{margin-left:auto}.portrait img{width:110px;height:136px}.portrait.monogram{width:110px;height:136px;font-size:2.1rem}section.package,section.cabinet,section.car,section.cumul,section.promises,section.controversies,section.fleet,section.cumul-overview{padding:18px}h1{font-size:1.7rem}.car-info{min-width:min(240px,100%)}.profile-title{min-width:min(260px,100%)}}
 @media (max-width:480px){.big-number{font-size:1.42rem}.cards{grid-template-columns:1fr}.pie svg{width:150px;height:150px}.wrap{padding:0 14px}}
+.shop-pick{background:var(--surface);border:1.5px dashed #c7c7cc;border-radius:14px;padding:9px 16px;margin:16px 0 -4px;font-size:.92rem}
+.shop-pick label{display:flex;gap:9px;align-items:center;cursor:pointer;font-weight:600}
+.shop-pick input{width:19px;height:19px;accent-color:var(--red);flex:0 0 auto;cursor:pointer}
+.cart-link{position:relative;display:inline-flex;align-items:center;color:var(--ink);text-decoration:none;padding:7px 9px;border-radius:999px}
+.cart-link:hover{background:#ececf0}
+.cart-icon{width:21px;height:21px;display:block}
+.cart-count{position:absolute;top:-3px;right:-5px;background:var(--red);color:#fff;font-size:.68rem;font-weight:700;min-width:18px;height:18px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px}
+.cart-count[hidden]{display:none}
+.shop-steps{font-size:1.02rem;line-height:1.65}
+.cart-item{display:flex;gap:14px;align-items:center;justify-content:space-between;background:var(--surface);border-radius:16px;box-shadow:var(--shadow);padding:13px 18px;margin:10px 0}
+.cart-item-main{min-width:0}
+.cart-item-title{font-weight:700;margin:.1em 0}
+.cart-item-main .note{margin:.1em 0}
+.btn-remove{background:#ececf0;border:0;border-radius:999px;padding:7px 14px;font-size:.85rem;font-weight:600;cursor:pointer;color:var(--ink);flex:0 0 auto}
+.btn-remove:hover{background:#fbe0d5;color:#7c2d12}
+.cart-totals-box{background:var(--surface);border-radius:16px;box-shadow:var(--shadow);padding:14px 18px;margin:14px 0}
+.cart-totals-box p{display:flex;justify-content:space-between;gap:14px;margin:.3em 0}
+.cart-totals-box .note{display:block}
+.cart-grand{font-size:1.12rem;border-top:1px solid var(--line);padding-top:8px}
+.shop-actions{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.btn-primary{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:9px 18px;border-radius:999px;font-size:.92rem;font-weight:600;border:0;cursor:pointer}
+.btn-primary:hover{background:#a50d26}
+.btn-secondary{display:inline-block;background:#ececf0;color:var(--ink);padding:9px 18px;border-radius:999px;font-size:.92rem;font-weight:600;border:0;cursor:pointer}
+.shop-pay{margin:22px 0}
+.btn-pay{background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;font-size:.95rem;font-weight:600;border:0;opacity:.45;cursor:not-allowed}
+.report-cover{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:26px;margin:18px 0}
+.report-cover h1{margin-top:0}
+.report-proto{font-weight:700;color:var(--gold)}
+.report-toc,.report-prices{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:18px 26px;margin:18px 0}
+.report-toc h2,.report-prices h2{margin-top:.2em}
+@media print{.site-header,.site-footer,.no-print,.shop-pick,.cart-link{display:none!important}body{background:#fff}main.wrap{padding-top:0}.report-cover,.report-toc,.report-prices,section.package,section.cabinet,section.car,section.cumul,section.promises,section.controversies{box-shadow:none;border:1px solid var(--line)}}

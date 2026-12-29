@@ -195,6 +195,32 @@
     "fr": "Ce que nous ne savons pas encore",
     "nl": "Wat wij nog niet weten"
    }
+  },
+  {
+   "heading": {
+    "nl": "Rapport op maat: één script, bewust afgebakend",
+    "fr": "Rapport sur mesure : un seul script, délibérément délimité",
+    "de": "Bericht nach Maß: ein Skript, bewusst abgegrenzt",
+    "en": "Tailored report: one script, deliberately fenced in"
+   },
+   "body": {
+    "nl": [
+     "Bezoekers kunnen op de profielen blokken aanvinken en daar een eigen rapport van samenstellen ('Rapport op maat'). Daarvoor draait op de profielpagina's, de shoppagina en de rapportpagina één eigen script van deze site zelf (assets/shop.js). Alle andere pagina's blijven volledig scriptvrij, er worden geen scripts van derden geladen en er vindt geen tracking plaats; de beveiligingsregels van de site laten daarom alleen scripts van de eigen oorsprong toe.",
+     "De selectie wordt uitsluitend in de browser van de bezoeker bewaard (localStorage) en wordt niet naar een server gestuurd. De prijzen zijn door ons vastgelegd: € 0,25 voor een compact stuk, € 0,49 voor een uitgebreid stuk, met een minimum van € 4,95 en een maximum van € 19,95 per rapport. Betalen is nog niet actief; het voorbeeldrapport is een prototype zonder betaling. Alle inhoud van een rapport staat ook gratis op de site; het rapport bundelt alleen wat de bezoeker zelf kiest, met dezelfde bronnen en peildatums."
+    ],
+    "fr": [
+     "Les visiteurs peuvent cocher des blocs sur les profils et en composer leur propre rapport (« Rapport sur mesure »). Pour cela, un seul script propre à ce site (assets/shop.js) tourne sur les pages de profil, la page d'achat et la page du rapport. Toutes les autres pages restent entièrement sans scripts, aucun script de tiers n'est chargé et il n'y a aucun suivi ; les règles de sécurité du site n'autorisent donc que les scripts de sa propre origine.",
+     "La sélection est conservée uniquement dans le navigateur du visiteur (localStorage) et n'est envoyée à aucun serveur. Les prix sont fixés par nous : 0,25 € pour une pièce compacte, 0,49 € pour une pièce détaillée, avec un minimum de 4,95 € et un maximum de 19,95 € par rapport. Le paiement n'est pas encore actif ; le rapport d'exemple est un prototype sans paiement. Tout le contenu d'un rapport se trouve aussi gratuitement sur le site ; le rapport rassemble uniquement ce que le visiteur choisit, avec les mêmes sources et dates de référence."
+    ],
+    "de": [
+     "Besucher können auf den Profilen Blöcke anhaken und daraus einen eigenen Bericht zusammenstellen („Bericht nach Maß“). Dafür läuft auf den Profilseiten, der Shopseite und der Berichtsseite ein einziges eigenes Skript dieser Seite (assets/shop.js). Alle anderen Seiten bleiben vollständig skriptfrei, es werden keine Skripte Dritter geladen und es findet kein Tracking statt; die Sicherheitsregeln der Seite erlauben daher nur Skripte der eigenen Herkunft.",
+     "Die Auswahl wird ausschließlich im Browser des Besuchers gespeichert (localStorage) und nicht an einen Server gesendet. Die Preise sind von uns festgelegt: 0,25 € für ein kompaktes Stück, 0,49 € für ein ausführliches Stück, mit einem Minimum von 4,95 € und einem Maximum von 19,95 € pro Bericht. Bezahlen ist noch nicht aktiv; der Beispielbericht ist ein Prototyp ohne Bezahlung. Alle Inhalte eines Berichts stehen auch kostenlos auf der Seite; der Bericht bündelt nur, was der Besucher selbst wählt, mit denselben Quellen und Stichtagen."
+    ],
+    "en": [
+     "Visitors can tick blocks on the profiles and compile their own report from them ('Tailored report'). To do that, one script of this site itself (assets/shop.js) runs on the profile pages, the shop page and the report page. All other pages remain completely script-free, no third-party scripts are loaded and there is no tracking; the site's security rules therefore only allow scripts from its own origin.",
+     "The selection is stored only in the visitor's browser (localStorage) and is not sent to any server. The prices are set by us: € 0.25 for a compact item, € 0.49 for a detailed item, with a minimum of € 4.95 and a maximum of € 19.95 per report. Payment is not active yet; the sample report is a prototype without payment. All content of a report is also available for free on the site; the report only bundles what the visitor chooses, with the same sources and reference dates."
+    ]
+   }
   }
  ],
  "version_log": {
@@ -267,6 +293,16 @@
      "fr": "Présentation des parlements modifiée, aucun chiffre : les pages de la Chambre et du Parlement flamand affichent désormais par parti un bouton avec le nom du parti, le nombre de sièges, le camp (majorité ou opposition) et le total du parti. Ce total est la somme des paquets personnels de tous les membres de ce parti dans cette assemblée (nombre de sièges × 147.958,15 €) et les totaux par parti s'additionnent exactement, par assemblée, au total de l'assemblée déjà publié (Chambre 22.193.722,50 € ; Parlement flamand 18.346.810,60 €). Les membres figurent par parti sur une page propre au parti, par ordre alphabétique du nom de famille ; les membres indépendants sont réunis sur leur propre page.",
      "de": "Gliederung der Parlamente geändert, keine Zahlen: die Versammlungsseiten der Kammer und des Flämischen Parlaments zeigen nun pro Partei eine Schaltfläche mit Parteiname, Sitzzahl, Lager (Mehrheit oder Opposition) und Parteigesamtbetrag. Dieser Betrag ist die Summe der persönlichen Pakete aller Mitglieder dieser Partei in dieser Versammlung (Sitzzahl × 147.958,15 €); die Parteibeträge addieren sich pro Versammlung exakt zum bereits veröffentlichten Versammlungsgesamtbetrag (Kammer 22.193.722,50 €; Flämisches Parlament 18.346.810,60 €). Die Mitglieder stehen pro Partei auf einer eigenen Parteiseite, alphabetisch nach Familienname; unabhängige Mitglieder stehen gemeinsam auf einer eigenen Seite.",
      "en": "Layout of the parliaments changed, no figures: the assembly pages of the Chamber and the Flemish Parliament now show one button per party with the party name, seat count, camp (majority or opposition) and the party total. That total is the sum of the personal packages of all members of that party in that assembly (seat count × €147,958.15), and the party totals add up exactly, per assembly, to the assembly total already on the site (Chamber €22,193,722.50; Flemish Parliament €18,346,810.60). Members are listed per party on a dedicated party page, alphabetically by surname; independent members are grouped on their own page."
+    }
+   },
+   {
+    "version": "1.7",
+    "date": "2026-12-29",
+    "note": {
+     "nl": "Nieuwe functie, geen cijfers gewijzigd: 'Rapport op maat' staat nu ook op de echte site. Bezoekers vinken op de profielen blokken aan (compact stuk € 0,25, uitgebreid stuk € 0,49, minimum € 4,95 en maximum € 19,95 per rapport) en stellen zo in een winkelmandje een eigen rapport samen; het voorbeeldrapport toont de gekozen blokken volledig, met bronnen en peildatums. Betalen is nog niet actief (prototype). Hiervoor draait op de profiel-, shop- en rapportpagina's één eigen script van de site zelf; de rest van de site blijft scriptvrij en de selectie blijft in de browser van de bezoeker (zie de nieuwe methodologiesectie).",
+     "fr": "Nouvelle fonction, aucun chiffre modifié : « Rapport sur mesure » est désormais aussi sur le vrai site. Les visiteurs cochent des blocs sur les profils (pièce compacte 0,25 €, pièce détaillée 0,49 €, minimum 4,95 € et maximum 19,95 € par rapport) et composent ainsi leur propre rapport dans un panier ; le rapport d'exemple montre les blocs choisis en entier, avec sources et dates de référence. Le paiement n'est pas encore actif (prototype). Pour cela, un seul script propre au site tourne sur les pages de profil, d'achat et de rapport ; le reste du site reste sans scripts et la sélection reste dans le navigateur du visiteur (voir la nouvelle section de méthodologie).",
+     "de": "Neue Funktion, keine Zahlen geändert: „Bericht nach Maß“ steht nun auch auf der echten Seite. Besucher haken auf den Profilen Blöcke an (kompaktes Stück 0,25 €, ausführliches Stück 0,49 €, Minimum 4,95 € und Maximum 19,95 € pro Bericht) und stellen so in einem Warenkorb einen eigenen Bericht zusammen; der Beispielbericht zeigt die gewählten Blöcke vollständig, mit Quellen und Stichtagen. Bezahlen ist noch nicht aktiv (Prototyp). Dafür läuft auf den Profil-, Shop- und Berichtsseiten ein einziges eigenes Skript der Seite; der Rest der Seite bleibt skriptfrei und die Auswahl bleibt im Browser des Besuchers (siehe den neuen Methodikabschnitt).",
+     "en": "New feature, no figures changed: 'Tailored report' is now on the real site too. Visitors tick blocks on the profiles (compact item € 0.25, detailed item € 0.49, minimum € 4.95 and maximum € 19.95 per report) and build their own report in a shopping cart; the sample report shows the chosen blocks in full, with sources and reference dates. Payment is not active yet (prototype). For this, one script of the site itself runs on the profile, shop and report pages; the rest of the site remains script-free and the selection stays in the visitor's browser (see the new methodology section)."
     }
    }
   ],

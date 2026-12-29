@@ -1006,10 +1006,18 @@ def active_section(path_in_lang):
         return "citizen"
     if path_in_lang.startswith("methodologie"):
         return "methodology"
+    if path_in_lang.startswith(("rapport", "voorbeeldrapport")):
+        return "shop"
     return ""
 
 
-def layout(lang, path_in_lang, title, body, description=""):
+CART_SVG = ('<svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+            'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+            '<circle cx="9" cy="20.4" r="1.5"/><circle cx="18.6" cy="20.4" r="1.5"/>'
+            '<path d="M2.6 3.2h2.1l2.5 12.3a1.8 1.8 0 0 0 1.8 1.5h8.6a1.8 1.8 0 0 0 1.8-1.4L21.4 7H6"/></svg>')
+
+
+def layout(lang, path_in_lang, title, body, description="", shop_script=False, body_class=""):
     full = LANG_PREFIX[lang] + path_in_lang
     css = rel_href(full, "assets/style.css")
     active = active_section(path_in_lang)
@@ -1031,6 +1039,19 @@ def layout(lang, path_in_lang, title, body, description=""):
         f'<a class="lang-link{" active" if l2 == lang else ""}" '
         f'href="{rel_href(full, LANG_PREFIX[l2] + path_in_lang)}">{LANG_NAME[l2]}</a>'
         for l2 in LANGS)
+    # Winkelmandje van "Rapport op maat": het icoon staat in de navigatie
+    # van élke pagina en linkt naar de shoppagina; de teller erbij wordt
+    # door shop.js bijgewerkt op de pagina's waar dat script laadt (de
+    # profielen, de shoppagina en de rapportpagina) en blijft elders
+    # verborgen, zodat hij nooit een verkeerd aantal toont.
+    cart = (f'<a class="cart-link" href="{rel_href(full, LANG_PREFIX[lang] + "rapport.html")}" '
+            f'aria-label="{esc(t(lang, "shop_cart_label"))}" title="{esc(t(lang, "nav_shop"))}">'
+            f'{CART_SVG}<span class="cart-count" data-cart-count hidden>0</span></a>')
+    # Het enige script van de site, en alleen waar de shopfunctie het nodig
+    # heeft (zie README, "Rapport op maat", en de methodologie).
+    script_tag = (f'<script src="{rel_href(full, "assets/shop.js")}" defer></script>'
+                  if shop_script else "")
+    body_attr = f' class="{esc(body_class)}"' if body_class else ""
     mail = ("mailto:melding@watkostdepolitiek.be"
             "?subject=" + html.escape(f"Melding mogelijke fout — {title}", quote=True))
     # Mobiele robuustheid (structureel, voor alle pagina's): elke tabel krijgt
@@ -1047,11 +1068,12 @@ def layout(lang, path_in_lang, title, body, description=""):
 <meta name="description" content="{esc(description or t(lang, 'tagline'))}">
 <link rel="stylesheet" href="{css}">
 </head>
-<body>
+<body{body_attr}>
 <header class="site-header">
 <div class="wrap header-in">
 <a class="brand" href="{rel_href(full, LANG_PREFIX[lang] + 'index.html')}">WatKost<span class="brand-red">DePolitiek</span>.be</a>
 <nav class="main-nav">{nav_html}</nav>
+{cart}
 <div class="lang-switch">{switcher}</div>
 </div>
 <div class="tricolor" aria-hidden="true"></div>
@@ -1066,15 +1088,17 @@ def layout(lang, path_in_lang, title, body, description=""):
 <!-- Meldadres is een placeholder; definitief adres nog te bepalen door de gebruiker. -->
 </div>
 </footer>
+{script_tag}
 </body>
 </html>
 """
 
 
-def write_page(lang, path_in_lang, title, body, description=""):
+def write_page(lang, path_in_lang, title, body, description="", shop_script=False, body_class=""):
     out = DIST / LANG_PREFIX[lang] / path_in_lang
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(layout(lang, path_in_lang, title, body, description), encoding="utf-8")
+    out.write_text(layout(lang, path_in_lang, title, body, description,
+                          shop_script=shop_script, body_class=body_class), encoding="utf-8")
 
 
 # --------------------------------------------------------------- pakket render
@@ -1177,39 +1201,99 @@ def member_key_figure(person, gov, lang):
 
 
 # ------------------------------------------------------------------ pagina's
-def build_profile(person, lang):
+# ------------------------------------------------------- "Rapport op maat"
+# Shopfunctie (gebruiker, 29 december 2026): bezoekers vinken blokken op de
+# profielen aan en stellen zo een eigen rapport samen, met een winkelmandje
+# en een shoppagina. Prijsmodel door de gebruiker beslist: compact stuk
+# € 0,25, uitgebreid stuk € 0,49, minimum € 4,95 en maximum € 19,95 per
+# rapport. Betalen is nog niet actief (prototype; Stripe en Vercel Pro
+# komen later), maar selectie, mandje en voorbeeldrapport werken volledig.
+# Alle prijzen in centen, zodat er nergens met zwevende komma wordt
+# gerekend. De selectie leeft uitsluitend in de browser van de bezoeker
+# (localStorage, sleutel wkdp-cart-v1); er gaat niets naar een server.
+SHOP_PRICE_CENTS = {"compact": 25, "extended": 49}
+SHOP_MIN_CENTS = 495
+SHOP_MAX_CENTS = 1995
+
+
+def shop_block_size(block_key):
+    """Formaat van een profielblok: de dienstwagenblokken en de
+    belofteskaarten zijn compact (€ 0,25); pakket, kabinet, nevenmandaten,
+    stemgedrag en controverses zijn uitgebreid (€ 0,49)."""
+    if block_key == "promises" or block_key.startswith("car-"):
+        return "compact"
+    return "extended"
+
+
+def shop_pick_html(person, block_key, lang, price_cents=None):
+    """Aanvinkbalkje "In mijn rapport" boven een profielblok (of, met
+    block_key 'full', voor het volledige profiel). Het blok is
+    taal-onafhankelijk geïdentificeerd als <slug>:<blok>, zodat een
+    selectie in het Nederlands ook in het Frans, Duits of Engels herkend
+    wordt; shop.js synchroniseert de toestand met het mandje."""
+    if price_cents is None:
+        price_cents = SHOP_PRICE_CENTS[shop_block_size(block_key)]
+    size_label = (t(lang, "shop_full_profile") if block_key == "full"
+                  else t(lang, "shop_size_" + shop_block_size(block_key)))
+    return (f'<div class="shop-pick"><label><input type="checkbox" class="shop-check" '
+            f'data-shop-id="{esc(person["slug"])}:{esc(block_key)}"> '
+            f'{esc(t(lang, "shop_add"))} · {esc(size_label)} · '
+            f'{fmt_money(price_cents / 100)}</label></div>')
+
+
+def reroot_html(block_html, full, lang):
+    """Herschrijf relatieve href/src-attributen in een gerenderd blok van
+    relatief aan het profiel (politici/<slug>.html, in de taalstructuur)
+    naar relatief aan de voorbeeldrapportpagina (voorbeeldrapport.html aan
+    de taalwortel): eerst oplossen naar de sitewortel, dan opnieuw
+    relatief maken. Zo kloppen zowel de paginalinks (bv. beloftes.html)
+    als de assetpaden (bv. assets/cars/...) in alle vier de talen.
+    Absolute URL's, ankers en mailto's blijven onaangeroerd."""
+    base = posixpath.dirname(full)
+    report_dir = posixpath.dirname(LANG_PREFIX[lang] + "voorbeeldrapport.html")
+
+    def fix(m):
+        attr, url = m.group(1), m.group(2)
+        if url.startswith(("http://", "https://", "#", "mailto:", "data:")):
+            return m.group(0)
+        path, sep, frag = url.partition("#")
+        if not path:
+            return m.group(0)
+        absolute = posixpath.normpath(posixpath.join(base, path))
+        resolved = posixpath.relpath(absolute, report_dir or ".")
+        return f'{attr}="{resolved}{sep}{frag}"'
+    return re.sub(r'(href|src)="([^"]*)"', fix, block_html)
+
+
+def profile_sections(person, lang):
+    """De inhoudelijke blokken van een profiel als (block_key, titel, html)-
+    lijst, in profielvolgorde. Dezelfde blokken voeden de profielpagina én
+    de shopdata (assets/shop/<taal>/<slug>.json), zodat het
+    voorbeeldrapport exact toont wat er op het profiel staat, bronnen en
+    peildatums incluis. block_key is taal-onafhankelijk."""
     full = LANG_PREFIX[lang] + f"politici/{person['slug']}.html"
-    parts = ['<div class="profile-head">']
-    parts.append(f'<div class="profile-photo">{portrait_html(person, lang, full, "profile")}</div>')
-    parts.append('<div class="profile-title">')
-    parts.append(f"<h1>{esc(person['name'])}</h1>")
-    parts.append(f'<p class="party">{esc(person["party"])}</p>')
-    if person.get("double_hat"):
-        parts.append(f'<p class="double-hat"><span class="chip chip-dubbelpet">{esc(t(lang, "double_hat"))}</span> {esc(t(lang, "counted_once"))}</p>')
-    parts.append('<ul class="mandates">')
-    for m in person["mandates"]:
-        gov = GOV_BY_ID[m["gov"]]
-        href = rel_href(full, LANG_PREFIX[lang] + f"regeringen/{m['gov']}.html")
-        note = f'<br><span class="note">{esc(pick(m["note"], lang))}</span>' if m.get("note") else ""
-        parts.append(f'<li><a href="{href}">{esc(pick(gov["name"], lang))}</a>: {esc(pick(m["role"], lang))}{camp_chip(m, lang)}{note}</li>')
-    parts.append("</ul>")
-    parts.append("</div></div>")
-    parts.append(render_package(person, lang))
+    secs = []
+    pkg_gov = person["package"]["gov"]
+    secs.append(("package",
+                 f'{t(lang, "personal_package")} — {pick(GOV_BY_ID[pkg_gov]["name"], lang)}',
+                 render_package(person, lang)))
     cumul = render_cumul_section(person, lang)
     if cumul:
-        parts.append(cumul)
+        secs.append(("cumul", t(lang, "cumul_section"), cumul))
     votes_sec = render_votes_section(person, lang, full)
     if votes_sec:
-        parts.append(votes_sec)
+        secs.append(("votes", t(lang, "votes_section"), votes_sec))
     for m in person["mandates"]:
         sec = render_car_section(person, m["gov"], lang, full)
         if sec:
-            parts.append(sec)
+            secs.append((f"car-{m['gov']}",
+                         f'{t(lang, "car_section")} — {pick(GOV_BY_ID[m["gov"]]["name"], lang)}',
+                         sec))
     for m in person["mandates"]:
         items = person.get("cabinets", {}).get(m["gov"], [])
         if not items:
             continue
-        parts.append(f'<section class="cabinet"><h2>{esc(t(lang, "cabinet"))} — {esc(pick(GOV_BY_ID[m["gov"]]["name"], lang))}</h2>')
+        parts = [f'<section class="cabinet"><h2>{esc(t(lang, "cabinet"))} — {esc(pick(GOV_BY_ID[m["gov"]]["name"], lang))}</h2>']
         parts.append(f'<p class="note">{esc(t(lang, "kind_note"))}</p>')
         dctx = driver_context_html(person, m["gov"], lang)
         if dctx:
@@ -1217,6 +1301,10 @@ def build_profile(person, lang):
         for item in items:
             parts.append(render_item(item, lang))
         parts.append("</section>")
+        secs.append((f"cabinet-{m['gov']}",
+                     f'{t(lang, "cabinet")} — {pick(GOV_BY_ID[m["gov"]]["name"], lang)}',
+                     "\n".join(parts)))
+    parts = []
     if is_mp(person):
         # Ontwerpregel parlementslaag (gebruiker, 29 dec 2026): parlementsleden
         # zijn geen uitvoerende macht en krijgen dus GEEN persoonlijke
@@ -1243,8 +1331,9 @@ def build_profile(person, lang):
         else:
             parts.append(f'<p class="note">{esc(t(lang, "no_promises"))}</p>')
         parts.append("</section>")
+    secs.append(("promises", t(lang, "promises_section"), "\n".join(parts)))
     if person.get("controversies"):
-        parts.append(f'<section class="controversies"><h2>{esc(t(lang, "controversies_section"))}</h2>')
+        parts = [f'<section class="controversies"><h2>{esc(t(lang, "controversies_section"))}</h2>']
         parts.append(f'<p>{esc(t(lang, "controversies_intro"))}</p>')
         if lang != "nl":
             parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
@@ -1253,6 +1342,113 @@ def build_profile(person, lang):
             parts.append(md_block(case["body_md"]))
             parts.append("</article>")
         parts.append("</section>")
+        secs.append(("controversies", t(lang, "controversies_section"), "\n".join(parts)))
+    return secs
+
+
+def build_profile(person, lang, secs=None):
+    full = LANG_PREFIX[lang] + f"politici/{person['slug']}.html"
+    if secs is None:
+        secs = profile_sections(person, lang)
+    parts = ['<div class="profile-head">']
+    parts.append(f'<div class="profile-photo">{portrait_html(person, lang, full, "profile")}</div>')
+    parts.append('<div class="profile-title">')
+    parts.append(f"<h1>{esc(person['name'])}</h1>")
+    parts.append(f'<p class="party">{esc(person["party"])}</p>')
+    if person.get("double_hat"):
+        parts.append(f'<p class="double-hat"><span class="chip chip-dubbelpet">{esc(t(lang, "double_hat"))}</span> {esc(t(lang, "counted_once"))}</p>')
+    parts.append('<ul class="mandates">')
+    for m in person["mandates"]:
+        gov = GOV_BY_ID[m["gov"]]
+        href = rel_href(full, LANG_PREFIX[lang] + f"regeringen/{m['gov']}.html")
+        note = f'<br><span class="note">{esc(pick(m["note"], lang))}</span>' if m.get("note") else ""
+        parts.append(f'<li><a href="{href}">{esc(pick(gov["name"], lang))}</a>: {esc(pick(m["role"], lang))}{camp_chip(m, lang)}{note}</li>')
+    parts.append("</ul>")
+    parts.append("</div></div>")
+    # "Rapport op maat": eerst het vinkje voor het volledige profiel
+    # (prijs = de som van de blokprijzen van deze persoon), daarna per blok
+    # een eigen vinkje. shop.js houdt de toestand bij in het mandje;
+    # 'volledig profiel' en losse blokken van dezelfde persoon sluiten
+    # elkaar uit.
+    full_price = sum(SHOP_PRICE_CENTS[shop_block_size(k)] for k, _, _ in secs)
+    parts.append(shop_pick_html(person, "full", lang, full_price))
+    for key, _title, block_html in secs:
+        parts.append(shop_pick_html(person, key, lang))
+        parts.append(block_html)
+    return "\n".join(parts)
+
+
+def write_shop_person(person, lang, secs, catalog):
+    """Gegevensbestand per persoon per taal voor het voorbeeldrapport
+    (assets/shop/<taal>/<slug>.json: per blok de titel, het formaat, de
+    prijs en de volledige gerenderde inhoud, met links herschreven naar de
+    taalwortel), plus de taal-onafhankelijke catalogusregels voor het
+    mandje (assets/shop/catalog.json, één keer opgebouwd over alle talen).
+    """
+    blocks = {}
+    profile_full = LANG_PREFIX[lang] + f"politici/{person['slug']}.html"
+    for key, title, block_html in secs:
+        size = shop_block_size(key)
+        blocks[key] = {"title": title, "size": size,
+                       "price_cents": SHOP_PRICE_CENTS[size],
+                       "html": reroot_html(block_html, profile_full, lang)}
+        entry = catalog.setdefault(
+            f"{person['slug']}:{key}",
+            {"slug": person["slug"], "person": person["name"], "size": size,
+             "price_cents": SHOP_PRICE_CENTS[size], "titles": {}})
+        entry["titles"][lang] = title
+    full_price = sum(b["price_cents"] for b in blocks.values())
+    fentry = catalog.setdefault(
+        f"{person['slug']}:full",
+        {"slug": person["slug"], "person": person["name"], "size": "full",
+         "price_cents": full_price, "titles": {}})
+    fentry["titles"][lang] = t(lang, "shop_full_profile")
+    out = DIST / "assets" / "shop" / lang
+    out.mkdir(parents=True, exist_ok=True)
+    (out / f"{person['slug']}.json").write_text(
+        json.dumps({"name": person["name"], "blocks": blocks}, ensure_ascii=False),
+        encoding="utf-8")
+
+
+def build_shop_page(lang):
+    """De shoppagina (rapport.html): uitleg in drie stappen, de eerlijke
+    zin dat alles gratis op de site staat, en het mandje zelf, dat shop.js
+    vult uit de catalogus en de selectie in localStorage. Zonder script
+    toont de pagina alleen de uitleg en de melding dat het mandje
+    JavaScript nodig heeft; de betaalknop is zichtbaar maar uitgeschakeld
+    zolang betalen niet actief is."""
+    full = LANG_PREFIX[lang] + "rapport.html"
+    report_href = rel_href(full, LANG_PREFIX[lang] + "voorbeeldrapport.html")
+    parts = [f"<h1>{esc(t(lang, 'shop_title'))}</h1>"]
+    parts.append(f'<p class="intro">{esc(t(lang, "shop_intro"))}</p>')
+    parts.append('<ol class="shop-steps">')
+    for k in ("shop_step1", "shop_step2", "shop_step3"):
+        parts.append(f"<li>{esc(t(lang, k))}</li>")
+    parts.append("</ol>")
+    parts.append(f'<p class="note" data-shop-js-note>{esc(t(lang, "shop_js_required"))}</p>')
+    parts.append('<div id="cart-items"></div>')
+    parts.append('<div id="cart-totals"></div>')
+    parts.append('<div class="shop-actions no-print">'
+                 f'<button type="button" class="btn-secondary" id="cart-clear">{esc(t(lang, "shop_clear"))}</button>'
+                 f'<a class="btn-primary" href="{report_href}">{esc(t(lang, "shop_make_report"))}</a></div>')
+    parts.append(f'<div class="shop-pay"><button type="button" class="btn-pay" disabled>'
+                 f'{esc(t(lang, "shop_pay"))}</button>'
+                 f'<p class="note">{esc(t(lang, "shop_pay_inactive"))}</p></div>')
+    return "\n".join(parts)
+
+
+def build_report_page(lang):
+    """De voorbeeldrapportpagina (voorbeeldrapport.html): een schil die
+    shop.js in de browser samenstelt uit de selectie — voorblad,
+    inhoudsopgave, de gekozen blokken volledig met bronnen en peildatums,
+    en achteraan de prijsopbouw. Printbaar via de printknop."""
+    full = LANG_PREFIX[lang] + "voorbeeldrapport.html"
+    back_href = rel_href(full, LANG_PREFIX[lang] + "rapport.html")
+    parts = [f'<p class="back-link no-print"><a href="{back_href}">← {esc(t(lang, "report_back"))}</a></p>']
+    parts.append(f'<p class="note" data-shop-js-note>{esc(t(lang, "shop_js_required"))}</p>')
+    parts.append('<div id="report-root"></div>')
+    parts.append(f'<div class="shop-actions no-print"><button type="button" class="btn-primary" '
+                 f'id="report-print">{esc(t(lang, "report_print"))}</button></div>')
     return "\n".join(parts)
 
 
@@ -1685,7 +1881,294 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .pie-swatch{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px}
 @media (max-width:760px){.header-in{flex-wrap:wrap;gap:8px 14px}.main-nav{order:3;flex:1 1 100%}.lang-switch{margin-left:auto}.portrait img{width:110px;height:136px}.portrait.monogram{width:110px;height:136px;font-size:2.1rem}section.package,section.cabinet,section.car,section.cumul,section.promises,section.controversies,section.fleet,section.cumul-overview{padding:18px}h1{font-size:1.7rem}.car-info{min-width:min(240px,100%)}.profile-title{min-width:min(260px,100%)}}
 @media (max-width:480px){.big-number{font-size:1.42rem}.cards{grid-template-columns:1fr}.pie svg{width:150px;height:150px}.wrap{padding:0 14px}}
+.shop-pick{background:var(--surface);border:1.5px dashed #c7c7cc;border-radius:14px;padding:9px 16px;margin:16px 0 -4px;font-size:.92rem}
+.shop-pick label{display:flex;gap:9px;align-items:center;cursor:pointer;font-weight:600}
+.shop-pick input{width:19px;height:19px;accent-color:var(--red);flex:0 0 auto;cursor:pointer}
+.cart-link{position:relative;display:inline-flex;align-items:center;color:var(--ink);text-decoration:none;padding:7px 9px;border-radius:999px}
+.cart-link:hover{background:#ececf0}
+.cart-icon{width:21px;height:21px;display:block}
+.cart-count{position:absolute;top:-3px;right:-5px;background:var(--red);color:#fff;font-size:.68rem;font-weight:700;min-width:18px;height:18px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px}
+.cart-count[hidden]{display:none}
+.shop-steps{font-size:1.02rem;line-height:1.65}
+.cart-item{display:flex;gap:14px;align-items:center;justify-content:space-between;background:var(--surface);border-radius:16px;box-shadow:var(--shadow);padding:13px 18px;margin:10px 0}
+.cart-item-main{min-width:0}
+.cart-item-title{font-weight:700;margin:.1em 0}
+.cart-item-main .note{margin:.1em 0}
+.btn-remove{background:#ececf0;border:0;border-radius:999px;padding:7px 14px;font-size:.85rem;font-weight:600;cursor:pointer;color:var(--ink);flex:0 0 auto}
+.btn-remove:hover{background:#fbe0d5;color:#7c2d12}
+.cart-totals-box{background:var(--surface);border-radius:16px;box-shadow:var(--shadow);padding:14px 18px;margin:14px 0}
+.cart-totals-box p{display:flex;justify-content:space-between;gap:14px;margin:.3em 0}
+.cart-totals-box .note{display:block}
+.cart-grand{font-size:1.12rem;border-top:1px solid var(--line);padding-top:8px}
+.shop-actions{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+.btn-primary{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:9px 18px;border-radius:999px;font-size:.92rem;font-weight:600;border:0;cursor:pointer}
+.btn-primary:hover{background:#a50d26}
+.btn-secondary{display:inline-block;background:#ececf0;color:var(--ink);padding:9px 18px;border-radius:999px;font-size:.92rem;font-weight:600;border:0;cursor:pointer}
+.shop-pay{margin:22px 0}
+.btn-pay{background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;font-size:.95rem;font-weight:600;border:0;opacity:.45;cursor:not-allowed}
+.report-cover{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:26px;margin:18px 0}
+.report-cover h1{margin-top:0}
+.report-proto{font-weight:700;color:var(--gold)}
+.report-toc,.report-prices{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:18px 26px;margin:18px 0}
+.report-toc h2,.report-prices h2{margin-top:.2em}
+@media print{.site-header,.site-footer,.no-print,.shop-pick,.cart-link{display:none!important}body{background:#fff}main.wrap{padding-top:0}.report-cover,.report-toc,.report-prices,section.package,section.cabinet,section.car,section.cumul,section.promises,section.controversies{box-shadow:none;border:1px solid var(--line)}}
 """
+
+
+# Het enige script van de site ("Rapport op maat"). Het wordt uitsluitend
+# geladen op de profielpagina's, de shoppagina en de rapportpagina; alle
+# andere pagina's blijven scriptvrij. Het script is van de site zelf
+# (zelfde oorsprong, geen derden, geen tracking): het houdt de selectie
+# bij in de localStorage van de bezoeker, vult het winkelmandje op de
+# shoppagina en stelt het voorbeeldrapport samen uit de gegenereerde
+# shopdata (assets/shop/). De vertalingen komen uit i18n.json en worden
+# bij de bouw in het script gezet, zodat er één bron van waarheid is.
+SHOP_JS_TEMPLATE = r"""/* WatKostDePolitiek.be — "Rapport op maat".
+   Het enige script van de site; het laadt alleen op de profielpagina's,
+   de shoppagina (rapport.html) en de voorbeeldrapportpagina.
+   De selectie staat uitsluitend in de browser van de bezoeker
+   (localStorage, sleutel "wkdp-cart-v1") en gaat nooit naar een server.
+   Betalen is nog niet actief (prototype). */
+(function () {
+  "use strict";
+  var STR = /*__STRINGS__*/;
+  var LANG = document.documentElement.lang || "nl";
+  var S = STR[LANG] || STR.nl || {};
+  var MIN = 495, MAX = 1995;
+  var KEY = "wkdp-cart-v1";
+  var scriptEl = document.currentScript;
+  var ASSETS = scriptEl ? scriptEl.src.replace(/shop\.js.*$/, "") : "assets/";
+  var catalog = null;
+
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+  function loadCart() {
+    try {
+      var v = JSON.parse(localStorage.getItem(KEY) || "[]");
+      if (!Array.isArray(v)) return [];
+      var seen = {}, out = [];
+      v.forEach(function (id) {
+        if (typeof id === "string" && !seen[id]) { seen[id] = 1; out.push(id); }
+      });
+      return out;
+    } catch (e) { return []; }
+  }
+  function saveCart() {
+    try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {}
+  }
+  var cart = loadCart();
+
+  function money(cents) {
+    var neg = cents < 0; cents = Math.abs(cents);
+    var euros = Math.floor(cents / 100), rest = cents % 100;
+    var e = String(euros).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+    return (neg ? "-" : "") + "€ " + e + "," + (rest < 10 ? "0" : "") + rest;
+  }
+  function totals(ids) {
+    var sub = 0;
+    ids.forEach(function (id) {
+      var it = catalog && catalog.items[id];
+      if (it) sub += it.price_cents;
+    });
+    var total = sub, note = "";
+    if (sub > 0 && sub < MIN) { total = MIN; note = "min"; }
+    if (sub > MAX) { total = MAX; note = "max"; }
+    return { subtotal: sub, total: total, note: note };
+  }
+  function slugOf(id) { return id.split(":")[0]; }
+  function updateBadge() {
+    document.querySelectorAll("[data-cart-count]").forEach(function (el) {
+      el.textContent = String(cart.length);
+      el.hidden = cart.length === 0;
+    });
+  }
+  function syncChecks() {
+    document.querySelectorAll(".shop-check").forEach(function (cb) {
+      cb.checked = cart.indexOf(cb.getAttribute("data-shop-id")) >= 0;
+    });
+  }
+  function setItem(id, on) {
+    var slug = slugOf(id), isFull = id.slice(-5) === ":full";
+    if (on) {
+      if (isFull) {
+        cart = cart.filter(function (x) { return slugOf(x) !== slug; });
+      } else {
+        cart = cart.filter(function (x) { return x !== slug + ":full"; });
+      }
+      if (cart.indexOf(id) < 0) cart.push(id);
+    } else {
+      cart = cart.filter(function (x) { return x !== id; });
+    }
+    saveCart(); updateBadge(); syncChecks();
+  }
+  function fetchJson(url) {
+    return fetch(url).then(function (r) {
+      if (!r.ok) throw new Error(url);
+      return r.json();
+    });
+  }
+  function hideJsNote() {
+    var note = document.querySelector("[data-shop-js-note]");
+    if (note) note.hidden = true;
+  }
+
+  /* Profielpagina's: de vinkjes bij de blokken. */
+  if (document.querySelector(".shop-check")) {
+    syncChecks();
+    document.querySelectorAll(".shop-check").forEach(function (cb) {
+      cb.addEventListener("change", function () {
+        setItem(cb.getAttribute("data-shop-id"), cb.checked);
+      });
+    });
+  }
+  updateBadge();
+
+  /* Shoppagina: het mandje. */
+  var cartItems = document.getElementById("cart-items");
+  if (cartItems) {
+    hideJsNote();
+    fetchJson(ASSETS + "shop/catalog.json").then(function (cat) {
+      catalog = cat; MIN = cat.min_cents; MAX = cat.max_cents;
+      renderCart();
+    }).catch(function () {});
+    var clearBtn = document.getElementById("cart-clear");
+    if (clearBtn) clearBtn.addEventListener("click", function () {
+      cart = []; saveCart(); updateBadge(); renderCart();
+    });
+  }
+  function sizeLabel(it) {
+    if (it.size === "full") return S.shop_full_profile;
+    return it.size === "compact" ? S.shop_size_compact : S.shop_size_extended;
+  }
+  function renderCart() {
+    if (!catalog || !cartItems) return;
+    var totalsEl = document.getElementById("cart-totals");
+    cartItems.innerHTML = "";
+    if (cart.length === 0) {
+      var p = document.createElement("p");
+      p.className = "note"; p.textContent = S.shop_empty;
+      cartItems.appendChild(p);
+      if (totalsEl) totalsEl.innerHTML = "";
+      return;
+    }
+    cart.forEach(function (id) {
+      var it = catalog.items[id]; if (!it) return;
+      var row = document.createElement("div"); row.className = "cart-item";
+      var main = document.createElement("div"); main.className = "cart-item-main";
+      var title = document.createElement("p"); title.className = "cart-item-title";
+      title.textContent = it.person + " — " + (it.titles[LANG] || it.titles.nl || "");
+      var sub = document.createElement("p"); sub.className = "note";
+      sub.textContent = sizeLabel(it) + " · " + money(it.price_cents);
+      main.appendChild(title); main.appendChild(sub);
+      var btn = document.createElement("button");
+      btn.type = "button"; btn.className = "btn-remove"; btn.textContent = S.shop_remove;
+      btn.addEventListener("click", function () {
+        cart = cart.filter(function (x) { return x !== id; });
+        saveCart(); updateBadge(); renderCart();
+      });
+      row.appendChild(main); row.appendChild(btn);
+      cartItems.appendChild(row);
+    });
+    var tt = totals(cart);
+    var h = '<div class="cart-totals-box">'
+      + '<p><span>' + esc(S.shop_subtotal) + "</span><strong>" + money(tt.subtotal) + "</strong></p>";
+    if (tt.note === "min") h += '<p class="note">' + esc(S.shop_min_note) + "</p>";
+    if (tt.note === "max") h += '<p class="note">' + esc(S.shop_max_note) + "</p>";
+    h += '<p class="cart-grand"><span>' + esc(S.shop_total) + "</span><strong>"
+      + money(tt.total) + "</strong></p></div>";
+    if (totalsEl) totalsEl.innerHTML = h;
+  }
+
+  /* Voorbeeldrapportpagina: het rapport uit de selectie samenstellen. */
+  var reportRoot = document.getElementById("report-root");
+  if (reportRoot) {
+    hideJsNote();
+    var printBtn = document.getElementById("report-print");
+    if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
+    fetchJson(ASSETS + "shop/catalog.json").then(function (cat) {
+      catalog = cat; MIN = cat.min_cents; MAX = cat.max_cents;
+      if (cart.length === 0) {
+        reportRoot.innerHTML = '<p class="note">' + esc(S.report_empty) + "</p>";
+        return null;
+      }
+      var slugs = [];
+      cart.forEach(function (id) {
+        var s = slugOf(id);
+        if (slugs.indexOf(s) < 0) slugs.push(s);
+      });
+      var files = {};
+      return Promise.all(slugs.map(function (s) {
+        return fetchJson(ASSETS + "shop/" + LANG + "/" + s + ".json")
+          .then(function (d) { files[s] = d; });
+      })).then(function () { renderReport(files); });
+    }).catch(function () {
+      reportRoot.innerHTML = '<p class="note">' + esc(S.report_empty) + "</p>";
+    });
+  }
+  function renderReport(files) {
+    var chosen = [];
+    cart.forEach(function (id) {
+      var slug = slugOf(id), data = files[slug];
+      if (!data) return;
+      if (id.slice(-5) === ":full") {
+        Object.keys(data.blocks).forEach(function (key) {
+          var b = data.blocks[key];
+          chosen.push({ person: data.name, title: b.title, html: b.html });
+        });
+      } else {
+        var b = data.blocks[id.slice(slug.length + 1)];
+        if (b) chosen.push({ person: data.name, title: b.title, html: b.html });
+      }
+    });
+    var locales = { nl: "nl-BE", fr: "fr-BE", de: "de-BE", en: "en-GB" };
+    var dateStr = new Date().toLocaleDateString(locales[LANG] || "nl-BE");
+    var h = '<div class="report-cover"><h1>' + esc(S.nav_shop) + "</h1>"
+      + '<p class="report-proto">' + esc(S.report_prototype) + "</p>"
+      + "<p>" + esc(S.report_generated) + ": " + esc(dateStr) + "</p></div>";
+    h += '<section class="report-toc"><h2>' + esc(S.report_toc) + "</h2><ol>";
+    chosen.forEach(function (c) {
+      h += "<li>" + esc(c.person) + " — " + esc(c.title) + "</li>";
+    });
+    h += "</ol></section>";
+    chosen.forEach(function (c) {
+      h += '<section class="report-block"><h2>' + esc(c.person) + " — "
+        + esc(c.title) + "</h2>" + c.html + "</section>";
+    });
+    var tt = totals(cart);
+    h += '<section class="report-prices"><h2>' + esc(S.report_prices) + "</h2><table><tbody>";
+    cart.forEach(function (id) {
+      var it = catalog.items[id]; if (!it) return;
+      h += "<tr><td>" + esc(it.person) + " — " + esc(it.titles[LANG] || it.titles.nl || "")
+        + "</td><td class='num'>" + money(it.price_cents) + "</td></tr>";
+    });
+    h += "<tr><td>" + esc(S.shop_subtotal) + "</td><td class='num'>" + money(tt.subtotal) + "</td></tr>";
+    if (tt.note === "min") h += '<tr><td colspan="2" class="note">' + esc(S.shop_min_note) + "</td></tr>";
+    if (tt.note === "max") h += '<tr><td colspan="2" class="note">' + esc(S.shop_max_note) + "</td></tr>";
+    h += '<tr class="sum"><td>' + esc(S.shop_total) + "</td><td class='num'>" + money(tt.total) + "</td></tr>";
+    h += "</tbody></table></section>";
+    reportRoot.innerHTML = h;
+    reportRoot.querySelectorAll("table").forEach(function (tbl) {
+      var wrap = document.createElement("div");
+      wrap.className = "table-scroll";
+      tbl.parentNode.insertBefore(wrap, tbl);
+      wrap.appendChild(tbl);
+    });
+  }
+})();
+"""
+
+
+def shop_js_text():
+    """shop.js met de vertalingen uit i18n.json erin gezet (één bron)."""
+    keys = ["nav_shop", "shop_empty", "shop_subtotal", "shop_total",
+            "shop_min_note", "shop_max_note", "shop_remove",
+            "shop_size_compact", "shop_size_extended", "shop_full_profile",
+            "report_toc", "report_prices", "report_prototype",
+            "report_empty", "report_generated"]
+    strings = {lang: {k: I18N[lang][k] for k in keys} for lang in LANGS}
+    return SHOP_JS_TEMPLATE.replace("/*__STRINGS__*/",
+                                    json.dumps(strings, ensure_ascii=False))
 
 
 def main():
@@ -1702,12 +2185,17 @@ def main():
                 dest = DIST / "assets" / f.relative_to(src_assets)
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(f, dest)
+    catalog = {}
     for lang in LANGS:
         write_page(lang, "index.html", t(lang, "nav_home"), build_home(lang))
         write_page(lang, "totaaloverzicht.html", t(lang, "totals_title"), build_totals(lang))
         write_page(lang, "burgerkant.html", t(lang, "citizen_title"), build_citizen(lang))
         write_page(lang, "beloftes.html", t(lang, "nav_promises"), build_promises(lang))
         write_page(lang, "methodologie.html", t(lang, "methodology_title"), build_methodology(lang))
+        write_page(lang, "rapport.html", t(lang, "shop_title"), build_shop_page(lang),
+                   shop_script=True)
+        write_page(lang, "voorbeeldrapport.html", t(lang, "shop_title"), build_report_page(lang),
+                   shop_script=True, body_class="report-page")
         for gov in GOVS:
             write_page(lang, f"regeringen/{gov['id']}.html", pick(gov["full_name"], lang),
                        build_government(gov, lang))
@@ -1719,10 +2207,18 @@ def main():
                                f"{g['party']} — {pick(gov['name'], lang)}",
                                build_party_page(gov, g, lang))
         for person in PEOPLE:
+            secs = profile_sections(person, lang)
             write_page(lang, f"politici/{person['slug']}.html", person["name"],
-                       build_profile(person, lang))
+                       build_profile(person, lang, secs), shop_script=True)
+            write_shop_person(person, lang, secs, catalog)
+    # Shopdata en het enige script van de site wegschrijven.
+    (DIST / "assets" / "shop" / "catalog.json").write_text(
+        json.dumps({"min_cents": SHOP_MIN_CENTS, "max_cents": SHOP_MAX_CENTS,
+                    "items": catalog}, ensure_ascii=False), encoding="utf-8")
+    (DIST / "assets" / "shop.js").write_text(shop_js_text(), encoding="utf-8")
     print(f"Klaar: {len(PEOPLE)} personen, {sum(len(p['mandates']) for p in PEOPLE)} mandaten, "
-          f"{len(PROMISES)} beloftes, {len(CONTROVERSIES)} controverses, talen: {', '.join(LANGS)}")
+          f"{len(PROMISES)} beloftes, {len(CONTROVERSIES)} controverses, talen: {', '.join(LANGS)}, "
+          f"shop: {len(catalog)} catalogusregels")
 
 
 if __name__ == "__main__":

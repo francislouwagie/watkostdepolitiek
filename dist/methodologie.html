@@ -12,6 +12,7 @@
 <div class="wrap header-in">
 <a class="brand" href="index.html">WatKost<span class="brand-red">DePolitiek</span>.be</a>
 <nav class="main-nav"><a class="nav-link" href="index.html">Start</a><a class="nav-link" href="regeringen/federaal.html">Regeringen</a><a class="nav-link" href="regeringen/kamer.html">Kamer</a><a class="nav-link" href="regeringen/vlaamsparlement.html">Vlaams Parlement</a><a class="nav-link" href="totaaloverzicht.html">Totaaloverzicht</a><a class="nav-link" href="beloftes.html">Beloftes</a><a class="nav-link" href="burgerkant.html">De burgerkant</a><a class="nav-link active" href="methodologie.html">Methodologie</a></nav>
+<a class="cart-link" href="rapport.html" aria-label="Winkelmandje: je rapport op maat" title="Rapport op maat"><svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20.4" r="1.5"/><circle cx="18.6" cy="20.4" r="1.5"/><path d="M2.6 3.2h2.1l2.5 12.3a1.8 1.8 0 0 0 1.8 1.5h8.6a1.8 1.8 0 0 0 1.8-1.4L21.4 7H6"/></svg><span class="cart-count" data-cart-count hidden>0</span></a>
 <div class="lang-switch"><a class="lang-link active" href="methodologie.html">NL</a><a class="lang-link" href="fr/methodologie.html">FR</a><a class="lang-link" href="de/methodologie.html">DE</a><a class="lang-link" href="en/methodologie.html">EN</a></div>
 </div>
 <div class="tricolor" aria-hidden="true"></div>
@@ -47,6 +48,10 @@
 <p>De werkelijke uitvoeringskost per minister is vandaag voor 0 van de 50 mandaten dubbel gestaafd; begrotingscijfers zijn ondergrenzen. De wedden van de Vlaamse, Waalse en Franse Gemeenschapsregering zijn niet publiek, omdat ze in niet-gepubliceerde circulaires staan of niet met twee overeenstemmende bronnen te staven zijn. Voor de ontbrekende kabinetscijfers lopen openbaarheidsverzoeken (Franse Gemeenschap en Wallonië, verstuurd op 29 december 2026, antwoordtermijn 30 dagen). De parlementen, de partijfinanciering, het koningshuis en de lokale mandatarissen zijn nog niet in kaart gebracht.</p>
 <p>Peildatum van alle cijfers op deze site: 29 december 2026, tenzij bij het cijfer zelf een andere datum staat.</p>
 </section>
+<section><h2>Rapport op maat: één script, bewust afgebakend</h2>
+<p>Bezoekers kunnen op de profielen blokken aanvinken en daar een eigen rapport van samenstellen (&#x27;Rapport op maat&#x27;). Daarvoor draait op de profielpagina&#x27;s, de shoppagina en de rapportpagina één eigen script van deze site zelf (assets/shop.js). Alle andere pagina&#x27;s blijven volledig scriptvrij, er worden geen scripts van derden geladen en er vindt geen tracking plaats; de beveiligingsregels van de site laten daarom alleen scripts van de eigen oorsprong toe.</p>
+<p>De selectie wordt uitsluitend in de browser van de bezoeker bewaard (localStorage) en wordt niet naar een server gestuurd. De prijzen zijn door ons vastgelegd: € 0,25 voor een compact stuk, € 0,49 voor een uitgebreid stuk, met een minimum van € 4,95 en een maximum van € 19,95 per rapport. Betalen is nog niet actief; het voorbeeldrapport is een prototype zonder betaling. Alle inhoud van een rapport staat ook gratis op de site; het rapport bundelt alleen wat de bezoeker zelf kiest, met dezelfde bronnen en peildatums.</p>
+</section>
 <section><h2>Versielogboek</h2><div class="table-scroll"><table>
 <tr><td>1.0</td><td>2026-12-28</td><td>Eerste versie van de methodologie: tweebronnenregel, stavingslabels, letterlijke beloftes, statussen alleen op officiële documenten, zichtbare correcties.</td></tr>
 <tr><td>1.1</td><td>2026-12-29</td><td>Tegenstrijdigheidsregel toegevoegd: bij tegenstrijdige aangeleverde gegevens publiceren wij alle varianten naast elkaar met een cursieve nota en bronvermelding; wij kiezen nooit en middelen nooit.</td></tr>
@@ -55,6 +60,7 @@
 <tr><td>1.4</td><td>2026-12-29</td><td>Vervolg correctieronde: statusemoji bij de beloftes (👍🏻 uitgevoerd, 👎🏻 niet uitgevoerd of niet nagekomen, ⏳ nog geen vastgestelde uitkomst; automatisch afgeleid van het gestaafde statuslabel, geen redactieoordeel), een tweede, zwaardere belofte voor premier De Wever (de belastingdrukregel uit het federaal regeerakkoord, p. 8), en de info-&#x27;i&#x27; bij de kerncijfers verplaatst naar de rechterbovenhoek van de cijferkaart met een rechts verankerd paneel dat ook op smalle telefoons (360-390 px) volledig binnen het scherm blijft.</td></tr>
 <tr><td>1.5</td><td>2026-12-29</td><td>Datalaag Stemgedrag toegevoegd: naamstemmingen van de Kamer (PLEN 030, 072 en 079; 17 stemmingen) en eindstemmingen van het Vlaams Parlement (2 december 2026, stukken 1033, 1038 en 1044), per lid met bron, nageteld tegen de officiële uitslagen. Dekkingsverklaring en gaten (onder meer PLEN 151 en stuk 983) staan op de assembleepagina&#x27;s en in dataset-stemgedrag.md.</td></tr>
 <tr><td>1.6</td><td>2026-12-29</td><td>Indeling van de parlementen gewijzigd, geen cijfers: de assembleepagina&#x27;s van de Kamer en het Vlaams Parlement tonen nu per partij een knop met partijnaam, aantal zetels, kamp (meerderheid of oppositie) en het partijtotaal. Dat totaal is de som van de persoonlijke pakketten van alle leden van die partij in die assemblee (aantal zetels × € 147.958,15) en de partijtotalen tellen per assemblee exact op tot het assembleetotaal dat al op de site stond (Kamer € 22.193.722,50; Vlaams Parlement € 18.346.810,60). De leden staan per partij op een eigen partijpagina, alfabetisch op familienaam; onafhankelijke leden staan samen op een eigen pagina.</td></tr>
+<tr><td>1.7</td><td>2026-12-29</td><td>Nieuwe functie, geen cijfers gewijzigd: &#x27;Rapport op maat&#x27; staat nu ook op de echte site. Bezoekers vinken op de profielen blokken aan (compact stuk € 0,25, uitgebreid stuk € 0,49, minimum € 4,95 en maximum € 19,95 per rapport) en stellen zo in een winkelmandje een eigen rapport samen; het voorbeeldrapport toont de gekozen blokken volledig, met bronnen en peildatums. Betalen is nog niet actief (prototype). Hiervoor draait op de profiel-, shop- en rapportpagina&#x27;s één eigen script van de site zelf; de rest van de site blijft scriptvrij en de selectie blijft in de browser van de bezoeker (zie de nieuwe methodologiesectie).</td></tr>
 </table></div></section>
 </main>
 <footer class="site-footer">
@@ -64,5 +70,6 @@
 <!-- Meldadres is een placeholder; definitief adres nog te bepalen door de gebruiker. -->
 </div>
 </footer>
+
 </body>
 </html>

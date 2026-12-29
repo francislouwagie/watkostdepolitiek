@@ -162,6 +162,9 @@ PAGES = load_json("pages.json")
 METHOD = load_json("methodology.json")
 DIENSTWAGEN = load_json("dienstwagen.json")
 CAR_RECORDS = DIENSTWAGEN["records"]
+NEVENMANDATEN = load_json("nevenmandaten.json")
+CUMUL_RECORDS = NEVENMANDATEN["records"]
+CUMUL_OVERVIEW = NEVENMANDATEN["overview"]
 
 PEOPLE = []
 for f in sorted(DATA.glob("people-*.json")):
@@ -452,6 +455,134 @@ def render_car_section(person, gov_id, lang, full):
     return "\n".join(parts)
 
 
+# ------------------------------------------------------- nevenmandatenlaag
+def cumul_status_chip(row, rec, lang):
+    """De drie statuslabels uit deel 5 van de dataset, plus de door deel 5
+    zelf voorgeschreven stand-aanduiding voor niet-bevestigde mandaten."""
+    st = row["status"]
+    if st == "actief":
+        return f'<span class="chip chip-cumul-actief">{esc(t(lang, "cumul_status_active"))}</span>'
+    if st == "titelvoerend":
+        return f'<span class="chip chip-cumul-titel">{esc(t(lang, "cumul_status_title"))}</span>'
+    if st == "beeindigd":
+        if row.get("end"):
+            lbl = f'{t(lang, "cumul_status_ended_on")} {row["end"]}'
+        else:
+            lbl = t(lang, "cumul_status_ended")
+        return f'<span class="chip chip-cumul-einde">{esc(lbl)}</span>'
+    m = re.search(r"stand\s+(\d{4})", row["status_text"], flags=re.I)
+    year = m.group(1) if m else str(rec["ref_year"])
+    return (f'<span class="chip chip-cumul-stand">'
+            f'{esc(t(lang, "cumul_status_stand").format(year=year))}</span>')
+
+
+def cumul_sources_cell(row, lang):
+    parts = []
+    ver = row.get("verification")
+    if ver == "een-bron":
+        if row.get("single") == "aangifte":
+            parts.append(f'<span class="chip chip-cumul-single">{esc(t(lang, "cumul_single_source"))}</span>')
+        else:
+            parts.append(f'<span class="chip chip-cumul-single">{esc(t(lang, "label_een-bron"))}</span>')
+    elif ver == "gemengd":
+        parts.append(f'<span class="chip chip-gemengd">{esc(t(lang, "label_gemengd"))}</span>')
+    links = " · ".join(
+        f'<a href="{esc(s["url"])}" rel="noopener">{esc(s["label"])}</a>'
+        for s in row.get("sources", []))
+    if links:
+        parts.append(links)
+    return "<br>".join(parts)
+
+
+def render_cumul_section(person, lang):
+    """Vast blok 'Nevenmandaten' onder het kostblok (deel 5 van de dataset):
+    verplichte kopregel, tijdskloof-waarschuwing, één regel per mandaat,
+    geen optelling van bedragen of vorken."""
+    rec = CUMUL_RECORDS.get(person["slug"])
+    if not rec or not rec.get("matched"):
+        return ""
+    parts = [f'<section class="cumul"><h2>{esc(t(lang, "cumul_section"))}</h2>']
+    if lang != "nl":
+        parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
+    parts.append(f'<p class="cumul-head">{esc(rec["header"])}</p>')
+    parts.append(f'<div class="cumul-warning"><p>{esc(t(lang, "cumul_timegap"))}</p></div>')
+    if rec.get("gap") == "429":
+        parts.append(f'<p class="cumul-gap"><span class="chip chip-gat">{esc(t(lang, "label_gat"))}</span> '
+                     f'{esc(t(lang, "cumul_gap_429"))}</p>')
+    elif rec.get("gap") == "geen-aangifte-2024":
+        parts.append(f'<p class="cumul-gap">{esc(t(lang, "cumul_gap_none"))}</p>')
+    if rec.get("intro_note"):
+        parts.append(f'<p class="note">{esc(rec["intro_note"])}</p>')
+    for para in rec.get("intro", []):
+        parts.append(f'<p class="note">{esc(para)}</p>')
+    if rec.get("closing"):
+        parts.append(f'<p class="cumul-closing">{esc(rec["closing"])}</p>')
+    head = "".join(f"<th>{esc(t(lang, k))}</th>" for k in
+                   ("cumul_col_org", "cumul_col_role", "cumul_col_paid",
+                    "cumul_col_amount", "cumul_col_period", "cumul_col_status",
+                    "cumul_col_sources"))
+    trs = []
+    for row in rec["rows"]:
+        paid_word = {"ja": t(lang, "cumul_paid_yes"), "nee": t(lang, "cumul_paid_no"),
+                     "onbekend": t(lang, "cumul_paid_unknown"),
+                     "betwist": t(lang, "cumul_paid_disputed")}[row["paid"]]
+        paid_cell = f"<strong>{esc(paid_word)}</strong>"
+        if row["paid_raw"].lower() not in ("ja", "nee", "onbekend", "betwist", "—", "-"):
+            paid_cell += f'<br><span class="note">{esc(row["paid_raw"])}</span>'
+        amount = row.get("amount") or row.get("amount_raw") or "—"
+        status_cell = (cumul_status_chip(row, rec, lang)
+                       + f'<br><span class="note">{esc(row["status_text"])}</span>')
+        trs.append("<tr>"
+                   f"<td>{esc(row['org'])}</td>"
+                   f"<td>{esc(row['role'])}</td>"
+                   f"<td>{paid_cell}</td>"
+                   f"<td>{esc(amount)}</td>"
+                   f"<td>{esc(row['period'])}</td>"
+                   f"<td>{status_cell}</td>"
+                   f"<td>{cumul_sources_cell(row, lang)}</td>"
+                   "</tr>")
+    parts.append(f"<table class='cumul-table'><thead><tr>{head}</tr></thead>"
+                 f"<tbody>{''.join(trs)}</tbody></table>")
+    for row in rec["rows"]:
+        if row.get("note"):
+            parts.append(f'<p class="note"><em>{esc(row["org"])} — {esc(row["note"])}</em></p>')
+    for note in rec.get("notes", []):
+        parts.append(f'<p class="note">{esc(note)}</p>')
+    parts.append(f'<p class="note">{esc(t(lang, "cumul_no_total"))}</p>')
+    if rec.get("cumuleo_url"):
+        parts.append(f'<ul class="sources"><li><a href="{esc(rec["cumuleo_url"])}" rel="noopener">'
+                     f'{esc(t(lang, "cumul_cumuleo_profile"))}</a></li></ul>')
+    parts.append("</section>")
+    return "\n".join(parts)
+
+
+def render_cumul_overview(lang):
+    """Overzichtsblok bij de regeringen (totaaloverzicht): de tellingen uit
+    deel 2 van de dataset, wat er vandaag nog doorloopt, de tien
+    tegenstrijdigheden naast elkaar en de openstaande gaten."""
+    ov = CUMUL_OVERVIEW
+    parts = [f'<section class="cumul-overview"><h2>{esc(pick(ov["title"], lang))}</h2>']
+    parts.append(f'<p>{esc(pick(ov["intro"], lang))}</p>')
+    parts.append('<div class="cards">')
+    for c in ov["counts"]:
+        parts.append(f'<article class="card highlight"><p class="big-number">{c["n"]} / 46</p>'
+                     f'<p>{esc(pick(c["label"], lang))}</p>'
+                     f'<p class="note">{esc(c["names"])}</p></article>')
+    parts.append("</div>")
+    parts.append(f'<h3>{esc(t(lang, "cumul_still_active_title"))}</h3>'
+                 f'<p>{esc(pick(ov["still_active"], lang))}</p>')
+    parts.append(f'<h3>{esc(t(lang, "cumul_contradictions_title"))}</h3>')
+    if lang != "nl":
+        parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
+    for c in ov["contradictions"]:
+        parts.append(f'<p class="note"><em><strong>{esc(c["title"])}:</strong> {esc(c["text"])}</em></p>')
+    parts.append(f'<h3>{esc(t(lang, "cumul_gaps_title"))}</h3><ul>')
+    for g in ov["gaps"]:
+        parts.append(f"<li>{esc(g)}</li>")
+    parts.append("</ul></section>")
+    return "\n".join(parts)
+
+
 def driver_context_html(person, gov_id, lang):
     """Vaste contextzin bij het kabinet: de chauffeur zit in de
     kabinetsloonkost (geen eigen kostenlijn, geen dubbele telling)."""
@@ -682,6 +813,9 @@ def build_profile(person, lang):
         parts.append(f'<li><a href="{href}">{esc(pick(gov["name"], lang))}</a>: {esc(pick(m["role"], lang))}{camp_chip(m, lang)}{note}</li>')
     parts.append("</ul>")
     parts.append(render_package(person, lang))
+    cumul = render_cumul_section(person, lang)
+    if cumul:
+        parts.append(cumul)
     for m in person["mandates"]:
         sec = render_car_section(person, m["gov"], lang, full)
         if sec:
@@ -841,6 +975,7 @@ def build_totals(lang):
                     "en": "for Flanders, Wallonia and the French Community only the sourced flat-rate part counts; the salaries are not public. Brussels is a theoretical maximum. The federal cabinets cannot be added up and are missing from the cabinets column."}[lang] + "</p>")
     parts.append(f'<p>{esc(pick(tot["pct_note"], lang))}</p>')
     parts.append(f'<div class="scope-note"><p><em>{esc(pick(tot["scope_note"], lang))}</em></p></div>')
+    parts.append(render_cumul_overview(lang))
     return "\n".join(parts)
 
 
@@ -989,6 +1124,18 @@ blockquote{border-left:3px solid var(--accent);margin:12px 0;padding:4px 14px;ba
 .compare-main{flex:1;min-width:240px}
 .compare-head{margin:.1em 0 .3em}
 .driver-context{border-left:3px solid var(--accent);padding-left:10px}
+.cumul-head{font-size:.95rem;border-left:3px solid var(--accent);padding-left:10px}
+.cumul-warning{background:var(--gold-bg);border:1px solid var(--gold);border-radius:6px;padding:8px 14px;margin:12px 0}
+.cumul-warning p{margin:.2em 0}
+.cumul-gap{border:1px dashed #999;border-radius:6px;padding:8px 14px;background:#fafafa}
+.cumul-closing{font-weight:bold}
+.cumul-table{font-size:.88rem}
+.chip-cumul-actief{background:#dcefe0;color:#14532d}
+.chip-cumul-titel{background:#fdf0d5;color:#7c4a03}
+.chip-cumul-einde{background:#e5e5e5;color:#444}
+.chip-cumul-stand{background:#fff;border:1px solid #bbb;color:#555}
+.chip-cumul-single{background:#e5e5e5;color:#444}
+.cumul-overview{margin-top:36px}
 .chips-inline .chip{vertical-align:middle}
 .double-hat{background:#fdf3f3;border:1px solid #e5c5c5;border-radius:6px;padding:8px 12px}
 @media (max-width:600px){.lang-switch{float:none;display:block;margin-top:6px}}

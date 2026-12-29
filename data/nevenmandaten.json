@@ -1,0 +1,4281 @@
+{
+ "checked_date": "29 december 2026",
+ "overview": {
+  "contradictions": [
+   {
+    "text": "verklaring 2023 = vork € 59.400–118.798; verklaring 2024 = \"afgerond op € 200.000\". Geen verklaring in de bronnen gevonden.",
+    "title": "Prévot / partijvoorzitterschap Les Engagés"
+   },
+   {
+    "text": "Brusselse verklaring 2024 = onbezoldigd; federale verklaring 2024 = € 7.793,82; verklaring 2025 = € 2.597,94 (\"exonérée\"). Ook haar advocatenberoep (Strelia) verschilt per verklaring van bezoldigingsstatus en presentatie.",
+    "title": "Simonet / PFWB-parlementslidmaatschap"
+   },
+   {
+    "text": "federale aangifte = \"lid gemeenteraad\", vork € 1–6.129; Waalse aangifte = \"bourgmestre empêché\", exact € 936,32.",
+    "title": "Dolimont / Ham-sur-Heure-Nalinnes"
+   },
+   {
+    "text": "federale aangifte eindigt het burgemeesterschap op 15 jul 2024 met een vork; de Waalse aangifte vermeldt nog een burgemeestersbedrag van € 35.194,77 zonder datum. UVCW: federaal bezoldigd, Waals onbezoldigd.",
+    "title": "Galant / Jurbise en UVCW"
+   },
+   {
+    "text": "aangifte geeft einde 5 dec 2024; Wikipedia en de Senaatsfiche vermelden het raadslidmaatschap als doorlopend.",
+    "title": "Weyts / gemeenteraad Beersel"
+   },
+   {
+    "text": "aangifte zonder einddatum; Wikipedia vermeldt einde september 2024.",
+    "title": "Bihet / UVCW"
+   },
+   {
+    "text": "verklaring 2023 = bezoldigd (vork € 12.262–61.301); verklaring 2024 = onbezoldigd.",
+    "title": "Van den Brandt / VGC-collegevoorzitterschap"
+   },
+   {
+    "text": "aangifte geeft einde 25 jun 2024; Wikipedia vermeldt \"2019–heden\". Zijn Ukkelse schepenbedrag (€ 31.275,06) staat in een andere Cumuleo-tabel dan zijn eigen profieltabel (weergave-artefact, genoteerd zoals gevonden).",
+    "title": "De Smedt / fractiesecretaris Kamer"
+   },
+   {
+    "text": "Wikipedia vermeldt een bestuurders-/directeursfunctie bij beMedTech (2021–2023) die in geen enkele Cumuleo-verklaring voorkomt; ook zijn Cochlear-titel verschilt tussen aangifte en biografie.",
+    "title": "Beenders / beMedTech"
+   },
+   {
+    "text": "de ministerswedde van de DG-regering (€ 211.320,57) komt niet voor in zijn verklaring 2024; de exacte bedragen in de verklaring hangen aan het parlementaire mandaat. Niet verrekend.",
+    "title": "Freches / DG-wedde"
+   }
+  ],
+  "counts": [
+   {
+    "label": {
+     "de": "von 46 haben mindestens ein besoldetes Nebenmandat in ihrer jüngsten Erklärung",
+     "en": "of the 46 have at least one paid secondary mandate in their most recent declaration",
+     "fr": "sur 46 ont au moins un mandat accessoire rémunéré dans leur déclaration la plus récente",
+     "nl": "van de 46 hebben minstens één bezoldigd nevenmandaat in hun meest recente aangifte"
+    },
+    "n": 30,
+    "names": "De Wever, Clarinval, Prévot, Francken, Van Bossuyt, Quintin, Simonet, Bihet, Crucke, Matz, Verlinden (federaal); Diependaele, Weyts, Demir, Van Achter (Vlaams); Dolimont, Desquesnes, Jeholet, Galant, Lescrenier, Dalcq, Degryse, Glatigny (Waals/Franse Gemeenschap); Dilliès, Laaouej, De Smedt, Henry, Lalieux (Brussel); Franssen, Freches (Duitstalig)"
+   },
+   {
+    "label": {
+     "de": "von 46 haben nachweislich kein besoldetes Nebenmandat im Referenzjahr",
+     "en": "of the 46 demonstrably have no paid secondary mandate in the reference year",
+     "fr": "sur 46 n'ont, de manière établie, aucun mandat accessoire rémunéré dans l'année de référence",
+     "nl": "van de 46 hebben vastgesteld geen bezoldigd nevenmandaat in het referentiejaar"
+    },
+    "n": 5,
+    "names": "Brouns (Vlaams), Van den Brandt en Persoons (Brussel), Paasch en Klinkenberg (Duitstalig)"
+   },
+   {
+    "label": {
+     "de": "von 46 sind nicht feststellbar: Die Erklärungstabelle konnte nicht vollständig abgerufen werden, ihre Beträge und Spannen sind daher als Lücke vermerkt und nirgends geraten",
+     "en": "of the 46 cannot be established: the declaration table could not be retrieved in full, so their amounts and ranges are recorded as a gap and have not been guessed anywhere",
+     "fr": "sur 46 ne peuvent pas être établis: le tableau de déclaration n'a pas pu être récupéré complètement, leurs montants et fourchettes sont donc notés comme lacune et n'ont été devinés nulle part",
+     "nl": "van de 46 zijn niet vast te stellen: de aangiftetabel kon niet volledig worden opgehaald, dus hun bedragen en vorken staan als gat genoteerd en zijn nergens geraden"
+    },
+    "n": 11,
+    "names": "Jambon, Vandenbroucke, Van Peteghem, Beenders (federaal); Depraetere, Crevits, Gennez, De Ridder (Vlaams); Coppieters, Neven (Waals); Hublet (Brussel)"
+   }
+  ],
+  "gaps": [
+   "Volledige aangiftetabellen van Jambon, Vandenbroucke, Van Peteghem, Depraetere, Crevits, Gennez, De Ridder, Coppieters, Neven, Hublet (10 personen) — bedragen, vorken, einddatums en eventuele overtredingsvermeldingen ontbreken nu.",
+   "Voor Quintin (Lojega) en Bihet (IILE) ontbreekt een onafhankelijke bestuurslijst van de organisatie zelf; de functies steunen nu op aangifte + zwakkere tweede bron.",
+   "Of een verhinderd/titelvoerend burgemeester tijdens de verhindering een (verminderde) wedde ontvangt, is nergens dubbel gestaafd; de aangiftevorken betreffen het referentiejaar 2024, toen de meesten het ambt nog (deels) uitoefenden.",
+   "Dilliès heeft nog geen verklaring over 2025 in de geraadpleegde bronnen; zijn einddatum als burgemeester steunt op pers."
+  ],
+  "intro": {
+   "de": "Minister und Staatssekretäre müssen alle ihre Mandate, Ämter und Berufe beim Rechnungshof angeben, auch unbesoldete und private. Diese Mandatslisten sind öffentlich. Unten steht, was diese Erklärungen über die 46 Regierungsmitglieder zeigen. Achtung, Zeitlücke: Das jüngste Referenzjahr ist 2024, vor den heutigen Regierungen; die meisten besoldeten Nebenmandate endeten beim Amtsantritt als Minister. Die Beträge und Spannen werden bewusst nicht addiert: Die meisten Nebenmandate sind nur als Spanne veröffentlicht, eine Summe wäre daher eine Schätzung.",
+   "en": "Ministers and state secretaries must declare all their mandates, offices and professions to the Court of Audit, including unpaid and private ones. These mandate lists are public. Below is what those declarations show for the 46 government members. Mind the time gap: the most recent reference year is 2024, before the current governments; most paid secondary mandates ended when they took office as minister. The amounts and ranges are deliberately not added up: most secondary mandates are published only as a range, so a total would be an estimate.",
+   "fr": "Les ministres et secrétaires d'État doivent déclarer l'ensemble de leurs mandats, fonctions et professions à la Cour des comptes, y compris les mandats non rémunérés et privés. Ces listes de mandats sont publiques. Voici ce que ces déclarations montrent pour les 46 membres des gouvernements. Attention au décalage temporel: l'année de référence la plus récente est 2024, antérieure aux gouvernements actuels; la plupart des mandats accessoires rémunérés ont pris fin lors de l'entrée en fonction comme ministre. Les montants et fourchettes ne sont délibérément pas additionnés: la plupart des mandats accessoires ne sont publiés que sous forme de fourchette, un total serait donc une estimation.",
+   "nl": "Ministers en staatssecretarissen moeten al hun mandaten, ambten en beroepen aangeven bij het Rekenhof, ook onbezoldigde en private. De mandatenlijsten zijn openbaar. Hieronder staat wat die aangiften over de 46 regeringsleden laten zien. Let op de tijdskloof: het meest recente referentiejaar is 2024, van vóór de huidige regeringen; de meeste bezoldigde nevenmandaten eindigden bij het aantreden als minister. De bedragen en vorken worden bewust niet opgeteld: de meeste nevenmandaten zijn alleen als vork gepubliceerd, dus een totaal zou een schatting zijn."
+  },
+  "still_active": {
+   "de": "Was heute neben dem Amt wirklich weiterläuft, ist klein und mit einer zweiten Quelle bestätigt: ausgeübte besoldete Nebenmandate bei Simonet (Gemeinderat und Polizeirat Sint-Lambrechts-Woluwe), Verlinden (Vorsitzende des Gemeinderats Schoten), Demir (Gemeinderat Genk) und Van Bossuyt (Gemeinderat Gent). Daneben behalten sechs Minister ein titelführendes, aber nicht ausgeübtes Bürgermeisteramt: De Wever (Antwerpen), Prévot (Namur), Francken (Lubbeek), Jambon (Brasschaat), Van Peteghem (Nazareth-De Pinte) und Clarinval (Bièvre, verhinderter Bürgermeister). Ob ein verhinderter Bürgermeister während der Verhinderung etwas erhält, ist nirgends doppelt belegt und wird daher nirgends als Betrag gezeigt.",
+   "en": "What genuinely continues alongside the office today is small and confirmed by a second source: exercised paid secondary mandates for Simonet (municipal council and police council of Sint-Lambrechts-Woluwe), Verlinden (chair of the Schoten municipal council), Demir (Genk municipal council) and Van Bossuyt (Ghent municipal council). Six ministers also retain a title-holding but unexercised mayoralty: De Wever (Antwerp), Prévot (Namur), Francken (Lubbeek), Jambon (Brasschaat), Van Peteghem (Nazareth-De Pinte) and Clarinval (Bièvre, prevented mayor). Whether a prevented mayor receives anything during the prevention is nowhere doubly sourced, so it is shown as an amount nowhere.",
+   "fr": "Ce qui se poursuit réellement aujourd'hui à côté de la fonction est limité et confirmé par une deuxième source: des mandats accessoires rémunérés exercés chez Simonet (conseil communal et conseil de police de Woluwe-Saint-Lambert), Verlinden (présidente du conseil communal de Schoten), Demir (conseil communal de Genk) et Van Bossuyt (conseil communal de Gand). Six ministres conservent en outre un mayorat titulaire mais non exercé: De Wever (Anvers), Prévot (Namur), Francken (Lubbeek), Jambon (Brasschaat), Van Peteghem (Nazareth-De Pinte) et Clarinval (Bièvre, bourgmestre empêché). Nulle part il n'est doublement étayé qu'un bourgmestre empêché perçoive quelque chose pendant l'empêchement; ce n'est donc montré comme montant nulle part.",
+   "nl": "Wat er vandaag nog echt doorloopt naast het ambt is klein en bevestigd met een tweede bron: uitgeoefende bezoldigde nevenmandaten bij Simonet (gemeenteraad en politieraad Sint-Lambrechts-Woluwe), Verlinden (voorzitter gemeenteraad Schoten), Demir (gemeenteraad Genk) en Van Bossuyt (gemeenteraad Gent). Daarnaast houden zes ministers een titelvoerend maar niet-uitgeoefend burgemeestersambt aan: De Wever (Antwerpen), Prévot (Namen), Francken (Lubbeek), Jambon (Brasschaat), Van Peteghem (Nazareth-De Pinte) en Clarinval (Bièvre, verhinderd burgemeester). Of een verhinderd burgemeester tijdens de verhindering iets ontvangt, is nergens dubbel gestaafd en wordt dus nergens als bedrag getoond."
+  },
+  "title": {
+   "de": "Nebenmandate: Wer sitzt noch anderswo?",
+   "en": "Secondary mandates: who holds office elsewhere?",
+   "fr": "Mandats accessoires: qui siège encore ailleurs?",
+   "nl": "Nevenmandaten: wie zetelt nog elders?"
+  }
+ },
+ "records": {
+  "adrien-dolimont": {
+   "closing": "bezoldigde nevenmandaten 2024: 1 (gemeentelijk mandaat Ham-sur-Heure-Nalinnes), waarvan nog actief op peildatum: niet te bevestigen.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/6410-adrien-dolimont.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Adrien Dolimont",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "25 jun 2024",
+     "org": "Parlement de Wallonie",
+     "paid": "nee",
+     "paid_raw": "nee (onbezoldigd in aangifte)",
+     "period": "25 jun 2024 – 15 jul 2024",
+     "role": "Parlementslid (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "2 jul 2024",
+     "org": "Parlement de la Fédération Wallonie-Bruxelles",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "2 jul 2024 – 15 jul 2024",
+     "role": "Parlementslid (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "federaal: vork € 1–6.129; Waals: exact € 936,32",
+     "amount_raw": "federaal: vork € 1–6.129; Waals: exact € 936,32",
+     "end": null,
+     "note": "tegenstrijdigheid naast elkaar: twee aangiftes van dezelfde persoon geven een andere functiebenaming en een andere presentatie (vork vs. exact bedrag); een EU-besluit van het Comité van de Regio's noemt hem \"Conseiller communal à Ham-sur-Heure-Nalinnes\": https://www.lexaris.eu/book/version/documentflat/head/7045393",
+     "org": "Commune de Ham-sur-Heure-Nalinnes",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums in federale aangifte",
+     "role": "Lid van de gemeenteraad (federale aangifte) / \"Bourgmestre empêché\" (Waalse aangifte)",
+     "single": "aangifte",
+     "sources": [
+      {
+       "label": "lexaris.eu",
+       "url": "https://www.lexaris.eu/book/version/documentflat/head/7045393"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "ALPH – Action libérale Province du Hainaut, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Charleroi métropole, sc",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "ahmed-laaouej": {
+   "closing": "bezoldigde nevenmandaten 2024: 4 (Kamerlid, fractievoorzitter, gemeenteraadslid, ULB-docent), waarvan nog actief op peildatum: 0 bevestigd — Kamer, fractievoorzitterschap en gemeenteraad eindigden 13 februari 2026 volgens de verklaring 2025.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/11958-ahmed-laaouej.php",
+   "gap": null,
+   "header": "Bronnen: verklaring van het Brussels Parlement 2026, referentiejaar 2025 (gepubliceerd september 2026), naast de federale mandatenlijst van het Rekenhof over 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026.",
+   "intro": [],
+   "intro_note": "Meest recente verklaring: verklaring van het Brussels Parlement 2026, referentiejaar 2025.",
+   "matched": true,
+   "name": "Ahmed Laaouej",
+   "notes": [],
+   "ref_year": 2025,
+   "rows": [
+    {
+     "amount": "2024: € 77.573,11 + € 65.255,23 (twee lijnen); 2025-verklaring: € 74.018,23",
+     "amount_raw": "2024: € 77.573,11 + € 65.255,23 (twee lijnen); 2025-verklaring: € 74.018,23",
+     "end": "13 feb 2026",
+     "org": "Chambre des représentants",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "2025-lijn – 13 feb 2026",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Ahmed_Laaouej"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd 13 feb 2026 bij zijn ministerschap",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "2024: € 6.130–12.261; 2025-verklaring: € 3.065,00–6.129,00",
+     "amount_raw": "2024: € 6.130–12.261; 2025-verklaring: € 3.065,00–6.129,00",
+     "end": "13 feb 2026",
+     "org": "Chambre des représentants",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "2025-lijn – 13 feb 2026",
+     "role": "Fractievoorzitter PS",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd 13 feb 2026",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "2024: € 1–6.129; 2025-verklaring: € 1.673,60",
+     "amount_raw": "2024: € 1–6.129; 2025-verklaring: € 1.673,60",
+     "end": "13 feb 2026",
+     "org": "Commune de Koekelberg",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "2025-lijn – 13 feb 2026",
+     "role": "Lid van de gemeenteraad",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd 13 feb 2026",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 6.130–12.261 (2024)",
+     "amount_raw": "€ 6.130–12.261 (2024)",
+     "end": null,
+     "org": "Université libre de Bruxelles",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums",
+     "role": "Chargé de cours (parttime docent)",
+     "sources": [
+      {
+       "label": "rtbf.be",
+       "url": "https://www.rtbf.be/article/le-ps-veut-des-noms-laaouej-le-roi-de-koekelberg-veut-il-etre-ministre-president-bruxellois-11693225"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024 — actualiteit niet bevestigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "PS (Fédération bruxelloise)",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "geen datums",
+     "role": "Voorzitter",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Fédération bruxelloise des jeunes socialistes, asbl; PS (partijraad); USC Koekelberg, asbl (voorzitter)",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Bestuurslid / partijfuncties",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "anne-catherine-dalcq": {
+   "closing": "bezoldigde nevenmandaten 2024: 4 (twee keer parlementair, gemeenteraad, zelfstandige), waarvan nog actief op peildatum: hoogstens het gemeenteraadslidmaatschap (begonnen 2 dec 2024) — actualiteit niet bevestigd.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/37086-anne-catherine-dalcq.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Anne-Catherine Dalcq",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 11.035,33",
+     "amount_raw": "€ 11.035,33",
+     "end": "25 jun 2024",
+     "org": "Parlement de Wallonie",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "25 jun 2024 – 15 jul 2024",
+     "role": "Parlementslid (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 1.298,97",
+     "amount_raw": "€ 1.298,97",
+     "end": "2 jul 2024",
+     "org": "Parlement de la Fédération Wallonie-Bruxelles",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "2 jul 2024 – 15 jul 2024",
+     "role": "Parlementslid (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "federaal: vork € 1–6.129; Waals: exact € 416,14",
+     "amount_raw": "federaal: vork € 1–6.129; Waals: exact € 416,14",
+     "end": null,
+     "org": "Ville de Jodoigne (Geldenaken)",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "vanaf 2 dec 2024 – geen einde",
+     "role": "Lid van de gemeenteraad",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Anne-Catherine_Dalcq"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024 — begonnen dec 2024, actualiteit niet bevestigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "ALBW – Action libérale brabançonne wallonne, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "vanaf 30 jun 2024, geen einde in federale tabel",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 1–6.129",
+     "amount_raw": "€ 1–6.129",
+     "end": "25 jun 2024",
+     "org": "Zelfstandige (agronomie-advies; geen instelling in de federale aangifte)",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 25 jun 2024 volgens federale aangifte",
+     "role": "Zelfstandige",
+     "sources": [
+      {
+       "label": "belgianstatevisit.be",
+       "url": "https://belgianstatevisit.be/participant/he-anne-catherine-dalcq"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd volgens federale aangifte; spanning: de Waalse aangifte vermeldt nog \"Indépendante — Bezoldigd\" zonder datum. Beide naast elkaar",
+     "verification": "gemengd"
+    }
+   ]
+  },
+  "anneleen-van-bossuyt": {
+   "closing": "bezoldigde nevenmandaten 2024: 3, waarvan nog actief op peildatum: 1 bevestigd (gemeenteraadslid Gent); VLEVA niet te bevestigen.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/16350-anneleen-van-bossuyt.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Anneleen Van Bossuyt",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 82.549,51 + € 75.986,97 (twee regels, één mandaat)",
+     "amount_raw": "€ 82.549,51 + € 75.986,97 (twee regels, één mandaat)",
+     "end": "3 feb 2025",
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 9 jun 2024 / 9 jun 2024 –",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "dekamer.be",
+       "url": "https://www.dekamer.be/kvvcr/showpage.cfm?section=/depute&language=nl&cfm=cvview54.cfm?key=07354&lactivity=56"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd 3 feb 2025",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 12.262–61.301",
+     "amount_raw": "€ 12.262–61.301",
+     "end": null,
+     "org": "Stad Gent",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums in aangifte",
+     "role": "Gemeenteraadslid (tevens fractievoorzitter in de gemeenteraad)",
+     "sources": [
+      {
+       "label": "vanbossuyt.belgium.be",
+       "url": "https://vanbossuyt.belgium.be/en/biography"
+      },
+      {
+       "label": "ebesluitvorming.gent.be",
+       "url": "https://ebesluitvorming.gent.be/zittingen/25.0114.7027.8617/notulen"
+      }
+     ],
+     "status": "actief",
+     "status_text": "actief: combineert het ministerschap sinds 3 feb 2025 met het gemeenteraadslidmaatschap; aanwezig in Gentse raadsnotulen 2025–2026",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 1.226,30 (exact)",
+     "amount_raw": "€ 1.226,30 (exact)",
+     "end": null,
+     "org": "VLEVA – Vlaams-Europees Verbindingsagentschap vzw",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums",
+     "role": "Lid raad van bestuur",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Anneleen_Van_Bossuyt"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024 — actualiteit niet bevestigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Gent2030 vzw; Nieuw-Vlaamse Alliantie vzw; N-VA (partijraad, partijbestuur, afdeling Gent); VCLD vzw; VPRTI vzw; VVM vzw; Wijk-werken Gent vzw (plaatsvervangend lid AV)",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Bestuurslid / partijfuncties",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "annelies-verlinden": {
+   "closing": "bezoldigde nevenmandaten 2024: 1, waarvan nog actief op peildatum: 1 (voorzitter gemeenteraad Schoten, dubbel gestaafd).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/9792-annelies-verlinden.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "Historische overtredingen, letterlijk op Cumuleo: niet-ingediende federale verklaringen van mandaten voor 2008 en 2012 en vermogensaangifte 2012; voor de verklaringen 2020–2024 vermeldt Cumuleo geen overtreding.",
+   "matched": true,
+   "name": "Annelies Verlinden",
+   "notes": [
+    "(Haar ministersambt in 2024 — Binnenlandse Zaken, € 274.884,01 in de aangifte — is conform de opdracht uitgesloten.)"
+   ],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 1–6.129",
+     "amount_raw": "€ 1–6.129",
+     "end": null,
+     "org": "Gemeente Schoten",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "5 dec 2024 – geen einde",
+     "role": "Voorzitter van de gemeenteraad",
+     "sources": [
+      {
+       "label": "schoten.be",
+       "url": "https://www.schoten.be/over-schoten/bestuur/gemeenteraad/samenstelling-gemeenteraad-en-raad-voor-maatschappelijk-welzijn"
+      },
+      {
+       "label": "verlinden.belgium.be",
+       "url": "https://verlinden.belgium.be/nl/biografie"
+      }
+     ],
+     "status": "actief",
+     "status_text": "actief (ook naast het huidige ministersambt)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "nee",
+     "paid_raw": "nee (in de aangifte als onbezoldigd aangeduid)",
+     "period": "9 jun 2024 – geen einde",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "titelvoerend",
+     "status_text": "titelvoerend/geschorst als minister",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "annick-de-ridder": {
+   "closing": "bezoldigde nevenmandaten 2024: niet te bevestigen in aantal (schepen- en parlementair mandaat waren bezoldigde functies, maar de aangiftebedragen en de volledige Cumuleo-tabel ontbreken). Nog actief op peildatum: 0 bevestigd; alle gedocumenteerde nevenmandaten behalve het gemeenteraadslidmaatschap eindigden sep–okt 2024. Hercheck nodig.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/zoek/register.php?l=d&p=16",
+   "gap": "429",
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": ". Alle aangiftebedragen/vorken niet opgehaald en als onbekend gelabeld.",
+   "matched": true,
+   "name": "Annick De Ridder",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "onbekend",
+     "amount_raw": "onbekend",
+     "end": "1 okt 2024",
+     "org": "Stad Antwerpen",
+     "paid": "ja",
+     "paid_raw": "ja (schepenwedde; bedrag onbekend)",
+     "period": "jan 2019 – 1 okt 2024",
+     "role": "Schepen (haven, stadsontwikkeling, ruimtelijke ordening, patrimonium)",
+     "sources": [
+      {
+       "label": "vlaanderen.be",
+       "url": "https://www.vlaanderen.be/vlaamse-regering/annick-de-ridder"
+      },
+      {
+       "label": "flows.be",
+       "url": "https://www.flows.be/havens/2024/10/johan-klaps-volgt-annick-de-ridder-officieel-op-als-havenschepen/"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd 1 okt 2024; opgevolgd door Johan Klaps",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "onbekend",
+     "amount_raw": "onbekend",
+     "end": null,
+     "org": "Stad Antwerpen",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "2019 –",
+     "role": "Gemeenteraadslid",
+     "sources": [
+      {
+       "label": "nl.m.wikipedia.org",
+       "url": "https://nl.m.wikipedia.org/wiki/Annick_De_Ridder"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024; een tweede bron zegt dat zij na haar ministerschap als gemeenteraadslid bleef zetelen; voortduring niet met datum bevestigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "onbekend",
+     "amount_raw": "onbekend",
+     "end": "2 okt 2024",
+     "org": "Vlaams Parlement",
+     "paid": "ja",
+     "paid_raw": "ja (parlementair; bedrag onbekend)",
+     "period": "– 30 sep 2024",
+     "role": "Parlementslid (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "vlaamsparlement.be",
+       "url": "https://www.vlaamsparlement.be/nl/wijzigingen-in-de-samenstelling-van-het-vlaams-parlement"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd; opvolger Jurgen Callaerts legde de eed af op 2 okt 2024",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "onbekend",
+     "amount_raw": "onbekend",
+     "end": "okt 2024",
+     "org": "Port of Antwerp-Bruges",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "afgevaardigd 28 jan 2019 – okt 2024",
+     "role": "Lid raad van bestuur (voorzitter volgens pers en bio-context)",
+     "single": "aangifte",
+     "sources": [
+      {
+       "label": "ebesluit.antwerpen.be",
+       "url": "https://ebesluit.antwerpen.be/zittingen/23.1017.9258.6452/agendapunten/24.1004.7338.1281"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd okt 2024: de Antwerpse gemeenteraad verving haar door Nabilla Ait Daoud",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "onbekend",
+     "amount_raw": "onbekend",
+     "end": "okt 2024",
+     "org": "AG VESPA (autonoom gemeentebedrijf Antwerpen)",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "afgevaardigd 31 mei 2021 – okt 2024",
+     "role": "Lid raad van bestuur (voorzitter volgens tweede bronnen)",
+     "single": "bron",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd okt 2024: vervangen door Johan Klaps",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "onbekend",
+     "amount_raw": "onbekend",
+     "end": "okt 2024",
+     "org": "Polder van Ettenhoven en Muisbroek",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "afgevaardigd 25 mrt 2019 – okt 2024",
+     "role": "Lid algemene vergadering + lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd okt 2024: vervangen door Johan Klaps",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "barbara-de-radigues-de-chenneviere": {
+   "closing": "bezoldigde nevenmandaten 2024: 3, waarvan nog actief op peildatum: 0 bevestigd.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/37068-barbara-de-radigues-de-chenneviere.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": false,
+   "name": "Barbara de Radiguès de Chennevière",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 50.318,69",
+     "amount_raw": "€ 50.318,69",
+     "end": "feb 2026",
+     "org": "Parlement van het Brussels Hoofdstedelijk Gewest",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "25 jun 2024 – geen einde",
+     "role": "Parlementslid (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Barbara_de_Radigu%C3%A8s"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd bij staatssecretariaat (feb 2026)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 12.262–61.301",
+     "amount_raw": "€ 12.262–61.301",
+     "end": "30 nov 2024",
+     "org": "Commune de Saint-Gilles (Sint-Gillis)",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 30 nov 2024",
+     "role": "Schepen (mobiliteit, netheid, energie)",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd 30 nov 2024 (einde legislatuur)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 1–6.129",
+     "amount_raw": "€ 1–6.129",
+     "end": null,
+     "org": "Commune de Saint-Gilles (Sint-Gillis)",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "vanaf 1 dec 2024 – geen einde",
+     "role": "Lid van de gemeenteraad",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Conseil bruxellois de coordination sociopolitique (CBCS), asbl; Inter-environnement Bruxelles, asbl; Le p'tit ciné, asbl; World Cleanup Day Belgium, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "bart-de-wever": {
+   "closing": "bezoldigde nevenmandaten 2024: 5 aangifteregels (Kamer en Vlaams Parlement zijn opeenvolgende fasen van één parlementaire loopbaan); nog actief op peildatum: 1 bevestigd (titelvoerend burgemeester Antwerpen, niet-uitgeoefend); Havenbedrijf niet te bevestigen.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/11423-bart-de-wever.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Bart De Wever",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 69.848,27",
+     "amount_raw": "€ 69.848,27",
+     "end": null,
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "9 jun 2024 – geen einde in aangifte",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "Stand 2024; einde als Kamerlid bij het premierschap (3 feb 2025) volgt niet uit de aangifte zelf",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 69.409,12",
+     "amount_raw": "€ 69.409,12",
+     "end": "8 jun 2024",
+     "org": "Vlaams Parlement",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 8 jun 2024",
+     "role": "Parlementslid (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 61.302–122.602",
+     "amount_raw": "€ 61.302–122.602",
+     "end": null,
+     "org": "Stad Antwerpen",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 31 dec 2024 in aangifte",
+     "role": "Burgemeester (titelvoerend)",
+     "sources": [
+      {
+       "label": "ebesluit.antwerpen.be",
+       "url": "https://ebesluit.antwerpen.be/zittingen/24.0919.9735.4466/agendapunten/25.0312.9380.5993"
+      },
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Bart_De_Wever"
+      }
+     ],
+     "status": "titelvoerend",
+     "status_text": "titelvoerend voortgezet, niet uitgeoefend: taken waargenomen door Els van Doesburg vanaf 24 feb 2025",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 1–6.129",
+     "amount_raw": "€ 1–6.129",
+     "end": null,
+     "org": "Havenbedrijf Antwerpen nv van publiek recht",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — actualiteit niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 61.302–122.602",
+     "amount_raw": "€ 61.302–122.602",
+     "end": "3 feb 2025",
+     "org": "Nieuw-Vlaamse Alliantie vzw",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 31 dec 2024 in aangifte",
+     "role": "Voorzitter",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Bart_De_Wever"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd: partijvoorzitterschap eindigde 3 feb 2025",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Nieuw-Vlaamse Alliantie vzw",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "geen datums",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "ben-weyts": {
+   "closing": "bezoldigde nevenmandaten 2024: 1, waarvan nog actief op peildatum: niet te bevestigen (tegenstrijdigheid hierboven).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/9441-ben-weyts.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "Historische overtreding, letterlijk op Cumuleo: niet-ingediende federale verklaring van mandaten voor 2007.",
+   "matched": true,
+   "name": "Ben Weyts",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 1–6.129",
+     "amount_raw": "€ 1–6.129",
+     "end": null,
+     "org": "Gemeente Beersel",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 5 dec 2024 volgens aangifte",
+     "role": "Gemeenteraadslid",
+     "single": "aangifte",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Ben_Weyts"
+      },
+      {
+       "label": "senate.be",
+       "url": "https://www.senate.be/www?ID=4537&LANG=nl&MIval=showSenator"
+      }
+     ],
+     "status": "stand",
+     "status_text": "tegenstrijdig: de aangifte geeft een einde op 5 dec 2024 (installatie van de nieuwe raad); Wikipedia en de Senaatsfiche vermelden \"gemeenteraadslid Beersel 2013–heden / sinds 2013\" zonder einddatum. Beide naast elkaar, niet gemiddeld",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Nieuw-Vlaamse Alliantie vzw; Vereniging van Vlaamse Mandatarissen vzw; Vlaams Pers-, Radio- en Televisie-Instituut vzw; Vormingscentrum Lodewijk Dosfel vzw",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "bernard-quintin": {
+   "closing": "bezoldigde nevenmandaten 2024: 2, waarvan nog actief op peildatum: niet te bevestigen.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/12717-bernard-quintin.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Bernard Quintin",
+   "notes": [
+    "Niet in de verklaring 2024, wel in zijn officiële biografie: politiek secretaris van de MR-afdeling Ganshoren (één bron: https://quintin.belgium.be/nl/biografie )."
+   ],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 12.448,65",
+     "amount_raw": "€ 12.448,65",
+     "end": "8 sep 2024",
+     "org": "FOD Buitenlandse Zaken",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 8 sep 2024",
+     "role": "Directeur-generaal (N-1), waarnemend",
+     "sources": [
+      {
+       "label": "mr.be",
+       "url": "https://www.mr.be/nl/le-mr/nos-elus/bernard-quintin"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 1.214,82 (2023: € 1.190,97)",
+     "amount_raw": "€ 1.214,82 (2023: € 1.190,97)",
+     "end": null,
+     "org": "Lojega, sc (sociale huisvestingsmaatschappij Ganshoren/Jette)",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums in verklaring 2024",
+     "role": "Lid raad van bestuur",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Bernard_Quintin"
+      },
+      {
+       "label": "busibee.be",
+       "url": "https://busibee.be/en/0401962357-lojega"
+      },
+      {
+       "label": "companystats.be",
+       "url": "https://companystats.be/en/company/0401962357/lojega"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024 — actualiteit niet bevestigd; tegenstrijdig/ambigu: een KBO-afgeleide databank vermeldt \"Director until 2025\", de jaarrekening 2025 vermeldt hem nog als bestuurder",
+     "verification": "dubbel"
+    }
+   ]
+  },
+  "boris-dillies": {
+   "closing": "bezoldigde nevenmandaten 2024: 3 (burgemeester, Kamerlid, Brussels parlementslid), plus de gemeenteraadsvork; waarvan nog actief op peildatum: 0 — burgemeesterschap beëindigd feb 2026.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/16197-boris-dillies.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "De federale verklaring 2026 is zijn meest recente; zijn Brusselse verklaring 2026 (over 2025) is niet op de geraadpleegde pagina verschenen — de einddatum van zijn burgemeesterschap berust daarom op persbronnen, niet op een verklaring over 2025.",
+   "matched": true,
+   "name": "Boris Dilliès",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 61.302–122.602",
+     "amount_raw": "€ 61.302–122.602",
+     "end": "feb 2026",
+     "org": "Commune d'Uccle (Ukkel)",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums in aangifte",
+     "role": "Burgemeester",
+     "sources": [
+      {
+       "label": "vrt.be",
+       "url": "https://www.vrt.be/vrtnws/fr/2026/02/12/le-bourgmestre-duccle-boris-dillies-est-le-nouveau-ministre-presi/"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd als burgemeester bij zijn minister-presidentschap (feb 2026); eerste schepen Valentine Delwart neemt over",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 12.577,92",
+     "amount_raw": "€ 12.577,92",
+     "end": "9 jun 2024",
+     "org": "Chambre des représentants",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "9 jun 2024 – 2 jul 2024",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "dillies.belgium.be",
+       "url": "https://dillies.belgium.be/fr/biographie"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd (vertrek naar het Brussels Parlement)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 50.318,69",
+     "amount_raw": "€ 50.318,69",
+     "end": "februari 2026",
+     "org": "Parlement van het Brussels Hoofdstedelijk Gewest",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "25 jun 2024 – 31 dec 2024 volgens aangifte",
+     "role": "Parlementslid (parlementair mandaat)",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "einde als Brussels parlementslid in 2025 (voor zijn regeringsaanstelling) niet uit de aangifte; in februari 2026 zwoer hij opnieuw in als parlementslid vlak vóór zijn benoeming tot minister-president",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 1–6.129",
+     "amount_raw": "€ 1–6.129",
+     "end": null,
+     "org": "Commune d'Uccle (Ukkel)",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums",
+     "role": "Lid van de gemeenteraad",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd (naast het burgemeesterschap vermeld)",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Académie de musique, de danse et des arts parlés d'Uccle, asbl; Association \"Ligue de l'enseignement et de l'éducation permanente\", asbl; Galb – Gestion et action libérale Bruxelles, asbl; MR (partijraad)",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Bestuurslid / lid AV / partijfunctie",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "caroline-gennez": {
+   "closing": "bezoldigde nevenmandaten 2024: niet te bevestigen (zeker: 1 kort parlementair mandaat, beëindigd 3 jul 2024; bedrag en eventuele andere posten niet opgehaald). Hercheck nodig.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/zoek/register.php?l=g&p=4",
+   "gap": "429",
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "(toont in het geziene fragment alleen: federaal minister, Vlaams minister, Vlaams Parlementslid). Bedragen niet opgehaald. Overtreding: niet gecontroleerd.",
+   "matched": true,
+   "name": "Caroline Gennez",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "onbekend",
+     "amount_raw": "onbekend",
+     "end": "4 jul 2024",
+     "org": "Vlaams Parlement",
+     "paid": "ja",
+     "paid_raw": "ja (parlementair; bedrag niet opgehaald)",
+     "period": "9 jun 2024 – 3 jul 2024",
+     "role": "Parlementslid (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "vlaamsparlement.be",
+       "url": "https://www.vlaamsparlement.be/nl/vlaamse-volksvertegenwoordigers-het-vlaams-parlement/caroline-gennez"
+      },
+      {
+       "label": "vlaamsparlement.be",
+       "url": "https://www.vlaamsparlement.be/nl/wijzigingen-in-de-samenstelling-van-het-vlaams-parlement"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd (opvolging 4 jul 2024 omdat zij terugkeerde naar de federale regering; daarna Vlaams minister vanaf 30 sep 2024)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "note": "tegenstrijdig / één bron per zijde: https://www.cumuleo.be/nl/cumul-mandaten/vergoeding-2023.php en https://www.vub.be/nl/nieuws/helga-coppen-voorzitter-uab",
+     "org": "UAB – Universitaire Associatie Brussel vzw",
+     "paid": "onbekend",
+     "paid_raw": "—",
+     "period": "dec 2013 – einde betwist",
+     "role": "Voorzitter raad van bestuur",
+     "single": "aangifte",
+     "sources": [
+      {
+       "label": "cumuleo.be",
+       "url": "https://www.cumuleo.be/nl/cumul-mandaten/vergoeding-2023.php"
+      },
+      {
+       "label": "vub.be",
+       "url": "https://www.vub.be/nl/nieuws/helga-coppen-voorzitter-uab"
+      }
+     ],
+     "status": "stand",
+     "status_text": "niet als 2024-mandaat geteld zonder hercheck — tegenstrijdigheid: de Cumuleo-ranglijst over 2023 vermeldt haar nog als UAB-voorzitter (en bestuurder Erasmushogeschool Brussel); VUB/EhB-persberichten zeggen dat Helga Coppen haar opvolgde toen zij federaal minister werd. In het huidige registerfragment komen UAB/EhB niet meer voor",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Erasmushogeschool Brussel",
+     "paid": "onbekend",
+     "paid_raw": "—",
+     "period": "onbekend",
+     "role": "Bestuurder",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "zie UAB-rij: alleen in de Cumuleo-lijst 2023 gezien",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "cecile-neven": {
+   "closing": "bezoldigde nevenmandaten 2024: niet te bevestigen (bedragen niet opgehaald); het CEO-mandaat is extern bevestigd beëindigd in juli/september 2024. Volledige hercheck nodig.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/zoek/register.php?l=n&p=3",
+   "gap": "429",
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "(vermeldt: minister Waals Gewest; CEO AKT for Wallonia; bestuurder Institut Jules Destrée; eventueel meer, niet zichtbaar). Bedragen niet opgehaald. Overtreding: niet bevestigd.",
+   "matched": true,
+   "name": "Cécile Neven",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": "15 jul 2024",
+     "org": "AKT for Wallonia, asbl (ex-UWE)",
+     "paid": "onbekend",
+     "paid_raw": "onbekend (niet opgehaald)",
+     "period": "CEO sinds sep 2023; minister geworden 15 jul 2024",
+     "role": "CEO",
+     "sources": [
+      {
+       "label": "akt.be",
+       "url": "https://akt.be/akt-felicite-cecile-neven-devenue-ministre-du-gouvernement-wallon/"
+      },
+      {
+       "label": "patronats-francophones.org",
+       "url": "https://patronats-francophones.org/lequipe-dakt-for-wallonia-une-direction-renouvelee-au-service-des-entrepreneurs-d2fcc991-6966-414a-b65e-d6741fca038a"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd in 2024",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": null,
+     "org": "Institut Jules Destrée, asbl",
+     "paid": "onbekend",
+     "paid_raw": "onbekend (niet opgehaald)",
+     "period": "aangesteld in 2023 volgens tweede bron",
+     "role": "Bestuurder",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/C%C3%A9cile_Neven"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "dubbel"
+    }
+   ]
+  },
+  "cieltje-van-achter": {
+   "closing": "bezoldigde nevenmandaten 2024: 3 afzonderlijke functies (parlementslid, fractievoorzitter, secretaris VGC — in de aangifte 6 lijnen door de legislatuurwissel van juni 2024), waarvan nog actief op peildatum: 0.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/15964-cieltje-van-achter.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "Overtreding (expliciet op Cumuleo): in overtreding met de indiening van haar verklaring bij het Brussels Parlement (verklaring 2025 over mandaten 2024 en een deel van 2025; bron volgens Cumuleo: Brussels Parlement, september 2025). De federale verklaring 2026 staat wel op de pagina.",
+   "matched": true,
+   "name": "Cieltje Van Achter",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 73.577,61 (– 9 jun 2024) en € 36.788,81 (25 jun – 30 sep 2024)",
+     "amount_raw": "€ 73.577,61 (– 9 jun 2024) en € 36.788,81 (25 jun – 30 sep 2024)",
+     "end": "30 sep 2024",
+     "org": "Brussels Hoofdstedelijk Parlement",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "tot 30 sep 2024",
+     "role": "Parlementslid (parlementair mandaat), twee lijnen",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Brussels_Hoofdstedelijk_Parlement_(samenstelling_2019-2024"
+      },
+      {
+       "label": "raadvgc.be",
+       "url": "https://www.raadvgc.be/wp-content/uploads/2024/09/IntegraalVerslag_nr2_4_oktober_2024.doc.pdf"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd 30 sep 2024 (minister); vervangen door Gilles Verstraeten (installatie 4 okt 2024)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 6.130–12.261 (per lijn)",
+     "amount_raw": "€ 6.130–12.261 (per lijn)",
+     "end": "30 sep 2024",
+     "org": "Brussels Hoofdstedelijk Parlement",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "tot 30 sep 2024",
+     "role": "Fractievoorzitter N-VA, twee lijnen",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Cieltje_Van_Achter"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd 30 sep 2024",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 1–6.129 (per lijn)",
+     "amount_raw": "€ 1–6.129 (per lijn)",
+     "end": "30 sep 2024",
+     "org": "Raad van de Vlaamse Gemeenschapscommissie",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "tot 30 sep 2024",
+     "role": "Secretaris, twee lijnen",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd 30 sep 2024",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "30 sep 2024",
+     "org": "Verenigde Vergadering van de GGC",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 30 sep 2024",
+     "role": "Raadslid",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "30 sep 2024",
+     "org": "Brussels Hoofdstedelijk Parlement",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 30 sep 2024",
+     "role": "Ondervoorzitter van een vaste commissie",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Nieuw-Vlaamse Alliantie vzw; N-VA (afdeling Schaarbeek-Evere-Sint-Joost, Brussels Hoofdstedelijk Gewest, partijraad); Vereniging van Vlaamse Mandatarissen vzw; Vlaams Pers-, Radio- en Televisie-Instituut vzw; Vormingscentrum Lodewijk Dosfel vzw",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Bestuurslid / partijfuncties",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "david-clarinval": {
+   "closing": "bezoldigde nevenmandaten 2024: 1, waarvan nog actief op peildatum: 1 (verhinderd burgemeester/gemeenteraadslid Bièvre, dubbel gestaafd).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/8050-david-clarinval.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "David Clarinval",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Chambre des représentants",
+     "paid": "nee",
+     "paid_raw": "nee (onbezoldigd in aangifte)",
+     "period": "9 jun 2024 –",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024; als minister vervangen in de Kamer, einde niet uit aangifte",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 1–6.129",
+     "amount_raw": "€ 1–6.129",
+     "end": null,
+     "org": "Commune de Bièvre",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums",
+     "role": "Verhinderd burgemeester en gemeenteraadslid (\"bourgmestre empêché\")",
+     "sources": [
+      {
+       "label": "fr.wikipedia.org",
+       "url": "https://fr.wikipedia.org/wiki/Bi%C3%A8vre_(Belgique"
+      }
+     ],
+     "status": "titelvoerend",
+     "status_text": "actief (titelvoerend/verhinderd); Michaël Modave is waarnemend burgemeester, ook in 2025",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "CCB – Centre culturel de Bièvre, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "2 dec 2024",
+     "org": "Commission de gestion du parc naturel de l'Ardenne méridionale, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 2 dec 2024",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Fondation Chaidron-Guisset, fondation d'utilité publique",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "2 dec 2024",
+     "org": "Maison du tourisme du Pays de Bouillon, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 2 dec 2024",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "MR – Fédération de la province de Namur",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Voorzitter",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Résidence Saint-Hubert, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "dirk-de-smedt": {
+   "closing": "bezoldigde nevenmandaten 2024: 3 regels (parlementslid, fractiesecretaris, schepen Ukkel), waarvan nog actief op peildatum: 0.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/11870-dirk-de-smedt.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "Historische overtredingen, letterlijk op Cumuleo: niet-ingediende federale verklaringen van mandaten voor 2006, 2008 en 2012 en vermogensaangiften voor 2006 en 2012.",
+   "matched": true,
+   "name": "Dirk De Smedt",
+   "notes": [
+    "Noot: de Cumuleo-pagina vermeldt het Ukkelse schepenbedrag in de tabel van de Duitstalige regering, wat kennelijk een weergave-artefact is; het bedrag is hier opgenomen zoals weergegeven, met de vermelding dat het niet in zijn federale tabel voorkomt. Niet gladgestreken."
+   ],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 50.318,69",
+     "amount_raw": "€ 50.318,69",
+     "end": "feb 2026",
+     "org": "Parlement van het Brussels Hoofdstedelijk Gewest",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "25 jun 2024 – geen einde",
+     "role": "Parlementslid (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Dirk_De_Smedt"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd bij ministerschap (feb 2026)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 61.302–122.602",
+     "amount_raw": "€ 61.302–122.602",
+     "end": "25 jun 2024",
+     "org": "Chambre des représentants",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 25 jun 2024 volgens aangifte",
+     "role": "Fractiesecretaris (functie van parlementaire medewerker, geen gekozen mandaat)",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd volgens aangifte; spanning: Wikipedia vermeldt \"fractiesecretaris 2019–heden\" — beide naast elkaar",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 31.275,06 (exact bedrag, in de DG-regeringstabel van Cumuleo weergegeven)",
+     "amount_raw": "€ 31.275,06 (exact bedrag, in de DG-regeringstabel van Cumuleo weergegeven)",
+     "end": "30 nov 2024",
+     "org": "Commune d'Uccle (Ukkel)",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "2019 – 30 nov 2024",
+     "role": "Schepen",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd 30 nov 2024 (einde legislatuur); niet in de federale verklaringstabel 2024 aangetroffen — zie noot hieronder",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "eleonore-simonet": {
+   "closing": "bezoldigde nevenmandaten in referentiejaar 2025 (meest recente verklaring): 4, waarvan nog actief op peildatum: 2 (gemeenteraadslid en politieraadslid, beide dubbel gestaafd).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/37071-eleonore-simonet.php",
+   "gap": null,
+   "header": "Bronnen: verklaring van het Brussels Parlement 2026, referentiejaar 2025 (gepubliceerd september 2026), en de federale mandatenlijst van het Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026.",
+   "intro": [],
+   "intro_note": "Meest recente verklaring: verklaring van het Brussels Parlement 2026, referentiejaar 2025 (gepubliceerd september 2026), naast de federale verklaring 2026/2024.",
+   "matched": true,
+   "name": "Eléonore Simonet",
+   "notes": [],
+   "ref_year": 2025,
+   "rows": [
+    {
+     "amount": "€ 26.342,97 (verklaring 2025)",
+     "amount_raw": "€ 26.342,97 (verklaring 2025)",
+     "end": "25 jun 2024",
+     "org": "Parlement van het Brussels Hoofdstedelijk Gewest",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "25 jun 2024 – 3 feb 2025",
+     "role": "Parlementslid (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [
+      {
+       "label": "simonet.belgium.be",
+       "url": "https://simonet.belgium.be/nl/biografie"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd (bij ministersambt)",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "zie noot",
+     "amount_raw": "zie noot",
+     "end": "2 jul 2024",
+     "note": "tegenstrijdigheid tussen verklaringen: Brusselse verklaring over 2024 = onbezoldigd; federale verklaring 2024 = € 7.793,82; verklaring 2025 = € 2.597,94 (\"exonérée\"). Alle varianten naast elkaar, niet gemiddeld",
+     "org": "Parlement van de Franse Gemeenschap",
+     "paid": "betwist",
+     "paid_raw": "betwist",
+     "period": "2 jul 2024 – 3 feb 2025",
+     "role": "Parlementslid (parlementair mandaat)",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "gemengd"
+    },
+    {
+     "amount": "€ 490,70 (verklaring 2025; federale verklaring 2024: vork € 1–6.129)",
+     "amount_raw": "€ 490,70 (verklaring 2025; federale verklaring 2024: vork € 1–6.129)",
+     "end": null,
+     "org": "Gemeente Sint-Lambrechts-Woluwe",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "1 dec 2024 – geen einde",
+     "role": "Gemeenteraadslid",
+     "sources": [
+      {
+       "label": "woluwe1200.be",
+       "url": "https://www.woluwe1200.be/nl/de-gemeenteraad-samenstelling/"
+      }
+     ],
+     "status": "actief",
+     "status_text": "actief",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 497,82",
+     "amount_raw": "€ 497,82",
+     "end": null,
+     "org": "Politiezone 5343 Montgomery",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "21 feb 2025 – geen einde",
+     "role": "Politieraadslid",
+     "sources": [
+      {
+       "label": "politie.be",
+       "url": "https://www.politie.be/5343/nl/over-ons/beheersorganen/politieraad"
+      }
+     ],
+     "status": "actief",
+     "status_text": "actief",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "26 mrt 2024",
+     "org": "Wolu Action asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "26 mrt 2024 – 9 apr 2025",
+     "role": "Bestuurder",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Atomium asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "5 okt 2022 – geen einde",
+     "role": "Lid algemene vergadering",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2025 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "federale verklaring 2024: vork € 12.262–61.301; Brusselse verklaring 2024: € 1.001–5.000/maand; verklaring 2025: als onbezoldigd aangeduid",
+     "amount_raw": "federale verklaring 2024: vork € 12.262–61.301; Brusselse verklaring 2024: € 1.001–5.000/maand; verklaring 2025: als onbezoldigd aangeduid",
+     "end": "feb 2025",
+     "note": "tegenstrijdigheid tussen de verklaringen zelf over de bezoldiging; einde bevestigd via https://nl.wikipedia.org/wiki/El%C3%A9onore_Simonet",
+     "org": "Strelia srl",
+     "paid": "betwist",
+     "paid_raw": "betwist",
+     "period": "1 sep 2022 – 3 feb 2025",
+     "role": "Advocate (privaat beroep)",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/El%C3%A9onore_Simonet"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd (verliet de advocatuur in feb 2025)",
+     "verification": "gemengd"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "15 apr 2024",
+     "org": "ONDRAF/NIRAS",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "15 apr 2024 – 17 jun 2024",
+     "role": "Bestuurder",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "elisabeth-degryse": {
+   "closing": "bezoldigde nevenmandaten 2024: 3 (Kamer, Action solidaire, Saint-Luc), waarvan nog actief op peildatum: 0 — alle drie beëindigd op 9/15 juli 2024.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/23723-elisabeth-degryse.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "Voor 2024 staat op haar pagina geen Waalse tabel.",
+   "matched": true,
+   "name": "Elisabeth Degryse",
+   "notes": [
+    "Externe vermelding die niet in haar federale aangifte 2024 staat: een externe lijst vermeldt haar als gemeenteraadslid van Ukkel, geïnstalleerd 1 dec 2024 (https://brussels.wtf/mandates?lang=en ). Beide vermeldingen naast elkaar; niet als bevestigd nevenmandaat uit de aangifte geteld."
+   ],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 12.577,92",
+     "amount_raw": "€ 12.577,92",
+     "end": "9 jun 2024",
+     "org": "Chambre des représentants",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "9 jun 2024 – 15 jul 2024",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 61.302–122.602",
+     "amount_raw": "€ 61.302–122.602",
+     "end": "9 jul 2024",
+     "org": "Action solidaire, asbl",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 9 jul 2024",
+     "role": "Politiek secretaris",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 1–6.129",
+     "amount_raw": "€ 1–6.129",
+     "end": "15 jul 2024",
+     "org": "Cliniques universitaires Saint-Luc, asbl",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 15 jul 2024",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Apefe, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "vanaf 16 jul 2024 – geen einde",
+     "role": "Vicevoorzitter",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd (begonnen op de dag van het regeringsaantreden)",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Cepess-F, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "vanaf 9 dec 2024 – geen einde",
+     "role": "Lid bestuursorgaan",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "15 jul 2024",
+     "org": "Crèche Saint-Vincent-de-Paul, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 15 jul 2024",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "elke-van-den-brandt": {
+   "closing": "bezoldigde nevenmandaten 2024: 1 (het parlementslidmaatschap zelf), waarvan nog actief: 0; overige nevenmandaten onbezoldigd, waarvan het VGC-collegevoorzitterschap voortduurt naast het ministerschap (onbezoldigd in de aangifte 2024).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/15034-elke-van-den-brandt.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Elke Van den Brandt",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 50.318,69 (exact bedrag, geen vork)",
+     "amount_raw": "€ 50.318,69 (exact bedrag, geen vork)",
+     "end": "feb 2026",
+     "org": "Parlement van het Brussels Hoofdstedelijk Gewest",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "25 jun 2024 – geen einde",
+     "role": "Parlementslid (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "bruzz.be",
+       "url": "https://www.bruzz.be/politiek/elke-van-den-brandt-wordt-minister-burgemeester-ganshoren-wordt-waarnemend-burgemeester-2026-02-13"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd bij ministerschap (feb 2026)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "College van de Vlaamse Gemeenschapscommissie",
+     "paid": "nee",
+     "paid_raw": "nee (onbezoldigd in aangifte)",
+     "period": "25 jun 2024 – geen einde",
+     "role": "Voorzitter van het College (ambtshalve aan het parlementslidmaatschap verbonden)",
+     "sources": [
+      {
+       "label": "vgc.be",
+       "url": "https://www.vgc.be/over-vgc/college-van-de-vlaamse-gemeenschapscommissie/elke-van-den-brandt"
+      }
+     ],
+     "status": "actief",
+     "status_text": "voortgezet als minister (zij is opnieuw VGC-collegevoorzitter in de nieuwe regering)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Commune de Ganshoren",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "geen datums",
+     "role": "Lid van de gemeenteraad",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Raad van de Vlaamse Gemeenschapscommissie",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– geen einde",
+     "role": "Lid; Verenigde Vergadering van de GGC, lid",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "francois-desquesnes": {
+   "closing": "bezoldigde nevenmandaten 2024: 7 aangiftetellingen (drie parlementaire mandaten/functies in twee parlementen, deels in twee periodes, plus de gemeenteraad), waarvan nog actief op peildatum: 0 parlementair (beëindigd); gemeenteraad niet te bevestigen.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/6581-francois-desquesnes.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "François Desquesnes",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 73.615,61 (– 8 jun 2024) en € 11.035,33 (25 jun – 15 jul 2024)",
+     "amount_raw": "€ 73.615,61 (– 8 jun 2024) en € 11.035,33 (25 jun – 15 jul 2024)",
+     "end": "15 jul 2024",
+     "org": "Parlement de Wallonie",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "tot 15 jul 2024",
+     "role": "Parlementslid (parlementair mandaat), twee periodes",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 6.130–12.261 (– 8 jun 2024) en € 1–6.129 (25 jun – 15 jul 2024)",
+     "amount_raw": "€ 6.130–12.261 (– 8 jun 2024) en € 1–6.129 (25 jun – 15 jul 2024)",
+     "end": "15 jul 2024",
+     "org": "Parlement de Wallonie",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "tot 15 jul 2024",
+     "role": "Fractievoorzitter Les Engagés, twee periodes",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 7.666,47 (– 9 jun 2024) en € 1.298,97 (2 – 15 jul 2024)",
+     "amount_raw": "€ 7.666,47 (– 9 jun 2024) en € 1.298,97 (2 – 15 jul 2024)",
+     "end": "15 jul 2024",
+     "org": "Parlement de la Fédération Wallonie-Bruxelles",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "tot 15 jul 2024",
+     "role": "Parlementslid (parlementair mandaat), twee periodes",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "federaal: vork € 1–6.129; Waals: exact € 1.700,73",
+     "amount_raw": "federaal: vork € 1–6.129; Waals: exact € 1.700,73",
+     "end": null,
+     "org": "Commune de Soignies",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums in federale aangifte",
+     "role": "Lid van de gemeenteraad",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "19 jul 2024",
+     "org": "Action solidaire, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 19 jul 2024",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "6 sep 2024",
+     "org": "Centropôle (ex-Communauté urbaine du Centre), asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 6 sep 2024",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd (na de regeringsvorming, nog in 2024)",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "19 jul 2024",
+     "org": "Les écoles libres de Soignies-Carrières, asbl; Pirouline – Pause cartable, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 19 jul 2024",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "frank-vandenbroucke": {
+   "closing": "bezoldigde nevenmandaten 2024: 0 vastgesteld, maar niet bewezen (uitsplitsing niet opgehaald). Hercheck nodig.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/zoek/register.php?l=v&p=22",
+   "gap": "429",
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": ". De uitsplitsing per mandaat over 2024 is niet gelezen. Twee secundaire vermeldingen schrijven hem voor 2024 een jaartotaal van € 279.463,46 bruto toe (Cumuleo-cijfer, overgenomen door De Specialist: https://www.despecialist.eu/nl/nieuws/van-ziekenhuizen-tot-mutualiteiten-wie-zijn-de-grootverdieners-in-de-gezondheidszorg.html ) — dat totaal ligt in de orde van de ministerswedde alleen; dat zijn nevenmandaten in 2024 onbezoldigd waren, is daarmee niet vastgesteld.",
+   "matched": true,
+   "name": "Frank Vandenbroucke",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": "9 jun 2024",
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "onbekend",
+     "paid_raw": "onbekend (niet opgehaald)",
+     "period": "9 jun 2024 – 3 feb 2025",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "vlaamsparlement.be",
+       "url": "https://www.vlaamsparlement.be/nl/vlaamse-volksvertegenwoordigers-het-vlaams-parlement/frank-vandenbroucke"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd bij voortgezet ministerschap",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": null,
+     "org": "Friends of Europe vzw",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "—",
+     "role": "Lid Board of Trustees",
+     "sources": [
+      {
+       "label": "cumuleo.be",
+       "url": "https://www.cumuleo.be/nl/cumul-mandaten/vergoeding-2021.php"
+      },
+      {
+       "label": "frankvandenbroucke.be",
+       "url": "https://www.frankvandenbroucke.be/over-mij/"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand onbekend; aanwezigheid in verklaring 2024 niet rechtstreeks gelezen (wel in Cumuleo-ranglijst 2021)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": null,
+     "org": "Notre Europe – Institut Jacques Delors",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "—",
+     "role": "Extern adviseur",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand onbekend",
+     "verification": "dubbel"
+    }
+   ]
+  },
+  "gregor-freches": {
+   "closing": "bezoldigde nevenmandaten 2024: 3 regels (parlementair mandaat met twee bedragen, schepen, gemeenteraad), waarvan nog actief op peildatum: 0 bevestigd (schepenambt beëindigd 2 dec 2024).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/13428-gregor-freches.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Gregor Freches",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 74.018,23 (lijn oude legislatuur – 9 jun 2024) en € 38.557,73 (lijn 24 jun 2024 – geen einde)",
+     "amount_raw": "€ 74.018,23 (lijn oude legislatuur – 9 jun 2024) en € 38.557,73 (lijn 24 jun 2024 – geen einde)",
+     "end": null,
+     "org": "Parlament der Deutschsprachigen Gemeinschaft",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "titelvoerend/geschorst als minister",
+     "role": "Parlementslid (parlementair mandaat)",
+     "sources": [],
+     "status": "titelvoerend",
+     "status_text": "noot: de DG-ministerswedde (€ 211.320,57 per minister per jaar, zie de bestaande DG-dataset) komt in de verklaring 2024 niet voor; de exacte bedragen hier zijn aan het parlementaire mandaat gekoppeld. Beide vermeldingen naast elkaar, niet verrekend",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 12.262–61.301 (tot 2 dec 2024); daarna € 1–6.129 (vanaf 2 dec 2024)",
+     "amount_raw": "€ 12.262–61.301 (tot 2 dec 2024); daarna € 1–6.129 (vanaf 2 dec 2024)",
+     "end": "2 dec 2024",
+     "org": "Stadt Sankt Vith",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– geen einde in aangifte",
+     "role": "Schepen (eerste schepen)",
+     "sources": [
+      {
+       "label": "stvith.be",
+       "url": "https://www.stvith.be/leben-in-st-vith/politik/stadtrat/"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd bij installatie van het nieuwe college (2 dec 2024); opgevolgd als schepen door Bernd Karthäuser",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 1–6.129 (vanaf 2 dec 2024)",
+     "amount_raw": "€ 1–6.129 (vanaf 2 dec 2024)",
+     "end": null,
+     "org": "Gemeinde Sankt Vith",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "vanaf 2 dec 2024 – geen einde",
+     "role": "Lid van de gemeenteraad",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Christliche Krankenkasse der Deutschsprachigen; Föderation der Krankenkassen (CM); AG St. Vith; AG Triland; Tourismusagentur Ostbelgien, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Bestuurslid / lid AV",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "hilde-crevits": {
+   "closing": "bezoldigde nevenmandaten 2024: niet te bevestigen; het voorzitterschap van de Torhoutse gemeenteraad is dubbel gestaafd als bestaand en actueel, maar de bezoldiging in de aangifte 2024 is niet opgehaald. Hercheck nodig.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/zoek/register.php?l=c&p=24",
+   "gap": "429",
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": ". Bedragen/vorken en verborgen registerposten niet opgehaald. Overtreding: niet gecontroleerd.",
+   "matched": true,
+   "name": "Hilde Crevits",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "onbekend",
+     "amount_raw": "onbekend",
+     "end": null,
+     "org": "Stad Torhout",
+     "paid": "onbekend",
+     "paid_raw": "onbekend (niet opgehaald; de functie kent een presentiegeldregime volgens het Torhoutse reglement)",
+     "period": "sinds 28 jan 2019 –",
+     "role": "Voorzitter van de gemeenteraad",
+     "sources": [
+      {
+       "label": "torhout.be",
+       "url": "https://www.torhout.be/gemeenteraad"
+      },
+      {
+       "label": "hildecrevits.be",
+       "url": "https://www.hildecrevits.be/wie_ben_ik?page=77"
+      }
+     ],
+     "status": "actief",
+     "status_text": "nog actief: de officiële samenstelling van de gemeenteraad van Torhout vermeldt haar nu als voorzitter",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "onbekend",
+     "amount_raw": "onbekend",
+     "end": null,
+     "org": "Beweging.net",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "—",
+     "role": "Bestuurslid",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand register — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "jacqueline-galant": {
+   "closing": "bezoldigde nevenmandaten 2024: 3 categorieën (Waals Parlement, FWB-Parlement, burgemeester Jurbise; UVCW betwist), waarvan nog actief op peildatum: 0 bevestigd; de Waalse burgemeestersvermelding zonder datum blijft onopgehelderd.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/5900-jacqueline-galant.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "De Waalse verklaring 2024 bevat extra mandaten die niet in de federale lijst staan (o.a. SWDE, ORES); die staan apart vermeld.",
+   "matched": true,
+   "name": "Jacqueline Galant",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 73.591,61 (– 8 jun 2024) en € 11.035,33 (25 jun – 15 jul 2024)",
+     "amount_raw": "€ 73.591,61 (– 8 jun 2024) en € 11.035,33 (25 jun – 15 jul 2024)",
+     "end": "15 jul 2024",
+     "org": "Parlement de Wallonie",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "tot 15 jul 2024",
+     "role": "Parlementslid (parlementair mandaat), twee periodes",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 7.666,47 (– 9 jun 2024) en € 1.298,97 (2 – 15 jul 2024)",
+     "amount_raw": "€ 7.666,47 (– 9 jun 2024) en € 1.298,97 (2 – 15 jul 2024)",
+     "end": "15 jul 2024",
+     "org": "Parlement de la Fédération Wallonie-Bruxelles",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "tot 15 jul 2024",
+     "role": "Parlementslid (parlementair mandaat), twee periodes",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "federaal: vork € 12.262–61.301, einde 15 jul 2024",
+     "amount_raw": "federaal: vork € 12.262–61.301, einde 15 jul 2024",
+     "end": "15 jul 2024",
+     "org": "Commune de Jurbise",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 15 jul 2024 volgens federale aangifte",
+     "role": "Burgemeester (titelvoerend/waarnemend)",
+     "sources": [
+      {
+       "label": "mr.be",
+       "url": "https://www.mr.be/en/le-mr/nos-elus/jacqueline-galant"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd als titelvoerend volgens de federale aangifte; tegenstrijdigheid: de Waalse aangifte 2024 geeft nog \"Bourgmestre Jurbise € 35.194,77\" én \"Conseillère communale € 200,00\" zonder datums. Beide vermeldingen naast elkaar",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "federaal: vork € 1–6.129 (bezoldigd); Waals: onbezoldigd",
+     "amount_raw": "federaal: vork € 1–6.129 (bezoldigd); Waals: onbezoldigd",
+     "end": "15 jul 2024",
+     "note": "tegenstrijdigheid expliciet: de twee aangiftes spreken elkaar tegen over de bezoldiging; niet gemiddeld",
+     "org": "UVCW – Union des villes et communes de Wallonie, asbl",
+     "paid": "betwist",
+     "paid_raw": "tegenstrijdig",
+     "period": "– 15 jul 2024 volgens federale aangifte",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd volgens federale aangifte",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "15 jul 2024",
+     "org": "ALE Jurbise, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 15 jul 2024",
+     "role": "Voorzitter bestuursorgaan",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "15 jul 2024",
+     "org": "Groupe MR du Parlement de Wallonie",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 15 jul 2024",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "15 jul 2024",
+     "org": "Zone de police Sylle et Dendre",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 15 jul 2024",
+     "role": "Lid politiecollege",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "15 jul 2024",
+     "org": "Zone de secours Hainaut-Centre",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 15 jul 2024",
+     "role": "Lid zonecollege",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "ALPH – Action libérale Province de Hainaut, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "geen einddatum in federale aangifte",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "FCV – Royal football club Vacresse, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "vanaf 15 jul 2024, geen einde",
+     "role": "Voorzitter raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Alleen in de Waalse aangifte 2024: SWDE (Conseil d'exploitation, administratrice); ORES ASSETS (lid algemene vergadering); Ecetia scrl (lid, bezoldiging in de aangifte als \"x\" weergegeven = onbekend); CCATM Jurbise; COPALOC; Fédération MR Mons-Borinage (voorzitster); Fédération MR provinciale du Hainaut (vicevoorzitster)",
+     "paid": "nee",
+     "paid_raw": "nee, behalve Ecetia onbekend",
+     "period": "geen datums in de Waalse aangifte",
+     "role": "diverse",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "jan-jambon": {
+   "closing": "bezoldigde nevenmandaten 2024: niet te bepalen uit de opgehaalde data (gat); burgemeesters- en gemeenteraadsmandaat Brasschaat titelvoerend voortgezet (dubbel gestaafd). Hercheck van het Cumuleo-profiel nodig.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/zoek/register.php?l=j&p=3",
+   "gap": "429",
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": ". De bedragen/vorken 2024 zijn niet gelezen en nergens ingevuld.",
+   "matched": true,
+   "name": "Jan Jambon",
+   "notes": [
+    "(Zijn minister-presidentschap van Vlaanderen tot 30 sep 2024 was een hoofdambt en is geen nevenmandaat.)"
+   ],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": "2 jul 2024",
+     "org": "Vlaams Parlement",
+     "paid": "onbekend",
+     "paid_raw": "onbekend (niet opgehaald)",
+     "period": "2 jul 2024 – 3 feb 2025",
+     "role": "Parlementslid (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "vlaamsparlement.be",
+       "url": "https://www.vlaamsparlement.be/nl/vlaamse-volksvertegenwoordigers-het-vlaams-parlement/jan-jambon"
+      },
+      {
+       "label": "jambon.belgium.be",
+       "url": "https://jambon.belgium.be/nl/biografie"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd bij federaal ministerschap",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": null,
+     "org": "Gemeente Brasschaat",
+     "paid": "onbekend",
+     "paid_raw": "onbekend (niet opgehaald)",
+     "period": "2013 –",
+     "role": "Burgemeester (titelvoerend)",
+     "sources": [
+      {
+       "label": "jambon.belgium.be",
+       "url": "https://jambon.belgium.be/nl/biografie"
+      }
+     ],
+     "status": "titelvoerend",
+     "status_text": "titelvoerend voortgezet (verhinderd als federaal minister)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": null,
+     "org": "Gemeente Brasschaat",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "2007 –",
+     "role": "Gemeenteraadslid",
+     "sources": [],
+     "status": "actief",
+     "status_text": "voortgezet volgens bio",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": null,
+     "org": "Dynamisch Brasschaat vzw",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "—",
+     "role": "Bestuurder",
+     "single": "aangifte",
+     "sources": [
+      {
+       "label": "cumuleo.be",
+       "url": "https://www.cumuleo.be/nl/cumul-mandaten/vergoeding-2023.php"
+      }
+     ],
+     "status": "stand",
+     "status_text": "alleen vastgesteld in de Cumuleo-ranglijst over 2023; aanwezigheid in verklaring 2024 niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "jean-luc-crucke": {
+   "closing": "bezoldigde nevenmandaten 2024: 4, waarvan nog actief op peildatum: 0 bevestigd.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/7745-jean-luc-crucke.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Jean-Luc Crucke",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 73.768,79",
+     "amount_raw": "€ 73.768,79",
+     "end": "feb 2025",
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "9 jun 2024 – geen einde in aangifte",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "belgianstatevisit.be",
+       "url": "https://belgianstatevisit.be/participant/he-jean-luc-crucke"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd/geschorst bij ministersambt (feb 2025)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 6.130–12.261",
+     "amount_raw": "€ 6.130–12.261",
+     "end": "feb 2025",
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "18 jul 2024 –",
+     "role": "Voorzitter vaste commissie Justitie",
+     "sources": [
+      {
+       "label": "dekamer.be",
+       "url": "https://www.dekamer.be/FLWB/Pdf/56/0583/56K0583002.pdf"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd feb 2025",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 73.615,61",
+     "amount_raw": "€ 73.615,61",
+     "end": "8 jun 2024",
+     "org": "Parlement de Wallonie",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 8 jun 2024",
+     "role": "Parlementslid (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 7.666,47",
+     "amount_raw": "€ 7.666,47",
+     "end": "9 jun 2024",
+     "org": "Parlement de la Fédération Wallonie-Bruxelles",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 9 jun 2024",
+     "role": "Parlementslid (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Eurométropole Lille-Kortrijk-Tournai",
+     "paid": "nee",
+     "paid_raw": "nee (onbezoldigd in aangifte)",
+     "period": "geen datums",
+     "role": "Lid van het bureau; op 31 jan 2025 in Rijsel verkozen tot voorzitter",
+     "sources": [
+      {
+       "label": "belgianstatevisit.be",
+       "url": "https://belgianstatevisit.be/participant/he-jean-luc-crucke"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024; voorzitterschap vanaf jan 2025 dubbel gestaafd, maar of hij het als minister aanhield is niet bevestigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Conférence des bourgmestres et des élus de Wallonie picarde",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Lid van het bureau",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Crucke, srl",
+     "paid": "nee",
+     "paid_raw": "nee (onbezoldigd volgens aangifte)",
+     "period": "geen datums",
+     "role": "Bestuurder",
+     "sources": [
+      {
+       "label": "kbopub.economie.fgov.be",
+       "url": "https://kbopub.economie.fgov.be/kbopub/toonondernemingps.html?lang=en&ondernemingsnummer=0859984479"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Immo Houssiere, sa",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Bestuurder",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Tournai Jazz Festival association, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "jerome-franssen": {
+   "closing": "bezoldigde nevenmandaten 2024: 1 (burgemeester Raeren), waarvan nog actief op peildatum: 0 (beëindigd 2 dec 2024).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/16187-jerome-franssen.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Jérôme Franssen",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 12.262–61.301 (tot 2 dec 2024); daarna € 1–6.129 (vanaf 2 dec 2024)",
+     "amount_raw": "€ 12.262–61.301 (tot 2 dec 2024); daarna € 1–6.129 (vanaf 2 dec 2024)",
+     "end": "2 dec 2024",
+     "org": "Commune de Raeren",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– geen einde in aangifte",
+     "role": "Burgemeester",
+     "sources": [
+      {
+       "label": "grenzecho.net",
+       "url": "https://www.grenzecho.net/112573/artikel/2024-12-02/thomas-grommes-ist-neuer-burgermeister-in-raeren"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd bij installatie van de nieuwe gemeenteraad (2 dec 2024); opgevolgd als burgemeester door Thomas Grommes (BRF, 2 dec 2024)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Parlament der Deutschsprachigen Gemeinschaft",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "24 jun 2024 – geen einde",
+     "role": "Parlementslid (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "titelvoerend",
+     "status_text": "titelvoerend/geschorst als minister",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "14 okt 2024",
+     "org": "Christlich Soziale Partei (CSP)",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– geen einde in aangifte",
+     "role": "Voorzitter",
+     "sources": [
+      {
+       "label": "csp-dg.be",
+       "url": "https://www.csp-dg.be/impressum/"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd: CSP-voorzitter tot 14 okt 2024",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "AG St. Vith; AG Triland; Christlich Soziales Bildungs- und Sozialwerk, asbl; Cusanus Akademie; Tourismusagentur Ostbelgien, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Bestuurslid / lid AV",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "jo-brouns": {
+   "closing": "bezoldigde nevenmandaten 2024: 0 (zijn nevenmandaten waren in 2024 onbezoldigd).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/13787-jo-brouns.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Jo Brouns",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "2 dec 2024",
+     "org": "Gemeente Kinrooi",
+     "paid": "nee",
+     "paid_raw": "nee (onbezoldigd in aangifte; als minister verhinderd)",
+     "period": "– 2 dec 2024",
+     "role": "Burgemeester (titelvoerend) — lijn oude legislatuur",
+     "sources": [
+      {
+       "label": "afdeling.cdenv.be",
+       "url": "https://afdeling.cdenv.be/kinrooi_nieuws?page=2"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "einde oude legislatuur",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Gemeente Kinrooi",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "2 dec 2024 –",
+     "role": "Burgemeester (titelvoerend) — lijn nieuwe legislatuur; tevens voorzitter gemeenteraad volgens tweede bron",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Jo_Brouns"
+      }
+     ],
+     "status": "titelvoerend",
+     "status_text": "nog actief als titelvoerend; feitelijke uitoefening door waarnemend burgemeester Peter Nies sinds 2 dec 2024",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "CD&V – Afdeling Kinrooi; CD&V – Provincie Limburg",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Bestuurslid",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "karine-lalieux": {
+   "closing": "bezoldigde nevenmandaten in referentiejaar 2025 (meest recente verklaring): 3 (Kamer, Sibelga, Interfin), waarvan nog actief op peildatum: 0 — alle drie beëindigd op 13/14 februari 2026 bij het aantreden van de regering.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/11959-karine-lalieux.php",
+   "gap": null,
+   "header": "Bronnen: verklaring van het Brussels Parlement 2026, referentiejaar 2025 (gepubliceerd september 2026), naast de federale mandatenlijst van het Rekenhof over 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026.",
+   "intro": [],
+   "intro_note": "Meest recente verklaring: verklaring van het Brussels Parlement 2026, referentiejaar 2025.",
+   "matched": true,
+   "name": "Karine Lalieux",
+   "notes": [],
+   "ref_year": 2025,
+   "rows": [
+    {
+     "amount": "€ 69.848,27 (– 9 jun 2024) + € 65.255,23 (9 jun 2024 – 13 feb 2026)",
+     "amount_raw": "€ 69.848,27 (– 9 jun 2024) + € 65.255,23 (9 jun 2024 – 13 feb 2026)",
+     "end": "13 feb 2026",
+     "org": "Chambre des représentants",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "tot 13 feb 2026",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Karine_Lalieux"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd 13 feb 2026 bij staatssecretariaat",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 761,00 (exact, verklaring 2025; in de verklaring 2024 als vork € 1–6.129)",
+     "amount_raw": "€ 761,00 (exact, verklaring 2025; in de verklaring 2024 als vork € 1–6.129)",
+     "end": "14 feb 2026",
+     "org": "Sibelga, sc (intercommunale energiedistributie Brussel)",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 14 feb 2026",
+     "role": "Lid raad van bestuur",
+     "sources": [
+      {
+       "label": "sibelga.be",
+       "url": "https://www.sibelga.be/nl/onderneming/bestuur/remunerations"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd 14 feb 2026",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 608,80 (exact, verklaring 2025; verklaring 2024: vork € 1–6.129)",
+     "amount_raw": "€ 608,80 (exact, verklaring 2025; verklaring 2024: vork € 1–6.129)",
+     "end": "14 feb 2026",
+     "org": "Interfin, sc",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 14 feb 2026",
+     "role": "Lid raad van bestuur",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd 14 feb 2026",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 1–6.129 (alleen verklaring 2024)",
+     "amount_raw": "€ 1–6.129 (alleen verklaring 2024)",
+     "end": null,
+     "org": "Intercommunale d'inhumation, sc",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums in verklaring 2024",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd; staat niet in de verklaring 2025",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "14 feb 2026",
+     "org": "Citydev.brussels, sdrb",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 14 feb 2026",
+     "role": "Lid raad van bestuur",
+     "single": "bron",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "PS (USC Ville de Bruxelles; partijraad; partijbestuur; Fed. Bruxelloise du PS, lid comité en directiecomité); Fédération bruxelloise des jeunes socialistes, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Partijfuncties / bestuurslid",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024–2025",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "laurent-hublet": {
+   "closing": "bezoldigde nevenmandaten 2024: niet te bevestigen (detailpagina niet opgehaald). Volledige hercheck nodig.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/zoek/register.php?l=h&p=12",
+   "gap": "429",
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "(vermeldt o.a. Brussels parlementslid, lid van het Bureau van het Brussels Parlement, staatssecretaris Brussels Gewest, schepen van Ukkel, lid raad van bestuur, eventueel meer — niet volledig zichtbaar). Bedragen niet opgehaald. Overtreding: niet bevestigd.",
+   "matched": true,
+   "name": "Laurent Hublet",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": "9 jun 2024",
+     "org": "Parlement van het Brussels Hoofdstedelijk Gewest",
+     "paid": "onbekend",
+     "paid_raw": "onbekend (niet opgehaald)",
+     "period": "verkozen 9 jun 2024; geschorst sinds 13 feb 2026",
+     "role": "Parlementslid (parlementair mandaat) + lid van het Bureau",
+     "sources": [
+      {
+       "label": "poll.graphics",
+       "url": "https://poll.graphics/en/candidates/laurent-hublet/"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd/geschorst als staatssecretaris",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": null,
+     "org": "Commune d'Uccle (Ukkel)",
+     "paid": "onbekend",
+     "paid_raw": "onbekend in Cumuleo-fragment",
+     "period": "—",
+     "role": "Schepen",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "niet bevestigd (register vermeldt \"échevin d'Uccle\")",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": null,
+     "org": "(instelling onbekend)",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "—",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "lydia-klinkenberg": {
+   "closing": "bezoldigde nevenmandaten 2024: 0 (buiten het hoofdambt).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/17973-lydia-klinkenberg.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Lydia Klinkenberg",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Parlament der Deutschsprachigen Gemeinschaft",
+     "paid": "nee",
+     "paid_raw": "nee (onbezoldigd in aangifte)",
+     "period": "24 jun 2024 – geen einde",
+     "role": "Parlementslid (parlementair mandaat)",
+     "sources": [],
+     "status": "titelvoerend",
+     "status_text": "titelvoerend/geschorst als minister",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Institut für Demokratiepädagogik, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "vanaf 23 okt 2024 – geen einde",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Zentrum für Förderpädagogik (ZFP), Eupen",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "vanaf 1 apr 2023 – geen einde",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "mathieu-bihet": {
+   "closing": "bezoldigde nevenmandaten 2024: 4 (Kamer, schepen Neupré, IILE-bestuur, UVCW), waarvan nog actief op peildatum: 0 bevestigd; IILE/UVCW niet te bevestigen.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/16445-mathieu-bihet.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Mathieu Bihet",
+   "notes": [
+    "Niet in de verklaring 2024, wel elders: voorzitter van de MR-federatie van de provincie Luik sinds april 2025 (partijfunctie, na het referentiejaar ontstaan; https://www.mr.be/nl/le-mr/federations )."
+   ],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 87.957,83 + € 62.481,19 (twee regels)",
+     "amount_raw": "€ 87.957,83 + € 62.481,19 (twee regels)",
+     "end": "3 feb 2025",
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 9 jun 2024 / 18 jul 2024 –",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "mr.be",
+       "url": "https://www.mr.be/nl/le-mr/nos-elus/mathieu-bihet"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd bij ministersambt (3 feb 2025)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 12.262–61.301, daarna € 1–6.129 (twee regels rond 2 dec 2024)",
+     "amount_raw": "€ 12.262–61.301, daarna € 1–6.129 (twee regels rond 2 dec 2024)",
+     "end": null,
+     "org": "Gemeente Neupré",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "doorlopend",
+     "role": "Schepen (eerste schepen; titelvoerend, verhinderd sinds feb 2025)",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Mathieu_Bihet"
+      }
+     ],
+     "status": "titelvoerend",
+     "status_text": "titelvoerend, verhinderd als schepen door de ministerfunctie",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 3.340,36",
+     "amount_raw": "€ 3.340,36",
+     "end": null,
+     "org": "IILE-SRI Liège zone 2 (intercommunale brandweer Luik)",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "IILE-SRI Liège zone 2",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "geen datums",
+     "role": "Lid adviesraad",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 1–6.129",
+     "amount_raw": "€ 1–6.129",
+     "end": null,
+     "org": "UVCW – Union des villes et communes de Wallonie asbl",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen einde in aangifte",
+     "role": "Bestuurder",
+     "sources": [
+      {
+       "label": "mr.be",
+       "url": "https://www.mr.be/nl/actu/nieuws-2/onze-verkozene-van-de-week-mathieu-bihet-189"
+      },
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Mathieu_Bihet"
+      }
+     ],
+     "status": "stand",
+     "status_text": "tegenstrijdig: aangifte zonder einddatum; Wikipedia vermeldt bestuurslidmaatschap nov 2019 – sep 2024 (dus beëindigd)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "ALE Neupré asbl; Ilfac asbl (beëindigd 30 aug 2024); Jeunes et libres asbl, voorzitter (beëindigd 4 sep 2024)",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "deels beëindigd in 2024",
+     "role": "Bestuurder/voorzitter",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "gemengd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "18 jul 2024",
+     "org": "MR",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 18 jul 2024",
+     "role": "Algemeen afgevaardigde (partijfunctie)",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Stradev, société en commandite",
+     "paid": "nee",
+     "paid_raw": "nee (onbezoldigd volgens aangifte)",
+     "period": "vanaf 5 jun 2023 (verklaring 2023)",
+     "role": "Zaakvoerder",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "matthias-diependaele": {
+   "closing": "bezoldigde nevenmandaten 2024: 1, waarvan nog actief op peildatum: 0.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/11591-matthias-diependaele.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Matthias Diependaele",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 1–6.129",
+     "amount_raw": "€ 1–6.129",
+     "end": "januari 2025",
+     "org": "Stad Zottegem",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums in aangifte",
+     "role": "Gemeenteraadslid",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Matthias_Diependaele"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd januari 2025 (ontslag)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "jan 2025",
+     "org": "Stad Zottegem",
+     "paid": "nee",
+     "paid_raw": "nee (onbezoldigd in aangifte)",
+     "period": "oude legislatuur",
+     "role": "Burgemeester (titelvoerend)",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "in het nieuwe bestuur (jan 2025) niet opnieuw titelvoerend; Evelien De Both werd burgemeester",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Nieuw-Vlaamse Alliantie vzw; N-VA (partijraad, afdeling Zottegem, arrondissement Aalst-Oudenaarde); Vereniging van Vlaamse Mandatarissen vzw; Vlaams Pers-, Radio- en Televisie-Instituut vzw; Vormingscentrum Lodewijk Dosfel vzw",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Bestuurslid / partijfuncties",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "maxime-prevot": {
+   "closing": "bezoldigde nevenmandaten 2024: 3 mandaten (5 aangifteregels), waarvan nog actief op peildatum: 1 (titelvoerend burgemeester Namen, niet-uitgeoefend).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/2801-maxime-prevot.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Maxime Prévot",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 75.724,15 + € 72.596,25 (twee regels, één mandaat)",
+     "amount_raw": "€ 75.724,15 + € 72.596,25 (twee regels, één mandaat)",
+     "end": "3 feb 2025",
+     "org": "Chambre des représentants",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 9 jun 2024 / 9 jun 2024 –",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "en.wikipedia.org",
+       "url": "https://en.wikipedia.org/wiki/Maxime_Pr%C3%A9vot"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd 3 feb 2025 bij ministerschap",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 61.302–122.602 (tot 2 dec 2024) + € 6.130–12.261 (vanaf 2 dec 2024)",
+     "amount_raw": "€ 61.302–122.602 (tot 2 dec 2024) + € 6.130–12.261 (vanaf 2 dec 2024)",
+     "end": null,
+     "org": "Ville de Namur",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "doorlopend",
+     "role": "Burgemeester (titelvoerend/verhinderd)",
+     "sources": [
+      {
+       "label": "prevot.belgium.be",
+       "url": "https://prevot.belgium.be/nl/biografie"
+      }
+     ],
+     "status": "titelvoerend",
+     "status_text": "titelvoerend voortgezet, niet uitgeoefend; overgedragen aan schepen Charlotte Bazelaire",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "\"afgerond op € 200.000,00\" (letterlijk in aangifte)",
+     "amount_raw": "\"afgerond op € 200.000,00\" (letterlijk in aangifte)",
+     "end": "3 feb 2025",
+     "note": "Tegenstrijdigheid: in de verklaring over 2023 stond voor dezelfde partijfunctie een vork van € 59.400–118.798; de verklaring 2024 geeft een afgerond bedrag van € 200.000. Beide staan naast elkaar; geen verklaring in de bronnen gevonden",
+     "org": "Action solidaire, asbl",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums in aangifte",
+     "role": "Partijvoorzitter Les Engagés",
+     "sources": [
+      {
+       "label": "prevot.belgium.be",
+       "url": "https://prevot.belgium.be/nl/biografie"
+      },
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Maxime_Pr%C3%A9vot"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd 3 feb 2025; opgevolgd door Yvan Verougstraete",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "NEW – Namur-Europe-Wallonie, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Voorzitter (afgeleid van het burgemeesterschap)",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Zone de secours Nage",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Voorzitter zonecollege (afgeleid)",
+     "single": "bron",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "melissa-depraetere": {
+   "closing": "bezoldigde nevenmandaten 2024: niet te bevestigen (volledige tabel ontbreekt). Hercheck nodig.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/zoek/register.php?l=d&p=39",
+   "gap": "429",
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": ". Bedragen/vorken en eventuele verborgen registerposten niet opgehaald. Overtreding: niet gecontroleerd.",
+   "matched": true,
+   "name": "Melissa Depraetere",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "onbekend",
+     "amount_raw": "onbekend",
+     "end": "30 sep 2024",
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "ja",
+     "paid_raw": "ja (parlementair; bedrag niet opgehaald)",
+     "period": "– 30 sep 2024",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "dekamer.be",
+       "url": "https://www.dekamer.be/kvvcr/showpage.cfm?cfm=cvview54.cfm%3Fkey%3D07494&lactivity=56&language=nl&section=%2Fdepute"
+      },
+      {
+       "label": "vlaanderen.be",
+       "url": "https://www.vlaanderen.be/vlaamse-regering/melissa-depraetere"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "onbekend",
+     "amount_raw": "onbekend",
+     "end": null,
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "einde niet apart bevestigd",
+     "role": "(Toegevoegd) lid van het Bureau",
+     "sources": [],
+     "status": "stand",
+     "status_text": "vermoedelijk beëindigd met het Kamerlidmaatschap, niet bevestigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "onbekend",
+     "amount_raw": "onbekend",
+     "end": null,
+     "org": "Stad Harelbeke",
+     "paid": "onbekend",
+     "paid_raw": "onbekend (niet opgehaald)",
+     "period": "2019 –",
+     "role": "Gemeenteraadslid",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "onbekend",
+     "amount_raw": "onbekend",
+     "end": "18 nov 2023",
+     "org": "Vooruit",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "18 nov 2023 – 18 jul 2024",
+     "role": "Partijvoorzitster (interim)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "oliver-paasch": {
+   "closing": "bezoldigde nevenmandaten 2024: 0 (buiten het hoofdambt).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/11202-oliver-paasch.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Oliver Paasch",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Parlament der Deutschsprachigen Gemeinschaft",
+     "paid": "nee",
+     "paid_raw": "nee (onbezoldigd in aangifte)",
+     "period": "24 jun 2024 – geen einde",
+     "role": "Parlementslid (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [
+      {
+       "label": "pdg.be",
+       "url": "https://pdg.be/desktopdefault.aspx/tabid-4282/"
+      }
+     ],
+     "status": "titelvoerend",
+     "status_text": "titelvoerend/geschorst als minister-president",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "ProDG – die freie Bürgerliste, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "geen datums",
+     "role": "Voorzitter raad van bestuur",
+     "single": "aangifte",
+     "sources": [
+      {
+       "label": "prodg.be",
+       "url": "https://prodg.be/wp-content/uploads/2022/03/Satzung-der-ProDG-2016.pdf"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "pierre-yves-jeholet": {
+   "closing": "bezoldigde nevenmandaten 2024: 1 (gemeenteraad Herve), waarvan nog actief op peildatum: niet te bevestigen.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/4904-pierre-yves-jeholet.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Pierre-Yves Jeholet",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "15 jul 2024",
+     "org": "Chambre des représentants",
+     "paid": "nee",
+     "paid_raw": "nee (onbezoldigd in aangifte)",
+     "period": "9 jun 2024 – 15 jul 2024",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [
+      {
+       "label": "poll.graphics",
+       "url": "https://poll.graphics/en/candidates/pierre-yves-jeholet/"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd (geschorst sinds 15 jul 2024)",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "federaal: vork € 1–6.129; Waals: exact € 1.132,30",
+     "amount_raw": "federaal: vork € 1–6.129; Waals: exact € 1.132,30",
+     "end": null,
+     "org": "Ville de Herve",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums in federale aangifte",
+     "role": "Lid van de gemeenteraad",
+     "sources": [
+      {
+       "label": "mr.be",
+       "url": "https://www.mr.be/en/le-mr/nos-elus/pierre-yves-jeholet"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "ALL – Action libérale liégeoise (MR-federatie provincie Luik)",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Voorzitter",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Apefe, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Voorzitter",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Fondation Véronique Cornet, fondation privée",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Voorzitter",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "rob-beenders": {
+   "closing": "voor referentiejaar 2024 geldt: niet te bevestigen — er bestaat geen aangifte 2024 op Cumuleo. Het enige bezoldigde nevenberoep dat voor 2024 uit onafhankelijke bronnen blijkt, is Cochlear (tot februari 2025, dubbel gestaafd).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/8904-rob-beenders.php",
+   "gap": "geen-aangifte-2024",
+   "header": "Er bestaat voor 2024 geen aangifte van deze persoon op Cumuleo; de meest recente verklaring is de federale verklaring 2021, referentiejaar 2019. Gecontroleerd op 29 december 2026.",
+   "intro": [],
+   "intro_note": "meest recente verklaring op Cumuleo: Federale verklaring 2021, referentiejaar 2019. Er bestaat op Cumuleo geen verklaring over 2024; een aangifte-inventaris voor 2024 is voor hem niet mogelijk. Geen overtreding vermeld. Laatste beschikbare verklaring (2019, eerlijk als zodanig gelabeld):",
+   "matched": true,
+   "name": "Rob Beenders",
+   "notes": [],
+   "ref_year": 2019,
+   "rows": [
+    {
+     "amount": "€ 905,60",
+     "amount_raw": "€ 905,60",
+     "end": "23 mei 2019",
+     "org": "Senaat",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 23 mei 2019",
+     "role": "Deelstaatsenator (parlementair mandaat)",
+     "single": "aangifte",
+     "sources": [
+      {
+       "label": "vlaamsparlement.be",
+       "url": "https://www.vlaamsparlement.be/nl/vlaamse-volksvertegenwoordigers-het-vlaams-parlement/rob-beenders"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 61.901,15",
+     "amount_raw": "€ 61.901,15",
+     "end": "25 mei 2019",
+     "org": "Vlaams Parlement",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 25 mei 2019",
+     "role": "Parlementslid (parlementair mandaat)",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 5.025–10.048 (vork 2019)",
+     "amount_raw": "€ 5.025–10.048 (vork 2019)",
+     "end": "feb 2025",
+     "note": "tegenstrijdig qua titel/verloop: Wikipedia vermeldt Market Access Manager Benelux vanaf apr 2019, Director Global Advocacy vanaf 2023, en daarnaast bestuurder/directeur Geïntegreerde Zorg bij beMedTech 2021–2023 — dat beMedTech-mandaat staat in géén Cumuleo-verklaring (https://nl.wikipedia.org/wiki/Rob_Beenders )",
+     "org": "Cochlear",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "vanaf 1 apr 2019 – geen einde in aangifte",
+     "role": "Market Access Manager (aangiftetitel 2019); volgens officiële biografie \"Director Global Public Advocacy\" 2019–2025",
+     "sources": [
+      {
+       "label": "beenders.belgium.be",
+       "url": "https://beenders.belgium.be/nl/biografie"
+      },
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Rob_Beenders"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd bij ministersambt (feb 2025)",
+     "verification": "dubbel"
+    }
+   ]
+  },
+  "sven-gatz": {
+   "closing": "bezoldigde nevenmandaten 2024: 1 (het parlementslidmaatschap), waarvan nog actief op peildatum: 0; alle andere nevenmandaten in de verklaring 2024 zijn onbezoldigd.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/10495-sven-gatz.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": false,
+   "name": "Sven Gatz",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 50.318,69",
+     "amount_raw": "€ 50.318,69",
+     "end": "feb 2026",
+     "org": "Parlement van het Brussels Hoofdstedelijk Gewest",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "25 jun 2024 – geen einde in aangifte",
+     "role": "Parlementslid (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Sven_Gatz"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd bij ministerschap (feb 2026)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Parlement van het Brussels Hoofdstedelijk Gewest",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "geen datums",
+     "role": "Voorzitter van een vaste commissie",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Gatz Sven, société de personnes à responsabilité limitée (SPRL)",
+     "paid": "nee",
+     "paid_raw": "nee (onbezoldigd in aangifte)",
+     "period": "vanaf 20 aug 2020 – geen einde",
+     "role": "Bestuurder (eigen vennootschap)",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd; geen onafhankelijke bevestiging gevonden (geen KBO-detail geopend)",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "De Muze van Meise vzw (voorzitter); deMens.nu – Unie Vrijzinnige Verenigingen vzw; Katholiek Onderwijs Vlaanderen vzw; KVS – Koninklijke Vlaamse Schouwburg vzw; Oud-parlementsleden van het Vlaams Parlement vzw; Vlaams Audiovisueel Fonds vzw",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Bestuurslid / voorzitter",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "theo-francken": {
+   "closing": "bezoldigde nevenmandaten 2024: 3 mandaten (5 aangifteregels), waarvan nog actief op peildatum: 1 (titelvoerend burgemeester Lubbeek, niet-uitgeoefend).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/11614-theo-francken.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Theo Francken",
+   "notes": [
+    "Leemte genoteerd: de afdelingssite van N-VA Lubbeek vermeldt Francken ook als gemeenteraadslid van Lubbeek; dat mandaat staat niet als aparte regel in de federale verklaring 2024. Beide vermeldingen staan naast elkaar; er is niets aangevuld."
+   ],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 77.573,11 + € 65.255,23 (twee regels, één mandaat)",
+     "amount_raw": "€ 77.573,11 + € 65.255,23 (twee regels, één mandaat)",
+     "end": "3 feb 2025",
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 9 jun 2024 / 9 jun 2024 –",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "dekamer.be",
+       "url": "https://www.dekamer.be/kvvcr/showpage.cfm?section=/depute&language=nl&cfm=cvview54.cfm?key=04666&lactivity=56"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd 3 feb 2025 (vervangen als regeringslid)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 6.130–12.261",
+     "amount_raw": "€ 6.130–12.261",
+     "end": "feb 2025",
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "18 jul 2024 –",
+     "role": "Fractievoorzitter",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd feb 2025",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 61.302–122.602 (tot 5 dec 2024) + € 1–6.129 (vanaf 5 dec 2024)",
+     "amount_raw": "€ 61.302–122.602 (tot 5 dec 2024) + € 1–6.129 (vanaf 5 dec 2024)",
+     "end": null,
+     "org": "Gemeente Lubbeek",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "doorlopend",
+     "role": "Burgemeester (titelvoerend)",
+     "sources": [
+      {
+       "label": "francken.belgium.be",
+       "url": "https://francken.belgium.be/nl/biografie"
+      }
+     ],
+     "status": "titelvoerend",
+     "status_text": "titelvoerend voortgezet, niet uitgeoefend; waargenomen door Davy Suffeleers",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Nieuw-Vlaamse Alliantie vzw; N-VA (partijraad, partijbestuur, arrondissementeel bestuur); Vereniging van Vlaamse Mandatarissen vzw; Vlaams Pers-, Radio- en Televisie-Instituut vzw; Vormingscentrum Lodewijk Dosfel vzw",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Bestuurslid / partijfuncties",
+     "single": "aangifte",
+     "sources": [
+      {
+       "label": "lubbeek.n-va.be",
+       "url": "https://lubbeek.n-va.be/wie-is-wie"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "valerie-glatigny": {
+   "closing": "bezoldigde nevenmandaten 2024: 2 (Kamer, Europees Parlement), waarvan nog actief op peildatum: 0.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/30859-valerie-glatigny.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "Geen Waalse tabel op haar pagina.",
+   "matched": true,
+   "name": "Valérie Glatigny",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 12.577,92",
+     "amount_raw": "€ 12.577,92",
+     "end": "16 jul 2024",
+     "org": "Chambre des représentants",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "9 jun 2024 – 16 jul 2024",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "poll.graphics",
+       "url": "https://poll.graphics/en/candidates/valerie-glatigny/"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd (geschorst sinds 16 jul 2024)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 12.262–61.301",
+     "amount_raw": "€ 12.262–61.301",
+     "end": "1 mrt 2024",
+     "org": "Parlement européen",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 1 mrt 2024",
+     "role": "Superviseuse administrative et financière (administratrice)",
+     "sources": [
+      {
+       "label": "mr.be",
+       "url": "https://www.mr.be/en/le-mr/nos-elus/valerie-glatigny"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "gemengd"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "1 mrt 2024",
+     "org": "Parlement européen",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "1 mrt 2024 – 9 jun 2024",
+     "role": "Zelfde functie, onbezoldigd verlof (\"congé sans solde\")",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Commune d'Auderghem (Oudergem)",
+     "paid": "nee",
+     "paid_raw": "nee (onbezoldigd in aangifte)",
+     "period": "vanaf 2 dec 2024 – geen einde",
+     "role": "Lid van de gemeenteraad",
+     "sources": [
+      {
+       "label": "oudergem.be",
+       "url": "https://www.oudergem.be/het-college-van-burgemeester-en-schepenen"
+      },
+      {
+       "label": "lexaris.eu",
+       "url": "https://www.lexaris.eu/book/version/documentflat/head/7045393"
+      }
+     ],
+     "status": "stand",
+     "status_text": "stand 2024 — begonnen dec 2024, actualiteit niet bevestigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "Galb – Gestion et action libérale Bruxelles, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "geen datums",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "valerie-lescrenier": {
+   "closing": "bezoldigde nevenmandaten 2024: 4 (Kamer, schepen, gemeenteraad, directrice f.f.), waarvan nog actief op peildatum: alleen het gemeenteraadslidmaatschap / titelvoerend schepenambt is mogelijk — niet te bevestigen uit de aangifte.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/15828-valerie-lescrenier.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "Voor 2024 staat op haar pagina geen aparte Waalse tabel (gat genoteerd).",
+   "matched": true,
+   "name": "Valérie Lescrenier",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 12.577,92",
+     "amount_raw": "€ 12.577,92",
+     "end": "9 jun 2024",
+     "org": "Chambre des représentants",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "9 jun 2024 – 15 jul 2024",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Val%C3%A9rie_Lescrenier"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 12.262–61.301",
+     "amount_raw": "€ 12.262–61.301",
+     "end": null,
+     "org": "Ville de Marche-en-Famenne",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 15 jul 2024",
+     "role": "Schepen (titelvoerend)",
+     "sources": [],
+     "status": "titelvoerend",
+     "status_text": "beëindigd als waarnemend; titelvoerend verder volgens tweede bron",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 1–6.129",
+     "amount_raw": "€ 1–6.129",
+     "end": null,
+     "org": "Ville de Marche-en-Famenne",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "15 jul 2024 – geen einde",
+     "role": "Lid van de gemeenteraad",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "€ 12.262–61.301",
+     "amount_raw": "€ 12.262–61.301",
+     "end": "14 jul 2024",
+     "org": "Province de Luxembourg",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 14 jul 2024",
+     "role": "Directrice f.f. (toeristische federatie)",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "14 jul 2024",
+     "org": "ADL Marche-en-Famenne, asbl; e-Square, asbl; Rescolm, asbl; WBT – Wallonie Belgique Tourisme, asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "– 14 jul 2024",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": "14 jul 2024",
+     "org": "Trans&Wall, sc",
+     "paid": "nee",
+     "paid_raw": "nee in 2024 (in 2023 nog € 1.438,06)",
+     "period": "– 14 jul 2024",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "beeindigd",
+     "status_text": "beëindigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "vanessa-matz": {
+   "closing": "bezoldigde nevenmandaten 2024: 2, waarvan nog actief op peildatum: 0.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/3800-vanessa-matz.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": null,
+   "matched": true,
+   "name": "Vanessa Matz",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 85.682,47 + € 79.218,75 (twee regels)",
+     "amount_raw": "€ 85.682,47 + € 79.218,75 (twee regels)",
+     "end": "3 feb 2025",
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "– 9 jun 2024 / 9 jun 2024 –",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "senate.be",
+       "url": "https://www.senate.be/www/?MIval=/showSenator&ID=4535&LANG=nl"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd/geschorst bij ministersambt (3 feb 2025)",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "€ 12.262–61.301",
+     "amount_raw": "€ 12.262–61.301",
+     "end": "3 feb 2025",
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "10 jul 2024 – geen einde in aangifte",
+     "role": "Fractievoorzitter Les Engagés",
+     "sources": [
+      {
+       "label": "dekamer.be",
+       "url": "https://www.dekamer.be/flwb/Pdf/56/0003/56K0003001.pdf"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd 3 feb 2025",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "CPCP asbl; GRE Liège asbl; Greova asbl",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "geen datums",
+     "role": "Lid raad van bestuur",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024 — niet bevestigd",
+     "verification": "een-bron"
+    }
+   ]
+  },
+  "vincent-van-peteghem": {
+   "closing": "bezoldigde nevenmandaten 2024: niet te bepalen (gat); burgemeesters- en gemeenteraadsmandaat titelvoerend voortgezet (dubbel gestaafd). Hercheck nodig.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/zoek/register.php?l=v&p=16",
+   "gap": "429",
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": ". Bedragen/vorken 2024 niet gelezen.",
+   "matched": true,
+   "name": "Vincent Van Peteghem",
+   "notes": [
+    "Vergelijkingspunt (geen 2024-cijfer): Cumuleo-ranglijst 2023 vermeldt voor 2023 een totaal van € 273.755,19 bruto voor vicepremier + burgemeester + gemeenteraadslid samen (https://www.cumuleo.be/nl/cumul-mandaten/vergoeding-2023.php )."
+   ],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": "9 jun 2024",
+     "org": "Kamer van volksvertegenwoordigers",
+     "paid": "onbekend",
+     "paid_raw": "onbekend (niet opgehaald)",
+     "period": "9 jun 2024 – 2 feb 2025",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "vlaamsparlement.be",
+       "url": "https://www.vlaamsparlement.be/nl/vlaamse-volksvertegenwoordigers-het-vlaams-parlement/vincent-van-peteghem"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd bij ministerschap",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": null,
+     "org": "Gemeente De Pinte / Nazareth-De Pinte (fusiegemeente vanaf 2025)",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "2019 –",
+     "role": "Burgemeester (titelvoerend)",
+     "sources": [
+      {
+       "label": "vanpeteghem.belgium.be",
+       "url": "https://vanpeteghem.belgium.be/nl/biografie"
+      },
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Vincent_Van_Peteghem"
+      }
+     ],
+     "status": "titelvoerend",
+     "status_text": "titelvoerend voortgezet in Nazareth-De Pinte; taken waargenomen door Thomas Van Ongeval",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": null,
+     "org": "Gemeente De Pinte / Nazareth-De Pinte",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "2013 –",
+     "role": "Gemeenteraadslid",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Vincent_Van_Peteghem"
+      }
+     ],
+     "status": "actief",
+     "status_text": "voortgezet in de fusiegemeente",
+     "verification": "dubbel"
+    }
+   ]
+  },
+  "yves-coppieters": {
+   "closing": "bezoldigde nevenmandaten 2024: niet te bevestigen (detailpagina niet opgehaald). Volledige hercheck nodig.",
+   "cumuleo_url": "https://www.cumuleo.be/nl/zoek/register.php?l=c&p=19",
+   "gap": "429",
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "(vermeldt o.a. Kamerlid, lid van het Bureau van de Kamer, minister Waals Gewest, minister Franse Gemeenschap, en meer dat in het fragment niet zichtbaar is). Meest recente verklaring op de detailpagina niet bevestigd; bedragen niet opgehaald. Overtreding: niet bevestigd.",
+   "matched": true,
+   "name": "Yves Coppieters",
+   "notes": [],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": "9 jun 2024",
+     "org": "Chambre des représentants",
+     "paid": "onbekend",
+     "paid_raw": "onbekend (niet opgehaald)",
+     "period": "verkozen 9 jun 2024; geschorst sinds 15 jul 2024",
+     "role": "Volksvertegenwoordiger (parlementair mandaat)",
+     "sources": [
+      {
+       "label": "poll.graphics",
+       "url": "https://poll.graphics/en/candidates/yves-coppieters/"
+      },
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Yves_Coppieters"
+      }
+     ],
+     "status": "beeindigd",
+     "status_text": "beëindigd/geschorst als minister",
+     "verification": "dubbel"
+    },
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": null,
+     "org": "Chambre des représentants",
+     "paid": "onbekend",
+     "paid_raw": "onbekend",
+     "period": "2024",
+     "role": "Lid van het Bureau",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "niet bevestigd",
+     "verification": "een-bron"
+    },
+    {
+     "amount": "niet opgehaald",
+     "amount_raw": "niet opgehaald",
+     "end": null,
+     "org": "Commune de Grez-Doiceau",
+     "paid": "onbekend",
+     "paid_raw": "onbekend in Cumuleo-fragment",
+     "period": "sinds dec 2024 volgens tweede bron; aanwezig in gemeenteraadsstuk van 22 apr 2025",
+     "role": "Gemeenteraadslid",
+     "sources": [
+      {
+       "label": "nl.wikipedia.org",
+       "url": "https://nl.wikipedia.org/wiki/Yves_Coppieters"
+      },
+      {
+       "label": "grez-doiceau.be",
+       "url": "https://www.grez-doiceau.be/ma-commune/vie-politique/conseil-communal/reunions-du-conseil-communal/codes-dethique/declaration-dapparentement/declaration-d2019apparentement.pdf"
+      }
+     ],
+     "status": "actief",
+     "status_text": "actief in 2025 volgens die bronnen; niet in het Cumuleo-fragment over 2024 bevestigd",
+     "verification": "dubbel"
+    }
+   ]
+  },
+  "zuhal-demir": {
+   "closing": "bezoldigde nevenmandaten 2024: 1, waarvan nog actief op peildatum: 1 (gemeenteraadslid Genk, dubbel gestaafd als actueel).",
+   "cumuleo_url": "https://www.cumuleo.be/nl/mandataris/12302-zuhal-demir.php",
+   "gap": null,
+   "header": "Bron: mandatenlijst Rekenhof, referentiejaar 2024 (gepubliceerd februari 2026), gecontroleerd op 29 december 2026. De aangiften over 2025 verschijnen in februari 2027.",
+   "intro": [],
+   "intro_note": "Historische overtreding, letterlijk op Cumuleo: niet-ingediende federale verklaring van mandaten voor 2011.",
+   "matched": true,
+   "name": "Zuhal Demir",
+   "notes": [
+    "Haar vroegere vennootschap \"Zuhal Demir advocaat bvba\" (bestuurder, onbezoldigd) staat niet meer in de verklaring 2024; de lijn eindigde in de verklaring 2022 op 16 juni 2022. Niet als 2024-mandaat geteld."
+   ],
+   "ref_year": 2024,
+   "rows": [
+    {
+     "amount": "€ 1–6.129",
+     "amount_raw": "€ 1–6.129",
+     "end": null,
+     "org": "Stad Genk",
+     "paid": "ja",
+     "paid_raw": "ja",
+     "period": "geen datums in aangifte",
+     "role": "Gemeenteraadslid",
+     "sources": [
+      {
+       "label": "genk.be",
+       "url": "https://www.genk.be/dienst/3503/gemeenteraad"
+      }
+     ],
+     "status": "actief",
+     "status_text": "nog actief: de huidige samenstelling van de Genkse gemeenteraad vermeldt haar als raadslid",
+     "verification": "dubbel"
+    },
+    {
+     "amount": null,
+     "amount_raw": "—",
+     "end": null,
+     "org": "N-VA (afdeling Genk; partijraad; raad van bestuur; partijbestuur); VCLD vzw; VPRTI vzw; VVM vzw",
+     "paid": "nee",
+     "paid_raw": "nee",
+     "period": "—",
+     "role": "Bestuurslid / partijfuncties",
+     "single": "aangifte",
+     "sources": [],
+     "status": "stand",
+     "status_text": "stand 2024",
+     "verification": "een-bron"
+    }
+   ]
+  }
+ },
+ "source": "files/dataset-cumul-mandaten.md (deel 3 en 4), omgezet door parse_cumul.py"
+}

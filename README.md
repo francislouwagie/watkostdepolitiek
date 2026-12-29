@@ -20,6 +20,11 @@ website/
     pages.json        totaaloverzicht, burgerkant, gouden blokjes (4 talen)
     dienstwagen.json  dienstwagenlaag: gebruiksstatus, wagenkost, chauffeurs,
                       vlootblokken en de vergelijking (zie sectie hieronder)
+    nevenmandaten.json  nevenmandatenlaag (cumul): per regeringslid de
+                      aangegeven nevenmandaten met statuslabels, plus het
+                      overzichtsblok (zie sectie hieronder); wordt uit
+                      ../files/dataset-cumul-mandaten.md gegenereerd door
+                      parse_cumul.py, niet met de hand bijgehouden
     i18n.json         alle UI-teksten in NL/FR/DE/EN
     methodology.json  methodologie en versielogboek (4 talen)
   assets/
@@ -115,9 +120,65 @@ telling, dus bewust géén chauffeursbedrag per minister).
   zonder gedocumenteerd model: Beenders en Van Peteghem hebben wél een
   balkje maar geen foto, Coppieters heeft een balkje zonder model en foto.
 
+## Nevenmandatenlaag (`data/nevenmandaten.json`)
+
+Bron: `files/dataset-cumul-mandaten.md` (toegevoegd 29 december 2026).
+`python3 parse_cumul.py` zet deel 3 (de 46 personenfiches) en deel 4
+(tegenstrijdigheden en gaten) van die dataset om naar
+`data/nevenmandaten.json`; de generator leest alleen de JSON. Het blok
+"Nevenmandaten" staat op elk profiel direct onder het kostblok, strikt
+volgens deel 5 van de dataset:
+
+- `records`: per persoon, sleutel = slug uit de people-bestanden.
+  Velden: `ref_year` (2024; 2025 voor Simonet, Laaouej en Lalieux, die al
+  een Brusselse verklaring over 2025 hebben; 2019 voor Beenders),
+  `header` (de verplichte kopregel met bron, referentiejaar,
+  publicatiedatum en controledatum), `gap` (`"429"` als de aangiftetabel
+  niet volledig kon worden opgehaald, `"geen-aangifte-2024"` voor
+  Beenders), `cumuleo_url`, `intro_note` en `intro` (uitleg bij de fiche,
+  o.a. historische niet-indieningen), `rows`, `notes` en `closing` (de
+  slotregel met de telling per persoon).
+- `rows`: één regel per mandaat — `org`, `role`, `paid`
+  (`ja`/`nee`/`onbekend`/`betwist`, met `paid_raw` als oorspronkelijke
+  tekst), `amount` (bedrag of vork, alleen waar gestaafd; `amount_raw`
+  bewaart o.a. "niet opgehaald"), `period`, `status`, `status_text`
+  (volledige oorspronkelijke statustekst, wordt mee getoond), `end`
+  (einddatum voor het label, alleen als ze volledig in de bron staat),
+  `verification` (`dubbel`/`een-bron`/`gemengd`), `single`
+  (`aangifte` als de aangifte echt de enige bron is — alleen dan het
+  grijze label "alleen aangifte"), `sources` (links uit de
+  stavingskolom) en optioneel `note` (tegenstrijdigheid of spanning uit
+  de stavingskolom, cursief onder de tabel getoond).
+- **Statuslabels, exact drie** — `actief`, `titelvoerend` ("titelvoerend,
+  niet uitgeoefend") en `beeindigd` (met datum waar de bron die geeft) —
+  plus de door deel 5 zelf voorgeschreven aanduiding
+  "stand [referentiejaar] — actualiteit niet bevestigd" voor mandaten
+  zonder bevestigde actualiteit; die krijgen nooit het label "actief".
+- **Geen optelling.** Bedragen en vorken worden nergens tot een totaal
+  neveninkomsten opgeteld; dat staat ook als vaste nota in het blok.
+- **Tijdskloof-waarschuwing** bovenaan elk blok (vier talen, sleutel
+  `cumul_timegap` in `i18n.json`): referentiejaar 2024 ligt vóór de
+  huidige regeringen en de meeste bezoldigde nevenmandaten eindigden bij
+  het aantreden.
+- `overview`: het overzichtsblok op de totaaloverzichtpagina — de
+  tellingen uit deel 2 (30 van 46 minstens één bezoldigd nevenmandaat,
+  5 vastgesteld geen, 11 niet vast te stellen met de bedragen als gat),
+  de paragraaf over wat er vandaag nog doorloopt, de tien
+  tegenstrijdigheden naast elkaar met nota, en de openstaande gaten.
+- **Bekende gegevenskloof in de bron zelf:** deel 2 van de dataset telt
+  Audrey Henry (bezoldigd) en Ans Persoons (geen) mee voor Brussel, maar
+  deel 3 bevat voor hen geen fiche; omgekeerd bevat deel 3 fiches voor
+  Sven Gatz en Barbara de Radiguès de Chennevière, die geen deel
+  uitmaken van de Brusselse regering in de people-data. Gevolg: 44 van
+  de 46 profielen tonen het blok; Henry en Persoons tonen er geen, en de
+  fiches van Gatz en de Radiguès staan wel in de JSON (`matched: false`)
+  maar worden nergens getoond. Dit moet in een vervolgronde in de
+  dataset zelf worden rechtgezet, niet in de bouw.
+
 ## Opnieuw bouwen
 
 ```
+python3 parse_cumul.py   # alleen nodig na een wijziging in de cumul-dataset
 python3 build.py
 ```
 

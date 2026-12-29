@@ -80,6 +80,18 @@ blockquote{border-left:3px solid var(--accent);margin:12px 0;padding:4px 14px;ba
 .compare-main{flex:1;min-width:240px}
 .compare-head{margin:.1em 0 .3em}
 .driver-context{border-left:3px solid var(--accent);padding-left:10px}
+.cumul-head{font-size:.95rem;border-left:3px solid var(--accent);padding-left:10px}
+.cumul-warning{background:var(--gold-bg);border:1px solid var(--gold);border-radius:6px;padding:8px 14px;margin:12px 0}
+.cumul-warning p{margin:.2em 0}
+.cumul-gap{border:1px dashed #999;border-radius:6px;padding:8px 14px;background:#fafafa}
+.cumul-closing{font-weight:bold}
+.cumul-table{font-size:.88rem}
+.chip-cumul-actief{background:#dcefe0;color:#14532d}
+.chip-cumul-titel{background:#fdf0d5;color:#7c4a03}
+.chip-cumul-einde{background:#e5e5e5;color:#444}
+.chip-cumul-stand{background:#fff;border:1px solid #bbb;color:#555}
+.chip-cumul-single{background:#e5e5e5;color:#444}
+.cumul-overview{margin-top:36px}
 .chips-inline .chip{vertical-align:middle}
 .double-hat{background:#fdf3f3;border:1px solid #e5c5c5;border-radius:6px;padding:8px 12px}
 @media (max-width:600px){.lang-switch{float:none;display:block;margin-top:6px}}

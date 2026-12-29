@@ -17,6 +17,7 @@ import json
 import math
 import posixpath
 import re
+import unicodedata
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
@@ -340,6 +341,65 @@ def is_mp(person):
     if person.get("type") == "parlementslid":
         return True
     return any(m.get("camp") for m in person.get("mandates", []))
+
+
+# ------------------------------------------------------- partijen (assemblees)
+def party_slug(party):
+    """URL-veilige slug voor een partijnaam ('Les Engagés' -> 'les-engages',
+    'cd&v' -> 'cdv', 'DéFI' -> 'defi', 'Team Fouad Ahidar' ->
+    'team-fouad-ahidar')."""
+    s = unicodedata.normalize("NFKD", party or "")
+    s = s.encode("ascii", "ignore").decode("ascii").lower().replace("&", "")
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    return s or "onafhankelijk"
+
+
+def party_path(gov_id, party):
+    """Pad (zonder taalprefix) van de partijpagina van een partij in een
+    assemblee: regeringen/<assemblee>/<partij>.html. Een partij die in beide
+    assemblees zit, krijgt zo per assemblee een eigen pagina."""
+    return f"regeringen/{gov_id}/{party_slug(party)}.html"
+
+
+def surname_key(name):
+    """Sorteersleutel voor de alfabetische ledenlijst op een partijpagina:
+    op familienaam (laatste naamdeel), daarna op de volledige naam."""
+    parts = (name or "").split()
+    return ((parts[-1] if parts else "").lower(), (name or "").lower())
+
+
+def party_groups(gov_id):
+    """Partijgroepen van een assemblee, in de volgorde van de partijknoppen
+    op de assembleepagina: eerst de meerderheidspartijen, dan de
+    oppositiepartijen, binnen elk blok van groot naar klein naar zetels
+    (bij een gelijk aantal op partijnaam). Per groep de partijnaam, het kamp
+    (None als een partij uitzonderlijk in beide kampen zou voorkomen) en de
+    leden alfabetisch op familienaam. Onafhankelijke leden vormen in de data
+    de groep 'Onafhankelijk' en krijgen zo dezelfde behandeling."""
+    groups = {}
+    for p in PEOPLE:
+        for m in p["mandates"]:
+            if m["gov"] == gov_id:
+                g = groups.setdefault(p["party"],
+                                      {"party": p["party"], "camps": set(), "members": []})
+                g["camps"].add(m.get("camp"))
+                g["members"].append(p)
+    out = []
+    for g in groups.values():
+        g["members"].sort(key=lambda p: surname_key(p["name"]))
+        g["camp"] = g["camps"].pop() if len(g["camps"]) == 1 else None
+        out.append(g)
+    out.sort(key=lambda g: (0 if g["camp"] == "meerderheid" else 1,
+                            -len(g["members"]), g["party"].lower()))
+    return out
+
+
+def party_total(gov_id, count):
+    """Totale kost van een partij in een assemblee. Elk parlementslid van de
+    assemblee heeft hetzelfde dubbel gestaafde pakket (packages.json), dus
+    het partijtotaal is zetels × het pakket per jaar; de partijtotalen van
+    een assemblee tellen exact op tot haar personal_total."""
+    return PACKAGES[gov_id]["total_year"] * count
 
 
 def sources_html(sources):
@@ -1174,6 +1234,21 @@ def build_profile(person, lang):
     return "\n".join(parts)
 
 
+def member_card(p, gov_id, lang, full):
+    """De bestaande ledenkaart (foto of monogram, naam, partij, functie,
+    kampchip, pakket, profielknop), gebruikt op de regeringspagina's en op
+    de partijpagina's van de assemblees."""
+    href = rel_href(full, LANG_PREFIX[lang] + f"politici/{p['slug']}.html")
+    mandate = next(m for m in p["mandates"] if m["gov"] == gov_id)
+    hat = f' <span class="chip chip-dubbelpet">{esc(t(lang, "double_hat"))}</span>' if p.get("double_hat") else ""
+    return (f'<article class="card"><div class="card-head">{portrait_html(p, lang, full, "card")}'
+            f'<div class="card-head-text"><h3><a href="{href}">{esc(p["name"])}</a></h3>'
+            f'<p class="party">{esc(p["party"])}{hat}</p></div></div>'
+            f'<p class="role">{esc(pick(mandate["role"], lang))}{camp_chip(mandate, lang)}</p>'
+            f'<p class="key-figure">{esc(member_key_figure(p, gov_id, lang))}</p>'
+            f'<a class="more" href="{href}">{esc(t(lang, "view_profile"))}</a></article>')
+
+
 def build_government(gov, lang):
     full = LANG_PREFIX[lang] + f"regeringen/{gov['id']}.html"
     parts = [f"<h1>{esc(pick(gov['full_name'], lang))}</h1>"]
@@ -1218,25 +1293,55 @@ def build_government(gov, lang):
     fleet = render_fleet(gov["id"], lang, full)
     if fleet:
         parts.append(fleet)
-    members = [p for p in PEOPLE if any(m["gov"] == gov["id"] for m in p["mandates"])]
-    members.sort(key=lambda p: GOV_ORDER.index(gov["id"]) * 0 + [m["gov"] for m in p["mandates"]].index(gov["id"]) if False else 0)
-    # volgorde zoals in de datasets: sorteer op de volgorde waarin personen zijn ingelezen
-    ordered = [p for p in PEOPLE if p in members]
-    parts.append('<div class="cards">')
-    for p in ordered:
-        href = rel_href(full, LANG_PREFIX[lang] + f"politici/{p['slug']}.html")
-        mandate = next(m for m in p["mandates"] if m["gov"] == gov["id"])
-        role = mandate["role"]
-        hat = f' <span class="chip chip-dubbelpet">{esc(t(lang, "double_hat"))}</span>' if p.get("double_hat") else ""
-        parts.append(f'<article class="card"><div class="card-head">{portrait_html(p, lang, full, "card")}'
-                     f'<div class="card-head-text"><h3><a href="{href}">{esc(p["name"])}</a></h3>'
-                     f'<p class="party">{esc(p["party"])}{hat}</p></div></div>'
-                     f'<p class="role">{esc(pick(role, lang))}{camp_chip(mandate, lang)}</p>'
-                     f'<p class="key-figure">{esc(member_key_figure(p, gov["id"], lang))}</p>'
-                     f'<a class="more" href="{href}">{esc(t(lang, "view_profile"))}</a></article>')
-    parts.append("</div>")
+    if gov.get("type") == "assemblee":
+        # Bijsturing gebruiker (29 dec 2026): geen lange ledenlijst meer op
+        # de assembleepagina zelf, maar per partij één knop/kaart met
+        # partijnaam, zetels, kamp en het partijtotaal; de leden staan op de
+        # eigen partijpagina van die partij in deze assemblee.
+        parts.append('<div class="cards">')
+        for g in party_groups(gov["id"]):
+            href = rel_href(full, LANG_PREFIX[lang] + party_path(gov["id"], g["party"]))
+            chip = camp_chip({"camp": g["camp"]}, lang) if g["camp"] else ""
+            parts.append(f'<a class="card party-card" href="{href}"><h3>{esc(g["party"])}</h3>'
+                         f'<p class="party-meta">{len(g["members"])} {esc(t(lang, "seats"))}{chip}</p>'
+                         f'<p class="key-figure">{fmt_money(party_total(gov["id"], len(g["members"])))} {esc(t(lang, "per_year"))}</p>'
+                         f'<p class="note">{esc(t(lang, "party_total_note"))}</p></a>')
+        parts.append("</div>")
+    else:
+        members = [p for p in PEOPLE if any(m["gov"] == gov["id"] for m in p["mandates"])]
+        # volgorde zoals in de datasets: de volgorde waarin personen zijn ingelezen
+        ordered = [p for p in PEOPLE if p in members]
+        parts.append('<div class="cards">')
+        for p in ordered:
+            parts.append(member_card(p, gov["id"], lang, full))
+        parts.append("</div>")
     for item in gov.get("blocks", []):
         parts.append(render_item(item, lang))
+    return "\n".join(parts)
+
+
+def build_party_page(gov, group, lang):
+    """Eigen pagina per partij per assemblee (bijsturing gebruiker,
+    29 dec 2026): bovenaan de partijnaam, het zetelaantal, het kamp en het
+    partijtotaal (zetels × het pakket per lid, met de vermenigvuldiging
+    erbij), daaronder alle leden van die partij in deze assemblee als de
+    bestaande ledenkaarten, alfabetisch op familienaam."""
+    full = LANG_PREFIX[lang] + party_path(gov["id"], group["party"])
+    asm_href = rel_href(full, LANG_PREFIX[lang] + f"regeringen/{gov['id']}.html")
+    chip = camp_chip({"camp": group["camp"]}, lang) if group["camp"] else ""
+    per_member = PACKAGES[gov["id"]]["total_year"]
+    total = party_total(gov["id"], len(group["members"]))
+    parts = [f'<p class="back-link"><a href="{asm_href}">← {esc(pick(gov["full_name"], lang))}</a></p>']
+    parts.append(f"<h1>{esc(group['party'])}</h1>")
+    parts.append(f'<p class="stats">{len(group["members"])} {esc(t(lang, "seats"))} · '
+                 f'{esc(pick(gov["full_name"], lang))}{chip}</p>')
+    parts.append(f'<p class="party-total-line"><strong>{fmt_money(total)}</strong> {esc(t(lang, "per_year"))} '
+                 f'<span class="note">({esc(t(lang, "party_total_note"))}: '
+                 f'{len(group["members"])} × {fmt_money(per_member)})</span></p>')
+    parts.append('<div class="cards">')
+    for p in group["members"]:
+        parts.append(member_card(p, gov["id"], lang, full))
+    parts.append("</div>")
     return "\n".join(parts)
 
 
@@ -1399,6 +1504,9 @@ h3{font-size:1.08rem;font-weight:700}
 .tagline{font-style:italic;color:var(--muted);font-size:1.12rem}
 .intro{font-size:1.06rem}
 .party{font-weight:700;color:var(--red);margin:.2em 0}
+.party-meta{font-weight:600;margin:.2em 0}
+.party-total-line{font-size:1.08rem}
+.back-link a{color:var(--red);text-decoration:none;font-weight:600}
 .role{color:var(--muted)}
 .stats{color:var(--muted)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:16px;margin:18px 0}
@@ -1554,6 +1662,13 @@ def main():
         for gov in GOVS:
             write_page(lang, f"regeringen/{gov['id']}.html", pick(gov["full_name"], lang),
                        build_government(gov, lang))
+            if gov.get("type") == "assemblee":
+                # Per partij een eigen partijpagina in deze assemblee,
+                # bereikbaar via de partijknoppen op de assembleepagina.
+                for g in party_groups(gov["id"]):
+                    write_page(lang, party_path(gov["id"], g["party"]),
+                               f"{g['party']} — {pick(gov['name'], lang)}",
+                               build_party_page(gov, g, lang))
         for person in PEOPLE:
             write_page(lang, f"politici/{person['slug']}.html", person["name"],
                        build_profile(person, lang))

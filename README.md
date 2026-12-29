@@ -393,7 +393,7 @@ python3 parse_stemgedrag.py # alleen nodig na een wijziging in de stemgedragbron
 python3 build.py
 ```
 
-Genereert `dist/` opnieuw (1.332 HTML-pagina's: 333 per taal) en print de
+Genereert `dist/` opnieuw (1.416 HTML-pagina's: 354 per taal) en print de
 tellingen ter controle: 320 personen, 324 mandaten, 22 beloftes, 5 controverses.
 De parlementslaag (Kamer 150 + Vlaams Parlement 124, toegevoegd op
 29 december 2026) zit in `data/people-kamer.json` en
@@ -405,6 +405,26 @@ met `type: "assemblee"` in `governments.json` en hun pakketten in
 Totalen, percentages en burgerkant-omrekeningen in `pages.json` zijn met de
 parlementslaag opnieuw berekend (persoonlijke pakketten samen € 47.716.280,10;
 alles samen € 160.731.641,52; 0,062% van de OESO-opbrengst 2024).
+
+**Partijknoppen en partijpagina's (bijsturing gebruiker, 29 december 2026).**
+De assembleepagina's tonen geen lange ledenlijst meer, maar per partij één
+knop/kaart met partijnaam, aantal zetels, kampetiket (meerderheid/oppositie)
+en het partijtotaal. Dat totaal is de som van de persoonlijke pakketten van
+alle leden van die partij in die assemblee (zetels × € 147.958,15, het
+uniforme pakket per parlementslid) en staat ook bovenaan de partijpagina,
+met de vermenigvuldiging erbij. De partijtotalen tellen per assemblee exact
+op tot het assembleetotaal (Kamer € 22.193.722,50; Vlaams Parlement
+€ 18.346.810,60). Knopvolgorde: meerderheidspartijen eerst, dan
+oppositiepartijen, binnen elk blok van groot naar klein naar zetels. Elke
+knop leidt naar een eigen partijpagina per assemblee
+(`regeringen/<assemblee>/<partij>.html`, bv. `regeringen/kamer/cdv.html`;
+een partij in beide assemblees heeft dus twee pagina's) met bovenaan
+partijnaam, zetels, kamp en partijtotaal, en daaronder de bestaande
+ledenkaarten van die partij, alfabetisch op familienaam. Onafhankelijke
+leden staan samen op de pagina `onafhankelijk.html`. In `build.py`:
+`party_groups()`, `party_total()`, `party_path()`/`party_slug()` en
+`build_party_page()`; de ledenkaart zelf is ongewijzigd en gedeeld via
+`member_card()`. Methodologie-versielogboek: v1.6.
 
 ## Lanceerlijst (door de gebruiker zelf te doen)
 

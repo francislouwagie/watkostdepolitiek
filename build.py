@@ -1467,11 +1467,41 @@ def member_card(p, gov_id, lang, full):
             f'<a class="more" href="{href}">{esc(t(lang, "view_profile"))}</a></article>')
 
 
+def party_cards_html(gov, lang, full):
+    """De partijblokken van een assemblee: per partij één knop/kaart met
+    partijnaam, zetels, kamp en het partijtotaal, als link naar de eigen
+    partijpagina van die partij in deze assemblee (bijsturing gebruiker,
+    29 dec 2026: geen lange ledenlijst op de assembleepagina zelf)."""
+    cards = ['<div class="cards">']
+    for g in party_groups(gov["id"]):
+        href = rel_href(full, LANG_PREFIX[lang] + party_path(gov["id"], g["party"]))
+        chip = camp_chip({"camp": g["camp"]}, lang) if g["camp"] else ""
+        info = party_info(g["party"])
+        outline = (f' box-shadow:inset 0 0 0 1.5px {esc(info["strip_outline"])};'
+                   if info.get("strip_outline") else "")
+        visual = party_visual_html(g["party"], full)
+        cards.append(f'<a class="card party-card" style="--party:{esc(info["color"])}" href="{href}">'
+                     f'<span class="party-strip" style="background:{esc(info["color"])};{outline}"></span>'
+                     f'<div class="party-card-main"><div class="party-card-text"><h3>{esc(g["party"])}</h3>'
+                     f'<p class="party-meta">{len(g["members"])} {esc(t(lang, "seats"))}{chip}</p>'
+                     f'<p class="key-figure">{fmt_money(party_total(gov["id"], len(g["members"])))} {esc(t(lang, "per_year"))}</p>'
+                     f'<p class="note">{esc(t(lang, "party_total_note"))}</p></div>{visual}</div></a>')
+    cards.append("</div>")
+    return "\n".join(cards)
+
+
 def build_government(gov, lang):
     full = LANG_PREFIX[lang] + f"regeringen/{gov['id']}.html"
     parts = [f"<h1>{esc(pick(gov['full_name'], lang))}</h1>"]
     parts.append(f'<p class="intro">{esc(pick(gov["intro"], lang))}</p>')
     parts.append(f'<p class="stats">{gov["mandates"]} {esc(t(lang, "mandates"))} · {gov["persons"]} {esc(t(lang, "persons"))}</p>')
+    if gov.get("type") == "assemblee":
+        # Volgordewijziging gebruiker (29 dec 2026): de partijblokken staan
+        # bovenaan de assembleepagina, direct onder titel en intro, omdat
+        # dat is wat bezoekers zoeken; alle verklarende tekst hieronder
+        # (scope-note, stemgedrag, totalen en de inhoudsblokken) schuift
+        # integraal onder de partijen.
+        parts.append(party_cards_html(gov, lang, full))
     if gov.get("type") == "assemblee":
         # Ontwerpregel parlementslaag: op de overzichtspagina van een assemblee
         # staat expliciet dat er geen persoonlijke beloftescore is, zodat
@@ -1511,27 +1541,7 @@ def build_government(gov, lang):
     fleet = render_fleet(gov["id"], lang, full)
     if fleet:
         parts.append(fleet)
-    if gov.get("type") == "assemblee":
-        # Bijsturing gebruiker (29 dec 2026): geen lange ledenlijst meer op
-        # de assembleepagina zelf, maar per partij één knop/kaart met
-        # partijnaam, zetels, kamp en het partijtotaal; de leden staan op de
-        # eigen partijpagina van die partij in deze assemblee.
-        parts.append('<div class="cards">')
-        for g in party_groups(gov["id"]):
-            href = rel_href(full, LANG_PREFIX[lang] + party_path(gov["id"], g["party"]))
-            chip = camp_chip({"camp": g["camp"]}, lang) if g["camp"] else ""
-            info = party_info(g["party"])
-            outline = (f' box-shadow:inset 0 0 0 1.5px {esc(info["strip_outline"])};'
-                       if info.get("strip_outline") else "")
-            visual = party_visual_html(g["party"], full)
-            parts.append(f'<a class="card party-card" style="--party:{esc(info["color"])}" href="{href}">'
-                         f'<span class="party-strip" style="background:{esc(info["color"])};{outline}"></span>'
-                         f'<div class="party-card-main"><div class="party-card-text"><h3>{esc(g["party"])}</h3>'
-                         f'<p class="party-meta">{len(g["members"])} {esc(t(lang, "seats"))}{chip}</p>'
-                         f'<p class="key-figure">{fmt_money(party_total(gov["id"], len(g["members"])))} {esc(t(lang, "per_year"))}</p>'
-                         f'<p class="note">{esc(t(lang, "party_total_note"))}</p></div>{visual}</div></a>')
-        parts.append("</div>")
-    else:
+    if gov.get("type") != "assemblee":
         members = [p for p in PEOPLE if any(m["gov"] == gov["id"] for m in p["mandates"])]
         # volgorde zoals in de datasets: de volgorde waarin personen zijn ingelezen
         ordered = [p for p in PEOPLE if p in members]

@@ -455,6 +455,15 @@ leden staan samen op de pagina `onafhankelijk.html`. In `build.py`:
 `build_party_page()`; de ledenkaart zelf is ongewijzigd en gedeeld via
 `member_card()`. Methodologie-versielogboek: v1.6.
 
+**Volgorde op de assembleepagina's (gebruiker, 29 december 2026).** Op de
+Kamer- en Vlaams-Parlementpagina's staan de partijblokken bovenaan de
+inhoud, direct onder paginatitel, intro en statistiekregel, omdat dat is
+wat bezoekers zoeken; alle verklarende tekst (scope-note over de
+beloftescore, het stemgedragsoverzicht, de totalen en de inhoudsblokken)
+schuift integraal onder de partijblokken. Alleen de volgorde is anders,
+geen inhoud of cijfer is gewijzigd. In `build.py`: `party_cards_html()`,
+door `build_government()` voor assemblees meteen na de kop aangeroepen.
+
 **Partijkleuren en -logo's (gebruiker, 29 december 2026).** Elk partijblok
 op de assembleepagina's en de kop van elke partijpagina dragen de
 huiskleur van de partij als smalle strook bovenaan plus rechts het echte

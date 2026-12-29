@@ -243,6 +243,18 @@ opgelost in `build.py` (niet per pagina):
   burgerkant, federale pakketten op de federale regeringspagina.
   Teksten: sleutels `info_federal`, `info_cabinets`, `info_revenue`,
   `info_worker` en `info_label` in `data/i18n.json`, in vier talen.
+  **Nacorrectie (zelfde ronde)**: het icoon stond links onder het
+  bedrag en het gecentreerde paneel viel op mobiel links buiten het
+  scherm. Nu staat de "i" absoluut in de rechterbovenhoek van de
+  cijferkaart (variant `card` in `info_details()`; `.card` en
+  `.gov-total` zijn daarvoor `position:relative`) en is het paneel aan
+  de rechterkant verankerd (`right:0`), met breedte
+  `min(320px, calc(100vw - 48px))`. Zo blijft het geopende paneel ook
+  op een smalle telefoon (360-390 px) volledig binnen de kaart en het
+  scherm. Op de burgerkant, waar het icoon aan de linkerkant van de
+  sectie staat, klapt het paneel links verankerd naar rechts uit
+  (variant `left`); in de tabelcel op de totaalpagina blijft het
+  rechts verankerd (variant `right`).
 - **Regeringskaarten klikbaar**: de kaarten onder "De zes regeringen"
   op de startpagina zijn nu volledig klikbaar (de hele kaart is de
   link, zoals bij de profielkaarten) en de sectietitel draagt een
@@ -273,6 +285,28 @@ opgelost in `build.py` (niet per pagina):
   als opvulling. Stand na batch 3: **99 beloftes, alle 46
   regeringsleden hebben minstens één belofte** (50 van 50
   regeringsmandaten gedekt).
+- **Tweede belofte voor de premier + statusemoji (zelfde ronde)**:
+  premier De Wever kreeg een tweede, zwaardere belofte uit het
+  federaal regeerakkoord (batch 3, nr. 78): de belastingdrukregel —
+  "De totale begrotingsinspanning gebeurt zonder verhoging van de
+  belastingdruk … Deze regel blijft gerespecteerd gedurende de hele
+  legislatuur" (hoofdstuk "Een nieuw evenwicht", onderdeel
+  "Budgettair kader: beperkt nieuw beleid", p. 8), status
+  "aangekondigd". De begrotings- en defensiecijfers uit datzelfde
+  akkoord stonden al in batch 1 bij de vakministers en zijn niet
+  dubbel opgenomen. Stand: **100 beloftes**. Daarnaast staat nu bij
+  elk statuslabel een eenvoudige emoji, strikt en automatisch
+  afgeleid van het gestaafde label zelf (`status_emoji()` in
+  `build.py`, dus nooit een redactieoordeel): 👍🏻 bij een status die
+  met "uitgevoerd" begint, 👎🏻 bij "niet uitgevoerd" of "niet
+  nagekomen", en ⏳ bij elke status zonder vastgestelde uitkomst
+  (aangekondigd, in uitvoering, uitgesteld). De emoji staat op de
+  profielkaarten en op de beloftesoverzichtspagina, in alle talen
+  (de emoji is taalneutraal; de statustekst blijft zoals gestaafd).
+  De betekenis staat in de legenda bovenaan de beloftespagina
+  (sleutel `status_emoji_note`) en in de methodologie, sectie
+  "Beloftes en statussen" (versielogboek 1.4). Telling bij invoering:
+  10× 👍🏻, 3× 👎🏻, 87× ⏳.
 
 ## Portretfoto's (`data/photos.json`, `assets/people/`)
 

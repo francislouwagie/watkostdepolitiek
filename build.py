@@ -382,13 +382,34 @@ def render_item(item, lang):
     return "\n".join(parts)
 
 
-def info_details(key, lang, align="center"):
+def status_emoji(status):
+    """Emoji bij een beloftestatus, strikt afgeleid van het gestaafde
+    statuslabel zelf (nooit een redactieoordeel): een status die begint met
+    'uitgevoerd' krijgt 👍🏻, 'niet uitgevoerd' of 'niet nagekomen' krijgt
+    👎🏻, en elke status zonder vastgestelde uitkomst (aangekondigd, in
+    uitvoering, uitgesteld) krijgt de neutrale ⏳. De regel staat uitgelegd
+    op de methodologiepagina en in de legenda op de beloftespagina."""
+    s = (status or "").strip().lower()
+    if s.startswith("niet uitgevoerd") or s.startswith("niet nagekomen"):
+        return "👎🏻"
+    if s.startswith("uitgevoerd"):
+        return "👍🏻"
+    return "⏳"
+
+
+def info_details(key, lang, variant="card"):
     """Klikbare info-'i' bij een kerncijfer: een CSS-only <details>-element
     (de site heeft een CSP zonder scripts) dat in een overlay-paneel uitlegt
     wat het cijfer precies bevat en wat niet. Teksten staan in i18n.json.
-    align='right' voor iconen aan de rechterrand (paneel klapt dan naar
-    links uit in plaats van gecentreerd)."""
-    cls = "info-i info-i-right" if align == "right" else "info-i"
+    variant='card' (standaard): het icoon staat absoluut in de rechterboven-
+    hoek van de cijferkaart en het paneel is aan de rechterkant verankerd,
+    zodat het ook op smalle telefoons volledig binnen het scherm valt.
+    variant='right': icoon aan de rechterrand (bv. in een tabelcel), paneel
+    eveneens rechts verankerd. variant='left': icoon aan de linkerkant van
+    een sectie, paneel links verankerd en naar rechts uitklappend."""
+    cls = {"card": "info-i info-i-card",
+           "right": "info-i info-i-right",
+           "left": "info-i info-i-left"}.get(variant, "info-i info-i-card")
     return (f'<details class="{cls}"><summary aria-label="{esc(t(lang, "info_label"))}" '
             f'title="{esc(t(lang, "info_label"))}">i</summary>'
             f'<div class="info-panel"><p>{esc(t(lang, key))}</p></div></details>')
@@ -992,7 +1013,7 @@ def build_profile(person, lang):
                 href = rel_href(full, LANG_PREFIX[lang] + "beloftes.html") + f"#{pr['anchor']}"
                 dl = f' · {esc(t(lang, "promise_deadline"))}: {esc(pr["deadline"])}' if pr["deadline"] else ""
                 parts.append(f'<div class="promise-card"><a href="{href}"><strong>{esc(pr["title"])}</strong></a>'
-                             f'<br><span class="chip chip-status">{esc(t(lang, "promise_status"))}: {esc(pr["status"])}</span>{dl}</div>')
+                             f'<br><span class="chip chip-status">{status_emoji(pr["status"])} {esc(t(lang, "promise_status"))}: {esc(pr["status"])}</span>{dl}</div>')
         else:
             parts.append(f'<p class="note">{esc(t(lang, "no_promises"))}</p>')
         parts.append("</section>")
@@ -1119,7 +1140,7 @@ def build_totals(lang):
                  f"<tbody>{''.join(rows)}"
                  f"<tr class='sum'><td>{esc(t(lang, 'gov_total_row'))}</td>"
                  f"<td class='num'>{fmt_money(tot['combined_personal'])}</td>"
-                 f"<td class='num'>{fmt_money(tot['combined_cabinets'])}{info_details('info_cabinets', lang, align='right')}</td></tr></tbody></table>")
+                 f"<td class='num'>{fmt_money(tot['combined_cabinets'])}{info_details('info_cabinets', lang, variant='right')}</td></tr></tbody></table>")
     parts.append(f'<p class="note">* {esc(t(lang, "salary_not_public"))} — '
                  + {"nl": "voor Vlaanderen, Wallonië en de Franse Gemeenschap telt alleen het gestaafde forfaitaire deel mee; de wedden zijn niet publiek. Brussel is een theoretisch maximum. De federale kabinetten zijn niet optelbaar en ontbreken in de kabinettenkolom.",
                     "fr": "pour la Flandre, la Wallonie et la Fédération Wallonie-Bruxelles, seule la partie forfaitaire étayée compte; les traitements ne sont pas publics. Bruxelles est un maximum théorique. Les cabinets fédéraux ne sont pas additionnables et manquent dans la colonne des cabinets.",
@@ -1134,13 +1155,13 @@ def build_totals(lang):
 def build_citizen(lang):
     bc = PAGES["burgerkant"]
     parts = [f"<h1>{esc(t(lang, 'citizen_title'))}</h1>", f'<p class="intro">{esc(pick(bc["intro"], lang))}</p>']
-    parts.append(f'<section><h2>{esc(pick(bc["total_title"], lang))}</h2><p>{esc(pick(bc["total_text"], lang))}</p>{info_details("info_revenue", lang)}')
+    parts.append(f'<section><h2>{esc(pick(bc["total_title"], lang))}</h2><p>{esc(pick(bc["total_text"], lang))}</p>{info_details("info_revenue", lang, variant="left")}')
     rows = "".join(f"<tr><td>{esc(r['system'])}</td><td class='num'>{esc(r['total'])}</td><td>{esc(r['share'])}</td></tr>" for r in bc["total_rows"])
     parts.append(f"<table>{rows}</table>")
     parts.append(f'<p class="note">{esc(pick(bc["total_note"], lang))}</p></section>')
     parts.append(f'<section><h2>{esc(pick(bc["per_citizen_title"], lang))}</h2><p>{esc(pick(bc["per_citizen_text"], lang))}</p></section>')
     worker_pie = pie_chart([(pick(c["label"], lang), c["amount"]) for c in bc["worker_components"]], lang)
-    parts.append(f'<section><h2>{esc(pick(bc["worker_title"], lang))}</h2><p>{esc(pick(bc["worker_text"], lang))}</p>{info_details("info_worker", lang)}'
+    parts.append(f'<section><h2>{esc(pick(bc["worker_title"], lang))}</h2><p>{esc(pick(bc["worker_text"], lang))}</p>{info_details("info_worker", lang, variant="left")}'
                  f'{worker_pie}'
                  f'<p class="note">{esc(pick(bc["worker_note"], lang))}</p></section>')
     parts.append(f'<section><h2>{esc(pick(bc["vat_title"], lang))}</h2><p>{esc(pick(bc["vat_text"], lang))}</p></section>')
@@ -1159,7 +1180,8 @@ def build_citizen(lang):
 
 
 def build_promises(lang):
-    parts = [f"<h1>{esc(t(lang, 'nav_promises'))}</h1>", f'<p class="intro">{esc(t(lang, "promises_intro"))}</p>']
+    parts = [f"<h1>{esc(t(lang, 'nav_promises'))}</h1>", f'<p class="intro">{esc(t(lang, "promises_intro"))}</p>',
+             f'<p class="note">{esc(t(lang, "status_emoji_note"))}</p>']
     if lang != "nl":
         parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
     for pr in PROMISES:
@@ -1172,7 +1194,7 @@ def build_promises(lang):
             meta.append(f'{esc(t(lang, "promise_minister"))}: <a href="{href}">{esc(pr["minister"])}</a>')
         elif pr["minister"]:
             meta.append(f'{esc(t(lang, "promise_minister"))}: {esc(pr["minister"])}')
-        meta.append(f'{esc(t(lang, "promise_status"))}: <strong>{esc(pr["status"])}</strong>')
+        meta.append(f'{esc(t(lang, "promise_status"))}: <strong>{status_emoji(pr["status"])} {esc(pr["status"])}</strong>')
         if pr["deadline"]:
             meta.append(f'{esc(t(lang, "promise_deadline"))}: {esc(pr["deadline"])}')
         parts.append(f'<p class="promise-meta">{" · ".join(meta)}</p>')
@@ -1233,7 +1255,7 @@ h3{font-size:1.08rem;font-weight:700}
 .role{color:var(--muted)}
 .stats{color:var(--muted)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:16px;margin:18px 0}
-.card{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:20px;transition:transform .18s ease,box-shadow .18s ease}
+.card{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:20px;transition:transform .18s ease,box-shadow .18s ease;position:relative}
 .card:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
 .card h3{margin:.1em 0 .3em;font-size:1.06rem}
 .card h3 a{color:var(--ink);text-decoration:none}
@@ -1256,11 +1278,16 @@ a.card.gov-card p{color:var(--ink)}
 .info-i summary{list-style:none;cursor:pointer;width:21px;height:21px;border-radius:50%;background:var(--ink);color:#fff;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;font-size:.82rem;line-height:1;display:flex;align-items:center;justify-content:center}
 .info-i summary::-webkit-details-marker{display:none}
 .info-i summary:hover{background:var(--red)}
-.info-panel{position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);width:min(350px,82vw);background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);padding:14px 17px;z-index:40;text-align:left}
+.info-panel{position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);width:min(320px,calc(100vw - 48px));background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);padding:14px 17px;z-index:40;text-align:left}
 .info-panel p{margin:0;font-size:.9rem;font-weight:400;letter-spacing:0;line-height:1.5;color:var(--ink)}
 td.num .info-i{vertical-align:middle}
 section .info-i{vertical-align:middle}
-.info-i-right .info-panel{left:auto;right:-4px;transform:none}
+.info-i-right .info-panel{left:auto;right:0;transform:none}
+.info-i-left .info-panel{left:0;transform:none}
+.info-i-card{position:absolute;top:12px;right:12px;margin:0;z-index:41}
+.info-i-card .info-panel{left:auto;right:0;transform:none}
+.card.highlight .big-number{padding-right:32px}
+.gov-total .big-number{padding-right:32px}
 .cards>*{min-width:0}
 .profile-head{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap;margin:4px 0 20px}
 .profile-photo{flex:0 0 auto}
@@ -1275,7 +1302,7 @@ section .info-i{vertical-align:middle}
 .avatar.monogram{font-size:1.05rem;box-shadow:inset 0 -4px 0 var(--red-bright),0 2px 8px rgba(0,0,0,.16)}
 section.package,section.cabinet,section.car,section.cumul,section.promises,section.controversies,section.fleet,section.cumul-overview{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:22px 26px;margin:22px 0}
 section.package>h2,section.cabinet>h2,section.car>h2,section.cumul>h2,section.promises>h2,section.controversies>h2,section.fleet>h2,section.cumul-overview>h2{margin-top:.1em}
-.gov-total{background:var(--surface);border-left:5px solid var(--red);border-radius:18px;box-shadow:var(--shadow);padding:16px 22px;margin:18px 0}
+.gov-total{background:var(--surface);border-left:5px solid var(--red);border-radius:18px;box-shadow:var(--shadow);padding:16px 22px;margin:18px 0;position:relative}
 .gov-total h2{margin-top:.2em}
 .gold-block{background:var(--gold-bg);border:1.5px solid var(--gold);border-radius:18px;box-shadow:var(--shadow);padding:16px 20px;margin:22px 0}
 .gold-block h3{color:var(--gold);margin-top:0}

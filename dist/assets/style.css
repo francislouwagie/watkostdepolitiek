@@ -35,7 +35,7 @@ h3{font-size:1.08rem;font-weight:700}
 .role{color:var(--muted)}
 .stats{color:var(--muted)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:16px;margin:18px 0}
-.card{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:20px;transition:transform .18s ease,box-shadow .18s ease}
+.card{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:20px;transition:transform .18s ease,box-shadow .18s ease;position:relative}
 .card:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
 .card h3{margin:.1em 0 .3em;font-size:1.06rem}
 .card h3 a{color:var(--ink);text-decoration:none}
@@ -58,11 +58,16 @@ a.card.gov-card p{color:var(--ink)}
 .info-i summary{list-style:none;cursor:pointer;width:21px;height:21px;border-radius:50%;background:var(--ink);color:#fff;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;font-size:.82rem;line-height:1;display:flex;align-items:center;justify-content:center}
 .info-i summary::-webkit-details-marker{display:none}
 .info-i summary:hover{background:var(--red)}
-.info-panel{position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);width:min(350px,82vw);background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);padding:14px 17px;z-index:40;text-align:left}
+.info-panel{position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);width:min(320px,calc(100vw - 48px));background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);padding:14px 17px;z-index:40;text-align:left}
 .info-panel p{margin:0;font-size:.9rem;font-weight:400;letter-spacing:0;line-height:1.5;color:var(--ink)}
 td.num .info-i{vertical-align:middle}
 section .info-i{vertical-align:middle}
-.info-i-right .info-panel{left:auto;right:-4px;transform:none}
+.info-i-right .info-panel{left:auto;right:0;transform:none}
+.info-i-left .info-panel{left:0;transform:none}
+.info-i-card{position:absolute;top:12px;right:12px;margin:0;z-index:41}
+.info-i-card .info-panel{left:auto;right:0;transform:none}
+.card.highlight .big-number{padding-right:32px}
+.gov-total .big-number{padding-right:32px}
 .cards>*{min-width:0}
 .profile-head{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap;margin:4px 0 20px}
 .profile-photo{flex:0 0 auto}
@@ -77,7 +82,7 @@ section .info-i{vertical-align:middle}
 .avatar.monogram{font-size:1.05rem;box-shadow:inset 0 -4px 0 var(--red-bright),0 2px 8px rgba(0,0,0,.16)}
 section.package,section.cabinet,section.car,section.cumul,section.promises,section.controversies,section.fleet,section.cumul-overview{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:22px 26px;margin:22px 0}
 section.package>h2,section.cabinet>h2,section.car>h2,section.cumul>h2,section.promises>h2,section.controversies>h2,section.fleet>h2,section.cumul-overview>h2{margin-top:.1em}
-.gov-total{background:var(--surface);border-left:5px solid var(--red);border-radius:18px;box-shadow:var(--shadow);padding:16px 22px;margin:18px 0}
+.gov-total{background:var(--surface);border-left:5px solid var(--red);border-radius:18px;box-shadow:var(--shadow);padding:16px 22px;margin:18px 0;position:relative}
 .gov-total h2{margin-top:.2em}
 .gold-block{background:var(--gold-bg);border:1.5px solid var(--gold);border-radius:18px;box-shadow:var(--shadow);padding:16px 20px;margin:22px 0}
 .gold-block h3{color:var(--gold);margin-top:0}

@@ -182,7 +182,11 @@
   "report_print": "Drucken oder als PDF speichern",
   "report_back": "Zurück zu Ihrem Warenkorb",
   "report_empty": "Noch keine Auswahl. Gehen Sie zu einem Profil und haken Sie die Blöcke an, die Sie in Ihrem Bericht wollen.",
-  "report_generated": "Zusammengestellt am"
+  "report_generated": "Zusammengestellt am",
+  "shop_pieces_label": "Stücke",
+  "shop_pieces_word": "Stücke",
+  "shop_limit_note": "Das Maximum von 40 Stücken pro Bericht ist erreicht. Wer mehr möchte, erstellt einen zweiten Bericht.",
+  "shop_limit_explain": "Pro Bericht können Sie höchstens 40 Stücke auswählen. Jeder einzelne Block zählt als 1 Stück; ein vollständiges Profil zählt als die Anzahl der darin enthaltenen Blöcke. Wer mehr bündeln möchte, erstellt einfach einen zweiten Bericht."
  },
  "en": {
   "all_promises": "All promises",
@@ -367,7 +371,11 @@
   "report_print": "Print or save as PDF",
   "report_back": "Back to your cart",
   "report_empty": "No selection yet. Go to a profile and tick the blocks you want in your report.",
-  "report_generated": "Compiled on"
+  "report_generated": "Compiled on",
+  "shop_pieces_label": "Items",
+  "shop_pieces_word": "items",
+  "shop_limit_note": "The maximum of 40 items per report has been reached. If you want more, create a second report.",
+  "shop_limit_explain": "You can select at most 40 items per report. Each separate block counts as 1 item; a full profile counts as the number of blocks it contains. If you want to bundle more, simply create a second report."
  },
  "fr": {
   "all_promises": "Toutes les promesses",
@@ -552,7 +560,11 @@
   "report_print": "Imprimer ou enregistrer en PDF",
   "report_back": "Retour à votre panier",
   "report_empty": "Aucune sélection pour le moment. Allez sur un profil et cochez les blocs que vous voulez dans votre rapport.",
-  "report_generated": "Composé le"
+  "report_generated": "Composé le",
+  "shop_pieces_label": "Éléments",
+  "shop_pieces_word": "éléments",
+  "shop_limit_note": "Le maximum de 40 éléments par rapport est atteint. Si vous en voulez davantage, créez un deuxième rapport.",
+  "shop_limit_explain": "Vous pouvez sélectionner au maximum 40 éléments par rapport. Chaque bloc séparé compte pour 1 élément ; un profil complet compte pour le nombre de blocs qu'il contient. Si vous voulez en rassembler davantage, créez simplement un deuxième rapport."
  },
  "nl": {
   "all_promises": "Alle beloftes",
@@ -737,6 +749,10 @@
   "report_print": "Print of bewaar als PDF",
   "report_back": "Terug naar je mandje",
   "report_empty": "Er is nog geen selectie. Ga naar een profiel en vink de blokken aan die je in je rapport wil.",
-  "report_generated": "Samengesteld op"
+  "report_generated": "Samengesteld op",
+  "shop_pieces_label": "Stukken",
+  "shop_pieces_word": "stukken",
+  "shop_limit_note": "Het maximum van 40 stukken per rapport is bereikt. Wie meer wil, maakt een tweede rapport.",
+  "shop_limit_explain": "Per rapport kan je maximaal 40 stukken selecteren. Elk los blok telt als 1 stuk; een volledig profiel telt als het aantal blokken dat erin zit. Wie meer wil bundelen, maakt gewoon een tweede rapport."
  }
 }

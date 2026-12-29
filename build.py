@@ -1244,6 +1244,13 @@ def member_key_figure(person, gov, lang):
 SHOP_PRICE_CENTS = {"compact": 25, "extended": 49}
 SHOP_MIN_CENTS = 495
 SHOP_MAX_CENTS = 1995
+# Harde grens per rapport (beslissing gebruiker, 29 december 2026, mede om
+# copycats af te remmen): maximaal 40 stukken. Telregel: elk los blok telt
+# als 1 stuk; een "volledig profiel" telt als het aantal blokken dat erin
+# zit. shop.js handhaaft de grens; SHOP_FULL_PIECES houdt per slug bij
+# hoeveel blokken een volledig profiel telt (gevuld tijdens de bouw).
+SHOP_MAX_PIECES = 40
+SHOP_FULL_PIECES = {}
 
 
 def shop_block_size(block_key):
@@ -1435,14 +1442,18 @@ def write_shop_person(person, lang, secs, catalog):
         entry = catalog.setdefault(
             f"{person['slug']}:{key}",
             {"slug": person["slug"], "person": person["name"], "size": size,
-             "price_cents": SHOP_PRICE_CENTS[size], "titles": {}})
+             "price_cents": SHOP_PRICE_CENTS[size], "pieces": 1, "titles": {}})
         entry["titles"][lang] = title
     full_price = sum(b["price_cents"] for b in blocks.values())
     fentry = catalog.setdefault(
         f"{person['slug']}:full",
         {"slug": person["slug"], "person": person["name"], "size": "full",
-         "price_cents": full_price, "titles": {}})
+         "price_cents": full_price, "pieces": len(blocks), "titles": {}})
     fentry["titles"][lang] = t(lang, "shop_full_profile")
+    # Een volledig profiel telt voor de grens van 40 stukken als het aantal
+    # blokken dat erin zit; shop.js krijgt deze telling mee (zie
+    # shop_js_text), omdat de catalogus op de profielpagina's niet laadt.
+    SHOP_FULL_PIECES[person["slug"]] = len(blocks)
     out = DIST / "assets" / "shop" / lang
     out.mkdir(parents=True, exist_ok=True)
     (out / f"{person['slug']}.json").write_text(
@@ -1468,9 +1479,10 @@ def build_shop_page(lang):
     parts.append(f'<p class="note" data-shop-js-note>{esc(t(lang, "shop_js_required"))}</p>')
     parts.append('<div id="cart-items"></div>')
     parts.append('<div id="cart-totals"></div>')
+    parts.append(f'<p class="note">{esc(t(lang, "shop_limit_explain"))}</p>')
     parts.append('<div class="shop-actions no-print">'
                  f'<button type="button" class="btn-secondary" id="cart-clear">{esc(t(lang, "shop_clear"))}</button>'
-                 f'<a class="btn-primary" href="{report_href}">{esc(t(lang, "shop_make_report"))}</a></div>')
+                 f'<a class="btn-primary" id="cart-make-report" href="{report_href}">{esc(t(lang, "shop_make_report"))}</a></div>')
     parts.append(f'<div class="shop-pay"><button type="button" class="btn-pay" disabled>'
                  f'{esc(t(lang, "shop_pay"))}</button>'
                  f'<p class="note">{esc(t(lang, "shop_pay_inactive"))}</p></div>')
@@ -1950,6 +1962,10 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .cart-totals-box p{display:flex;justify-content:space-between;gap:14px;margin:.3em 0}
 .cart-totals-box .note{display:block}
 .cart-grand{font-size:1.12rem;border-top:1px solid var(--line);padding-top:8px}
+.cart-limit-note{background:var(--gold-bg);border:1px solid var(--gold);border-radius:10px;padding:8px 12px;font-weight:600}
+.shop-limit-banner{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:90;max-width:min(92vw,560px);background:var(--gold-bg);color:var(--ink);border:1px solid var(--gold);border-radius:14px;box-shadow:var(--shadow-lg);padding:12px 16px;font-size:.95rem;font-weight:600}
+.shop-limit-banner[hidden]{display:none}
+.btn-primary.is-disabled{opacity:.45}
 .shop-actions{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
 .btn-primary{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:9px 18px;border-radius:999px;font-size:.92rem;font-weight:600;border:0;cursor:pointer}
 .btn-primary:hover{background:#a50d26}
@@ -1961,7 +1977,7 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .report-proto{font-weight:700;color:var(--gold)}
 .report-toc,.report-prices{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:18px 26px;margin:18px 0}
 .report-toc h2,.report-prices h2{margin-top:.2em}
-@media print{.site-header,.site-footer,.no-print,.shop-pick,.cart-link{display:none!important}body{background:#fff}main.wrap{padding-top:0}.report-cover,.report-toc,.report-prices,section.package,section.cabinet,section.car,section.cumul,section.promises,section.controversies{box-shadow:none;border:1px solid var(--line)}}
+@media print{.site-header,.site-footer,.no-print,.shop-pick,.cart-link,.shop-limit-banner{display:none!important}body{background:#fff}main.wrap{padding-top:0}.report-cover,.report-toc,.report-prices,section.package,section.cabinet,section.car,section.cumul,section.promises,section.controversies{box-shadow:none;border:1px solid var(--line)}}
 """
 
 
@@ -1982,9 +1998,14 @@ SHOP_JS_TEMPLATE = r"""/* WatKostDePolitiek.be — "Rapport op maat".
 (function () {
   "use strict";
   var STR = /*__STRINGS__*/;
+  var FULLPIECES = /*__FULLPIECES__*/;
   var LANG = document.documentElement.lang || "nl";
   var S = STR[LANG] || STR.nl || {};
   var MIN = 495, MAX = 1995;
+  /* Harde grens per rapport: maximaal 40 stukken (beslissing gebruiker,
+     29 december 2026). Een los blok telt als 1 stuk; een volledig profiel
+     telt als het aantal blokken dat erin zit (FULLPIECES, uit de bouw). */
+  var MAXPIECES = 40;
   var KEY = "wkdp-cart-v1";
   var scriptEl = document.currentScript;
   var ASSETS = scriptEl ? scriptEl.src.replace(/shop\.js.*$/, "") : "assets/";
@@ -2027,11 +2048,39 @@ SHOP_JS_TEMPLATE = r"""/* WatKostDePolitiek.be — "Rapport op maat".
     return { subtotal: sub, total: total, note: note };
   }
   function slugOf(id) { return id.split(":")[0]; }
+  function piecesOf(id) {
+    var it = catalog && catalog.items[id];
+    if (it && typeof it.pieces === "number") return it.pieces;
+    if (id.slice(-5) === ":full") return FULLPIECES[slugOf(id)] || 1;
+    return 1;
+  }
+  function cartPieces(ids) {
+    var n = 0;
+    ids.forEach(function (id) { n += piecesOf(id); });
+    return n;
+  }
+  function piecesText(n) {
+    return n + " / " + MAXPIECES + " " + (S.shop_pieces_word || "");
+  }
   function updateBadge() {
     document.querySelectorAll("[data-cart-count]").forEach(function (el) {
-      el.textContent = String(cart.length);
+      el.textContent = piecesText(cartPieces(cart));
       el.hidden = cart.length === 0;
     });
+  }
+  function showLimitNote() {
+    var el = document.querySelector("[data-shop-limit-note]");
+    if (!el) {
+      el = document.createElement("div");
+      el.className = "shop-limit-banner";
+      el.setAttribute("data-shop-limit-note", "");
+      el.setAttribute("role", "alert");
+      document.body.appendChild(el);
+    }
+    el.textContent = S.shop_limit_note;
+    el.hidden = false;
+    if (showLimitNote._t) clearTimeout(showLimitNote._t);
+    showLimitNote._t = setTimeout(function () { el.hidden = true; }, 9000);
   }
   function syncChecks() {
     document.querySelectorAll(".shop-check").forEach(function (cb) {
@@ -2041,12 +2090,21 @@ SHOP_JS_TEMPLATE = r"""/* WatKostDePolitiek.be — "Rapport op maat".
   function setItem(id, on) {
     var slug = slugOf(id), isFull = id.slice(-5) === ":full";
     if (on) {
+      var next;
       if (isFull) {
-        cart = cart.filter(function (x) { return slugOf(x) !== slug; });
+        next = cart.filter(function (x) { return slugOf(x) !== slug; });
       } else {
-        cart = cart.filter(function (x) { return x !== slug + ":full"; });
+        next = cart.filter(function (x) { return x !== slug + ":full"; });
       }
-      if (cart.indexOf(id) < 0) cart.push(id);
+      if (next.indexOf(id) < 0) next.push(id);
+      /* Harde grens: een vinkje dat de selectie boven de 40 stukken zou
+         brengen, wordt geweigerd en de bezoeker krijgt de melding te
+         zien; het vinkje springt via syncChecks() terug. */
+      if (cartPieces(next) > MAXPIECES) {
+        showLimitNote(); syncChecks(); updateBadge();
+        return;
+      }
+      cart = next;
     } else {
       cart = cart.filter(function (x) { return x !== id; });
     }
@@ -2080,11 +2138,21 @@ SHOP_JS_TEMPLATE = r"""/* WatKostDePolitiek.be — "Rapport op maat".
     hideJsNote();
     fetchJson(ASSETS + "shop/catalog.json").then(function (cat) {
       catalog = cat; MIN = cat.min_cents; MAX = cat.max_cents;
+      if (typeof cat.max_pieces === "number") MAXPIECES = cat.max_pieces;
+      updateBadge();
       renderCart();
     }).catch(function () {});
     var clearBtn = document.getElementById("cart-clear");
     if (clearBtn) clearBtn.addEventListener("click", function () {
       cart = []; saveCart(); updateBadge(); renderCart();
+    });
+    /* Boven de grens (bv. een selectie uit een eerder bezoek van vóór de
+       grens bestond) mag er geen rapport gegenereerd worden: de knop
+       toont dan de melding in plaats van door te linken. De selectie
+       zelf wordt nooit stilletjes gewist. */
+    var reportLink = document.getElementById("cart-make-report");
+    if (reportLink) reportLink.addEventListener("click", function (e) {
+      if (cartPieces(cart) > MAXPIECES) { e.preventDefault(); showLimitNote(); }
     });
   }
   function sizeLabel(it) {
@@ -2094,12 +2162,22 @@ SHOP_JS_TEMPLATE = r"""/* WatKostDePolitiek.be — "Rapport op maat".
   function renderCart() {
     if (!catalog || !cartItems) return;
     var totalsEl = document.getElementById("cart-totals");
+    var reportLink = document.getElementById("cart-make-report");
+    var pieces = cartPieces(cart);
+    var overLimit = pieces > MAXPIECES;
+    if (reportLink) {
+      if (overLimit) reportLink.classList.add("is-disabled");
+      else reportLink.classList.remove("is-disabled");
+      reportLink.setAttribute("aria-disabled", overLimit ? "true" : "false");
+    }
     cartItems.innerHTML = "";
     if (cart.length === 0) {
       var p = document.createElement("p");
       p.className = "note"; p.textContent = S.shop_empty;
       cartItems.appendChild(p);
-      if (totalsEl) totalsEl.innerHTML = "";
+      if (totalsEl) totalsEl.innerHTML = '<div class="cart-totals-box">'
+        + '<p><span>' + esc(S.shop_pieces_label) + "</span><strong>"
+        + piecesText(0) + "</strong></p></div>";
       return;
     }
     cart.forEach(function (id) {
@@ -2122,9 +2200,12 @@ SHOP_JS_TEMPLATE = r"""/* WatKostDePolitiek.be — "Rapport op maat".
     });
     var tt = totals(cart);
     var h = '<div class="cart-totals-box">'
+      + '<p><span>' + esc(S.shop_pieces_label) + "</span><strong>"
+      + piecesText(pieces) + "</strong></p>"
       + '<p><span>' + esc(S.shop_subtotal) + "</span><strong>" + money(tt.subtotal) + "</strong></p>";
     if (tt.note === "min") h += '<p class="note">' + esc(S.shop_min_note) + "</p>";
     if (tt.note === "max") h += '<p class="note">' + esc(S.shop_max_note) + "</p>";
+    if (overLimit) h += '<p class="note cart-limit-note">' + esc(S.shop_limit_note) + "</p>";
     h += '<p class="cart-grand"><span>' + esc(S.shop_total) + "</span><strong>"
       + money(tt.total) + "</strong></p></div>";
     if (totalsEl) totalsEl.innerHTML = h;
@@ -2138,8 +2219,19 @@ SHOP_JS_TEMPLATE = r"""/* WatKostDePolitiek.be — "Rapport op maat".
     if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
     fetchJson(ASSETS + "shop/catalog.json").then(function (cat) {
       catalog = cat; MIN = cat.min_cents; MAX = cat.max_cents;
+      if (typeof cat.max_pieces === "number") MAXPIECES = cat.max_pieces;
+      updateBadge();
       if (cart.length === 0) {
         reportRoot.innerHTML = '<p class="note">' + esc(S.report_empty) + "</p>";
+        return null;
+      }
+      /* Boven de grens van 40 stukken wordt er geen rapport samengesteld;
+         de bezoeker krijgt de melding en kan in het mandje stukken
+         verwijderen. De selectie zelf blijft ongemoeid bewaard. */
+      if (cartPieces(cart) > MAXPIECES) {
+        reportRoot.innerHTML = '<p class="note cart-limit-note">'
+          + esc(S.shop_limit_note) + "</p>";
+        if (printBtn) printBtn.hidden = true;
         return null;
       }
       var slugs = [];
@@ -2214,11 +2306,13 @@ def shop_js_text():
     keys = ["nav_shop", "shop_empty", "shop_subtotal", "shop_total",
             "shop_min_note", "shop_max_note", "shop_remove",
             "shop_size_compact", "shop_size_extended", "shop_full_profile",
+            "shop_pieces_label", "shop_pieces_word", "shop_limit_note",
             "report_toc", "report_prices", "report_prototype",
             "report_empty", "report_generated"]
     strings = {lang: {k: I18N[lang][k] for k in keys} for lang in LANGS}
-    return SHOP_JS_TEMPLATE.replace("/*__STRINGS__*/",
-                                    json.dumps(strings, ensure_ascii=False))
+    return SHOP_JS_TEMPLATE.replace(
+        "/*__STRINGS__*/", json.dumps(strings, ensure_ascii=False)).replace(
+        "/*__FULLPIECES__*/", json.dumps(SHOP_FULL_PIECES, ensure_ascii=False))
 
 
 def main():
@@ -2264,6 +2358,7 @@ def main():
     # Shopdata en het enige script van de site wegschrijven.
     (DIST / "assets" / "shop" / "catalog.json").write_text(
         json.dumps({"min_cents": SHOP_MIN_CENTS, "max_cents": SHOP_MAX_CENTS,
+                    "max_pieces": SHOP_MAX_PIECES,
                     "items": catalog}, ensure_ascii=False), encoding="utf-8")
     (DIST / "assets" / "shop.js").write_text(shop_js_text(), encoding="utf-8")
     print(f"Klaar: {len(PEOPLE)} personen, {sum(len(p['mandates']) for p in PEOPLE)} mandaten, "

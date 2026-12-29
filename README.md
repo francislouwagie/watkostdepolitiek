@@ -526,6 +526,30 @@ van de gebruiker naar de productiesite verhuisd, als shop met winkelmandje.
   (`SHOP_PRICE_CENTS`, `SHOP_MIN_CENTS`, `SHOP_MAX_CENTS`); de
   prijsopbouw op de shoppagina en in het rapport past de minimum- en
   maximumregel toe.
+- **Grens van 40 stukken per rapport (door de gebruiker beslist,
+  29 december 2026, mede om copycats af te remmen).** Harde grens in
+  `build.py` (`SHOP_MAX_PIECES`) en in de catalogus (`max_pieces`).
+  Telregel: elk los blok telt als 1 stuk; een "volledig profiel" telt als
+  het aantal blokken dat erin zit (de catalogus draagt per regel een
+  `pieces`-veld; shop.js krijgt dezelfde telling per slug mee als
+  `FULLPIECES`, omdat de catalogus op de profielpagina's niet laadt). De
+  mandteller en de prijsopbouw op de shoppagina tonen de stand als
+  "x / 40 stukken". Een vinkje dat de selectie boven de grens zou brengen,
+  wordt geweigerd met een melding ("maximum bereikt, maak een tweede
+  rapport"); een bestaande selectie boven de grens wordt nooit stilletjes
+  gewist, maar het voorbeeldrapport wordt pas gegenereerd als de selectie
+  weer binnen de grens valt. De grens en de telregel staan ook uitgelegd
+  op de shoppagina en in de methodologie (sectie "Rapport op maat",
+  versielogboek v1.8). Verificatie (29 december 2026): herbouw met 1.424
+  pagina's en 0 gebroken interne links; de grenslogica is in Node met een
+  gestubde DOM tegen de echte shop.js en catalogus getest (26 controles
+  geslaagd: 39 + 1 los blok mag erbij, 39 + een volledig profiel van 5
+  wordt geweigerd met melding, een volledig profiel van 3 telt als 3
+  stukken aan de grens, prijsopbouw minimum/normaal/maximum ongewijzigd,
+  en een bestaande selectie van 41 stukken blijft bewaard maar levert pas
+  weer een rapport op binnen de grens). Er bestaat geen profiel met
+  precies 4 blokken (de tellingen zijn 3, 5, 6 en 7), dus de grens is aan
+  weerszijden getest met de echte profielen van 3 en 5 blokken.
 - **Betalen is nog niet actief.** De betaalknop op de shoppagina is
   zichtbaar maar uitgeschakeld, met die vermelding erbij. Stripe en de
   overstap naar Vercel Pro komen in een latere ronde; selectie, mandje en

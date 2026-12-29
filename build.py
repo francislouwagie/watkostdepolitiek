@@ -1085,10 +1085,13 @@ def layout(lang, path_in_lang, title, body, description="", shop_script=False, b
     cart = (f'<a class="cart-link" href="{rel_href(full, LANG_PREFIX[lang] + "rapport.html")}" '
             f'aria-label="{esc(t(lang, "shop_cart_label"))}" title="{esc(t(lang, "nav_shop"))}">'
             f'{CART_SVG}<span class="cart-count" data-cart-count hidden>0</span></a>')
-    # Het enige script van de site, en alleen waar de shopfunctie het nodig
-    # heeft (zie README, "Rapport op maat", en de methodologie).
+    # shop.js laadt alleen waar de shopfunctie het nodig heeft (zie README,
+    # "Rapport op maat", en de methodologie). nav.js laadt op élke pagina:
+    # het schuift de navigatiebalk bij het laden mee, zodat het actieve item
+    # links in de balk staat en zichtbaar is dat er nog items achter zitten.
     script_tag = (f'<script src="{rel_href(full, "assets/shop.js")}" defer></script>'
                   if shop_script else "")
+    script_tag += f'<script src="{rel_href(full, "assets/nav.js")}" defer></script>'
     body_attr = f' class="{esc(body_class)}"' if body_class else ""
     mail = ("mailto:melding@watkostdepolitiek.be"
             "?subject=" + html.escape(f"Melding mogelijke fout — {title}", quote=True))
@@ -2679,7 +2682,8 @@ def main():
             write_page(lang, f"politici/{person['slug']}.html", person["name"],
                        build_profile(person, lang, secs), shop_script=True)
             write_shop_person(person, lang, secs, catalog)
-    # Shopdata en het enige script van de site wegschrijven.
+    # Shopdata en het shopscript wegschrijven (nav.js is een statische
+    # asset en wordt hierboven al meegekopieerd uit assets/).
     (DIST / "assets" / "shop" / "catalog.json").write_text(
         json.dumps({"min_cents": SHOP_MIN_CENTS, "max_cents": SHOP_MAX_CENTS,
                     "max_pieces": SHOP_MAX_PIECES,

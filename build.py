@@ -399,14 +399,17 @@ def status_emoji(status):
 
 def info_details(key, lang, variant="card"):
     """Klikbare info-'i' bij een kerncijfer: een CSS-only <details>-element
-    (de site heeft een CSP zonder scripts) dat in een overlay-paneel uitlegt
-    wat het cijfer precies bevat en wat niet. Teksten staan in i18n.json.
-    variant='card' (standaard): het icoon staat absoluut in de rechterboven-
-    hoek van de cijferkaart en het paneel is aan de rechterkant verankerd,
-    zodat het ook op smalle telefoons volledig binnen het scherm valt.
-    variant='right': icoon aan de rechterrand (bv. in een tabelcel), paneel
-    eveneens rechts verankerd. variant='left': icoon aan de linkerkant van
-    een sectie, paneel links verankerd en naar rechts uitklappend."""
+    (de site heeft een CSP zonder scripts) dat uitlegt wat het cijfer
+    precies bevat en wat niet. Teksten staan in i18n.json.
+    Structurele regel (correctie gebruiker, 29 december 2026): het paneel
+    is GEEN absoluut gepositioneerde overlay meer. Het <details>-element
+    staat als blok in de normale stroom van zijn kaart, cel of sectie en
+    het paneel klapt daarbinnen open, zodat het de inhoud eronder omlaag
+    duwt en nooit iets overlapt of op een verkeerde laag zweeft (op de
+    telefoon bleven meerdere overlay-panelen tegelijk open staan en
+    bedekten ze elkaar en de kaarten eronder). Het icoon blijft
+    rechtsboven in de kaart: variant='card' (standaard) en 'right'
+    lijnen het icoon rechts uit, variant='left' links (burgerkant)."""
     cls = {"card": "info-i info-i-card",
            "right": "info-i info-i-right",
            "left": "info-i info-i-left"}.get(variant, "info-i info-i-card")
@@ -1044,7 +1047,7 @@ def build_government(gov, lang):
     if gov.get("personal_total"):
         fed_info = info_details("info_federal", lang) if gov["id"] == "federaal" else ""
         parts.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_personal"))}</h2>'
-                     f'<p class="big-number">{fmt_money(gov["personal_total"])}{fed_info}</p>'
+                     f'{fed_info}<p class="big-number">{fmt_money(gov["personal_total"])}</p>'
                      f'<p class="note">{esc(pick(gov["personal_total_note"], lang))}</p></div>')
     if gov.get("forfait_total_year"):
         parts.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_personal"))}</h2>'
@@ -1105,7 +1108,7 @@ def build_home(lang):
         (fmt_money(41616), t(lang, "hl_worker"), "info_worker"),
     ]
     for big, small, info_key in hl:
-        parts.append(f'<article class="card highlight"><p class="big-number">{esc(big)}{info_details(info_key, lang)}</p><p>{esc(small)}</p></article>')
+        parts.append(f'<article class="card highlight">{info_details(info_key, lang)}<p class="big-number">{esc(big)}</p><p>{esc(small)}</p></article>')
     parts.append("</div></section>")
     parts.append(f'<section><h2 class="flag-title">{esc(t(lang, "home_governments"))}</h2><div class="cards">')
     for gov in GOVS:
@@ -1274,20 +1277,14 @@ a.card h3{color:var(--ink)}
 a.card.gov-card p{color:var(--ink)}
 .flag-title{position:relative;padding-bottom:12px}
 .flag-title::after{content:"";position:absolute;left:0;bottom:0;width:76px;height:5px;border-radius:99px;background:linear-gradient(90deg,#000 0 33.4%,var(--yellow) 33.4% 66.7%,var(--red-bright) 66.7% 100%)}
-.info-i{display:inline-block;position:relative;vertical-align:super;margin-left:7px}
-.info-i summary{list-style:none;cursor:pointer;width:21px;height:21px;border-radius:50%;background:var(--ink);color:#fff;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;font-size:.82rem;line-height:1;display:flex;align-items:center;justify-content:center}
+.info-i{display:block;position:static;margin:0}
+.info-i summary{list-style:none;cursor:pointer;width:21px;height:21px;border-radius:50%;background:var(--ink);color:#fff;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;font-size:.82rem;line-height:1;display:flex;align-items:center;justify-content:center;margin-right:auto}
 .info-i summary::-webkit-details-marker{display:none}
 .info-i summary:hover{background:var(--red)}
-.info-panel{position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);width:min(320px,calc(100vw - 48px));background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);padding:14px 17px;z-index:40;text-align:left}
+.info-i-card summary,.info-i-right summary{margin-left:auto;margin-right:0}
+.info-panel{position:static;width:auto;max-width:100%;margin-top:10px;background:var(--chip);border:1px solid var(--line);border-radius:16px;padding:14px 17px;text-align:left}
 .info-panel p{margin:0;font-size:.9rem;font-weight:400;letter-spacing:0;line-height:1.5;color:var(--ink)}
-td.num .info-i{vertical-align:middle}
-section .info-i{vertical-align:middle}
-.info-i-right .info-panel{left:auto;right:0;transform:none}
-.info-i-left .info-panel{left:0;transform:none}
-.info-i-card{position:absolute;top:12px;right:12px;margin:0;z-index:41}
-.info-i-card .info-panel{left:auto;right:0;transform:none}
-.card.highlight .big-number{padding-right:32px}
-.gov-total .big-number{padding-right:32px}
+td.num .info-panel{text-align:left}
 .cards>*{min-width:0}
 .profile-head{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap;margin:4px 0 20px}
 .profile-photo{flex:0 0 auto}

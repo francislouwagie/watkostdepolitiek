@@ -54,20 +54,14 @@ a.card h3{color:var(--ink)}
 a.card.gov-card p{color:var(--ink)}
 .flag-title{position:relative;padding-bottom:12px}
 .flag-title::after{content:"";position:absolute;left:0;bottom:0;width:76px;height:5px;border-radius:99px;background:linear-gradient(90deg,#000 0 33.4%,var(--yellow) 33.4% 66.7%,var(--red-bright) 66.7% 100%)}
-.info-i{display:inline-block;position:relative;vertical-align:super;margin-left:7px}
-.info-i summary{list-style:none;cursor:pointer;width:21px;height:21px;border-radius:50%;background:var(--ink);color:#fff;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;font-size:.82rem;line-height:1;display:flex;align-items:center;justify-content:center}
+.info-i{display:block;position:static;margin:0}
+.info-i summary{list-style:none;cursor:pointer;width:21px;height:21px;border-radius:50%;background:var(--ink);color:#fff;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;font-size:.82rem;line-height:1;display:flex;align-items:center;justify-content:center;margin-right:auto}
 .info-i summary::-webkit-details-marker{display:none}
 .info-i summary:hover{background:var(--red)}
-.info-panel{position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);width:min(320px,calc(100vw - 48px));background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);padding:14px 17px;z-index:40;text-align:left}
+.info-i-card summary,.info-i-right summary{margin-left:auto;margin-right:0}
+.info-panel{position:static;width:auto;max-width:100%;margin-top:10px;background:var(--chip);border:1px solid var(--line);border-radius:16px;padding:14px 17px;text-align:left}
 .info-panel p{margin:0;font-size:.9rem;font-weight:400;letter-spacing:0;line-height:1.5;color:var(--ink)}
-td.num .info-i{vertical-align:middle}
-section .info-i{vertical-align:middle}
-.info-i-right .info-panel{left:auto;right:0;transform:none}
-.info-i-left .info-panel{left:0;transform:none}
-.info-i-card{position:absolute;top:12px;right:12px;margin:0;z-index:41}
-.info-i-card .info-panel{left:auto;right:0;transform:none}
-.card.highlight .big-number{padding-right:32px}
-.gov-total .big-number{padding-right:32px}
+td.num .info-panel{text-align:left}
 .cards>*{min-width:0}
 .profile-head{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap;margin:4px 0 20px}
 .profile-photo{flex:0 0 auto}

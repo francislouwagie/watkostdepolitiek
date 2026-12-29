@@ -255,6 +255,21 @@ opgelost in `build.py` (niet per pagina):
   sectie staat, klapt het paneel links verankerd naar rechts uit
   (variant `left`); in de tabelcel op de totaalpagina blijft het
   rechts verankerd (variant `right`).
+  **Vervangende herstelling (zelfde dag, latere correctie van de
+  gebruiker)**: de overlay-aanpak hierboven is weer verlaten. Op de
+  telefoon van de gebruiker bleven meerdere absoluut gepositioneerde
+  panelen tegelijk open staan en overlapten ze als zwevende vlakken
+  de kaarten eronder en elkaar. Structureel hersteld in
+  `info_details()` en de CSS: het `<details>`-element staat nu als
+  gewoon blok in de normale stroom van zijn kaart, tabelcel of
+  sectie (op de startpagina en de federale pagina als eerste element
+  van de kaart, vóór het bedrag), en het paneel is `position:static`
+  zonder z-index of transform: het klapt open binnen de kaart en duwt
+  de inhoud eronder omlaag, zodat er nooit iets overlapt of op een
+  verkeerde laag ligt. Het icoon blijft rechtsboven in de kaart
+  (rechts uitgelijnd op de eigen regel van het `<details>`-blok;
+  variant `left` op de burgerkant lijnt links uit). De vroegere
+  `padding-right` op `.big-number` is vervallen.
 - **Regeringskaarten klikbaar**: de kaarten onder "De zes regeringen"
   op de startpagina zijn nu volledig klikbaar (de hele kaart is de
   link, zoals bij de profielkaarten) en de sectietitel draagt een

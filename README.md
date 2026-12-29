@@ -228,6 +228,52 @@ bibliotheken):
   wagenminiaturen (nog steeds maximaal 3 cm breed), statuschips,
   goudkleurige nota- en weigeringsblokken en de cumul-tabellen.
 
+## Correctieronde gebruiker (29 december 2026, na pagina-per-paginacontrole)
+
+Vier punten uit de gebruiksgemakronde van de gebruiker, structureel
+opgelost in `build.py` (niet per pagina):
+
+- **Info-"i" bij de kerncijfers**: elk kerncijfer op de startpagina
+  (federale pakketten, kabinetten, totale opbrengst, gemiddelde
+  werknemer) heeft een klikbare info-"i" (`info_details()` in
+  `build.py`): een CSS-only `<details>`-element — de CSP laat geen
+  scripts toe — dat in een overlay-paneel uitlegt wat het cijfer bevat
+  en wat niet. Dezelfde iconen staan waar de cijfers terugkeren:
+  kabinetten op de totaalpagina, opbrengst en werknemer op de
+  burgerkant, federale pakketten op de federale regeringspagina.
+  Teksten: sleutels `info_federal`, `info_cabinets`, `info_revenue`,
+  `info_worker` en `info_label` in `data/i18n.json`, in vier talen.
+- **Regeringskaarten klikbaar**: de kaarten onder "De zes regeringen"
+  op de startpagina zijn nu volledig klikbaar (de hele kaart is de
+  link, zoals bij de profielkaarten) en de sectietitel draagt een
+  driekleuraccent (`.flag-title`).
+- **Mobiele weergave**: een brede tabel (met name de
+  nevenmandatentabel met zeven kolommen) maakte de hele pagina breder
+  dan het scherm, waardoor profielpagina's op telefoon in een smalle
+  kolom werden samengedrukt. Structurele fix: `layout()` wikkelt elke
+  tabel in een eigen horizontaal schuifbare container
+  (`.table-scroll`), de cumul-tabel krijgt een minimumbreedte zodat ze
+  schuift in plaats van te pletten, `html,body{overflow-x:clip}` als
+  vangnet, lange bron-URL's breken af (`overflow-wrap:anywhere`), en
+  flexrijen (wagenvergelijking, profielkop) breken netjes om. Bij de
+  verificatie: 0 ongewrappte tabellen en 0 elementen die structureel
+  breder zijn dan hun container, op alle paginatypes.
+- **Beloftes aangevuld (batch 3)**: 36 van de 46 regeringsleden hadden
+  geen enkele belofte — alle deelregeringen stonden leeg en federaal
+  ontbraken onder meer de premier. Nieuwe dataset
+  `files/dataset-beloftes-batch3-aanvulling.md` met 77 letterlijke
+  citaten uit het regeerakkoord of de beleidsverklaring van elke
+  regering (federaal 9, Vlaanderen 18, Wallonië 16, Brussel 16,
+  FWB 10, DG 8), twee per minister, elk met document, hoofdstuk en
+  pagina. Status overal "aangekondigd" met vermelding van het
+  document: er is nog geen officieel statusbewijs vastgesteld, en
+  zonder bewijs wordt geen status toegekend. Waar een akkoord voor
+  een deelbevoegdheid niets toetsbaars bevat (bv. dierenwelzijn in de
+  Brusselse verklaring), staat dat als bevinding bij de belofte, niet
+  als opvulling. Stand na batch 3: **99 beloftes, alle 46
+  regeringsleden hebben minstens één belofte** (50 van 50
+  regeringsmandaten gedekt).
+
 ## Portretfoto's (`data/photos.json`, `assets/people/`)
 
 Elke persoon heeft op het profiel een groot afgerond portret en op de

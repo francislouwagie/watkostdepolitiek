@@ -116,7 +116,12 @@
   "to_gov_page": "Zur Regierungsseite",
   "totals_title": "Die Gesamtübersicht pro Regierung",
   "translation_pending": "Diese Erläuterung ist noch nicht übersetzt; unten folgt der niederländische Originaltext.",
-  "view_profile": "Profil ansehen"
+  "view_profile": "Profil ansehen",
+  "info_label": "Mehr Erklärung zu dieser Zahl",
+  "info_federal": "Dies ist die Summe der persönlichen Pakete aller 15 föderalen Minister: Bruttojahresgehalt, Repräsentationskosten und Wohnungs- und Haushaltskostenzuschuss, jeder Bestandteil doppelt belegt. Die Kabinette (Personal und Betrieb) sind darin nicht enthalten; sie stehen gesondert. Jahresendzulage, Urlaubsgeld, Pension und Ausscheidensentschädigung sind zwar geregelt, aber ohne veröffentlichten Betrag; sie zählen daher nicht in diese Summe.",
+  "info_cabinets": "Diese Summe zählt die Kabinette der fünf Gliedstaatsregierungen zusammen (Flandern, Wallonie, Brüssel, Französische Gemeinschaft und Deutschsprachige Gemeinschaft), je Regierung wie veröffentlicht und belegt: für Flandern der budgetierte Betrag, für die anderen die veröffentlichten Kabinettsbeträge. Die föderalen Kabinette fehlen, weil ihre Zahlen untereinander nicht addierbar sind. Was ein Kabinett tatsächlich ausgegeben hat, ist je Minister für 0 der 50 Mandate öffentlich; diese Summe enthält also budgetierte und gemeldete Beträge, keine geprüfte Endabrechnung je Minister.",
+  "info_revenue": "Alle Steuern und Sozialbeiträge aller belgischen Behörden zusammen (Föderalstaat, Gemeinschaften, Regionen, lokale Behörden und Sozialversicherung) für 2024, das letzte abgeschlossene Jahr. Zwei offizielle Messlatten zählen nicht exakt dieselben Posten: die OECD kommt auf 261,1 Milliarden Euro (42,1% des BIP), die ESR-Zählung von Eurostat und INR auf 276,0 Milliarden Euro (44,5% des BIP). Wir wählen nicht und mitteln nicht: Beide stehen nebeneinander. Pro Einwohner (11.825.551 Einwohner, Statbel) sind das 22.080 Euro nach OECD bis 23.339 Euro nach ESR-Zählung.",
+  "info_worker": "Die OECD rechnet mit einem Modellprofil: ein alleinstehender Arbeitnehmer ohne Kinder zum Durchschnittslohn (62.348 Euro brutto pro Jahr). Die 41.616 Euro bestehen aus Einkommensteuer (15.932 Euro), Arbeitnehmerbeiträgen (8.725 Euro) und Arbeitgeberbeiträgen (16.959 Euro). Zusammen sind das 52,5% der gesamten Lohnkosten von 79.307 Euro: der Steuerkeil, der höchste aller OECD-Länder. Mehrwertsteuer und Verbrauchssteuern sind darin nicht enthalten; sie betragen im Schnitt noch einmal rund 4.100 Euro pro Einwohner und stehen gesondert."
  },
  "en": {
   "all_promises": "All promises",
@@ -235,7 +240,12 @@
   "to_gov_page": "To the government page",
   "totals_title": "The totals overview per government",
   "translation_pending": "This explanation has not been translated yet; the original Dutch text follows.",
-  "view_profile": "View profile"
+  "view_profile": "View profile",
+  "info_label": "More explanation of this figure",
+  "info_federal": "This is the sum of the personal packages of all 15 federal ministers: gross annual salary, representation costs and the housing and household allowance, each component sourced twice. The cabinets (staff and operations) are not included; they are listed separately. The end-of-year allowance, holiday pay, pension and severance payment are regulated but have no published amount, so they do not count towards this total.",
+  "info_cabinets": "This adds up the cabinets of the five federated governments (Flanders, Wallonia, Brussels, the French Community and the German-speaking Community), per government as published and sourced: for Flanders the budgeted amount, for the others the published cabinet amounts. The federal cabinets are missing because their figures cannot be added together. What a cabinet actually spent is public for 0 of the 50 mandates per minister, so this total contains budgeted and reported amounts, not an audited final account per minister.",
+  "info_revenue": "All taxes and social contributions of all Belgian authorities together (federal, communities, regions, local authorities and social security) for 2024, the last completed year. Two official yardsticks do not count exactly the same items: the OECD arrives at €261.1 billion (42.1% of GDP), the ESA count by Eurostat and the NAI at €276.0 billion (44.5% of GDP). We neither choose nor average: both are shown side by side. Per inhabitant (11,825,551 inhabitants, Statbel) that is €22,080 on the OECD count up to €23,339 on the ESA count.",
+  "info_worker": "The OECD calculates with a model profile: a single employee without children on the average wage (€62,348 gross per year). The €41,616 consists of personal income tax (€15,932), employee contributions (€8,725) and employer contributions (€16,959). Together that is 52.5% of the total labour cost of €79,307: the tax wedge, the highest of all OECD countries. VAT and excise duties are not included; they average roughly another €4,100 per inhabitant and are listed separately."
  },
  "fr": {
   "all_promises": "Toutes les promesses",
@@ -354,7 +364,12 @@
   "to_gov_page": "Vers la page du gouvernement",
   "totals_title": "Le relevé total par gouvernement",
   "translation_pending": "Cette explication n'est pas encore traduite; le texte original néerlandais suit.",
-  "view_profile": "Voir le profil"
+  "view_profile": "Voir le profil",
+  "info_label": "Plus d'explications sur ce chiffre",
+  "info_federal": "C'est la somme des packages personnels des 15 ministres fédéraux: traitement annuel brut, frais de représentation et indemnité de logement et de frais domestiques, chaque élément étayé par deux sources. Les cabinets (personnel et fonctionnement) n'y figurent pas; ils sont mentionnés séparément. Le pécule de fin d'année, le pécule de vacances, la pension et l'indemnité de sortie sont réglés, mais sans montant publié; ils ne comptent donc pas dans ce total.",
+  "info_cabinets": "Ce total additionne les cabinets des cinq gouvernements des entités fédérées (Flandre, Wallonie, Bruxelles, Fédération Wallonie-Bruxelles et Communauté germanophone), par gouvernement, tels que publiés et étayés: pour la Flandre le montant budgété, pour les autres les montants de cabinet publiés. Les cabinets fédéraux manquent, car leurs chiffres ne sont pas additionnables entre eux. Ce qu'un cabinet a réellement dépensé n'est public pour 0 des 50 mandats, par ministre; ce total contient donc des montants budgétés et rapportés, pas un décompte final contrôlé par ministre.",
+  "info_revenue": "Toutes les taxes et cotisations sociales de toutes les autorités belges ensemble (fédéral, communautés, régions, pouvoirs locaux et sécurité sociale) pour 2024, la dernière année clôturée. Deux étalons officiels ne comptent pas exactement les mêmes postes: l'OCDE arrive à 261,1 milliards d'euros (42,1% du PIB), le comptage SEC d'Eurostat et de l'ICN à 276,0 milliards d'euros (44,5% du PIB). Nous ne choisissons pas et ne moyennons pas: les deux figurent côte à côte. Par habitant (11.825.551 habitants, Statbel), cela fait 22.080 euros selon l'OCDE et jusqu'à 23.339 euros selon le comptage SEC.",
+  "info_worker": "L'OCDE calcule avec un profil modèle: un travailleur célibataire sans enfants au salaire moyen (62.348 euros bruts par an). Les 41.616 euros se composent de l'impôt des personnes physiques (15.932 euros), des cotisations du travailleur (8.725 euros) et des cotisations patronales (16.959 euros). Ensemble, cela fait 52,5% du coût salarial total de 79.307 euros: le coin fiscal, le plus élevé de tous les pays de l'OCDE. La TVA et les accises n'y figurent pas; elles représentent en moyenne environ 4.100 euros de plus par habitant et sont mentionnées séparément."
  },
  "nl": {
   "all_promises": "Alle beloftes",
@@ -473,6 +488,11 @@
   "to_gov_page": "Naar de regeringspagina",
   "totals_title": "Het totaaloverzicht per regering",
   "translation_pending": "Deze toelichting is nog niet vertaald; hieronder volgt de originele Nederlandse tekst.",
-  "view_profile": "Bekijk profiel"
+  "view_profile": "Bekijk profiel",
+  "info_label": "Meer uitleg over dit cijfer",
+  "info_federal": "Dit is de som van de persoonlijke pakketten van alle 15 federale ministers samen: bruto jaarwedde, representatiekosten en vergoeding voor huisvesting en huishoudkosten, elk onderdeel dubbel gestaafd. De kabinetten (personeel en werking) zitten hier niet in; die staan apart. Eindejaarstoelage, vakantiegeld, pensioen en uittredingsvergoeding zijn wel geregeld, maar zonder gepubliceerd bedrag; ze tellen dus niet mee in dit totaal.",
+  "info_cabinets": "Dit telt de kabinetten van de vijf deelregeringen samen (Vlaanderen, Wallonië, Brussel, de Franse Gemeenschap en de Duitstalige Gemeenschap), per regering zoals gepubliceerd en gestaafd: voor Vlaanderen het begrote bedrag, voor de andere de gepubliceerde kabinetsbedragen. De federale kabinetten ontbreken, omdat hun cijfers onderling niet optelbaar zijn. Wat een kabinet werkelijk heeft uitgegeven, is per minister voor 0 van de 50 mandaten publiek; dit totaal bevat dus begrote en gerapporteerde bedragen, geen gecontroleerde eindafrekening per minister.",
+  "info_revenue": "Alle belastingen en sociale bijdragen van alle Belgische overheden samen (federaal, gemeenschappen, gewesten, lokale overheden en sociale zekerheid) voor 2024, het laatste afgesloten jaar. Twee officiële meetlatten tellen niet exact dezelfde posten mee: de OESO komt uit op € 261,1 miljard (42,1% van het bbp), de ESR-telling van Eurostat en het INR op € 276,0 miljard (44,5% van het bbp). Wij kiezen niet en middelen niet: beide staan naast elkaar. Per inwoner (11.825.551 inwoners, Statbel) is dat € 22.080 volgens de OESO tot € 23.339 volgens de ESR-telling.",
+  "info_worker": "De OESO rekent met een modelprofiel: een alleenstaande werknemer zonder kinderen aan het gemiddelde loon (€ 62.348 bruto per jaar). De € 41.616 bestaat uit personenbelasting (€ 15.932), werknemersbijdragen (€ 8.725) en werkgeversbijdragen (€ 16.959). Samen is dat 52,5% van de totale loonkost van € 79.307: de belastingwig, de hoogste van alle OESO-landen. Btw en accijnzen zitten hier niet in; die bedragen gemiddeld nog eens ongeveer € 4.100 per inwoner en staan apart vermeld."
  }
 }

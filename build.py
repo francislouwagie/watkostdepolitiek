@@ -1062,6 +1062,9 @@ def render_cumul_section(person, lang):
     if lang != "nl":
         parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
     parts.append(f'<p class="cumul-head">{esc(rec["header"])}</p>')
+    summary = cumul_summary_html(person, lang)
+    if summary:
+        parts.append(summary)
     parts.append(f'<div class="cumul-warning"><p>{esc(t(lang, "cumul_timegap"))}</p></div>')
     if person.get("type") == "parlementslid" and not rec.get("intro"):
         # Parlementsleden (ronde 4): de fiches hebben geen eigen
@@ -1084,7 +1087,8 @@ def render_cumul_section(person, lang):
                     "cumul_col_amount", "cumul_col_period", "cumul_col_status",
                     "cumul_col_sources"))
     trs = []
-    for row in rec["rows"]:
+    side_infos = CUMUL_SIDE[person["slug"]]["infos"]
+    for row, info in zip(rec["rows"], side_infos):
         paid_word = {"ja": t(lang, "cumul_paid_yes"), "nee": t(lang, "cumul_paid_no"),
                      "onbekend": t(lang, "cumul_paid_unknown"),
                      "betwist": t(lang, "cumul_paid_disputed")}[row["paid"]]
@@ -1092,13 +1096,15 @@ def render_cumul_section(person, lang):
         if row["paid_raw"].lower() not in ("ja", "nee", "onbekend", "betwist", "—", "-"):
             paid_cell += f'<br><span class="note">{esc(row["paid_raw"])}</span>'
         amount = row.get("amount") or row.get("amount_raw") or "—"
+        workers = bijv_workers_html(info, lang)
+        amount_cell = esc(amount) + (f"<br>{workers}" if workers else "")
         status_cell = (cumul_status_chip(row, rec, lang)
                        + f'<br><span class="note">{esc(row["status_text"])}</span>')
         trs.append("<tr>"
                    f"<td>{esc(row['org'])}</td>"
                    f"<td>{esc(row['role'])}</td>"
                    f"<td>{paid_cell}</td>"
-                   f"<td>{esc(amount)}</td>"
+                   f"<td>{amount_cell}</td>"
                    f"<td>{esc(row['period'])}</td>"
                    f"<td>{status_cell}</td>"
                    f"<td>{cumul_sources_cell(row, lang)}</td>"
@@ -1162,6 +1168,393 @@ def render_cumul_overview(lang):
         parts.append("</div>")
     parts.append("</section>")
     return "\n".join(parts)
+
+
+# ------------------------------------------------- bijverdiensten (punt 18)
+# Ronde 4, punt 18 (gebruiker akkoord 30 december 2026): een eigen pagina
+# "Bijverdiensten" met de tellingen, de grootste exacte nevenbedragen en
+# per assemblee wie wat bijverdient, plus werkende-burgerspictogrammen
+# bij de publiek betaalde nevenmandaten. Definitie, overal op de site
+# dezelfde: een nevenmandaat is een bezoldigde aangifteregel die NIET het
+# hoofdambt is. Het hoofdambt zelf (een ministersambt in een regering, of
+# de eigen parlementszetel) telt nooit mee; een mandaat in een ándere
+# assemblee wel. De records bevatten de eigen parlementszetel al niet;
+# wat hier nog wordt uitgesloten, zijn de vroegere ministersambten in de
+# fiches van wie nu parlementslid is (dat was in 2024 hun hoofdambt).
+_BIJV_FORK_RE = re.compile(r"€\s*([\d.]+)\s*[–—-]\s*([\d.]+)")
+_BIJV_VAL_RE = re.compile(r"€\s*([\d.]+(?:,\d{2})?)")
+_BIJV_ASSEMBLY_KW = {
+    "kamer": ("kamer van volksvertegenwoordigers", "chambre des représentants"),
+    "vlaamsparlement": ("vlaams parlement", "parlement flamand"),
+    "waalsparlement": ("parlement de wallonie", "waals parlement", "parlement wallon"),
+    "fwbparlement": ("parlement de la fédération wallonie-bruxelles",
+                     "parlement van de franse gemeenschap",
+                     "parlement de la communauté française"),
+    "brusselsparlement": ("brussels hoofdstedelijk parlement",
+                          "parlement de la région de bruxelles",
+                          "parlement bruxellois", "parlement van het brussels",
+                          "raad van de vlaamse gemeenschapscommissie"),
+    "dgparlement": ("parlament der deutschsprachigen",
+                    "parlement de la communauté germanophone"),
+    "europarlement": ("parlement européen", "europees parlement",
+                      "parlement europeen", "european parliament"),
+}
+_BIJV_GOV_KW = {
+    "federaal": ("gouvernement fédéral", "federale regering", "gouvernement federal"),
+    "vlaanderen": ("vlaamse regering", "gouvernement flamand"),
+    "wallonie": ("gouvernement wallon", "waalse regering"),
+    "brussel": ("gouvernement de la région de bruxelles",
+                "brusselse hoofdstedelijke regering", "gouvernement bruxellois",
+                "brusselse regering"),
+    "fwb": ("gouvernement de la fédération", "regering van de franse gemeenschap",
+            "gouvernement de la communauté française"),
+    "dg": ("regierung der deutschsprachigen", "regering van de duitstalige"),
+}
+_BIJV_MINISTER_RE = re.compile(
+    r"(minister|ministre|staatssecretaris|secrétaire d.état)", re.I)
+_BIJV_LOCAL_RE = re.compile(
+    r"(burgemeester|bourgmestre|schepen|échevin|gemeenteraad|conseil communal|"
+    r"conseiller communal|provincieraad|conseil provincial|député provincial|"
+    r"politieraad|conseil de police|bijzonder comité|comité spécial|bcsd|"
+    r"ocmw|cpas)", re.I)
+_BIJV_PROFESSION_RE = re.compile(
+    r"(bediende|leerkracht|leraar|advocaat|arts|zelfstandige|attaché|ambtenaar|"
+    r"medewerker|kabinetschef|chargé de cours|gastprofessor|financieel analist|"
+    r"persverantwoordelijke|preventieadviseur|schooldirecteur|zaakvoerder|"
+    r"huisarts|docent)", re.I)
+_BIJV_MUNI_ORG_RE = re.compile(
+    r"^(stad|gemeente|commune|ville|stadt|provincie|province)\b", re.I)
+_BIJV_PUBLIC_ORG_KW = (
+    "intercommunale", "intergemeentelijk", "intermunicipale",
+    "opdrachthoudende vereniging", "dienstverlenende vereniging",
+    "van publiek recht", "de droit public", "politiezone", "zone de police",
+    "zone de secours", "hulpverleningszone", "fod ", "spf ", "spw ",
+    "vlaamse overheid", "vlaams ministerie", "vlaamse regulator",
+    "agentschap", "autonoom gemeentebedrijf", "province de", "provincie ",
+    "gouverneur", "gemeenschapsonderwijs", "woonmaatschappij",
+    "sociale huisvesting", "sociale woningmaatschappij", "société wallonne",
+    "maatschappij voor het intercommunaal vervoer", "vereniging van ocmw",
+    "welzijnsvereniging", "zorgbedrijf", "sibelga", "interfin", "sibelgas",
+    "swde", "fluvius", "de lijn", "de watergroep", "de vlaamse waterweg",
+    "sncb", "nmbs", "nationale loterij", "havenbedrijf", "port of antwerp",
+    "haven oostende", "lrm", "bep ", "spi ", "idelux", "inasep", "idea -",
+    "iile", "iok ", "ivago", "pidpa", "ecowerf", "interwaas", "haviland",
+    "igean", "verko", "mirom", "spaque", "lojega", "log'iris",
+    "maison virtonaise", "publigas", "publi-t", "creat", "uvc brugmann",
+    "iris-faîtière", "one -", "vlm", "kansspelcommissie", "régie communale",
+    "rca -", "wonen cv", "woonland", "woonboog", "woonschakel",
+    "sociaal wonen", "sw+", "stadsbestuur", "regeringscommissaris",
+)
+
+
+def bijv_body_class(org):
+    """Classificeer de instelling van een aangifteregel naar het
+    assemblee- of regeringsid van de site, of None voor andere
+    instellingen (gemeenten, intercommunales, bedrijven, verenigingen)."""
+    o = (org or "").lower()
+    if re.match(r"^(senaat|sénat)\b", o):
+        return "senaat"
+    for gid, kws in _BIJV_ASSEMBLY_KW.items():
+        if any(kw in o for kw in kws):
+            return gid
+    for gid, kws in _BIJV_GOV_KW.items():
+        if any(kw in o for kw in kws):
+            return gid
+    return None
+
+
+def bijv_parse_amount(amount):
+    """Lees een bedragcel uit de aangifte: ('exact', waarde, None) voor
+    een bedrag (eventueel door de aangifte afgerond of in twee regels
+    voor één mandaat — dan telt het grootste deelbedrag, er wordt nooit
+    opgeteld), ('fork', min, max) voor een vork, (None, None, None) als
+    er geen bedrag te lezen valt."""
+    if not amount:
+        return (None, None, None)
+    f = _BIJV_FORK_RE.search(amount)
+    if f:
+        return ("fork", float(f.group(1).replace(".", "")),
+                float(f.group(2).replace(".", "")))
+    vals = [float(x.replace(".", "").replace(",", "."))
+            for x in _BIJV_VAL_RE.findall(amount)]
+    if vals:
+        return ("exact", max(vals), None)
+    return (None, None, None)
+
+
+def bijv_is_main_office(row):
+    """Een ministersambt in een regering is een hoofdambt, nooit een
+    bijverdienste (ook niet als het in 2024 het hoofdambt was van wie nu
+    parlementslid is). Kabinetsmedewerkers zijn geen ministersambt."""
+    return (bool(_BIJV_MINISTER_RE.search(row["role"]))
+            and "kabinet" not in row["role"].lower()
+            and bijv_body_class(row["org"]) in _BIJV_GOV_KW)
+
+
+def bijv_is_public(row):
+    """Wordt dit nevenmandaat uit publiek geld betaald? Alleen dan komt
+    er een werkende-burgersvertaling bij. De categorieën van punt 18:
+    parlementaire mandaten in andere assemblees, lokale mandaten, en
+    mandaten bij intercommunales en overheidsbedrijven of -instellingen.
+    Beroepen (bediende, leerkracht, advocaat, kabinetsmedewerker, ...)
+    zijn geen mandaten en krijgen nooit een pictogram; bij twijfel over
+    een instelling geldt privaat (geen pictogram)."""
+    if _BIJV_PROFESSION_RE.search(row["role"]):
+        return False
+    if bijv_body_class(row["org"]) in _BIJV_ASSEMBLY_KW or \
+            bijv_body_class(row["org"]) == "senaat":
+        return True
+    if _BIJV_LOCAL_RE.search(row["role"]):
+        return True
+    if _BIJV_MUNI_ORG_RE.search(row["org"] or ""):
+        return True
+    o = (row["org"] or "").lower()
+    return any(kw in o for kw in _BIJV_PUBLIC_ORG_KW)
+
+
+def _bijv_row_info(row):
+    kind, lo, hi = bijv_parse_amount(row.get("amount"))
+    return {"row": row, "kind": kind, "lo": lo, "hi": hi,
+            "main": bijv_is_main_office(row),
+            "public": bijv_is_public(row),
+            "side_paid": row["paid"] == "ja" and not bijv_is_main_office(row)}
+
+
+# Per persoon vooraf berekend: de verrijkte aangifteregels, de bezoldigde
+# nevenmandaten (hoofdambt uitgesloten) en of er een bezoldigd hoofdambt
+# is weggelaten.
+CUMUL_SIDE = {}
+for _slug, _rec in CUMUL_RECORDS.items():
+    _infos = [_bijv_row_info(r) for r in _rec["rows"]]
+    CUMUL_SIDE[_slug] = {
+        "infos": _infos,
+        "paid": [i for i in _infos if i["side_paid"]],
+        "main_paid": any(i["main"] and i["row"]["paid"] == "ja" for i in _infos),
+    }
+BIJV_PERSONS = [s for s, v in CUMUL_SIDE.items() if v["paid"]]
+BIJV_N_EXACT = sum(1 for v in CUMUL_SIDE.values() for i in v["paid"]
+                   if i["kind"] == "exact")
+BIJV_N_FORK = sum(1 for v in CUMUL_SIDE.values() for i in v["paid"]
+                  if i["kind"] == "fork")
+_BIJV_SCALE = 200000.0  # gedeelde balkschaal: het grootste nevenbedrag
+
+
+def bijv_workers_html(info, lang):
+    """Werkende-burgersvertaling bij één nevenmandaat, alleen voor
+    publiek betaalde mandaten: bij een exact bedrag het omgerekende
+    aantal met fracties (zoals bij de dienstwagens), bij een vork het
+    bereik in burgers. Basis € 41.616 per gemiddelde werknemer per jaar,
+    dezelfde als overal op de site."""
+    if not info["side_paid"] or not info["public"] or not info["kind"]:
+        return ""
+    chip = (f'<span class="chip chip-berekening">'
+            f'{esc(EXTRA["calculation"][lang])}</span> ')
+    if info["kind"] == "exact":
+        n = info["lo"] / WORKER_BASIS
+        whole = int(n)
+        frac = n - whole
+        if n < 1:
+            icons = person_icon(n)
+        else:
+            icons = "".join(person_icon() for _ in range(whole))
+            if frac >= 0.02:
+                icons += person_icon(frac)
+        label = t(lang, "workers_car").format(n=fmt_num(n, 2))
+    else:
+        icons = person_icon(0.0)
+        label = t(lang, "bijv_workers_range").format(
+            a=fmt_num(info["lo"] / WORKER_BASIS, 1),
+            b=fmt_num(info["hi"] / WORKER_BASIS, 1))
+    return (f'<span class="cumul-workers">{chip}'
+            f'<span class="cumul-worker-icons">{icons}</span> '
+            f'<span class="cumul-workers-text">{esc(label)}</span></span>')
+
+
+def bijv_bar_html(info, lang):
+    """Balk op de gedeelde schaal tot € 200.000: een exact bedrag als
+    volle balk vanaf nul, een vork als balk van minimum tot maximum."""
+    if info["kind"] == "exact":
+        pct = info["lo"] / _BIJV_SCALE * 100
+        return (f'<div class="bijv-bar" role="img" '
+                f'aria-label="{esc(t(lang, "bijv_bar_exact_label"))}">'
+                f'<div class="bijv-track"><div class="bijv-fill" '
+                f'style="width:{pct:.1f}%"></div></div></div>')
+    if info["kind"] == "fork":
+        left = info["lo"] / _BIJV_SCALE * 100
+        width = (info["hi"] - info["lo"]) / _BIJV_SCALE * 100
+        return (f'<div class="bijv-bar" role="img" '
+                f'aria-label="{esc(t(lang, "bijv_bar_fork_label"))}">'
+                f'<div class="bijv-track"><div class="bijv-range" '
+                f'style="margin-left:{left:.1f}%;width:{width:.1f}%">'
+                f'</div></div></div>')
+    return ""
+
+
+def bijv_biggest(side):
+    """Het grootste nevenmandaat van een persoon: hoogste bedrag, bij een
+    vork de bovengrens. Alleen om te ordenen en te tonen; er wordt niets
+    opgeteld."""
+    def key(i):
+        v = i["hi"] if i["kind"] == "fork" else i["lo"]
+        return (v or 0, 1 if i["kind"] == "exact" else 0)
+    return max(side["paid"], key=key) if side["paid"] else None
+
+
+def cumul_summary_html(person, lang):
+    """Samenvattende regel boven het nevenmandatenblok (punt 18a): het
+    aantal bezoldigde nevenmandaten in 2024 en of de bedragen exact
+    bekend zijn of alleen als vork. Bij een gat of zonder bezoldigd
+    nevenmandaat de passende bestaande formulering."""
+    rec = CUMUL_RECORDS.get(person["slug"])
+    if not rec or not rec.get("matched"):
+        return ""
+    side = CUMUL_SIDE[person["slug"]]
+    if rec.get("gap") == "geen-aangifte-2024":
+        txt = t(lang, "bijv_summary_gap")
+    elif not side["paid"]:
+        txt = t(lang, "bijv_summary_none")
+    else:
+        n = len(side["paid"])
+        head = (t(lang, "bijv_summary_one") if n == 1
+                else t(lang, "bijv_summary_many").format(n=n))
+        has_exact = any(i["kind"] == "exact" for i in side["paid"])
+        has_other = any(i["kind"] != "exact" for i in side["paid"])
+        if has_exact and has_other:
+            suffix = t(lang, "bijv_summary_mixed")
+        elif has_exact:
+            suffix = t(lang, "bijv_summary_exact_one" if n == 1
+                       else "bijv_summary_exact_many")
+        else:
+            suffix = t(lang, "bijv_summary_fork_one" if n == 1
+                       else "bijv_summary_fork_many")
+        txt = f"{head} — {suffix}."
+    if side["main_paid"]:
+        txt += f' {t(lang, "bijv_summary_main")}'
+    return f'<p class="cumul-summary"><strong>{esc(txt)}</strong></p>'
+
+
+BIJV_TITLES = {
+    "tellingen": {"nl": "Tellingen en uitleg", "fr": "Comptages et explications",
+                  "de": "Zählungen und Erläuterung", "en": "Counts and explanation"},
+    "assemblees": {"nl": "Per assemblee", "fr": "Par assemblée",
+                   "de": "Je Versammlung", "en": "Per assembly"},
+}
+_BIJV_GROUP_ORDER = ("federaal", "vlaanderen", "wallonie", "brussel", "fwb",
+                     "dg", "kamer", "vlaamsparlement")
+
+
+def build_bijverdiensten(lang):
+    """De overzichtspagina Bijverdiensten (punt 18b): eerlijk telblok,
+    de uitleg waarom er geen totaal staat, de grootste exacte
+    nevenbedragen en per assemblee iedereen met een bezoldigd
+    nevenmandaat, met balken op één gedeelde schaal en de
+    werkende-burgersvertaling waar het publiek geld is."""
+    full = LANG_PREFIX[lang] + "bijverdiensten.html"
+    head = [f"<h1>{esc(t(lang, 'nav_bijverdiensten'))}</h1>",
+            f'<p class="intro">{esc(t(lang, "bijv_intro"))}</p>']
+    # --- telblok + vorkenuitleg
+    seg = list(head)
+    seg.append('<div class="cards">')
+    for n, key in ((f"{len(BIJV_PERSONS)} / 320", "bijv_card_persons"),
+                   (str(BIJV_N_EXACT), "bijv_card_exact"),
+                   (str(BIJV_N_FORK), "bijv_card_fork")):
+        seg.append(f'<article class="card highlight"><p class="big-number">{n}</p>'
+                   f'<p>{esc(t(lang, key))}</p></article>')
+    seg.append("</div>")
+    seg.append(f'<h2>{esc(t(lang, "bijv_forks_title"))}</h2>')
+    seg.append(f'<p>{esc(t(lang, "bijv_forks_text"))}</p>')
+    seg.append(f'<p class="note">{esc(t(lang, "bijv_source_note"))}</p>')
+    # --- grootste exacte nevenbedragen
+    exacts = []
+    for slug in BIJV_PERSONS:
+        person = PEOPLE_BY_SLUG[slug]
+        for i in CUMUL_SIDE[slug]["paid"]:
+            if i["kind"] == "exact":
+                exacts.append((i["lo"], slug, person, i))
+    exacts.sort(key=lambda x: -x[0])
+    # Prévot staat bovenaan (gebruikersvoorstel, goedgekeurd 30 dec
+    # 2026): zijn partijvoorzitterschap is met € 200.000 afgerond het
+    # grootste nevenbedrag van de hele controle; de tegenstrijdigheid
+    # met de vork uit zijn verklaring over 2023 staat eronder.
+    prevot = [e for e in exacts if e[1] == "maxime-prevot"
+              and "Action solidaire" in e[3]["row"]["org"]]
+    rest = [e for e in exacts if e not in prevot]
+    top = (prevot + rest)[:12]
+    seg_top = [f'<section><h2>{esc(t(lang, "bijv_top_title"))}</h2>',
+               f'<p>{esc(t(lang, "bijv_top_note"))}</p>']
+    trs = []
+    for _v, slug, person, i in top:
+        row = i["row"]
+        href = rel_href(full, LANG_PREFIX[lang] + f"politici/{slug}.html")
+        workers = bijv_workers_html(i, lang)
+        trs.append("<tr>"
+                   f'<td><a href="{href}">{esc(person["name"])}</a></td>'
+                   f"<td>{esc(row['role'])}</td>"
+                   f"<td>{esc(row['org'])}</td>"
+                   f"<td>{esc(row['amount'])}{bijv_bar_html(i, lang)}</td>"
+                   f"<td>{workers}</td>"
+                   f"<td>{cumul_sources_cell(row, lang)}</td>"
+                   "</tr>")
+    seg_top.append("<table class='bijv-table'><thead><tr>"
+                   f"<th>{esc(t(lang, 'bijv_col_name'))}</th>"
+                   f"<th>{esc(t(lang, 'cumul_col_role'))}</th>"
+                   f"<th>{esc(t(lang, 'cumul_col_org'))}</th>"
+                   f"<th>{esc(t(lang, 'cumul_col_amount'))}</th>"
+                   f"<th>{esc(t(lang, 'bijv_col_workers'))}</th>"
+                   f"<th>{esc(t(lang, 'cumul_col_sources'))}</th>"
+                   "</tr></thead>"
+                   f"<tbody>{''.join(trs)}</tbody></table>")
+    contra = [c for c in CUMUL_OVERVIEW["contradictions"]
+              if c["title"].startswith("Prévot")]
+    for c in contra:
+        seg_top.append(f'<p class="note"><em><strong>{esc(c["title"])}:</strong> '
+                       f'{esc(c["text"])}</em></p>')
+    seg_top.append("</section>")
+    # --- per assemblee
+    seg_asm = []
+    for gid in _BIJV_GROUP_ORDER:
+        members = []
+        for slug in BIJV_PERSONS:
+            person = PEOPLE_BY_SLUG[slug]
+            if person["package"]["gov"] != gid:
+                continue
+            big = bijv_biggest(CUMUL_SIDE[slug])
+            if big is None:
+                continue
+            big_val = big["hi"] if big["kind"] == "fork" else big["lo"]
+            members.append((big_val or 0, person, big))
+        if not members:
+            continue
+        members.sort(key=lambda x: (-x[0], surname_key(x[1]["name"])))
+        seg_asm.append(f'<section><h2>{esc(pick(GOV_BY_ID[gid]["full_name"], lang))}</h2>')
+        trs = []
+        for _bv, person, big in members:
+            row = big["row"]
+            href = rel_href(full, LANG_PREFIX[lang] + f"politici/{person['slug']}.html")
+            workers = bijv_workers_html(big, lang)
+            trs.append("<tr>"
+                       f'<td><a href="{href}">{esc(person["name"])}</a></td>'
+                       f"<td class='num'>{len(CUMUL_SIDE[person['slug']]['paid'])}</td>"
+                       f"<td>{esc(row['amount'])}<br>"
+                       f"<span class='note'>{esc(row['role'])} — {esc(row['org'])}</span>"
+                       f"{bijv_bar_html(big, lang)}</td>"
+                       f"<td>{workers}</td>"
+                       "</tr>")
+        seg_asm.append("<table class='bijv-table'><thead><tr>"
+                       f"<th>{esc(t(lang, 'bijv_col_name'))}</th>"
+                       f"<th>{esc(t(lang, 'bijv_col_count'))}</th>"
+                       f"<th>{esc(t(lang, 'bijv_col_biggest'))}</th>"
+                       f"<th>{esc(t(lang, 'bijv_col_workers'))}</th>"
+                       "</tr></thead>"
+                       f"<tbody>{''.join(trs)}</tbody></table>")
+        seg_asm.append("</section>")
+    seg_asm.append(f'<p class="note">{esc(t(lang, "cumul_no_total"))} '
+                   f'{esc(t(lang, "bijv_source_note"))}</p>')
+    secs = [("tellingen", BIJV_TITLES["tellingen"][lang], "\n".join(seg), "compact"),
+            ("top", t(lang, "bijv_top_title"), "\n".join(seg_top), "extended"),
+            ("assemblees", BIJV_TITLES["assemblees"][lang], "\n".join(seg_asm), "extended")]
+    return shop_sections_html("bijverdiensten", t(lang, "nav_bijverdiensten"),
+                              lang, full, secs, with_full=True)
 
 
 def vote_word(value, lang):
@@ -1322,6 +1715,8 @@ def active_section(path_in_lang):
         return "governments"
     if path_in_lang.startswith("totaaloverzicht"):
         return "totals"
+    if path_in_lang.startswith("bijverdiensten"):
+        return "bijverdiensten"
     if path_in_lang.startswith("beloftes"):
         return "promises"
     if path_in_lang.startswith("burgerkant"):
@@ -1363,6 +1758,7 @@ def layout(lang, path_in_lang, title, body, description="", shop_script=False, b
         ("geld.html", "geld", t(lang, "nav_geld")),
         ("burgemeesters.html", "mayors", t(lang, "nav_mayors")),
         ("totaaloverzicht.html", "totals", t(lang, "nav_totals")),
+        ("bijverdiensten.html", "bijverdiensten", t(lang, "nav_bijverdiensten")),
         ("beloftes.html", "promises", t(lang, "nav_promises")),
         ("burgerkant.html", "citizen", t(lang, "nav_citizen")),
         ("na-het-mandaat.html", "aftermandate", t(lang, "nav_after_mandate")),
@@ -3464,6 +3860,16 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .cumul-warning{background:var(--gold-bg);border:1px solid var(--gold);border-radius:14px;padding:8px 14px;margin:12px 0}
 .cumul-warning p{margin:.2em 0}
 .cumul-gap{border:1px dashed #999;border-radius:14px;padding:8px 14px;background:#f5f5f7}
+.cumul-summary{font-size:1.02rem;margin:12px 0 4px}
+.cumul-workers{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:3px}
+.cumul-worker-icons{display:inline-flex;gap:1px}
+.cumul-workers .person-icon{width:16px;height:16px;flex:0 0 auto}
+.cumul-workers-text{font-size:.88rem}
+.bijv-bar{margin:5px 0 2px;max-width:300px}
+.bijv-track{background:#ececf0;border-radius:999px;height:12px;position:relative;overflow:hidden}
+.bijv-fill{background:var(--red);height:100%;border-radius:999px}
+.bijv-range{background:var(--gold);height:100%;border-radius:999px}
+.bijv-table{width:100%}
 .cumul-closing{font-weight:bold}
 .cumul-table{font-size:.88rem}
 .chip-cumul-actief{background:#dcefe0;color:#14532d}
@@ -4004,6 +4410,8 @@ def main():
                    shop_script=True)
         write_page(lang, "totaaloverzicht.html", t(lang, "totals_title"), build_totals(lang),
                    shop_script=True)
+        write_page(lang, "bijverdiensten.html", t(lang, "nav_bijverdiensten"),
+                   build_bijverdiensten(lang), shop_script=True)
         write_page(lang, "burgerkant.html", t(lang, "citizen_title"), build_citizen(lang),
                    shop_script=True)
         write_page(lang, "na-het-mandaat.html", t(lang, "nav_after_mandate"), build_after_mandate(lang),

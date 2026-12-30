@@ -175,6 +175,16 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .cumul-warning{background:var(--gold-bg);border:1px solid var(--gold);border-radius:14px;padding:8px 14px;margin:12px 0}
 .cumul-warning p{margin:.2em 0}
 .cumul-gap{border:1px dashed #999;border-radius:14px;padding:8px 14px;background:#f5f5f7}
+.cumul-summary{font-size:1.02rem;margin:12px 0 4px}
+.cumul-workers{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap;margin-top:3px}
+.cumul-worker-icons{display:inline-flex;gap:1px}
+.cumul-workers .person-icon{width:16px;height:16px;flex:0 0 auto}
+.cumul-workers-text{font-size:.88rem}
+.bijv-bar{margin:5px 0 2px;max-width:300px}
+.bijv-track{background:#ececf0;border-radius:999px;height:12px;position:relative;overflow:hidden}
+.bijv-fill{background:var(--red);height:100%;border-radius:999px}
+.bijv-range{background:var(--gold);height:100%;border-radius:999px}
+.bijv-table{width:100%}
 .cumul-closing{font-weight:bold}
 .cumul-table{font-size:.88rem}
 .chip-cumul-actief{background:#dcefe0;color:#14532d}

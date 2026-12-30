@@ -5,14 +5,18 @@
   "bart-de-wever|federaal": {
    "status": "ja",
    "car_status": "ja",
-   "driver_status": "onbekend",
+   "driver_status": "ja",
    "label": "dubbel",
    "peildatum": "september 2026",
-   "detail": "De dienstwagen van de eerste minister is de enige federale ministerwagen met een zwaailicht (antwoord op vraag Huybrechts nr. 0081, bulletin B026, 2 oktober 2025). Zijn kabinet telt 6 dienstwagens (PVDA-opvraging, september 2026). Over een chauffeur voor de eerste minister is geen openbare bron gevonden.",
+   "detail": "De dienstwagen van de eerste minister is de enige federale ministerwagen met een zwaailicht (antwoord op vraag Huybrechts nr. 0081, bulletin B026, 2 oktober 2025). Zijn kabinet telt 6 dienstwagens (PVDA-opvraging, september 2026). Zijn beleidscel telt 2 chauffeurs: één voor de eerste minister en één voor de directeur van de beleidscel. De beleidscel gebruikt daarnaast vijf eigen wagens, waaronder een Volvo V90 en een Volvo V60 aan € 1.461 per maand; de regeling voor de persoonlijke wagen van de premier zelf was op dat moment nog in onderhandeling (antwoord op vraag Merckx nr. 0039, bulletin B015, 22 mei 2025).",
    "sources": [
     {
      "label": "PVDA-opvraging bij de kabinetten, september 2026, via Gocar, 28 september 2026",
      "url": "https://gocar.be/nl/autonieuws/politiek/overdrijven-de-belgische-federale-ministers-met-hun-dienstwagens"
+    },
+    {
+     "label": "Antwoord op schriftelijke vraag nr. 0039 (Merckx), Kamer, bulletin B015, 22 mei 2025",
+     "url": "https://www.dekamer.be/QRVA/pdf/56/56K0015.pdf"
     }
    ],
    "car": {
@@ -46,6 +50,15 @@
       }
      ]
     }
+   },
+   "drivers": {
+    "text": "2 chauffeurs in de beleidscel: één voor de eerste minister en één voor de directeur van de beleidscel (antwoord op vraag nr. 0039, 22 mei 2025).",
+    "sources": [
+     {
+      "label": "Antwoord op schriftelijke vraag nr. 0039 (Merckx), Kamer, bulletin B015, 22 mei 2025",
+      "url": "https://www.dekamer.be/QRVA/pdf/56/56K0015.pdf"
+     }
+    ]
    }
   },
   "jan-jambon|federaal": {
@@ -81,12 +94,40 @@
    ]
   },
   "maxime-prevot|federaal": {
-   "status": "onbekend",
-   "car_status": "onbekend",
-   "driver_status": "onbekend",
-   "label": "gat",
-   "detail": "",
-   "sources": []
+   "status": "ja",
+   "car_status": "ja",
+   "driver_status": "ja",
+   "label": "een-bron",
+   "detail": "Zijn kabinet zet 3 wagens in, met 1 chauffeur voor de minister en 1 chauffeur voor het kabinet. De ministerwagen is een Volvo XC60 (hybride benzine); in afwachting van de levering (voorzien op 18 juli 2025) reed hij met een Audi Q5. Het kabinet tankte of laadde van 3 februari tot 20 juni 2025 gemiddeld € 544 per wagen per maand (antwoord op vraag Merckx nr. 0105, bulletin B017, 24 juni 2025).",
+   "sources": [
+    {
+     "label": "Antwoord op schriftelijke vraag nr. 0105 (Merckx), Kamer, bulletin B017, 24 juni 2025",
+     "url": "https://www.dekamer.be/QRVA/pdf/56/56K0017.pdf"
+    }
+   ],
+   "peildatum": "24 juni 2025",
+   "drivers": {
+    "text": "1 chauffeur voor de minister en 1 chauffeur voor het kabinet (antwoord op vraag nr. 0105, 24 juni 2025).",
+    "sources": [
+     {
+      "label": "Antwoord op schriftelijke vraag nr. 0105 (Merckx), Kamer, bulletin B017, 24 juni 2025",
+      "url": "https://www.dekamer.be/QRVA/pdf/56/56K0017.pdf"
+     }
+    ]
+   },
+   "car": {
+    "model": "Volvo XC60",
+    "lease_month": 1175.0,
+    "vat": "excl. btw",
+    "label": "een-bron",
+    "text": "Lease van de ministerwagen volgens het officiële antwoord: € 1.175,00 exclusief btw per maand (hybride benzine; WLTP-verbruik 1,2 l/100 km, 23 g CO2/km). De beleidscelwagen (BMW 330e, € 890,72 excl. btw) en de secretariaatswagen (Skoda Superb Combi, € 811,22 excl. btw) staan in hetzelfde antwoord; alleen de ministerwagen telt hier.",
+    "sources": [
+     {
+      "label": "Antwoord op schriftelijke vraag nr. 0105 (Merckx), Kamer, bulletin B017, 24 juni 2025",
+      "url": "https://www.dekamer.be/QRVA/pdf/56/56K0017.pdf"
+     }
+    ]
+   }
   },
   "frank-vandenbroucke|federaal": {
    "status": "ja",
@@ -203,6 +244,14 @@
    "detail": "Zijn wagenpark telt 3 voertuigen voor de minister en het kabinetspersoneel (antwoord op vraag Pas nr. 0071, bulletin B016, 17 juni 2025).",
    "sources": [
     {
+     "label": "Antwoord op schriftelijke vraag nr. 0134 (Merckx), Kamer, bulletin B024, 24 september 2025",
+     "url": "https://www.dekamer.be/QRVA/pdf/56/56K0024.pdf"
+    },
+    {
+     "label": "Antwoord op schriftelijke vraag nr. 8-196 (Lambelin), Senaat, 5 januari 2026",
+     "url": "https://www.senate.be/www/?MIval=Vragen/SchriftelijkeVraag&LEG=8&NR=196&LANG=nl"
+    },
+    {
      "label": "PVDA-opvraging bij de kabinetten, september 2026, via Gocar, 28 september 2026",
      "url": "https://gocar.be/nl/autonieuws/politiek/overdrijven-de-belgische-federale-ministers-met-hun-dienstwagens"
     }
@@ -210,9 +259,17 @@
    "car": {
     "model": "Audi Q7",
     "lease_month": 2599.89,
-    "label": "een-bron",
-    "text": "Lease van de ministerwagen volgens de PVDA-opvraging van september 2026 (één bronnenfamilie) — de duurste gedocumenteerde ministerwagen van het land.",
+    "label": "niet-identiek",
+    "text": "Lease van de ministerwagen volgens het Kamerantwoord op vraag nr. 0134 (bulletin B024, 24 september 2025): € 2.599,89 per maand — de duurste gedocumenteerde ministerwagen van het land.",
     "sources": [
+     {
+      "label": "Antwoord op schriftelijke vraag nr. 0134 (Merckx), Kamer, bulletin B024, 24 september 2025",
+      "url": "https://www.dekamer.be/QRVA/pdf/56/56K0024.pdf"
+     },
+     {
+      "label": "Antwoord op schriftelijke vraag nr. 8-196 (Lambelin), Senaat, 5 januari 2026",
+      "url": "https://www.senate.be/www/?MIval=Vragen/SchriftelijkeVraag&LEG=8&NR=196&LANG=nl"
+     },
      {
       "label": "PVDA-opvraging bij de kabinetten, september 2026, via Gocar, 28 september 2026",
       "url": "https://gocar.be/nl/autonieuws/politiek/overdrijven-de-belgische-federale-ministers-met-hun-dienstwagens"
@@ -237,7 +294,8 @@
        "url": "https://uploads.audi-mediacenter.com/system/production/car_motorizations/936/file_en/b9a2b988f92292c9fc34d688ac4ce69ed2ba412e/eTD-Audi-Q7-SUV-55-TFSI-quattro-tiptronic-250kW-MHEV-5-seats_240906.pdf?1725880725&disposition=attachment"
       }
      ]
-    }
+    },
+    "variant": "Het Senaatsantwoord op vraag nr. 8-196 (5 januari 2026) geeft voor dezelfde Audi Q7 € 2.597,84 per maand, inclusief uitgebreide dekking, kilometerpakket en de ombouw tot prioritair voertuig. Beide officiële bedragen staan hier naast elkaar; ze worden niet gemiddeld. De tweede wagen van het kabinet, een VW ID.7, staat in beide antwoorden aan € 1.331,39 per maand."
    },
    "drivers": {
     "text": "3 chauffeurs voor 2 wagens (PVDA-opvraging, september 2026; één bronnenfamilie).",
@@ -250,17 +308,44 @@
    }
   },
   "anneleen-van-bossuyt|federaal": {
-   "status": "onbekend",
-   "car_status": "onbekend",
-   "driver_status": "onbekend",
-   "label": "gat",
-   "detail": "Geen wagenpark- of chauffeursgegeven gevonden; in de Pas-reeks van 2025 gaf haar kabinet volgens de samenvatting geen cijfers.",
+   "status": "ja",
+   "car_status": "ja",
+   "driver_status": "ja",
+   "label": "een-bron",
+   "detail": "In afwachting van de goedkeuring van het leasedossier rijdt zij voorlopig met een Volvo XC90; haar kabinetschef rijdt met een Volvo XC60. Er zijn 3 chauffeurs en 2 tank- en laadkaarten. Omdat de leasing nog niet is goedgekeurd, bestaat er nog geen leasebedrag (antwoord op vraag Merckx nr. 0185, bulletin B016, 17 juni 2025).",
    "sources": [
     {
-     "label": "Samenvatting van de Pas-reeks door Vlaams Belang, 18 juli 2025",
-     "url": "https://www.facebook.com/vlbelang/videos/2462674210786129/"
+     "label": "Antwoord op schriftelijke vraag nr. 0185 (Merckx), Kamer, bulletin B016, 17 juni 2025",
+     "url": "https://www.dekamer.be/QRVA/pdf/56/56K0016.pdf"
     }
-   ]
+   ],
+   "peildatum": "17 juni 2025",
+   "drivers": {
+    "text": "3 chauffeurs in het kabinet, die ook andere ondersteunende taken uitvoeren (antwoord op vraag nr. 0185, 17 juni 2025).",
+    "sources": [
+     {
+      "label": "Antwoord op schriftelijke vraag nr. 0185 (Merckx), Kamer, bulletin B016, 17 juni 2025",
+      "url": "https://www.dekamer.be/QRVA/pdf/56/56K0016.pdf"
+     }
+    ]
+   },
+   "car": {
+    "model": "Volvo XC90 (voorlopige aanloopwagen)",
+    "label": "een-bron",
+    "text": "Voorlopige aanloopwagen in afwachting van de goedkeuring van het leasedossier; er is daarom nog geen leasebedrag. De kabinetschef rijdt voorlopig met een Volvo XC60.",
+    "sources": [
+     {
+      "label": "Antwoord op schriftelijke vraag nr. 0185 (Merckx), Kamer, bulletin B016, 17 juni 2025",
+      "url": "https://www.dekamer.be/QRVA/pdf/56/56K0016.pdf"
+     }
+    ],
+    "image": {
+     "file": "assets/cars/volvo-xc90.jpg",
+     "credit": "Alexander Migl",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_DSC_7423.jpg"
+    }
+   }
   },
   "bernard-quintin|federaal": {
    "status": "ja",
@@ -277,26 +362,82 @@
    ]
   },
   "eleonore-simonet|federaal": {
-   "status": "onbekend",
-   "car_status": "onbekend",
-   "driver_status": "onbekend",
-   "label": "gat",
-   "detail": "",
-   "sources": []
+   "status": "ja",
+   "car_status": "ja",
+   "driver_status": "ja",
+   "label": "een-bron",
+   "detail": "Alle voertuigen van haar kabinet zijn overgenomen van de voormalige kabinetten; er is geen nieuwe wagen besteld. Haar ministerwagen is een BMW 6 Reeks Gran Turismo 620d uit 2023. Twee chauffeurs rijden voor de minister en nemen ook staf- en logistieke taken op (antwoord op vraag Merckx nr. 0032, bulletin B018, 30 juni 2025).",
+   "sources": [
+    {
+     "label": "Antwoord op schriftelijke vraag nr. 0032 (Merckx), Kamer, bulletin B018, 30 juni 2025",
+     "url": "https://www.dekamer.be/QRVA/pdf/56/56K0018.pdf"
+    }
+   ],
+   "peildatum": "30 juni 2025",
+   "drivers": {
+    "text": "2 chauffeurs voor de minister, die ook als stafchauffeur en voor logistieke taken worden ingezet (antwoord op vraag nr. 0032, 30 juni 2025).",
+    "sources": [
+     {
+      "label": "Antwoord op schriftelijke vraag nr. 0032 (Merckx), Kamer, bulletin B018, 30 juni 2025",
+      "url": "https://www.dekamer.be/QRVA/pdf/56/56K0018.pdf"
+     }
+    ]
+   },
+   "car": {
+    "model": "BMW 6 Reeks Gran Turismo 620d",
+    "lease_month": 1494.84,
+    "vat": "incl. btw",
+    "label": "een-bron",
+    "text": "Lease van de ministerwagen (bouwjaar 2023, 122.246 km bij de opgave), geleased via Beliris Autolease, verzekering inbegrepen: € 1.494,84 inclusief btw per maand. De wagen van de directeur van de beleidscel (Peugeot 308 SW, 2022) staat in hetzelfde antwoord aan € 776,48 per maand.",
+    "sources": [
+     {
+      "label": "Antwoord op schriftelijke vraag nr. 0032 (Merckx), Kamer, bulletin B018, 30 juni 2025",
+      "url": "https://www.dekamer.be/QRVA/pdf/56/56K0018.pdf"
+     }
+    ]
+   }
   },
   "mathieu-bihet|federaal": {
    "status": "ja",
    "car_status": "ja",
    "driver_status": "onbekend",
    "label": "een-bron",
-   "peildatum": "september 2026",
-   "detail": "Zijn ministerwagen is een BMW X3 (PVDA-opvraging, september 2026). Het leasebedrag in die opvraging is intern tegenstrijdig (€ 1.640 in de ene weergave, € 1.520 in de andere) en wordt daarom hier niet getoond. Over een chauffeur is geen openbare bron gevonden.",
+   "peildatum": "19 juni 2025",
+   "detail": "Zijn ministerwagen is een BMW X3 30e xDrive. Het officiële Senaatsantwoord geeft de lease aan € 1.636,26 per maand; de PVDA-opvraging van september 2026 vermeldt voor dezelfde wagen twee onderling verschillende bedragen (zie de noot bij de wagenkost). Over een chauffeur is geen openbare bron gevonden.",
    "sources": [
+    {
+     "label": "Antwoord op schriftelijke vraag nr. 8-201 (Lambelin), Senaat, 19 juni 2025",
+     "url": "https://www.senate.be/www/?MIval=Vragen/SchriftelijkeVraag&LEG=8&NR=201&LANG=nl"
+    },
     {
      "label": "PVDA-opvraging, september 2026, via Plenair.be (Dossier Wetstraat), 29 november 2026",
      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02KdRL19cAnw64iSEFtLysiTTHszk4VdgBf69aM1piDAmyD3mpvndmy5BVCDBMck4Ml&id=61596847297787"
     }
-   ]
+   ],
+   "car": {
+    "model": "BMW X3 30e xDrive",
+    "lease_month": 1636.26,
+    "vat": "incl. btw",
+    "label": "een-bron",
+    "text": "Lease van de ministerwagen volgens het Senaatsantwoord: € 1.636,26 per maand inclusief btw, bij Arval; de wagen werd besteld op 29 mei 2025. Voordien reed de minister met een Audi Q3 45 TFSI e aan € 858,75 per maand (J&T Autolease).",
+    "variant": "De PVDA-opvraging van september 2026 geeft voor deze BMW X3 twee verschillende bedragen: € 1.640 in de ene weergave en € 1.520 in de andere. Beide staan hier naast het officiële bedrag van € 1.636,26 uit het Senaatsantwoord; er wordt niet gemiddeld en niet gekozen.",
+    "sources": [
+     {
+      "label": "Antwoord op schriftelijke vraag nr. 8-201 (Lambelin), Senaat, 19 juni 2025",
+      "url": "https://www.senate.be/www/?MIval=Vragen/SchriftelijkeVraag&LEG=8&NR=201&LANG=nl"
+     },
+     {
+      "label": "PVDA-opvraging, september 2026, via Plenair.be (Dossier Wetstraat), 29 november 2026",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02KdRL19cAnw64iSEFtLysiTTHszk4VdgBf69aM1piDAmyD3mpvndmy5BVCDBMck4Ml&id=61596847297787"
+     }
+    ],
+    "image": {
+     "file": "assets/cars/bmw-x3.jpg",
+     "credit": "Ethan Llamas",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:BMW_X3_G45_xDrive30e_PHEV_M_Sport_Package_Dune_Grey_Metallic_01.jpg"
+    }
+   }
   },
   "jean-luc-crucke|federaal": {
    "status": "ja",
@@ -664,12 +805,18 @@
    ]
   },
   "pierre-yves-jeholet|wallonie": {
-   "status": "onbekend",
-   "car_status": "onbekend",
+   "status": "ja",
+   "car_status": "ja",
    "driver_status": "onbekend",
-   "label": "gat",
-   "detail": "",
-   "sources": []
+   "label": "een-bron",
+   "detail": "Zijn kabinet telde op 31 maart 2026 13 voertuigen: 8 functiewagens en 5 dienstwagens. Geen enkel voertuig wordt geleased; 10 voertuigen zijn overgenomen van het vorige kabinet en er werden 3 voertuigen aangekocht sinds de regeringsvorming, elk binnen de waardeplafonds van de ministeriële omzendbrief. Over een chauffeur zegt het antwoord niets (antwoord op vraag Lambelin nr. 511, Waals Parlement, 5 mei 2026).",
+   "sources": [
+    {
+     "label": "Antwoord op schriftelijke vraag nr. 511 (Lambelin), Parlement van Wallonië, 5 mei 2026",
+     "url": "https://www.parlement-wallonie.be/pwpages?p=interp-questions-voir&type=28&iddoc=145076"
+    }
+   ],
+   "peildatum": "5 mei 2026"
   },
   "yves-coppieters|wallonie": {
    "status": "ja",
@@ -731,28 +878,46 @@
    ]
   },
   "cecile-neven|wallonie": {
-   "status": "onbekend",
-   "car_status": "onbekend",
+   "status": "ja",
+   "car_status": "ja",
    "driver_status": "onbekend",
-   "label": "gat",
-   "detail": "",
-   "sources": []
+   "label": "een-bron",
+   "detail": "Haar kabinet telde op 31 maart 2026 11 voertuigen: 8 toegewezen voertuigen en 3 dienstwagens. Het park is volledig geëlektrificeerd: 4 volledig elektrische wagens (een BMW i5, een Peugeot 5008 en twee Volvo C40's) en 7 hybrides (DS 7, DS 4, drie Kia Ceeds, een Kia Niro en een Skoda Superb). De aankopen gebeurden binnen de regels van de omzendbrief over het wagenpark van de ministeriële kabinetten. Over een chauffeur zegt het antwoord niets (antwoord op vraag Lambelin nr. 356, Waals Parlement, 22 april 2026).",
+   "sources": [
+    {
+     "label": "Antwoord op schriftelijke vraag nr. 356 (Lambelin), Parlement van Wallonië, 22 april 2026",
+     "url": "https://www.parlement-wallonie.be/pwpages?p=interp-questions-voir&type=28&iddoc=145080"
+    }
+   ],
+   "peildatum": "22 april 2026"
   },
   "anne-catherine-dalcq|wallonie": {
-   "status": "onbekend",
-   "car_status": "onbekend",
+   "status": "ja",
+   "car_status": "ja",
    "driver_status": "onbekend",
-   "label": "gat",
-   "detail": "",
-   "sources": []
+   "label": "een-bron",
+   "detail": "Haar kabinet telde op 31 maart 2026 10 voertuigen: 7 toegewezen voertuigen en 3 dienstwagens. Een deel van het park is intussen vernieuwd met geëlektrificeerde modellen: 6 volledig elektrische wagens (een Polestar 3, twee Volvo C40's, een Audi Q4 en twee Skoda Elroqs) en 1 hybride (BMW 530e), aangekocht binnen de regels van de omzendbrief over het wagenpark van de ministeriële kabinetten. De stand is op kabinetniveau; een persoonlijke toewijzing aan de minister vermeldt het antwoord niet. Over een chauffeur zegt het antwoord niets (antwoord op vraag Lambelin nr. 391, Waals Parlement, 21 mei 2026).",
+   "sources": [
+    {
+     "label": "Antwoord op schriftelijke vraag nr. 391 (Lambelin), Parlement van Wallonië, 21 mei 2026",
+     "url": "https://www.parlement-wallonie.be/pwpages?p=interp-questions-voir&type=28&iddoc=145081"
+    }
+   ],
+   "peildatum": "21 mei 2026"
   },
   "boris-dillies|brussel": {
-   "status": "onbekend",
-   "car_status": "onbekend",
+   "status": "ja",
+   "car_status": "ja",
    "driver_status": "onbekend",
-   "label": "gat",
-   "detail": "",
-   "sources": []
+   "label": "een-bron",
+   "detail": "In zijn antwoord op een schriftelijke vraag over een taalopleiding in Spa schrijft de minister-president zelf dat zijn verplaatsingen gebeurden 'au moyen de mon véhicule de fonction' — met zijn functiewagen (antwoord op vraag Ahidar nr. 75, Brussels Parlement, 16 oktober 2026). Model en kost van die wagen zijn niet gedocumenteerd.",
+   "sources": [
+    {
+     "label": "Antwoord op schriftelijke vraag nr. 75 (Ahidar), Brussels Parlement, 16 oktober 2026",
+     "url": "https://www.parlement.brussels/weblex-quest-det/?moncode=170418&base=1"
+    }
+   ],
+   "peildatum": "16 oktober 2026"
   },
   "elke-van-den-brandt|brussel": {
    "status": "onbekend",
@@ -800,12 +965,36 @@
    "sources": []
   },
   "ans-persoons|brussel": {
-   "status": "onbekend",
-   "car_status": "onbekend",
+   "status": "ja",
+   "car_status": "ja",
    "driver_status": "onbekend",
-   "label": "gat",
-   "detail": "Voor de huidige regering is geen bron gevonden. Als staatssecretaris in de vorige regering (een andere portefeuille) telde haar kabinet 1 dienstwagen (antwoord op vraag nr. 106, 9 september 2025) — dat gegeven is niet overdraagbaar.",
-   "sources": []
+   "label": "een-bron",
+   "detail": "Haar kabinet beschikt over één leasewagen, een BMW Active Tourer 225xe (plug-in hybride), die zij als enige gebruikt, ook privé. Het contract loopt sinds 22 juli 2020 en wordt telkens met drie maanden verlengd, tot de levering van een nieuwe wagen (voorzien eind februari 2027). De totale leasingkost voor 2026 bedraagt € 12.714,32; daarnaast was er tot 30 oktober 2026 € 623,97 aan brandstof en € 121 aan carwash (antwoord op vraag Verstraeten nr. 145, Brussels Parlement, 2 december 2026).",
+   "sources": [
+    {
+     "label": "Antwoord op schriftelijke vraag nr. 145 (Gilles Verstraeten), Brussels Parlement, 2 december 2026",
+     "url": "https://www.parlement.brussels/weblex-quest-det/?lang=nl&moncode=171511&base=1"
+    }
+   ],
+   "peildatum": "2 december 2026",
+   "car": {
+    "model": "BMW Active Tourer 225xe",
+    "lease_month": 890.51,
+    "label": "een-bron",
+    "text": "Lease van de enige wagen van het kabinet: € 890,51 per maand, alles inbegrepen behalve brandstof (ecoscore 79, CO2-uitstoot 41 g/km). De totale leasingkost voor 2026 bedraagt € 12.714,32.",
+    "sources": [
+     {
+      "label": "Antwoord op schriftelijke vraag nr. 145 (Gilles Verstraeten), Brussels Parlement, 2 december 2026",
+      "url": "https://www.parlement.brussels/weblex-quest-det/?lang=nl&moncode=171511&base=1"
+     }
+    ],
+    "image": {
+     "file": "assets/cars/bmw-active-tourer.jpg",
+     "credit": "Matti Blume",
+     "license": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:BMW_2_Active_Tourer,_GIMS_2018,_Le_Grand-Saconnex_(1X7A1875).jpg"
+    }
+   }
   },
   "karine-lalieux|brussel": {
    "status": "onbekend",
@@ -1026,12 +1215,20 @@
   ],
   "brussel": [
    {
-    "label": "gat",
-    "text": "**Voor de huidige Brusselse regering (Dilliès, sinds februari 2026) is geen enkel wagenpark- of chauffeursgegeven gevonden.** Daarom staat op elk Brussels profiel 'onbekend — geen openbare bron'. Ter oriëntatie: het besluit van de Brusselse regering van 26 januari 2023 voerde een jaarlijks mobiliteitsbudget van € 10.000 in, maar dat geldt voor topambtenaren (rangen A7 tot A4+), niet voor ministers. In de vorige regering verklaarde één kabinet (Van den Brandt) uitdrukkelijk geen vaste chauffeur te hebben.",
+    "label": "een-bron",
+    "text": "**Voor de huidige Brusselse regering (Dilliès, sinds februari 2026) zijn intussen twee gevallen gedocumenteerd.** Het besluit van de Brusselse regering van 26 januari 2023 vormde het functiewagenregime om tot een mobiliteitsbudget, met de mogelijkheid om een functiewagen te behouden; minister Gatz bevestigde die keuzemogelijkheid in een antwoord van 12 september 2025. Het jaarlijkse mobiliteitsbudget van € 10.000 uit dat besluit geldt voor topambtenaren (rangen A7 tot A4+), niet voor ministers. Staatssecretaris Persoons behield een leasewagen aan € 890,51 per maand (zie haar profiel); minister-president Dilliès vermeldt in een eigen antwoord zijn 'véhicule de fonction'. Voor de zes andere regeringsleden is nog geen wagenpark- of chauffeursgegeven gevonden; op hun profielen staat daarom 'onbekend — geen openbare bron'. In de vorige regering verklaarde één kabinet (Van den Brandt) uitdrukkelijk geen vaste chauffeur te hebben.",
     "sources": [
      {
       "label": "Besluit van de Brusselse Hoofdstedelijke Regering van 26 januari 2023, Belgisch Staatsblad 7 februari 2023",
       "url": "https://www.ejustice.just.fgov.be/img_l/pdf/2023/01/26/2023040297_F.pdf"
+     },
+     {
+      "label": "Antwoord op schriftelijke vraag nr. 90 (Obolensky), Brussels Parlement, 12 september 2025",
+      "url": "https://www.parlement.brussels/weblex-quest-det/?moncode=166400&base=1"
+     },
+     {
+      "label": "Antwoord op schriftelijke vraag nr. 145 (Gilles Verstraeten), Brussels Parlement, 2 december 2026",
+      "url": "https://www.parlement.brussels/weblex-quest-det/?lang=nl&moncode=171511&base=1"
      }
     ]
    }

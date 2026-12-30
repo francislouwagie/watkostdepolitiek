@@ -636,10 +636,17 @@ def render_item(item, lang):
     chips = label_chip(item, lang) + kind_chip(item, lang)
     if chips:
         parts.append(f'<div class="chips">{chips}</div>')
-    if lang != "nl" and (item.get("text") or item.get("notes") or item.get("table")):
+    # De tekst kan een platte NL-string zijn of een {nl,fr,de,en}-dict
+    # (nacontrole 30 december 2026: de EP-blokken gebruikten al een dict en
+    # werden als dict-repr gerenderd; pick() lost beide vormen op).
+    raw_text = item.get("text")
+    text = pick(raw_text, lang)
+    untranslated = bool(raw_text) and not (
+        isinstance(raw_text, dict) and raw_text.get(lang))
+    if lang != "nl" and (untranslated or item.get("notes") or item.get("table")):
         parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
-    if item.get("text"):
-        parts.append(f"<p>{md_inline(item['text'])}</p>")
+    if text:
+        parts.append(f"<p>{md_inline(text)}</p>")
     if item.get("table"):
         tbl = item["table"]
         h = '<table><thead><tr>' + "".join(f"<th>{md_inline(c)}</th>" for c in tbl["headers"]) + "</tr></thead><tbody>"
@@ -648,7 +655,7 @@ def render_item(item, lang):
         parts.append(h + "</tbody></table>")
     for note in item.get("notes", []):
         parts.append(f'<p class="note">{md_inline(note)}</p>')
-    parts.append(sources_html(item.get("sources")))
+    parts.append(sources_html(item.get("sources") or item.get("sources_list")))
     parts.append("</div>")
     return "\n".join(parts)
 

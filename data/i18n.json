@@ -226,7 +226,10 @@
   "workers_package": "{n} Erwerbstätige zahlen dieses Paket",
   "workers_party": "{n} Erwerbstätige zahlen diese Parteisumme",
   "workers_royal": "{n} Erwerbstätige zahlen diesen Betrag",
-  "workers_title": "Erwerbstätige"
+  "workers_title": "Erwerbstätige",
+  "nav_geld": "Was machen sie mit unserem Geld",
+  "nav_mayors": "Bürgermeister",
+  "workers_mayor": "{n} arbeitende Bürger zahlen dieses Gehalt"
  },
  "en": {
   "all_promises": "All promises",
@@ -455,7 +458,10 @@
   "workers_package": "{n} working citizens pay for this package",
   "workers_party": "{n} working citizens pay for this party total",
   "workers_royal": "{n} working citizens pay for this amount",
-  "workers_title": "Working citizens"
+  "workers_title": "Working citizens",
+  "nav_geld": "What do they do with our money",
+  "nav_mayors": "Mayors",
+  "workers_mayor": "{n} working citizens pay this salary"
  },
  "fr": {
   "all_promises": "Toutes les promesses",
@@ -684,7 +690,10 @@
   "workers_package": "{n} travailleurs paient ce paquet",
   "workers_party": "{n} travailleurs paient le total de ce parti",
   "workers_royal": "{n} travailleurs paient ce montant",
-  "workers_title": "Travailleurs"
+  "workers_title": "Travailleurs",
+  "nav_geld": "Que font-ils de notre argent",
+  "nav_mayors": "Bourgmestres",
+  "workers_mayor": "{n} citoyens actifs paient ce traitement"
  },
  "nl": {
   "all_promises": "Alle beloftes",
@@ -913,6 +922,9 @@
   "workers_package": "{n} werkende burgers betalen dit pakket",
   "workers_party": "{n} werkende burgers betalen dit partijtotaal",
   "workers_royal": "{n} werkende burgers betalen dit bedrag",
-  "workers_title": "Werkende burgers"
+  "workers_title": "Werkende burgers",
+  "nav_geld": "Wat doen ze met ons geld",
+  "nav_mayors": "Burgemeesters",
+  "workers_mayor": "{n} werkende burgers betalen deze wedde"
  }
 }

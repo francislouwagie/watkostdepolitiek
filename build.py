@@ -192,6 +192,8 @@ NAMANDAAT = load_json("namandaat.json")
 BEVOLKING = load_json("bevolkingsgroepen.json") if (DATA / "bevolkingsgroepen.json").exists() else None
 KONINGSHUIS = load_json("koningshuis.json")
 FUNDING = load_json("partijfinanciering.json") if (DATA / "partijfinanciering.json").exists() else None
+GELD = load_json("geld.json") if (DATA / "geld.json").exists() else None
+MAYORS = load_json("burgemeesters.json") if (DATA / "burgemeesters.json").exists() else None
 STEMGEDRAG = load_json("stemgedrag.json") if (DATA / "stemgedrag.json").exists() else {"assemblies": {}}
 VOTES_BY_ASSEMBLY = {a: v.get("votes", []) for a, v in STEMGEDRAG.get("assemblies", {}).items()}
 VOTES_BY_SLUG = {}
@@ -672,13 +674,20 @@ def workers_block(amount_year, lang, text_key, grid=False):
     n = int(math.floor(amount_year / WORKER_BASIS + 0.5))
     if n < 1:
         return ""
-    icons = "".join(person_icon() for _ in range(n))
-    cls = "worker-icons grid" if grid else "worker-icons"
     label = t(lang, text_key).format(n=fmt_num(n))
+    # Boven 600 personen wordt de icoontjesrij onleesbaar (en de pagina
+    # enorm); dan blijft alleen de telling in tekst staan, zoals de
+    # gebruiker voor grote aantallen vroeg (punt 6: cijfer erbij).
+    icons_html = ""
+    if n <= 600:
+        icons = "".join(person_icon() for _ in range(n))
+        cls = "worker-icons grid" if grid else "worker-icons"
+        icons_html = (f'<div class="{cls}" role="img" '
+                      f'aria-label="{esc(label)}">{icons}</div>')
     return (f'<div class="workers"><p class="workers-line">'
             f'<span class="chip chip-berekening">{esc(EXTRA["calculation"][lang])}</span> '
             f'<strong>{esc(label)}</strong></p>'
-            f'<div class="{cls}" role="img" aria-label="{esc(label)}">{icons}</div>'
+            f'{icons_html}'
             f'<p class="note">{esc(t(lang, "workers_basis"))}</p></div>')
 
 
@@ -1201,6 +1210,10 @@ def active_section(path_in_lang):
         return "royal"
     if path_in_lang.startswith("partijfinanciering"):
         return "partyfunding"
+    if path_in_lang.startswith("geld"):
+        return "geld"
+    if path_in_lang.startswith("burgemeesters"):
+        return "mayors"
     if path_in_lang.startswith("methodologie"):
         return "methodology"
     if path_in_lang.startswith(("rapport", "voorbeeldrapport")):
@@ -1225,6 +1238,8 @@ def layout(lang, path_in_lang, title, body, description="", shop_script=False, b
         ("regeringen/vlaamsparlement.html", "vlaamsparlement", t(lang, "nav_vlaamsparlement")),
         ("koningshuis.html", "royal", t(lang, "nav_royal")),
         ("partijfinanciering.html", "partyfunding", t(lang, "nav_partyfunding")),
+        ("geld.html", "geld", t(lang, "nav_geld")),
+        ("burgemeesters.html", "mayors", t(lang, "nav_mayors")),
         ("totaaloverzicht.html", "totals", t(lang, "nav_totals")),
         ("beloftes.html", "promises", t(lang, "nav_promises")),
         ("burgerkant.html", "citizen", t(lang, "nav_citizen")),
@@ -1978,6 +1993,22 @@ def build_home(lang):
                     "en": "What do politicians receive after their mandate ends? The severance allowances and the pensions of former members — the federal pension fund paid out €24.1 million in pensions in 2024 — form a separate layer, apart from the totals above."}[lang]
     parts.append(f'<section><h2>{esc(t(lang, "nav_after_mandate"))}</h2><p>{esc(nm_home_text)}</p>'
                  f'<p><a href="{nm_href}">{esc(t(lang, "nav_after_mandate"))} →</a></p></section>')
+    if GELD:
+        geld_href = rel_href(full, LANG_PREFIX[lang] + "geld.html")
+        geld_home_text = {"nl": "Waar gaat het overheids geld in grote lijnen naartoe? De begroting in mensentaal, met de verdeling per € 100, en daaronder de blokken met bronnen: subsidies, infrastructuur, adviezen, onderwijs, ICT, veiligheid, overheidsbedrijven, sociale zekerheid en pensioenen.",
+                          "fr": "Où va l'argent public dans les grandes lignes? Le budget en langage clair, avec la répartition par 100 €, et en dessous les blocs sourcés: subventions, infrastructures, conseils, enseignement, TIC, sécurité, entreprises publiques, sécurité sociale et pensions.",
+                          "de": "Wohin fließt das Staatsgeld in groben Zügen? Der Haushalt in einfacher Sprache, mit der Verteilung pro 100 €, und darunter die belegten Blöcke: Subventionen, Infrastruktur, Beratung, Bildung, IKT, Sicherheit, Staatsbetriebe, soziale Sicherheit und Pensionen.",
+                          "en": "Where does government money go, in broad terms? The budget in plain language, with the split per €100, and below it the sourced blocks: subsidies, infrastructure, consultancy, education, ICT, security, public companies, social security and pensions."}[lang]
+        parts.append(f'<section><h2>{esc(t(lang, "nav_geld"))}</h2><p>{esc(geld_home_text)}</p>'
+                     f'<p><a href="{geld_href}">{esc(t(lang, "nav_geld"))} →</a></p></section>')
+    if MAYORS:
+        mayors_href = rel_href(full, LANG_PREFIX[lang] + "burgemeesters.html")
+        mayors_home_text = {"nl": "Per gemeente: wie is er burgemeester en wat is zijn wedde, berekend uit de officiële weddeschaal van het gewest en het inwonersaantal.",
+                            "fr": "Par commune: qui est le bourgmestre et quel est son traitement, calculé à partir de l'échelle officielle de la région et du nombre d'habitants.",
+                            "de": "Pro Gemeinde: wer Bürgermeister ist und wie hoch sein Gehalt ist, berechnet aus der offiziellen Gehaltsskala der Region und der Einwohnerzahl.",
+                            "en": "Per municipality: who the mayor is and what their salary is, calculated from the region's official salary scale and the population."}[lang]
+        parts.append(f'<section><h2>{esc(t(lang, "nav_mayors"))}</h2><p>{esc(mayors_home_text)}</p>'
+                     f'<p><a href="{mayors_href}">{esc(t(lang, "nav_mayors"))} →</a></p></section>')
     return "\n".join(parts)
 
 
@@ -2146,6 +2177,298 @@ def build_partijfinanciering(lang):
     return "\n".join(parts)
 
 
+# ------------------------------------------- "Wat doen ze met ons geld"
+# Ronde 30 december 2026 (punten 9 t/m 9e): één pagina die de grote
+# uitgavenstromen van de overheid in gewone taal bij elkaar zet —
+# subsidies, infrastructuur, adviezen, onderwijs, ICT, veiligheid,
+# overheidsbedrijven, sociale zekerheid en de pensioenen van alle
+# burgers. Alle cijfers komen uit data/geld.json, elk met bron en
+# peildatum; wat niet te staven is, staat als gat in het blok zelf.
+# Bovenaan staat de "begroting in mensentaal": de verdeling per € 100
+# overheidsuitgaven, berekend uit de niet-overlappende gestaafde
+# totalen in budget100 (de dwarsdoorsnede-blokken subsidies, adviezen
+# en ICT zitten bewust niet in die verdeling, zie de basisnoot).
+GELD_LABELS = {
+    "decided_under": {"nl": "Beslist onder minister", "fr": "Décidé sous le ministre",
+                      "de": "Beschlossen unter Minister", "en": "Decided under Minister"},
+    "col_project": {"nl": "Project", "fr": "Projet", "de": "Projekt", "en": "Project"},
+    "col_original": {"nl": "Oorspronkelijke raming", "fr": "Estimation initiale",
+                     "de": "Ursprüngliche Schätzung", "en": "Original estimate"},
+    "col_current": {"nl": "Laatste gestaafde kost", "fr": "Dernier coût établi",
+                    "de": "Letzte belegte Kosten", "en": "Latest established cost"},
+    "col_diff": {"nl": "Verschil", "fr": "Différence", "de": "Differenz", "en": "Difference"},
+    "col_firm": {"nl": "Firma", "fr": "Entreprise", "de": "Firma", "en": "Firm"},
+    "col_amount": {"nl": "Bedrag", "fr": "Montant", "de": "Betrag", "en": "Amount"},
+    "col_authority": {"nl": "Gunnende overheid", "fr": "Pouvoir adjudicateur",
+                      "de": "Auftraggebende Behörde", "en": "Awarding authority"},
+    "col_minister": {"nl": "Minister", "fr": "Ministre", "de": "Minister", "en": "Minister"},
+    "gaps_heading": {"nl": "Wat wij nog niet weten", "fr": "Ce que nous ne savons pas encore",
+                     "de": "Was wir noch nicht wissen", "en": "What we do not know yet"},
+    "per100_lead": {"nl": "Van elke € 100 die de overheid uitgeeft:",
+                    "fr": "Sur chaque tranche de 100 € que les pouvoirs publics dépensent :",
+                    "de": "Von je 100 €, die der Staat ausgibt:",
+                    "en": "Of every €100 the government spends:"},
+    "per100_to": {"nl": "naar", "fr": "pour", "de": "für", "en": "goes to"},
+    "total_label": {"nl": "Totaal van de verdeling", "fr": "Total de la répartition",
+                    "de": "Summe der Verteilung", "en": "Total of the distribution"},
+}
+_BUDGET100_COLORS = ["#7a1f1f", "#b8860b", "#1e3a5f", "#14532d", "#3b2d6b",
+                     "#7c2d12", "#2e6f6a", "#5a5a5a", "#8a6d1f", "#444444"]
+
+
+def _geld_sources(items, lang):
+    """Unieke bronnen uit een lijst geld-items/rows, elk eenmaal, met
+    hun peildatum erboven zoals elders op de site."""
+    seen, out = [], []
+    for it in items:
+        for key in ("source", "source2"):
+            src = it.get(key)
+            if not src or src["label"] in seen:
+                continue
+            seen.append(src["label"])
+            if it.get("as_of"):
+                out.append(f'<p class="note">{esc(t(lang, "as_of"))}: {esc(it["as_of"])}</p>')
+            out.append(sources_html([src]))
+    return "".join(out)
+
+
+def build_budget100(lang):
+    """De begroting in mensentaal: verdeling per € 100, berekend uit de
+    gestaafde, niet-overlappende totalen van data/geld.json (budget100).
+    De berekening gebeurt hier; de basisnoot in de data zegt welk totaal
+    is gebruikt en wat bewust buiten de verdeling blijft."""
+    b = GELD.get("budget100")
+    if not b:
+        return ""
+    total = b["total_amount"]
+    parts = [f'<section><h2>{esc(pick(b["title"], lang))}</h2>',
+             f'<p>{esc(pick(b["intro"], lang))}</p>']
+    segs, lis = [], []
+    for i, it in enumerate(b["items"]):
+        share = it["amount"] / total * 100
+        color = _BUDGET100_COLORS[i % len(_BUDGET100_COLORS)]
+        label = pick(it["label"], lang)
+        segs.append(f'<span style="flex:{share:.4f} 1 0;background:{color}"></span>')
+        lis.append(f'<li><span class="budget100-dot" style="background:{color}"></span>'
+                   f'<span><strong>{fmt_money(share)}</strong> '
+                   f'{esc(GELD_LABELS["per100_to"][lang])} {esc(label)}</span></li>')
+    parts.append(f'<p><strong>{esc(GELD_LABELS["per100_lead"][lang])}</strong></p>')
+    parts.append(f'<div class="budget100-bar" aria-hidden="true">{"".join(segs)}</div>')
+    parts.append(f'<ul class="budget100-list">{"".join(lis)}</ul>')
+    parts.append(f'<p class="note"><span class="chip chip-berekening">'
+                 f'{esc(EXTRA["calculation"][lang])}</span> '
+                 f'{esc(GELD_LABELS["total_label"][lang])}: {fmt_money(total)} '
+                 f'({esc(b["total_as_of"])}). {esc(pick(b["basis_note"], lang))}</p>')
+    parts.append(_geld_sources(b["items"], lang))
+    if b.get("total_source"):
+        parts.append(sources_html([b["total_source"]]))
+    parts.append("</section>")
+    return "\n".join(parts)
+
+
+def build_geld(lang):
+    full = LANG_PREFIX[lang] + "geld.html"
+    parts = [f"<h1>{esc(t(lang, 'nav_geld'))}</h1>",
+             f'<p class="intro">{esc(pick(GELD["intro"], lang))}</p>']
+    parts.append(build_budget100(lang))
+    toc = "".join(f'<li><a href="#{esc(b["id"])}">{esc(pick(b["title"], lang))}</a></li>'
+                  for b in GELD["blocks"])
+    parts.append(f'<nav class="geld-toc"><ul>{toc}</ul></nav>')
+    for b in GELD["blocks"]:
+        parts.append(f'<section id="{esc(b["id"])}"><h2>{esc(pick(b["title"], lang))}</h2>')
+        parts.append(f'<p>{esc(pick(b["intro"], lang))}</p>')
+        items = b.get("items") or []
+        if items:
+            parts.append('<div class="cards">')
+            for it in items:
+                note = (f'<p class="note">{esc(pick(it["note"], lang))}</p>'
+                        if it.get("note") else "")
+                asof = (f'<p class="note">{esc(t(lang, "as_of"))}: {esc(it["as_of"])}</p>'
+                        if it.get("as_of") else "")
+                parts.append(
+                    f'<article class="card"><h3>{esc(pick(it["label"], lang))}</h3>'
+                    f'<p class="key-figure">{fmt_money(it["amount"])}</p>{note}{asof}'
+                    f'{sources_html([it["source"]]) if it.get("source") else ""}'
+                    f'{workers_block(it["amount"], lang, "workers_royal") if it.get("workers") else ""}'
+                    f'</article>')
+            parts.append("</div>")
+        rows = b.get("rows") or []
+        if rows and b.get("kind") == "projects":
+            trs = []
+            for r in rows:
+                diff = r["current"] - r["original"]
+                sign = "+" if diff > 0 else ("−" if diff < 0 else "")
+                minister = esc(r.get("minister") or "—")
+                slug = r.get("minister_slug")
+                if slug and slug in PEOPLE_BY_SLUG:
+                    href = rel_href(full, LANG_PREFIX[lang] + f"politici/{slug}.html")
+                    minister = f'<a href="{href}">{minister}</a>'
+                trs.append(
+                    f"<tr><td>{esc(pick(r['name'], lang))}</td>"
+                    f"<td class='num'>{fmt_money(r['original'])}</td>"
+                    f"<td class='num'>{fmt_money(r['current'])}</td>"
+                    f"<td class='num'>{sign} {fmt_money(abs(diff))}</td>"
+                    f"<td>{esc(GELD_LABELS['decided_under'][lang])} {minister}</td></tr>")
+            parts.append(
+                f"<table><thead><tr><th>{esc(GELD_LABELS['col_project'][lang])}</th>"
+                f"<th>{esc(GELD_LABELS['col_original'][lang])}</th>"
+                f"<th>{esc(GELD_LABELS['col_current'][lang])}</th>"
+                f"<th>{esc(GELD_LABELS['col_diff'][lang])}</th>"
+                f"<th>{esc(GELD_LABELS['col_minister'][lang])}</th></tr></thead>"
+                f"<tbody>{''.join(trs)}</tbody></table>")
+            for r in rows:
+                notes = " · ".join(esc(pick(r[k], lang)) for k in
+                                    ("original_note", "current_note") if r.get(k))
+                if notes:
+                    parts.append(f'<p class="note"><strong>{esc(pick(r["name"], lang))}</strong>: '
+                                 f'{notes}</p>')
+            parts.append(_geld_sources(rows, lang))
+        if rows and b.get("kind") == "contracts":
+            trs = []
+            for r in rows:
+                trs.append(
+                    f"<tr><td>{esc(r['firm'])}</td>"
+                    f"<td class='num'>{fmt_money(r['amount'])}"
+                    f"<br><span class='note'>{esc(r.get('as_of', ''))}</span></td>"
+                    f"<td>{esc(pick(r['authority'], lang))}</td>"
+                    f"<td>{esc(r.get('minister') or '—')}</td></tr>")
+            parts.append(
+                f"<table><thead><tr><th>{esc(GELD_LABELS['col_firm'][lang])}</th>"
+                f"<th>{esc(GELD_LABELS['col_amount'][lang])}</th>"
+                f"<th>{esc(GELD_LABELS['col_authority'][lang])}</th>"
+                f"<th>{esc(GELD_LABELS['col_minister'][lang])}</th></tr></thead>"
+                f"<tbody>{''.join(trs)}</tbody></table>")
+            parts.append(_geld_sources(rows, lang))
+        if b.get("gaps"):
+            parts.append(f'<h3>{esc(GELD_LABELS["gaps_heading"][lang])}</h3>'
+                         f'<p>{esc(pick(b["gaps"], lang))}</p>')
+        parts.append("</section>")
+    return "\n".join(parts)
+
+
+# --------------------------------------------------------- burgemeesters
+# Ronde 30 december 2026 (punt 10): per gemeente de burgemeester met
+# zijn wedde als berekening uit de officiële weddeschaal van het gewest
+# en het inwonersaantal (Statbel). Namen en partijen komen uit de
+# officiële mandatarissenregisters; de dekking per gewest staat in de
+# data en wordt op de pagina's getoond. Geen beloftescore: dit is een
+# kostenlaag, zoals bij de assemblees.
+MAYOR_LABELS = {
+    "municipality": {"nl": "Gemeente", "fr": "Commune", "de": "Gemeinde", "en": "Municipality"},
+    "mayor": {"nl": "Burgemeester", "fr": "Bourgmestre", "de": "Bürgermeister", "en": "Mayor"},
+    "party": {"nl": "Partij", "fr": "Parti", "de": "Partei", "en": "Party"},
+    "population": {"nl": "Inwoners", "fr": "Habitants", "de": "Einwohner", "en": "Residents"},
+    "wage": {"nl": "Jaarwedde", "fr": "Traitement annuel", "de": "Jahresgehalt", "en": "Annual salary"},
+    "scale_title": {"nl": "De weddeschaal", "fr": "L'échelle de traitement",
+                    "de": "Die Gehaltsskala", "en": "The salary scale"},
+    "coverage": {"nl": "{inc} van {tot} gemeenten opgenomen",
+                 "fr": "{inc} communes reprises sur {tot}",
+                 "de": "{inc} von {tot} Gemeinden erfasst",
+                 "en": "{inc} of {tot} municipalities included"},
+    "municipalities": {"nl": "{n} gemeenten", "fr": "{n} communes",
+                       "de": "{n} Gemeinden", "en": "{n} municipalities"},
+}
+
+
+def slugify(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def mayor_slug(muni):
+    return slugify(f"{muni['mayor']}-{muni['name']}")
+
+
+def mayor_monogram(name, size="card"):
+    cls = "portrait monogram" if size == "profile" else "avatar monogram"
+    return f'<span class="{cls}" aria-hidden="true">{esc(initials(name))}</span>'
+
+
+def build_mayors_overview(lang):
+    parts = [f"<h1>{esc(t(lang, 'nav_mayors'))}</h1>",
+             f'<p class="intro">{esc(pick(MAYORS["intro"], lang))}</p>',
+             f'<p class="note"><span class="chip chip-berekening">'
+             f'{esc(EXTRA["calculation"][lang])}</span> '
+             f'{esc(pick(MAYORS["method_note"], lang))}</p>']
+    full = LANG_PREFIX[lang] + "burgemeesters.html"
+    parts.append('<div class="cards">')
+    for region in MAYORS["regions"]:
+        cov = region["coverage"]
+        href = rel_href(full, LANG_PREFIX[lang] + f"burgemeesters/{region['id']}.html")
+        parts.append(
+            f'<a class="card gov-card" href="{href}"><h3>{esc(pick(region["name"], lang))}</h3>'
+            f'<p>{esc(MAYOR_LABELS["municipalities"][lang].format(n=fmt_num(cov["included"])))}'
+            f' · {esc(MAYOR_LABELS["coverage"][lang].format(inc=fmt_num(cov["included"]), tot=fmt_num(cov["total"])))}</p></a>')
+    parts.append("</div>")
+    return "\n".join(parts)
+
+
+def build_mayors_region(region, lang):
+    full = LANG_PREFIX[lang] + f"burgemeesters/{region['id']}.html"
+    parts = [f'<p><a href="{rel_href(full, LANG_PREFIX[lang] + "burgemeesters.html")}">'
+             f'← {esc(t(lang, "nav_mayors"))}</a></p>',
+             f"<h1>{esc(pick(region['name'], lang))}</h1>"]
+    cov = region["coverage"]
+    parts.append(f'<p>{esc(MAYOR_LABELS["coverage"][lang].format(inc=fmt_num(cov["included"]), tot=fmt_num(cov["total"])))}</p>')
+    scale = region["scale"]
+    parts.append(f'<section><h2>{esc(MAYOR_LABELS["scale_title"][lang])}</h2>'
+                 f'<p>{esc(pick(scale["formula"], lang))}</p>')
+    if scale.get("brackets"):
+        trs = "".join(f"<tr><td>{esc(br['label'])}</td><td>{esc(br['detail'])}</td></tr>"
+                      for br in scale["brackets"])
+        parts.append(f"<table><tbody>{trs}</tbody></table>")
+    if scale.get("as_of"):
+        parts.append(f'<p class="note">{esc(t(lang, "as_of"))}: {esc(scale["as_of"])}</p>')
+    if scale.get("source"):
+        parts.append(sources_html([scale["source"]]))
+    parts.append("</section>")
+    trs = []
+    for muni in region["municipalities"]:
+        href = rel_href(full, LANG_PREFIX[lang] +
+                        f"burgemeesters/{region['id']}/{mayor_slug(muni)}.html")
+        trs.append(
+            f"<tr><td>{esc(muni['name'])}</td>"
+            f"<td><a href=\"{href}\">{esc(muni['mayor'])}</a></td>"
+            f"<td>{esc(muni.get('party') or '—')}</td>"
+            f"<td class='num'>{fmt_num(muni['population'])}</td>"
+            f"<td class='num'>{fmt_money(muni['wage_year'])}</td></tr>")
+    parts.append(
+        f"<table><thead><tr><th>{esc(MAYOR_LABELS['municipality'][lang])}</th>"
+        f"<th>{esc(MAYOR_LABELS['mayor'][lang])}</th>"
+        f"<th>{esc(MAYOR_LABELS['party'][lang])}</th>"
+        f"<th>{esc(MAYOR_LABELS['population'][lang])}</th>"
+        f"<th>{esc(MAYOR_LABELS['wage'][lang])}</th></tr></thead>"
+        f"<tbody>{''.join(trs)}</tbody></table>")
+    if region.get("register_source"):
+        parts.append(sources_html([region["register_source"]]))
+    return "\n".join(parts)
+
+
+def build_mayor_profile(region, muni, lang):
+    full = LANG_PREFIX[lang] + f"burgemeesters/{region['id']}/{mayor_slug(muni)}.html"
+    region_href = rel_href(full, LANG_PREFIX[lang] + f"burgemeesters/{region['id']}.html")
+    parts = [f'<p><a href="{region_href}">← {esc(pick(region["name"], lang))}</a></p>',
+             f'<div class="profile-head">{mayor_monogram(muni["mayor"], "profile")}'
+             f'<div><h1>{esc(muni["mayor"])}</h1>'
+             f'<p>{esc(MAYOR_LABELS["mayor"][lang])} · {esc(muni["name"])}'
+             f' · {esc(muni.get("party") or "—")}</p></div></div>']
+    parts.append(
+        f'<section><p class="big-number">{fmt_money(muni["wage_year"])} '
+        f'{esc(t(lang, "per_year"))}</p>'
+        f'<p class="note"><span class="chip chip-berekening">'
+        f'{esc(EXTRA["calculation"][lang])}</span> '
+        f'{esc(pick(region["scale"]["formula"], lang))}</p>'
+        f'<p>{esc(MAYOR_LABELS["population"][lang])}: {fmt_num(muni["population"])} '
+        f'({esc(muni.get("population_as_of", ""))})</p>'
+        f'{workers_block(muni["wage_year"], lang, "workers_mayor")}</section>')
+    parts.append(f'<p class="note">{esc(pick(MAYORS["method_note"], lang))}</p>')
+    if region["scale"].get("source"):
+        parts.append(sources_html([region["scale"]["source"]]))
+    if region.get("register_source"):
+        parts.append(sources_html([region["register_source"]]))
+    return "\n".join(parts)
+
+
 def build_citizen_groups(lang):
     """Blok 'Wie draagt het land' op de burgerkant (gebruiksgemakronde
     29 dec 2026, punt 7): de omvang van vier bevolkingsgroepen —
@@ -2165,9 +2488,14 @@ def build_citizen_groups(lang):
     for terr in terrs:
         pop = BEVOLKING["population"][terr]["value"]
         pct = emp["values"][terr]["value"] / pop * 100
+        # Punt 11 (ronde 30 dec 2026): bij het percentage ook de absolute
+        # aantallen — "van X inwoners werken er Y" — per land en gewest.
+        counts = pick(bc["pct_counts"], lang).format(
+            pop=fmt_num(pop), emp=fmt_num(emp["values"][terr]["value"]))
         cards.append(f'<div class="groups-pct"><p class="big-number">{fmt_num(pct, 1)}%</p>'
                      f'<p><strong>{esc(pick(bc["territories"][terr], lang))}</strong><br>'
-                     f'{esc(pick(bc["pct_sub"], lang))}</p></div>')
+                     f'{esc(pick(bc["pct_sub"], lang))}</p>'
+                     f'<p class="note">{esc(counts)}</p></div>')
     parts.append(f'<div class="groups-pcts">{"".join(cards)}</div>')
     parts.append(f'<p class="note"><span class="chip chip-berekening">'
                  f'{esc(EXTRA["calculation"][lang])}</span> '
@@ -2186,9 +2514,17 @@ def build_citizen_groups(lang):
                 cells.append("<td class='num'>—</td>")
             else:
                 num = ("± " if v.get("approx") else "") + fmt_num(v["value"])
+                # Punt 12 (ronde 30 dec 2026): bij de werklozen staat de
+                # officiële ILO-werkloosheidsgraad achter het aantal.
+                if v.get("rate") is not None:
+                    num += f' ({fmt_num(v["rate"], 1)}%)'
                 cells.append(f"<td class='num'>{num}</td>")
         rows.append("<tr>" + "".join(cells) + "</tr>")
     parts.append(f"<table><thead><tr>{th}</tr></thead><tbody>{''.join(rows)}</tbody></table>")
+    if bc.get("rate_note") and any(v.get("rate") is not None
+                                   for gr in BEVOLKING["groups"]
+                                   for v in gr["values"].values()):
+        parts.append(f'<p class="note">{esc(pick(bc["rate_note"], lang))}</p>')
     missing = [gr for gr in BEVOLKING["groups"]
                if any(t not in gr["values"] for t in terrs)]
     for gr in missing:
@@ -2208,6 +2544,16 @@ def build_citizen_groups(lang):
             seen.append(key)
             parts.append(f'<p class="note">{esc(t(lang, "as_of"))}: {esc(v["as_of"])}</p>')
             parts.append(sources_html([v["source"]]))
+        rseen = []
+        for terr in terrs:
+            v = gr["values"].get(terr)
+            if not v or not v.get("rate_source"):
+                continue
+            if v["rate_source"]["label"] in rseen:
+                continue
+            rseen.append(v["rate_source"]["label"])
+            parts.append(f'<p class="note">{esc(t(lang, "as_of"))}: {esc(v["rate_as_of"])}</p>')
+            parts.append(sources_html([v["rate_source"]]))
         if gr.get("school"):
             sh = bc["school_headers"]
             sth = "".join(f"<th>{esc(pick(sh[k], lang))}</th>" for k in ("community", "pupils", "year"))
@@ -2813,6 +3159,13 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .photo-credit-sm{font-size:.72rem;color:var(--muted);margin:.5em 0 0}
 .photo-credit-sm a{color:var(--muted)}
 .groups-pcts{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin:16px 0}
+.budget100-bar{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:14px 0;background:var(--chip)}
+.budget100-bar span{display:block;min-width:2px}
+.budget100-list{list-style:none;padding:0;margin:10px 0}
+.budget100-list li{display:flex;gap:.55em;align-items:baseline;margin:.35em 0}
+.budget100-dot{width:.8em;height:.8em;border-radius:3px;flex:none;position:relative;top:.08em}
+.geld-toc ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.geld-toc a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--chip);text-decoration:none}
 .groups-pct{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:18px 20px}
 .groups-pct .big-number{color:var(--red)}
 """
@@ -3181,6 +3534,17 @@ def main():
         if FUNDING:
             write_page(lang, "partijfinanciering.html", t(lang, "nav_partyfunding"),
                        build_partijfinanciering(lang))
+        if GELD:
+            write_page(lang, "geld.html", t(lang, "nav_geld"), build_geld(lang))
+        if MAYORS:
+            write_page(lang, "burgemeesters.html", t(lang, "nav_mayors"),
+                       build_mayors_overview(lang))
+            for region in MAYORS["regions"]:
+                write_page(lang, f"burgemeesters/{region['id']}.html",
+                           pick(region["name"], lang), build_mayors_region(region, lang))
+                for muni in region["municipalities"]:
+                    write_page(lang, f"burgemeesters/{region['id']}/{mayor_slug(muni)}.html",
+                               muni["mayor"], build_mayor_profile(region, muni, lang))
         write_page(lang, "methodologie.html", t(lang, "methodology_title"), build_methodology(lang))
         write_page(lang, "rapport.html", t(lang, "shop_title"), build_shop_page(lang),
                    shop_script=True)

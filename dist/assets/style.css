@@ -238,5 +238,12 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .photo-credit-sm{font-size:.72rem;color:var(--muted);margin:.5em 0 0}
 .photo-credit-sm a{color:var(--muted)}
 .groups-pcts{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin:16px 0}
+.budget100-bar{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:14px 0;background:var(--chip)}
+.budget100-bar span{display:block;min-width:2px}
+.budget100-list{list-style:none;padding:0;margin:10px 0}
+.budget100-list li{display:flex;gap:.55em;align-items:baseline;margin:.35em 0}
+.budget100-dot{width:.8em;height:.8em;border-radius:3px;flex:none;position:relative;top:.08em}
+.geld-toc ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.geld-toc a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--chip);text-decoration:none}
 .groups-pct{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:18px 20px}
 .groups-pct .big-number{color:var(--red)}

@@ -1,0 +1,807 @@
+{
+  "intro": {
+    "nl": "Waar gaat het geld van de overheid naartoe, los van de politici zelf? Deze pagina bundelt de grote geldstromen waarvoor een officieel cijfer bestaat: subsidies, grote bouwwerken, externe adviezen, onderwijs, ICT, veiligheid, overheidsbedrijven, sociale zekerheid en pensioenen. Elk bedrag heeft een bron en een peildatum. Wat niet met een officiële bron te staven is, staat niet als bedrag op deze pagina, maar als expliciet gat.",
+    "fr": "Où va l'argent public, indépendamment des politiciens eux-mêmes? Cette page rassemble les grands flux financiers pour lesquels il existe un chiffre officiel: subsides, grands travaux, conseils externes, enseignement, TIC, sécurité, entreprises publiques, sécurité sociale et pensions. Chaque montant a une source et une date de référence. Ce qui ne peut pas être étayé par une source officielle ne figure pas ici comme montant, mais comme lacune explicite.",
+    "de": "Wohin fließt das Geld des Staates, abgesehen von den Politikern selbst? Diese Seite bündelt die großen Geldströme, für die es eine offizielle Zahl gibt: Subventionen, große Bauvorhaben, externe Beratung, Bildung, IKT, Sicherheit, öffentliche Unternehmen, soziale Sicherheit und Pensionen. Jeder Betrag hat eine Quelle und ein Stichtag. Was sich mit keiner offiziellen Quelle belegen lässt, steht hier nicht als Betrag, sondern als ausdrückliche Lücke.",
+    "en": "Where does government money go, apart from the politicians themselves? This page brings together the major money flows for which an official figure exists: subsidies, major construction projects, external advice, education, ICT, security, public enterprises, social security and pensions. Every amount has a source and a reference date. Anything that cannot be substantiated with an official source does not appear here as an amount, but as an explicit gap."
+  },
+  "budget100": {
+    "title": {
+      "nl": "De begroting in mensentaal",
+      "fr": "Le budget en langage clair",
+      "de": "Der Haushalt in einfacher Sprache",
+      "en": "The budget in plain language"
+    },
+    "intro": {
+      "nl": "Van elke 100 euro die alle Belgische overheden samen uitgeven, gaat het grootste deel naar pensioenen en zorg, daarna naar onderwijs en andere sociale uitkeringen. Hieronder staat die verdeling in bedragen, berekend op de totale overheidsuitgaven van 2024. De blokken onder deze samenvatting zijn de onderbouwing: daar staat per domein het bedrag, de bron en de peildatum.",
+      "fr": "Sur 100 euros dépensés par l'ensemble des pouvoirs publics belges, la plus grande part va aux pensions et aux soins de santé, ensuite à l'enseignement et aux autres prestations sociales. Voici cette répartition en montants, calculée sur les dépenses publiques totales de 2024. Les blocs sous ce résumé en sont la justification: pour chaque domaine y figurent le montant, la source et la date de référence.",
+      "de": "Von 100 Euro, die alle belgischen Behörden zusammen ausgeben, fließt der größte Teil in Pensionen und Gesundheitsversorgung, danach in Bildung und andere Sozialleistungen. Unten steht diese Aufteilung in Beträgen, berechnet auf den gesamten Staatsausgaben von 2024. Die Blöcke unter dieser Zusammenfassung sind die Belege: Dort stehen pro Bereich der Betrag, die Quelle und der Stichtag.",
+      "en": "Of every 100 euros spent by all Belgian governments combined, the largest share goes to pensions and health care, followed by education and other social benefits. Below is that breakdown in amounts, calculated on total government expenditure in 2024. The blocks under this summary are the substantiation: for each area they give the amount, the source and the reference date."
+    },
+    "basis_note": {
+      "nl": "De verdeling is berekend op de totale uitgaven van alle Belgische overheden samen in 2024 (334 miljard euro, Nationale Bank; verdeling naar functie volgens de nationale rekeningen, COFOG/Eurostat). De categorieën overlappen elkaar niet en tellen samen op tot dat totaal. Drie blokken van deze pagina zitten bewust niet in deze verdeling: subsidies, externe adviezen en ICT. Dat zijn dwarsdoorsneden: een subsidie, een adviesopdracht of een ICT-project zit al vervat in de categorie van het domein waarvoor het geld dient (onderwijs, zorg, infrastructuur, werking van de overheid). Ze hier nog eens meetellen zou dubbel tellen zijn.",
+      "fr": "La répartition est calculée sur les dépenses totales de l'ensemble des pouvoirs publics belges en 2024 (334 milliards d'euros, Banque nationale; répartition par fonction selon les comptes nationaux, COFOG/Eurostat). Les catégories ne se chevauchent pas et s'additionnent jusqu'à ce total. Trois blocs de cette page ne figurent délibérément pas dans cette répartition: les subsides, les conseils externes et les TIC. Ce sont des coupes transversales: un subside, une mission de conseil ou un projet TIC est déjà compris dans la catégorie du domaine auquel l'argent est destiné (enseignement, soins, infrastructures, fonctionnement de l'État). Les y compter une seconde fois serait un double comptage.",
+      "de": "Die Aufteilung ist auf den Gesamtausgaben aller belgischen Behörden im Jahr 2024 berechnet (334 Milliarden Euro, Nationalbank; Aufteilung nach Funktion gemäß den Volkswirtschaftlichen Gesamtrechnungen, COFOG/Eurostat). Die Kategorien überschneiden sich nicht und summieren sich zu dieser Gesamtsumme. Drei Blöcke dieser Seite sind bewusst nicht in dieser Aufteilung enthalten: Subventionen, externe Beratung und IKT. Das sind Querschnitte: Eine Subvention, ein Beratungsauftrag oder ein IKT-Projekt ist bereits in der Kategorie des Bereichs enthalten, für den das Geld bestimmt ist (Bildung, Gesundheit, Infrastruktur, Staatsbetrieb). Sie hier noch einmal zu zählen, wäre eine Doppelzählung.",
+      "en": "The breakdown is calculated on the total expenditure of all Belgian governments combined in 2024 (334 billion euros, National Bank; breakdown by function according to the national accounts, COFOG/Eurostat). The categories do not overlap and add up to that total. Three blocks on this page are deliberately not in this breakdown: subsidies, external advice and ICT. Those are cross-sections: a subsidy, an advisory assignment or an ICT project is already included in the category of the area the money serves (education, health care, infrastructure, running the state). Counting them here again would be double counting."
+    },
+    "total_amount": 335290000000,
+    "total_as_of": "2024",
+    "total_source": {
+      "label": "Nationale Bank van België, totale overheidsuitgaven 2024",
+      "url": "https://indexo.be/en/tax/where-your-taxes-go/"
+    },
+    "items": [
+      {
+        "label": {
+          "nl": "Pensioenen",
+          "fr": "Pensions",
+          "de": "Pensionen",
+          "en": "Pensions"
+        },
+        "amount": 71752060000,
+        "as_of": "2024",
+        "note": {
+          "nl": "Berekend bedrag: aandeel van de functie in de totale overheidsuitgaven 2024 (COFOG) toegepast op het totaal. Het pensioenblok van deze pagina (SFPD) komt uit op 68,2 miljard euro voor 2024; het COFOG-cijfer ligt hoger omdat het ook pensioenregelingen buiten de SFPD-betalingen omvat.",
+          "fr": "Montant calculé: part de la fonction dans les dépenses publiques totales 2024 (COFOG) appliquée au total. Le bloc pensions de cette page (SFPD) arrive à 68,2 milliards d'euros pour 2024; le chiffre COFOG est plus élevé car il inclut aussi des régimes de pension hors paiements SFPD.",
+          "de": "Berechneter Betrag: Anteil der Funktion an den gesamten Staatsausgaben 2024 (COFOG), angewendet auf die Gesamtsumme. Der Pensionsblock dieser Seite (SFPD) ergibt 68,2 Milliarden Euro für 2024; die COFOG-Zahl liegt höher, weil sie auch Pensionssysteme außerhalb der SFPD-Zahlungen umfasst.",
+          "en": "Calculated amount: the function's share of total government expenditure 2024 (COFOG) applied to the total. This page's pensions block (SFPD) comes to 68.2 billion euros for 2024; the COFOG figure is higher because it also includes pension schemes outside SFPD payments."
+        },
+        "source": {
+          "label": "Eurostat / Instituut voor de Nationale Rekeningen, overheidsuitgaven naar functie (COFOG) 2024, via Indexo",
+          "url": "https://indexo.be/en/tax/where-your-taxes-go/"
+        }
+      },
+      {
+        "label": {
+          "nl": "Gezondheidszorg",
+          "fr": "Soins de santé",
+          "de": "Gesundheitsversorgung",
+          "en": "Health care"
+        },
+        "amount": 49622920000,
+        "as_of": "2024",
+        "source": {
+          "label": "Eurostat / Instituut voor de Nationale Rekeningen, overheidsuitgaven naar functie (COFOG) 2024, via Indexo",
+          "url": "https://indexo.be/en/tax/where-your-taxes-go/"
+        }
+      },
+      {
+        "label": {
+          "nl": "Onderwijs",
+          "fr": "Enseignement",
+          "de": "Bildung",
+          "en": "Education"
+        },
+        "amount": 39228930000,
+        "as_of": "2024",
+        "source": {
+          "label": "Eurostat / Instituut voor de Nationale Rekeningen, overheidsuitgaven naar functie (COFOG) 2024, via Indexo",
+          "url": "https://indexo.be/en/tax/where-your-taxes-go/"
+        }
+      },
+      {
+        "label": {
+          "nl": "Andere sociale bescherming (ziekte en arbeidsongeschiktheid, gezinnen en kinderen, werkloosheid, sociale bijstand)",
+          "fr": "Autre protection sociale (maladie et incapacité de travail, familles et enfants, chômage, aide sociale)",
+          "de": "Sonstiger Sozialschutz (Krankheit und Arbeitsunfähigkeit, Familien und Kinder, Arbeitslosigkeit, Sozialhilfe)",
+          "en": "Other social protection (sickness and disability, families and children, unemployment, social assistance)"
+        },
+        "amount": 54652270000,
+        "as_of": "2024",
+        "source": {
+          "label": "Eurostat / Instituut voor de Nationale Rekeningen, overheidsuitgaven naar functie (COFOG) 2024, via Indexo",
+          "url": "https://indexo.be/en/tax/where-your-taxes-go/"
+        }
+      },
+      {
+        "label": {
+          "nl": "Overige overheidsuitgaven",
+          "fr": "Autres dépenses publiques",
+          "de": "Übrige Staatsausgaben",
+          "en": "Other government expenditure"
+        },
+        "amount": 120033820000,
+        "as_of": "2024",
+        "note": {
+          "nl": "Berekend restbedrag: het totaal min de andere categorieën in deze verdeling. Het omvat onder meer algemene overheidsdiensten inclusief rentelasten, defensie en politie, economische zaken en infrastructuur, milieu, huisvesting en cultuur. Deze functies worden in de blokken hieronder deels verder uitgesplitst.",
+          "fr": "Montant résiduel calculé: le total moins les autres catégories de cette répartition. Il comprend notamment les services publics généraux, charges d'intérêts incluses, la défense et la police, les affaires économiques et les infrastructures, l'environnement, le logement et la culture. Ces fonctions sont en partie détaillées dans les blocs ci-dessous.",
+          "de": "Berechneter Restbetrag: die Gesamtsumme abzüglich der anderen Kategorien dieser Aufteilung. Er umfasst unter anderem allgemeine öffentliche Dienste einschließlich Zinslasten, Verteidigung und Polizei, Wirtschaft und Infrastruktur, Umwelt, Wohnungswesen und Kultur. Diese Funktionen werden in den Blöcken unten teilweise weiter aufgeschlüsselt.",
+          "en": "Calculated residual: the total minus the other categories in this breakdown. It includes general public services including interest charges, defence and police, economic affairs and infrastructure, environment, housing and culture. Some of these functions are broken down further in the blocks below."
+        },
+        "source": {
+          "label": "Eurostat / Instituut voor de Nationale Rekeningen, overheidsuitgaven naar functie (COFOG) 2024, via Indexo",
+          "url": "https://indexo.be/en/tax/where-your-taxes-go/"
+        }
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "id": "subsidies",
+      "title": {
+        "nl": "Subsidies",
+        "fr": "Subsides",
+        "de": "Subventionen",
+        "en": "Subsidies"
+      },
+      "intro": {
+        "nl": "Een subsidie is geld dat een overheid aan een organisatie, onderneming of lokaal bestuur geeft voor een bepaald doel, zonder dat er een directe tegenprestatie tegenover staat. Alleen Vlaanderen publiceert een volledig register. Voor de andere overheden bestaat zo een totaal niet of is het niet openbaar: dat staat hieronder als gat, niet als bedrag.",
+        "fr": "Un subside est de l'argent qu'un pouvoir public donne à une organisation, une entreprise ou un pouvoir local dans un but précis, sans contrepartie directe. Seule la Flandre publie un registre complet. Pour les autres pouvoirs, un tel total n'existe pas ou n'est pas public: cela figure ci-dessous comme lacune, pas comme montant.",
+        "de": "Eine Subvention ist Geld, das eine Behörde einer Organisation, einem Unternehmen oder einer lokalen Verwaltung für einen bestimmten Zweck gibt, ohne direkte Gegenleistung. Nur Flandern veröffentlicht ein vollständiges Register. Für die anderen Behörden gibt es eine solche Gesamtsumme nicht oder sie ist nicht öffentlich: Das steht unten als Lücke, nicht als Betrag.",
+        "en": "A subsidy is money a government gives to an organisation, a company or a local authority for a specific purpose, with no direct service in return. Only Flanders publishes a complete register. For the other authorities such a total does not exist or is not public: that is listed below as a gap, not as an amount."
+      },
+      "kind": "amounts",
+      "items": [
+        {
+          "label": {
+            "nl": "Vlaamse overheid, alle subsidies samen (uitbetaald)",
+            "fr": "Pouvoir flamand, tous subsides confondus (payés)",
+            "de": "Flämische Regierung, alle Subventionen zusammen (ausgezahlt)",
+            "en": "Flemish government, all subsidies combined (paid)"
+          },
+          "amount": 18154000000,
+          "as_of": "2024",
+          "workers": true,
+          "source": {
+            "label": "Vlaams subsidieregister, analyse in Sampol (januari 2026)",
+            "url": "https://www.sampol.be/2026/01/de-vlaamse-subsidieziekte-mythe-of-realiteit"
+          },
+          "note": {
+            "nl": "Betaalde bedragen uit het Vlaams subsidieregister, aan 61.165 begunstigden. Het register bevat niet alles: interne werkingstoelagen, lonen en persoonlijke toelagen zoals het Groeipakket ontbreken.",
+            "fr": "Montants payés du registre flamand des subsides, à 61.165 bénéficiaires. Le registre ne contient pas tout: les dotations de fonctionnement internes, les salaires et les allocations personnelles comme le Groeipakket en sont absents.",
+            "de": "Ausgezahlte Beträge aus dem flämischen Subventionsregister an 61.165 Begünstigte. Das Register enthält nicht alles: interne Betriebsdotationen, Löhne und persönliche Leistungen wie das Groeipakket fehlen.",
+            "en": "Amounts paid from the Flemish subsidy register, to 61,165 beneficiaries. The register does not contain everything: internal operating grants, salaries and personal benefits such as the Groeipakket (child benefits) are missing."
+          }
+        },
+        {
+          "label": {
+            "nl": "waarvan beleidsdomein Welzijn, Volksgezondheid en Gezin",
+            "fr": "dont domaine Bien-être, Santé publique et Famille",
+            "de": "davon Politikbereich Wohlfahrt, Volksgesundheit und Familie",
+            "en": "of which policy area Welfare, Public Health and Family"
+          },
+          "amount": 7640000000,
+          "as_of": "2024",
+          "workers": false,
+          "source": {
+            "label": "Vlaams subsidieregister, analyse in Sampol (januari 2026)",
+            "url": "https://www.sampol.be/2026/01/de-vlaamse-subsidieziekte-mythe-of-realiteit"
+          }
+        },
+        {
+          "label": {
+            "nl": "waarvan beleidsdomein Kanselarij, Bestuur, Buitenlandse Zaken en Justitie",
+            "fr": "dont domaine Chancellerie, Administration, Affaires étrangères et Justice",
+            "de": "davon Politikbereich Kanzlei, Verwaltung, Auswärtige Angelegenheiten und Justiz",
+            "en": "of which policy area Chancellery, Governance, Foreign Affairs and Justice"
+          },
+          "amount": 4900000000,
+          "as_of": "2024",
+          "workers": false,
+          "source": {
+            "label": "Vlaams subsidieregister, analyse in Sampol (januari 2026)",
+            "url": "https://www.sampol.be/2026/01/de-vlaamse-subsidieziekte-mythe-of-realiteit"
+          }
+        },
+        {
+          "label": {
+            "nl": "waarvan beleidsdomein Werk en Sociale Economie",
+            "fr": "dont domaine Emploi et Économie sociale",
+            "de": "davon Politikbereich Arbeit und Sozialwirtschaft",
+            "en": "of which policy area Employment and Social Economy"
+          },
+          "amount": 2500000000,
+          "as_of": "2024",
+          "workers": false,
+          "source": {
+            "label": "Vlaams subsidieregister, analyse in Sampol (januari 2026)",
+            "url": "https://www.sampol.be/2026/01/de-vlaamse-subsidieziekte-mythe-of-realiteit"
+          },
+          "note": {
+            "nl": "Afgerond bedrag (bijna 2,5 miljard euro volgens de bron).",
+            "fr": "Montant arrondi (près de 2,5 milliards d'euros selon la source).",
+            "de": "Gerundeter Betrag (laut Quelle fast 2,5 Milliarden Euro).",
+            "en": "Rounded amount (almost 2.5 billion euros according to the source)."
+          }
+        }
+      ],
+      "gaps": {
+        "nl": "Gaten: er is geen vergelijkbaar openbaar totaal voor de federale overheid, het Waals Gewest, het Brussels Hoofdstedelijk Gewest, de Franse Gemeenschap of de Duitstalige Gemeenschap. Er bestaat een federale subsidiedatabank bij de FOD BOSA, maar geen gepubliceerd jaartotaal dat op dezelfde manier is opgebouwd als het Vlaamse register. Die totalen worden hier dus niet geschat en niet getoond.",
+        "fr": "Lacunes: il n'existe pas de total public comparable pour l'autorité fédérale, la Région wallonne, la Région de Bruxelles-Capitale, la Communauté française ou la Communauté germanophone. Il existe une base de données fédérale des subsides auprès du SPF BOSA, mais aucun total annuel publié construit de la même manière que le registre flamand. Ces totaux ne sont donc ni estimés ni affichés ici.",
+        "de": "Lücken: Es gibt keine vergleichbare öffentliche Gesamtsumme für die föderale Ebene, die Wallonische Region, die Region Brüssel-Hauptstadt, die Französische Gemeinschaft oder die Deutschsprachige Gemeinschaft. Es gibt eine föderale Subventionsdatenbank beim FÖD BOSA, aber keine veröffentlichte Jahressumme, die gleich aufgebaut ist wie das flämische Register. Diese Summen werden hier daher weder geschätzt noch angezeigt.",
+        "en": "Gaps: there is no comparable public total for the federal government, the Walloon Region, the Brussels-Capital Region, the French Community or the German-speaking Community. A federal subsidy database exists at the FPS BOSA, but no published annual total built the same way as the Flemish register. Those totals are therefore neither estimated nor shown here."
+      }
+    },
+    {
+      "id": "infrastructuur",
+      "title": {
+        "nl": "Grote infrastructuurwerken",
+        "fr": "Grands travaux d'infrastructure",
+        "de": "Große Infrastrukturvorhaben",
+        "en": "Major infrastructure works"
+      },
+      "intro": {
+        "nl": "Bij grote bouwwerken telt niet alleen wat ze kosten, maar ook hoeveel de raming onderweg is gestegen. Deze tabel zet de oorspronkelijke raming naast de meest recente raming, telkens met bron. Alleen projecten waarvoor beide cijfers hard te maken zijn, staan in de tabel. De andere staan onderaan als gat.",
+        "fr": "Pour les grands travaux, ce qui compte n'est pas seulement leur coût, mais aussi la mesure dans laquelle l'estimation a augmenté en cours de route. Ce tableau place l'estimation initiale à côté de l'estimation la plus récente, chaque fois avec source. Seuls les projets dont les deux chiffres sont établis figurent dans le tableau. Les autres sont repris en dessous comme lacune.",
+        "de": "Bei großen Bauvorhaben zählt nicht nur, was sie kosten, sondern auch, wie stark die Schätzung unterwegs gestiegen ist. Diese Tabelle stellt die ursprüngliche Schätzung neben die jüngste, jeweils mit Quelle. Nur Vorhaben, bei denen beide Zahlen belegt sind, stehen in der Tabelle. Die anderen stehen unten als Lücke.",
+        "en": "For major works, what matters is not only what they cost, but also how much the estimate rose along the way. This table puts the original estimate next to the most recent one, each with a source. Only projects for which both figures can be substantiated are in the table. The others are listed below as a gap."
+      },
+      "kind": "projects",
+      "rows": [
+        {
+          "name": {
+            "nl": "Oosterweelverbinding (Antwerpen)",
+            "fr": "Liaison Oosterweel (Anvers)",
+            "de": "Oosterweel-Verbindung (Antwerpen)",
+            "en": "Oosterweel link (Antwerp)"
+          },
+          "original": 3600000000,
+          "original_note": {
+            "nl": "Bouwkost zoals vermeld bij het Toekomstverbond (2017), volgens bouwheer Lantis.",
+            "fr": "Coût de construction mentionné lors du Toekomstverbond (2017), selon le maître d'ouvrage Lantis.",
+            "de": "Baukosten wie beim Toekomstverbond (2017) genannt, laut Bauherr Lantis.",
+            "en": "Construction cost as stated at the time of the Toekomstverbond agreement (2017), according to project owner Lantis."
+          },
+          "current": 10100000000,
+          "current_note": {
+            "nl": "Raming van bouwheer Lantis zoals besproken in het Vlaams Parlement in november 2024: gestegen van 6,8 miljard (eind 2022) naar 10,1 miljard euro, onder meer door PFAS-kosten, bouwinflatie en vergunningen. Lantis spreekt zelf van een bouwkost van 10 miljard euro (prijspeil 2024), zonder de financieringskosten.",
+            "fr": "Estimation du maître d'ouvrage Lantis discutée au Parlement flamand en novembre 2024: passée de 6,8 milliards (fin 2022) à 10,1 milliards d'euros, notamment à cause des coûts PFAS, de l'inflation dans la construction et des permis. Lantis parle lui-même d'un coût de construction de 10 milliards d'euros (prix 2024), hors coûts de financement.",
+            "de": "Schätzung des Bauherrn Lantis, im November 2024 im Flämischen Parlament besprochen: gestiegen von 6,8 Milliarden (Ende 2022) auf 10,1 Milliarden Euro, unter anderem wegen PFAS-Kosten, Bauinflation und Genehmigungen. Lantis selbst spricht von Baukosten von 10 Milliarden Euro (Preisstand 2024), ohne Finanzierungskosten.",
+            "en": "Estimate by project owner Lantis as discussed in the Flemish Parliament in November 2024: up from 6.8 billion (end of 2022) to 10.1 billion euros, due among other things to PFAS costs, construction inflation and permits. Lantis itself states a construction cost of 10 billion euros (2024 prices), excluding financing costs."
+          },
+          "minister": "Ben Weyts",
+          "minister_slug": "ben-weyts",
+          "source": {
+            "label": "Vlaams Parlement, Commissie Mobiliteit en Openbare Werken, 7 november 2024",
+            "url": "https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/1836682/verslag/1839294"
+          },
+          "source2": {
+            "label": "Lantis / Oosterweelverbinding, Veelgestelde vragen",
+            "url": "https://www.oosterweelverbinding.be/veelgestelde-vragen"
+          }
+        },
+        {
+          "name": {
+            "nl": "Metro 3 (Brussel, lijn Albert-Bordet)",
+            "fr": "Métro 3 (Bruxelles, ligne Albert-Bordet)",
+            "de": "Metro 3 (Brüssel, Linie Albert-Bordet)",
+            "en": "Metro 3 (Brussels, Albert-Bordet line)"
+          },
+          "original": 824200000,
+          "original_note": {
+            "nl": "Raming van augustus 2012 voor de volledige lijn, volgens het Rekenhof.",
+            "fr": "Estimation d'août 2012 pour la ligne complète, selon la Cour des comptes.",
+            "de": "Schätzung vom August 2012 für die gesamte Linie, laut Rechnungshof.",
+            "en": "Estimate of August 2012 for the full line, according to the Court of Audit."
+          },
+          "current": 4759700000,
+          "current_note": {
+            "nl": "Raming van het Rekenhof, vastgesteld in december 2024 en gepubliceerd in het rapport van 8 oktober 2025. Dat is een stijging van 477% tegenover 2012. Indienststelling van de volledige lijn ten vroegste in 2035; het noordelijke deel werd in 2026 voor tien jaar bevroren.",
+            "fr": "Estimation de la Cour des comptes, arrêtée en décembre 2024 et publiée dans le rapport du 8 octobre 2025. C'est une hausse de 477% par rapport à 2012. Mise en service de la ligne complète au plus tôt en 2035; la partie nord a été gelée pour dix ans en 2026.",
+            "de": "Schätzung des Rechnungshofs, festgestellt im Dezember 2024 und im Bericht vom 8. Oktober 2025 veröffentlicht. Das ist ein Anstieg von 477% gegenüber 2012. Inbetriebnahme der gesamten Linie frühestens 2035; der nördliche Teil wurde 2026 für zehn Jahre eingefroren.",
+            "en": "Estimate by the Court of Audit, finalised in December 2024 and published in its report of 8 October 2025. That is an increase of 477% compared with 2012. The full line would enter service in 2035 at the earliest; the northern section was frozen for ten years in 2026."
+          },
+          "minister": "Brigitte Grouwels",
+          "minister_slug": null,
+          "source": {
+            "label": "Rekenhof, rapport metro 3 (aangenomen 8 oktober 2025), samengevat door Brussels Governance Monitoring",
+            "url": "https://governance.brussels/fr/dossiers/metro-3"
+          }
+        },
+        {
+          "name": {
+            "nl": "Tram van Luik",
+            "fr": "Tram de Liège",
+            "de": "Straßenbahn Lüttich",
+            "en": "Liège tram"
+          },
+          "original": 366705779,
+          "original_note": {
+            "nl": "Investeringsbedrag zoals herberekend bij de beslissing van de Waalse regering van 23 maart 2012 om het project via een publiek-private samenwerking te financieren.",
+            "fr": "Montant d'investissement recalculé lors de la décision du gouvernement wallon du 23 mars 2012 de financer le projet par un partenariat public-privé.",
+            "de": "Investitionsbetrag, wie beim Beschluss der wallonischen Regierung vom 23. März 2012 zur Finanzierung über eine öffentlich-private Partnerschaft neu berechnet.",
+            "en": "Investment amount as recalculated when the Walloon government decided on 23 March 2012 to finance the project through a public-private partnership."
+          },
+          "current": 1253000000,
+          "current_note": {
+            "nl": "Voorlopige totale kost volgens het Rekenhof (rapport juli 2026): minstens 1,253 miljard euro exclusief btw tot het einde van de concessie in 2052, waarvan 263,1 miljoen al uitgegeven eind 2025. Het Rekenhof acht ook dit bedrag nog onderschat. Let op: dit totaal omvat, anders dan de raming van 2012, ook de toekomstige beschikbaarheidsvergoedingen tot 2052.",
+            "fr": "Coût total provisoire selon la Cour des comptes (rapport de juillet 2026): au moins 1,253 milliard d'euros hors TVA jusqu'à la fin de la concession en 2052, dont 263,1 millions déjà dépensés fin 2025. La Cour juge ce montant encore sous-estimé. Attention: ce total comprend, contrairement à l'estimation de 2012, aussi les redevances de disponibilité futures jusqu'en 2052.",
+            "de": "Vorläufige Gesamtkosten laut Rechnungshof (Bericht Juli 2026): mindestens 1,253 Milliarden Euro ohne Mehrwertsteuer bis zum Ende der Konzession 2052, davon 263,1 Millionen Ende 2025 bereits ausgegeben. Der Rechnungshof hält auch diesen Betrag für unterschätzt. Achtung: Diese Summe umfasst, anders als die Schätzung von 2012, auch die künftigen Verfügbarkeitsentgelte bis 2052.",
+            "en": "Provisional total cost according to the Court of Audit (report of July 2026): at least 1.253 billion euros excluding VAT until the end of the concession in 2052, of which 263.1 million already spent by the end of 2025. The Court considers even this amount underestimated. Note: unlike the 2012 estimate, this total also includes the future availability fees until 2052."
+          },
+          "minister": "Philippe Henry",
+          "minister_slug": null,
+          "source": {
+            "label": "Cour des comptes, Tram de Liège – Rapport (juli 2026)",
+            "url": "http://nautilus.parlement-wallon.be/Archives/2026_2027/COCC/rapcc72.pdf"
+          },
+          "source2": {
+            "label": "Parlement de Wallonie, antwoord van de minister over de financiering van de tram van Luik (2012)",
+            "url": "https://www.parlement-wallonie.be/pwpages?p=interp-questions-voir&type=28&iddoc=40223"
+          }
+        }
+      ],
+      "gaps": {
+        "nl": "Gaten: voor het GEN/RER rond Brussel, de herinrichting van de Brusselse ring (R0), de Antwerpse ring buiten Oosterweel en de grote sluis- en kanaalwerken (onder meer de nieuwe sluis in Zeebrugge, de Royerssluis en het Deurganckdok) vonden we geen paar van een oorspronkelijke en een actuele raming dat allebei door een officiële bron (Rekenhof, bouwheer of begrotingsstuk) is gestaafd. Die projecten staan daarom niet in de tabel: een stijging tonen zonder beide cijfers hard te maken, doen we niet.",
+        "fr": "Lacunes: pour le RER autour de Bruxelles, le réaménagement du ring de Bruxelles (R0), le ring d'Anvers hors Oosterweel et les grands travaux d'écluses et de canaux (notamment la nouvelle écluse de Zeebrugge, l'écluse Royers et le Deurganckdok), nous n'avons trouvé aucune paire d'estimation initiale et d'estimation actuelle étayées toutes deux par une source officielle (Cour des comptes, maître d'ouvrage ou document budgétaire). Ces projets ne figurent donc pas dans le tableau: nous ne montrons pas une hausse sans établir les deux chiffres.",
+        "de": "Lücken: Für den GEN/RER rund um Brüssel, den Umbau des Brüsseler Rings (R0), den Antwerpener Ring außerhalb von Oosterweel und die großen Schleusen- und Kanalarbeiten (unter anderem die neue Schleuse in Zeebrugge, die Royers-Schleuse und das Deurganckdok) haben wir kein Paar aus ursprünglicher und aktueller Schätzung gefunden, das beidseitig durch eine offizielle Quelle (Rechnungshof, Bauherr oder Haushaltsunterlage) belegt ist. Diese Vorhaben stehen daher nicht in der Tabelle: Einen Anstieg zeigen wir nicht, ohne beide Zahlen zu belegen.",
+        "en": "Gaps: for the RER/GEN around Brussels, the redevelopment of the Brussels ring road (R0), the Antwerp ring outside Oosterweel and the major lock and canal works (including the new lock at Zeebrugge, the Royers lock and the Deurganck dock) we found no pair of an original and a current estimate both substantiated by an official source (Court of Audit, project owner or budget document). Those projects are therefore not in the table: we do not show an increase without substantiating both figures."
+      }
+    },
+    {
+      "id": "adviezen",
+      "title": {
+        "nl": "Externe adviezen en consultancy",
+        "fr": "Conseils externes et consultance",
+        "de": "Externe Beratung und Consultancy",
+        "en": "External advice and consultancy"
+      },
+      "intro": {
+        "nl": "Overheden kopen advies en ondersteuning in bij externe firma's, van strategie tot IT. Het Rekenhof onderzocht dat voor de federale overheid en vond tegelijk het kernprobleem: er bestaat geen centrale, betrouwbare inventaris, dus ook het totaal is een raming op basis van wat de organisaties zelf rapporteerden.",
+        "fr": "Les pouvoirs publics achètent des conseils et un soutien à des firmes externes, de la stratégie à l'informatique. La Cour des comptes a examiné cela pour l'autorité fédérale et a en même temps trouvé le problème central: il n'existe pas d'inventaire central et fiable, donc le total aussi est une estimation basée sur ce que les organisations ont elles-mêmes rapporté.",
+        "de": "Behörden kaufen Beratung und Unterstützung bei externen Firmen ein, von Strategie bis IT. Der Rechnungshof untersuchte dies für die föderale Ebene und fand zugleich das Kernproblem: Es gibt kein zentrales, zuverlässiges Verzeichnis, also ist auch die Gesamtsumme eine Schätzung auf Basis dessen, was die Organisationen selbst meldeten.",
+        "en": "Governments buy advice and support from external firms, from strategy to IT. The Court of Audit examined this for the federal government and at the same time found the core problem: there is no central, reliable inventory, so the total too is an estimate based on what the organisations themselves reported."
+      },
+      "kind": "contracts",
+      "items": [
+        {
+          "label": {
+            "nl": "Federale overheid, consultancy 2020-2022 samen (geraamd door het Rekenhof)",
+            "fr": "Autorité fédérale, consultance 2020-2022 au total (estimée par la Cour des comptes)",
+            "de": "Föderale Ebene, Consultancy 2020-2022 zusammen (vom Rechnungshof geschätzt)",
+            "en": "Federal government, consultancy 2020-2022 combined (estimated by the Court of Audit)"
+          },
+          "amount": 2500000000,
+          "as_of": "2020-2022",
+          "workers": false,
+          "source": {
+            "label": "Rekenhof, Inzet van consultancy door de federale overheid (oktober 2025)",
+            "url": "https://s3.tamtam.pro/production/storage/media/PDF/52102/171c008cdd3ad90b1a0e154d3b8ed080d144b239.pdf"
+          },
+          "note": {
+            "nl": "Inclusief btw, op basis van de antwoorden van 129 van de 137 bevraagde federale organisaties. Daarvan circa 2,0 miljard euro IT-consultancy en 492,4 miljoen euro andere domeinen. Het Rekenhof benadrukt dat het werkelijke totaal niet nauwkeurig te bepalen is omdat een centrale inventaris ontbreekt.",
+            "fr": "TVA comprise, sur la base des réponses de 129 des 137 organisations fédérales interrogées. Dont environ 2,0 milliards d'euros de consultance informatique et 492,4 millions d'euros pour d'autres domaines. La Cour souligne que le total réel ne peut pas être déterminé avec précision, faute d'inventaire central.",
+            "de": "Einschließlich Mehrwertsteuer, auf Basis der Antworten von 129 der 137 befragten föderalen Organisationen. Davon rund 2,0 Milliarden Euro IT-Consultancy und 492,4 Millionen Euro für andere Bereiche. Der Rechnungshof betont, dass die tatsächliche Gesamtsumme mangels eines zentralen Verzeichnisses nicht genau bestimmbar ist.",
+            "en": "Including VAT, based on replies from 129 of the 137 federal organisations surveyed. Of this, about 2.0 billion euros was IT consultancy and 492.4 million euros other fields. The Court stresses that the true total cannot be determined precisely because no central inventory exists."
+          }
+        },
+        {
+          "label": {
+            "nl": "waarvan de grootste afnemer: NIRAS (2020-2022)",
+            "fr": "dont le plus gros client: l'ONDRAF (2020-2022)",
+            "de": "davon der größte Abnehmer: NIRAS/ONDRAF (2020-2022)",
+            "en": "of which the largest buyer: NIRAS/ONDRAF (2020-2022)"
+          },
+          "amount": 129100000,
+          "as_of": "2020-2022",
+          "workers": false,
+          "source": {
+            "label": "Rekenhof, Inzet van consultancy door de federale overheid (oktober 2025)",
+            "url": "https://s3.tamtam.pro/production/storage/media/PDF/52102/171c008cdd3ad90b1a0e154d3b8ed080d144b239.pdf"
+          },
+          "note": {
+            "nl": "NIRAS interpreteerde het begrip consultancy ruim en telde ook studies van EURIDICE en SCK CEN en ingenieursbureaus voor grote nucleaire projecten mee, zoals bevestigd door de bevoegde minister in de Kamer.",
+            "fr": "L'ONDRAF a interprété la notion de consultance au sens large et a aussi compté des études d'EURIDICE et du SCK CEN et des bureaux d'ingénierie pour de grands projets nucléaires, comme l'a confirmé le ministre compétent à la Chambre.",
+            "de": "NIRAS legte den Begriff Consultancy weit aus und zählte auch Studien von EURIDICE und SCK CEN sowie Ingenieurbüros für große Nuklearprojekte mit, wie der zuständige Minister in der Kammer bestätigte.",
+            "en": "NIRAS interpreted the concept of consultancy broadly and also counted studies by EURIDICE and SCK CEN and engineering firms for major nuclear projects, as confirmed by the responsible minister in the Chamber."
+          }
+        }
+      ],
+      "rows": [],
+      "gaps": {
+        "nl": "Gaten: een opsplitsing per firma (wie kreeg welk raamcontract voor welk bedrag) is voor de federale consultancy niet openbaar op een manier die per firma te staven is; het Rekenhof publiceert totalen per organisatie, geen gunningen per firma. Voor de Vlaamse overheid bestaat geen centraal totaal: de Vlaamse regering houdt geen centrale cijfers bij over consultancy, zo bleek herhaaldelijk in het Vlaams Parlement. Voor Wallonië, Brussel en de gemeenschappen vonden we evenmin een gestaafd totaal. Die bedragen worden hier niet geschat.",
+        "fr": "Lacunes: une répartition par firme (qui a reçu quel accord-cadre pour quel montant) n'est pas publique pour la consultance fédérale d'une manière vérifiable par firme; la Cour des comptes publie des totaux par organisation, pas des attributions par firme. Pour le pouvoir flamand, il n'existe pas de total central: le gouvernement flamand ne tient pas de chiffres centraux sur la consultance, comme cela est apparu à plusieurs reprises au Parlement flamand. Pour la Wallonie, Bruxelles et les communautés, nous n'avons pas non plus trouvé de total étayé. Ces montants ne sont pas estimés ici.",
+        "de": "Lücken: Eine Aufschlüsselung nach Firma (wer erhielt welchen Rahmenvertrag in welcher Höhe) ist für die föderale Consultancy nicht in einer pro Firma belegbaren Weise öffentlich; der Rechnungshof veröffentlicht Summen pro Organisation, keine Vergaben pro Firma. Für die flämische Regierung gibt es keine zentrale Gesamtsumme: Sie führt keine zentralen Zahlen zur Consultancy, wie wiederholt im Flämischen Parlament deutlich wurde. Für Wallonien, Brüssel und die Gemeinschaften fanden wir ebenfalls keine belegte Gesamtsumme. Diese Beträge werden hier nicht geschätzt.",
+        "en": "Gaps: a breakdown by firm (who received which framework contract for what amount) is not public for federal consultancy in a way that can be substantiated per firm; the Court of Audit publishes totals per organisation, not awards per firm. For the Flemish government there is no central total: the Flemish government keeps no central figures on consultancy, as emerged repeatedly in the Flemish Parliament. For Wallonia, Brussels and the communities we likewise found no substantiated total. Those amounts are not estimated here."
+      }
+    },
+    {
+      "id": "onderwijs",
+      "title": {
+        "nl": "Onderwijs",
+        "fr": "Enseignement",
+        "de": "Bildung",
+        "en": "Education"
+      },
+      "intro": {
+        "nl": "Onderwijs is een bevoegdheid van de gemeenschappen en hun grootste uitgavenpost. Hieronder staan de jaartotalen per gemeenschap waarvoor een officieel cijfer bestaat, plus de kost per leerling in Vlaanderen.",
+        "fr": "L'enseignement est une compétence des communautés et leur plus gros poste de dépenses. Ci-dessous figurent les totaux annuels par communauté pour lesquels il existe un chiffre officiel, plus le coût par élève en Flandre.",
+        "de": "Bildung ist eine Zuständigkeit der Gemeinschaften und ihr größter Ausgabenposten. Unten stehen die Jahressummen pro Gemeinschaft, für die es eine offizielle Zahl gibt, plus die Kosten pro Schüler in Flandern.",
+        "en": "Education is a competence of the communities and their largest spending item. Below are the annual totals per community for which an official figure exists, plus the cost per pupil in Flanders."
+      },
+      "kind": "amounts",
+      "items": [
+        {
+          "label": {
+            "nl": "Vlaamse Gemeenschap, uitgaven aan onderwijs",
+            "fr": "Communauté flamande, dépenses d'enseignement",
+            "de": "Flämische Gemeinschaft, Bildungsausgaben",
+            "en": "Flemish Community, spending on education"
+          },
+          "amount": 17100000000,
+          "as_of": "2025",
+          "workers": true,
+          "source": {
+            "label": "Statistiek Vlaanderen, Onderwijsbegroting",
+            "url": "https://www.vlaanderen.be/statistiek-vlaanderen/onderwijs-en-vorming/onderwijsbegroting"
+          },
+          "note": {
+            "nl": "Ruim 25% van alle uitgaven van de Vlaamse overheid. Daarvan ging 11,7 miljard euro naar de salarissen van het onderwijspersoneel (68%).",
+            "fr": "Plus de 25% de toutes les dépenses du pouvoir flamand. Dont 11,7 milliards d'euros pour les salaires du personnel enseignant (68%).",
+            "de": "Über 25% aller Ausgaben der flämischen Regierung. Davon gingen 11,7 Milliarden Euro an die Gehälter des Lehrpersonals (68%).",
+            "en": "Over 25% of all Flemish government spending. Of this, 11.7 billion euros went to education staff salaries (68%)."
+          }
+        },
+        {
+          "label": {
+            "nl": "Vlaamse Gemeenschap, kost per leerling gewoon basisonderwijs",
+            "fr": "Communauté flamande, coût par élève de l'enseignement primaire ordinaire",
+            "de": "Flämische Gemeinschaft, Kosten pro Schüler der regulären Grundschule",
+            "en": "Flemish Community, cost per pupil in mainstream primary education"
+          },
+          "amount": 7600,
+          "as_of": "2025",
+          "workers": false,
+          "source": {
+            "label": "Statistiek Vlaanderen, Onderwijsbegroting",
+            "url": "https://www.vlaanderen.be/statistiek-vlaanderen/onderwijs-en-vorming/onderwijsbegroting"
+          }
+        },
+        {
+          "label": {
+            "nl": "Vlaamse Gemeenschap, kost per leerling gewoon secundair onderwijs",
+            "fr": "Communauté flamande, coût par élève de l'enseignement secondaire ordinaire",
+            "de": "Flämische Gemeinschaft, Kosten pro Schüler der regulären Sekundarschule",
+            "en": "Flemish Community, cost per pupil in mainstream secondary education"
+          },
+          "amount": 11800,
+          "as_of": "2025",
+          "workers": false,
+          "source": {
+            "label": "Statistiek Vlaanderen, Onderwijsbegroting",
+            "url": "https://www.vlaanderen.be/statistiek-vlaanderen/onderwijs-en-vorming/onderwijsbegroting"
+          }
+        },
+        {
+          "label": {
+            "nl": "Franse Gemeenschap (Fédération Wallonie-Bruxelles), onderwijs, onderzoek en vorming",
+            "fr": "Communauté française (Fédération Wallonie-Bruxelles), enseignement, recherche et formation",
+            "de": "Französische Gemeinschaft (Fédération Wallonie-Bruxelles), Bildung, Forschung und Ausbildung",
+            "en": "French Community (Fédération Wallonie-Bruxelles), education, research and training"
+          },
+          "amount": 10000000000,
+          "as_of": "2025",
+          "workers": true,
+          "source": {
+            "label": "Fédération Wallonie-Bruxelles, begroting 2025 (via La Libre / UDEC)",
+            "url": "https://www.udec.be/un-trou-de-350-millions-non-prevu-dans-les-finances-de-la-federation-wallonie-bruxelles/"
+          },
+          "note": {
+            "nl": "Afgerond bedrag uit de initiële begroting 2025 van de Fédération Wallonie-Bruxelles (totale uitgaven circa 15 miljard euro), waarvan circa 7,5 miljard euro salarissen. Dit cijfer is minder hard dan het Vlaamse: het komt uit begrotingsberichtgeving, niet uit een gepubliceerde rekening.",
+            "fr": "Montant arrondi du budget initial 2025 de la Fédération Wallonie-Bruxelles (dépenses totales d'environ 15 milliards d'euros), dont environ 7,5 milliards d'euros de salaires. Ce chiffre est moins solide que le chiffre flamand: il provient de la communication budgétaire, pas de comptes publiés.",
+            "de": "Gerundeter Betrag aus dem ursprünglichen Haushalt 2025 der Fédération Wallonie-Bruxelles (Gesamtausgaben rund 15 Milliarden Euro), davon rund 7,5 Milliarden Euro Gehälter. Diese Zahl ist weniger hart als die flämische: Sie stammt aus der Haushaltsberichterstattung, nicht aus einer veröffentlichten Rechnung.",
+            "en": "Rounded amount from the initial 2025 budget of the Fédération Wallonie-Bruxelles (total spending about 15 billion euros), of which about 7.5 billion euros in salaries. This figure is less firm than the Flemish one: it comes from budget reporting, not from published accounts."
+          }
+        }
+      ],
+      "gaps": {
+        "nl": "Gaten: voor de Duitstalige Gemeenschap vonden we geen gepubliceerd jaartotaal voor onderwijs dat los van de algemene begroting te staven is. Een vergelijkbare kost per leerling voor de Franse Gemeenschap en de Duitstalige Gemeenschap, berekend zoals Statistiek Vlaanderen dat doet, is niet gepubliceerd. Die cijfers worden hier niet geschat.",
+        "fr": "Lacunes: pour la Communauté germanophone, nous n'avons trouvé aucun total annuel publié pour l'enseignement qui soit vérifiable séparément du budget général. Un coût par élève comparable pour la Communauté française et la Communauté germanophone, calculé comme le fait Statistiek Vlaanderen, n'est pas publié. Ces chiffres ne sont pas estimés ici.",
+        "de": "Lücken: Für die Deutschsprachige Gemeinschaft fanden wir keine veröffentlichte Jahressumme für Bildung, die getrennt vom allgemeinen Haushalt belegbar wäre. Vergleichbare Kosten pro Schüler für die Französische und die Deutschsprachige Gemeinschaft, berechnet wie von Statistiek Vlaanderen, sind nicht veröffentlicht. Diese Zahlen werden hier nicht geschätzt.",
+        "en": "Gaps: for the German-speaking Community we found no published annual total for education that can be substantiated separately from the general budget. A comparable cost per pupil for the French Community and the German-speaking Community, calculated the way Statistics Flanders does, is not published. Those figures are not estimated here."
+      }
+    },
+    {
+      "id": "ict",
+      "title": {
+        "nl": "ICT en digitalisering",
+        "fr": "TIC et numérisation",
+        "de": "IKT und Digitalisierung",
+        "en": "ICT and digitalisation"
+      },
+      "intro": {
+        "nl": "ICT-uitgaven zitten verspreid over alle overheden en diensten; bijna niemand publiceert één totaal. Het enige harde totaal dat we vonden, is de IT-consultancy binnen de federale consultancy die het Rekenhof becijferde. Dat cijfer overlapt met het blok adviezen hierboven en mag er niet bij worden opgeteld.",
+        "fr": "Les dépenses TIC sont dispersées entre tous les pouvoirs et services; presque personne ne publie un total unique. Le seul total solide que nous ayons trouvé est la consultance informatique au sein de la consultance fédérale chiffrée par la Cour des comptes. Ce chiffre recoupe le bloc conseils ci-dessus et ne peut pas y être ajouté.",
+        "de": "IKT-Ausgaben sind über alle Behörden und Dienste verteilt; fast niemand veröffentlicht eine einzige Gesamtsumme. Die einzige harte Summe, die wir fanden, ist die IT-Consultancy innerhalb der föderalen Consultancy, die der Rechnungshof bezifferte. Diese Zahl überschneidet sich mit dem Beratungsblock oben und darf nicht dazu addiert werden.",
+        "en": "ICT spending is spread across all governments and services; almost nobody publishes a single total. The only firm total we found is the IT consultancy within the federal consultancy quantified by the Court of Audit. That figure overlaps with the advice block above and must not be added to it."
+      },
+      "kind": "amounts",
+      "items": [
+        {
+          "label": {
+            "nl": "Federale overheid, IT-consultancy 2020-2022 (deel van de consultancy hierboven)",
+            "fr": "Autorité fédérale, consultance informatique 2020-2022 (partie de la consultance ci-dessus)",
+            "de": "Föderale Ebene, IT-Consultancy 2020-2022 (Teil der Consultancy oben)",
+            "en": "Federal government, IT consultancy 2020-2022 (part of the consultancy above)"
+          },
+          "amount": 2000000000,
+          "as_of": "2020-2022",
+          "workers": false,
+          "source": {
+            "label": "Rekenhof, Inzet van consultancy door de federale overheid (oktober 2025)",
+            "url": "https://s3.tamtam.pro/production/storage/media/PDF/52102/171c008cdd3ad90b1a0e154d3b8ed080d144b239.pdf"
+          },
+          "note": {
+            "nl": "Inclusief btw; daarvan 576,9 miljoen euro via in-houseverhoudingen tussen federale organisaties (onder meer Smals en Egov Select, die IT-specialisten ter beschikking stellen). Afgerond totaal uit het Rekenhofverslag (81% van de 2,5 miljard euro consultancy).",
+            "fr": "TVA comprise; dont 576,9 millions d'euros via des relations in-house entre organisations fédérales (notamment Smals et Egov Select, qui mettent des spécialistes IT à disposition). Total arrondi du rapport de la Cour des comptes (81% des 2,5 milliards d'euros de consultance).",
+            "de": "Einschließlich Mehrwertsteuer; davon 576,9 Millionen Euro über In-house-Beziehungen zwischen föderalen Organisationen (unter anderem Smals und Egov Select, die IT-Spezialisten bereitstellen). Gerundete Summe aus dem Rechnungshofbericht (81% der 2,5 Milliarden Euro Consultancy).",
+            "en": "Including VAT; of this, 576.9 million euros through in-house relations between federal organisations (including Smals and Egov Select, which supply IT specialists). Rounded total from the Court of Audit report (81% of the 2.5 billion euros of consultancy)."
+          }
+        }
+      ],
+      "gaps": {
+        "nl": "Gaten: noch de FOD BOSA (federaal) noch Digitaal Vlaanderen publiceert een totaal van alle ICT-uitgaven van hun overheid dat als één bedrag te staven is; ICT-budgetten zitten verspreid over departementen en agentschappen. Ook voor grote afzonderlijke ICT-projecten vonden we in deze ronde geen paar van begrotingscijfer en Rekenhof-beoordeling dat hard genoeg is voor deze pagina. Die bedragen worden hier niet geschat.",
+        "fr": "Lacunes: ni le SPF BOSA (fédéral) ni Digitaal Vlaanderen ne publient un total de toutes les dépenses TIC de leur pouvoir qui soit vérifiable comme un seul montant; les budgets TIC sont dispersés entre départements et agences. Pour les grands projets TIC distincts, nous n'avons pas non plus trouvé dans ce tour de paire chiffre budgétaire et appréciation de la Cour des comptes assez solide pour cette page. Ces montants ne sont pas estimés ici.",
+        "de": "Lücken: Weder der FÖD BOSA (föderal) noch Digitaal Vlaanderen veröffentlicht eine Gesamtsumme aller IKT-Ausgaben ihrer Ebene, die als ein Betrag belegbar wäre; IKT-Budgets sind über Departemente und Agenturen verteilt. Auch für große einzelne IKT-Projekte fanden wir in dieser Runde kein Paar aus Haushaltszahl und Rechnungshof-Beurteilung, das hart genug für diese Seite wäre. Diese Beträge werden hier nicht geschätzt.",
+        "en": "Gaps: neither the FPS BOSA (federal) nor Digitaal Vlaanderen publishes a total of all their government's ICT spending that can be substantiated as a single amount; ICT budgets are spread across departments and agencies. For major individual ICT projects we likewise found no pair of a budget figure and a Court of Audit assessment firm enough for this page in this round. Those amounts are not estimated here."
+      }
+    },
+    {
+      "id": "veiligheid",
+      "title": {
+        "nl": "Veiligheid: politie, justitie en defensie",
+        "fr": "Sécurité: police, justice et défense",
+        "de": "Sicherheit: Polizei, Justiz und Verteidigung",
+        "en": "Security: police, justice and defence"
+      },
+      "intro": {
+        "nl": "Politie, justitie en defensie zijn federale bevoegdheden. Hun begrotingen worden op verschillende manieren gepubliceerd, waardoor de cijfers hieronder niet zonder meer bij elkaar op te tellen zijn: defensie wordt hier getoond als de totale defensie-inspanning volgens de NAVO-norm, justitie als jaarbegroting.",
+        "fr": "La police, la justice et la défense sont des compétences fédérales. Leurs budgets sont publiés de différentes manières, de sorte que les chiffres ci-dessous ne s'additionnent pas simplement: la défense est montrée ici comme l'effort de défense total selon la norme OTAN, la justice comme budget annuel.",
+        "de": "Polizei, Justiz und Verteidigung sind föderale Zuständigkeiten. Ihre Haushalte werden unterschiedlich veröffentlicht, sodass sich die Zahlen unten nicht ohne Weiteres addieren lassen: Die Verteidigung wird hier als gesamte Verteidigungsanstrengung nach der NATO-Norm gezeigt, die Justiz als Jahreshaushalt.",
+        "en": "Police, justice and defence are federal competences. Their budgets are published in different ways, so the figures below cannot simply be added together: defence is shown here as the total defence effort under the NATO standard, justice as an annual budget."
+      },
+      "kind": "amounts",
+      "items": [
+        {
+          "label": {
+            "nl": "Defensie, totale inspanning om de NAVO-norm van 2% van het bbp te halen",
+            "fr": "Défense, effort total pour atteindre la norme OTAN de 2% du PIB",
+            "de": "Verteidigung, Gesamtanstrengung zum Erreichen der NATO-Norm von 2% des BIP",
+            "en": "Defence, total effort to meet the NATO standard of 2% of GDP"
+          },
+          "amount": 12758000000,
+          "as_of": "2025",
+          "workers": true,
+          "source": {
+            "label": "Kamer van volksvertegenwoordigers, schriftelijke vraag en antwoord over de defensie-uitgaven 2025-2026 (zittingsperiode 56)",
+            "url": "https://www.dekamer.be/kvvcr/showpage.cfm?section=qrva&language=nl&cfm=qrvaXml.cfm?legislat=56&dossierID=56-b021-1444-0044-2024202504537.xml"
+          },
+          "note": {
+            "nl": "Bedrag dat volgens het Defensieplan (ramingen Federaal Planbureau) in 2025 moest worden uitgegeven voor de 2%-norm. Het omvat ook uitgaven buiten de begroting van het ministerie van Defensie zelf (sectie 16) en is dus ruimer dan een departementsbegroting.",
+            "fr": "Montant qui, selon le Plan de défense (estimations du Bureau fédéral du Plan), devait être dépensé en 2025 pour la norme de 2%. Il comprend aussi des dépenses hors du budget du ministère de la Défense lui-même (section 16) et est donc plus large qu'un budget départemental.",
+            "de": "Betrag, der laut Verteidigungsplan (Schätzungen des Föderalen Planbüros) 2025 für die 2%-Norm ausgegeben werden musste. Er umfasst auch Ausgaben außerhalb des Haushalts des Verteidigungsministeriums selbst (Sektion 16) und ist somit breiter als ein Departementshaushalt.",
+            "en": "Amount which, according to the Defence Plan (Federal Planning Bureau estimates), had to be spent in 2025 for the 2% standard. It also includes spending outside the budget of the Ministry of Defence itself (section 16) and is therefore broader than a departmental budget."
+          }
+        },
+        {
+          "label": {
+            "nl": "Justitie, jaarbegroting",
+            "fr": "Justice, budget annuel",
+            "de": "Justiz, Jahreshaushalt",
+            "en": "Justice, annual budget"
+          },
+          "amount": 2990000000,
+          "as_of": "2025",
+          "workers": true,
+          "source": {
+            "label": "FOD Justitie, Justitie 2025 in cijfers",
+            "url": "https://www.facebook.com/fodjustitie/posts/pfbid02kgEKGL5TBZMkYG6dH1o3pxL7XQkSidNZ43LbWrBkhudD9PZwyT8WmvgYeJHBSY3Tl"
+          },
+          "note": {
+            "nl": "Begroting 2025 zoals meegedeeld door de FOD Justitie in 'Justitie 2025 in cijfers' (2,99 miljard euro).",
+            "fr": "Budget 2025 tel que communiqué par le SPF Justice dans 'Justitie 2025 in cijfers' (2,99 milliards d'euros).",
+            "de": "Haushalt 2025, wie vom FÖD Justiz in 'Justitie 2025 in cijfers' mitgeteilt (2,99 Milliarden Euro).",
+            "en": "2025 budget as communicated by the FPS Justice in 'Justice 2025 in figures' (2.99 billion euros)."
+          }
+        }
+      ],
+      "gaps": {
+        "nl": "Gaten: voor de politie bestaat geen één gepubliceerd jaartotaal dat de federale politie en de lokale politiezones samen dekt zonder dubbeltellingen; de minister waarschuwde in de Kamer zelf dat bronnen het federale politiebudget, de federale dotaties en de gemeentelijke dotaties vaak door elkaar optellen. Een totaal voor de geïntegreerde politie wordt hier daarom niet getoond. Ook een zuivere departementsbegroting voor defensie (alleen sectie 16) plaatsen we niet naast het NAVO-totaal hierboven, om geen twee definities door elkaar te gebruiken.",
+        "fr": "Lacunes: pour la police, il n'existe pas de total annuel publié unique couvrant la police fédérale et les zones de police locale sans doubles comptages; la ministre a elle-même averti à la Chambre que les sources additionnent souvent le budget fédéral de la police, les dotations fédérales et les dotations communales. Un total pour la police intégrée n'est donc pas affiché ici. Nous ne plaçons pas non plus un budget départemental pur pour la défense (section 16 uniquement) à côté du total OTAN ci-dessus, pour ne pas mélanger deux définitions.",
+        "de": "Lücken: Für die Polizei gibt es keine einzige veröffentlichte Jahressumme, die föderale Polizei und lokale Polizeizonen ohne Doppelzählungen abdeckt; die Ministerin warnte in der Kammer selbst, dass Quellen das föderale Polizeibudget, die föderalen Dotationen und die Gemeindedotationen oft durcheinander addieren. Eine Summe für die integrierte Polizei wird hier daher nicht gezeigt. Auch einen reinen Departementshaushalt für die Verteidigung (nur Sektion 16) stellen wir nicht neben die NATO-Summe oben, um nicht zwei Definitionen zu vermischen.",
+        "en": "Gaps: for the police there is no single published annual total covering the federal police and the local police zones without double counting; the minister herself warned in the Chamber that sources often add up the federal police budget, the federal grants and the municipal grants indiscriminately. A total for the integrated police is therefore not shown here. Nor do we place a pure departmental budget for defence (section 16 only) next to the NATO total above, so as not to mix two definitions."
+      }
+    },
+    {
+      "id": "overheidsbedrijven",
+      "title": {
+        "nl": "Overheidsbedrijven",
+        "fr": "Entreprises publiques",
+        "de": "Öffentliche Unternehmen",
+        "en": "Public enterprises"
+      },
+      "intro": {
+        "nl": "De staat betaalt een aantal bedrijven voor opdrachten van openbare dienst: de NMBS voor het binnenlandse treinvervoer, Infrabel voor het spoorwegnet, bpost voor diensten van algemeen economisch belang. Hieronder staan alleen de bedragen die in een jaarverslag of beheerscontract zelf staan. Waarderingen van de bedrijven staan hier niet: dat is geen uitgave.",
+        "fr": "L'État paie un certain nombre d'entreprises pour des missions de service public: la SNCB pour le transport ferroviaire intérieur, Infrabel pour le réseau ferroviaire, bpost pour des services d'intérêt économique général. Ci-dessous ne figurent que les montants qui se trouvent dans un rapport annuel ou un contrat de gestion lui-même. Les valorisations des entreprises ne figurent pas ici: ce n'est pas une dépense.",
+        "de": "Der Staat bezahlt eine Reihe von Unternehmen für Aufgaben des öffentlichen Dienstes: die NMBS/SNCB für den inländischen Bahnverkehr, Infrabel für das Schienennetz, bpost für Dienste von allgemeinem wirtschaftlichem Interesse. Unten stehen nur Beträge, die in einem Jahresbericht oder Verwaltungsvertrag selbst stehen. Bewertungen der Unternehmen stehen hier nicht: Das ist keine Ausgabe.",
+        "en": "The state pays a number of companies for public service missions: NMBS/SNCB for domestic rail transport, Infrabel for the rail network, bpost for services of general economic interest. Below are only the amounts that appear in an annual report or management contract itself. Valuations of the companies are not listed here: that is not expenditure."
+      },
+      "kind": "amounts",
+      "items": [
+        {
+          "label": {
+            "nl": "NMBS, exploitatiecompensaties van de Staat (openbaredienstcontract 2023-2032)",
+            "fr": "SNCB, compensations d'exploitation de l'État (contrat de service public 2023-2032)",
+            "de": "NMBS/SNCB, Betriebskompensationen des Staates (öffentlicher Dienstleistungsvertrag 2023-2032)",
+            "en": "NMBS/SNCB, operating compensation from the State (public service contract 2023-2032)"
+          },
+          "amount": 1229400000,
+          "as_of": "2024",
+          "workers": true,
+          "source": {
+            "label": "NMBS, Jaarverslag 2024",
+            "url": "https://www.belgiantrain.be/-/media/corporate/2025/1a-jaarverslag-sncb-2024.ashx"
+          },
+          "note": {
+            "nl": "Geboekt in 2024: 726,1 miljoen euro vaste en 503,2 miljoen euro variabele exploitatiecompensatie. Zonder die compensaties bedroeg het recurrente operationele resultaat van de NMBS min 1.060,2 miljoen euro.",
+            "fr": "Comptabilisé en 2024: 726,1 millions d'euros de compensation d'exploitation fixe et 503,2 millions d'euros de compensation variable. Sans ces compensations, le résultat opérationnel récurrent de la SNCB s'élevait à moins 1.060,2 millions d'euros.",
+            "de": "2024 verbucht: 726,1 Millionen Euro feste und 503,2 Millionen Euro variable Betriebskompensation. Ohne diese Kompensationen betrug das wiederkehrende Betriebsergebnis der NMBS/SNCB minus 1.060,2 Millionen Euro.",
+            "en": "Booked in 2024: 726.1 million euros in fixed and 503.2 million euros in variable operating compensation. Without that compensation, NMBS/SNCB's recurring operating result was minus 1,060.2 million euros."
+          }
+        },
+        {
+          "label": {
+            "nl": "bpost, maximale vergoeding van de Staat in het 7de beheerscontract (diensten van algemeen economisch belang)",
+            "fr": "bpost, rémunération maximale de l'État dans le 7e contrat de gestion (services d'intérêt économique général)",
+            "de": "bpost, maximale Vergütung des Staates im 7. Verwaltungsvertrag (Dienste von allgemeinem wirtschaftlichem Interesse)",
+            "en": "bpost, maximum State remuneration under the 7th management contract (services of general economic interest)"
+          },
+          "amount": 129540000,
+          "as_of": "2024",
+          "workers": false,
+          "source": {
+            "label": "bpost, aankondiging 7de beheerscontract 2022-2026",
+            "url": "https://postandparcel.info/139582/news/belgian-government-approves-bpost-management-contract-with-bpost/"
+          },
+          "note": {
+            "nl": "Maximumbedrag voor 2024, exclusief indexering, zoals vastgelegd bij de goedkeuring van het beheerscontract 2022-2026. Het is een plafond, geen bewijs van het effectief uitbetaalde bedrag. De persconcessie, waarvoor bpost tot 30 juni 2024 een vergoeding kreeg, eindigde op die datum en zit niet in dit bedrag.",
+            "fr": "Montant maximum pour 2024, hors indexation, tel que fixé lors de l'approbation du contrat de gestion 2022-2026. C'est un plafond, pas la preuve du montant effectivement payé. La concession de presse, pour laquelle bpost a reçu une compensation jusqu'au 30 juin 2024, a pris fin à cette date et ne figure pas dans ce montant.",
+            "de": "Höchstbetrag für 2024, ohne Indexierung, wie bei der Genehmigung des Verwaltungsvertrags 2022-2026 festgelegt. Es ist eine Obergrenze, kein Nachweis des tatsächlich ausgezahlten Betrags. Die Pressekonzession, für die bpost bis 30. Juni 2024 eine Vergütung erhielt, endete an diesem Datum und ist in diesem Betrag nicht enthalten.",
+            "en": "Maximum amount for 2024, excluding indexation, as set when the 2022-2026 management contract was approved. It is a ceiling, not proof of the amount actually paid. The press concession, for which bpost received compensation until 30 June 2024, ended on that date and is not included in this amount."
+          }
+        }
+      ],
+      "gaps": {
+        "nl": "Gaten: voor Infrabel vonden we in het jaarverslag geen enkelvoudig totaal van de staatsdotaties (exploitatie en investeringen samen) dat als één bedrag te staven is; de financiering loopt via het performantiecontract 2023-2032 en afzonderlijke investeringssubsidies. Proximus ontvangt geen structurele exploitatiedotatie van de Staat; de Staat is er meerderheidsaandeelhouder, wat geen uitgave is, en er staat dus geen bedrag voor Proximus op deze pagina.",
+        "fr": "Lacunes: pour Infrabel, nous n'avons trouvé dans le rapport annuel aucun total unique des dotations de l'État (exploitation et investissements réunis) vérifiable comme un seul montant; le financement passe par le contrat de performance 2023-2032 et des subsides d'investissement distincts. Proximus ne reçoit pas de dotation d'exploitation structurelle de l'État; l'État y est actionnaire majoritaire, ce qui n'est pas une dépense, et il n'y a donc pas de montant pour Proximus sur cette page.",
+        "de": "Lücken: Für Infrabel fanden wir im Jahresbericht keine einzige Gesamtsumme der Staatsdotationen (Betrieb und Investitionen zusammen), die als ein Betrag belegbar wäre; die Finanzierung läuft über den Performanzvertrag 2023-2032 und getrennte Investitionssubventionen. Proximus erhält keine strukturelle Betriebsdotation des Staates; der Staat ist dort Mehrheitsaktionär, was keine Ausgabe ist, und es steht daher kein Betrag für Proximus auf dieser Seite.",
+        "en": "Gaps: for Infrabel we found no single total of State grants (operations and investments combined) in the annual report that can be substantiated as one amount; funding runs through the 2023-2032 performance contract and separate investment subsidies. Proximus receives no structural operating grant from the State; the State is its majority shareholder, which is not expenditure, so there is no amount for Proximus on this page."
+      }
+    },
+    {
+      "id": "sociale-zekerheid",
+      "title": {
+        "nl": "Sociale zekerheid (zonder pensioenen)",
+        "fr": "Sécurité sociale (hors pensions)",
+        "de": "Soziale Sicherheit (ohne Pensionen)",
+        "en": "Social security (excluding pensions)"
+      },
+      "intro": {
+        "nl": "De sociale zekerheid betaalt onder meer de gezondheidszorg, uitkeringen bij ziekte en arbeidsongeschiktheid, werkloosheidsuitkeringen en kinderbijslag. De pensioenen hebben op deze pagina een eigen blok en tellen hier niet mee. De instellingen publiceren hun cijfers elk op hun eigen manier; een recent, volledig en dubbel gestaafd totaal per tak is er niet voor elke tak.",
+        "fr": "La sécurité sociale paie notamment les soins de santé, les indemnités de maladie et d'incapacité de travail, les allocations de chômage et les allocations familiales. Les pensions ont leur propre bloc sur cette page et ne comptent pas ici. Les institutions publient chacune leurs chiffres à leur manière; un total récent, complet et doublement étayé par branche n'existe pas pour chaque branche.",
+        "de": "Die soziale Sicherheit bezahlt unter anderem die Gesundheitsversorgung, Leistungen bei Krankheit und Arbeitsunfähigkeit, Arbeitslosenleistungen und Kindergeld. Die Pensionen haben auf dieser Seite einen eigenen Block und zählen hier nicht mit. Die Institutionen veröffentlichen ihre Zahlen jeweils auf eigene Weise; eine aktuelle, vollständige und doppelt belegte Gesamtsumme pro Zweig gibt es nicht für jeden Zweig.",
+        "en": "Social security pays for, among other things, health care, sickness and disability benefits, unemployment benefits and child benefits. Pensions have their own block on this page and are not counted here. The institutions each publish their figures in their own way; a recent, complete and doubly substantiated total per branch does not exist for every branch."
+      },
+      "kind": "amounts",
+      "items": [
+        {
+          "label": {
+            "nl": "RIZIV, bruto-uitgaven voor geneesmiddelen (terugbetalingen)",
+            "fr": "INAMI, dépenses brutes pour les médicaments (remboursements)",
+            "de": "LIZIV/INAMI, Bruttoausgaben für Arzneimittel (Erstattungen)",
+            "en": "NIHDI/INAMI, gross spending on medicines (reimbursements)"
+          },
+          "amount": 7900000000,
+          "as_of": "2024",
+          "workers": false,
+          "source": {
+            "label": "RIZIV, MORSE-rapport geneesmiddelen 2024",
+            "url": "https://www.riziv.fgov.be/nl/pers/geneesmiddelen-meer-innovatie-en-meer-indicaties-welke-kost-voor-het-riziv-in-2024"
+          },
+          "note": {
+            "nl": "Alleen geneesmiddelen: 17,3% van de totale geboekte uitgaven van de gezondheidszorgbegroting van het RIZIV in 2024. De netto-uitgaven na terugvorderingen bedroegen 5,6 miljard euro. Dit is een deeltotaal, niet de volledige gezondheidszorg.",
+            "fr": "Médicaments uniquement: 17,3% des dépenses totales comptabilisées du budget des soins de santé de l'INAMI en 2024. Les dépenses nettes après récupérations s'élevaient à 5,6 milliards d'euros. C'est un total partiel, pas l'ensemble des soins de santé.",
+            "de": "Nur Arzneimittel: 17,3% der gesamten verbuchten Ausgaben des Gesundheitsbudgets des INAMI 2024. Die Nettoausgaben nach Rückforderungen betrugen 5,6 Milliarden Euro. Das ist eine Teilsumme, nicht die gesamte Gesundheitsversorgung.",
+            "en": "Medicines only: 17.3% of the NIHDI's total booked health care budget expenditure in 2024. Net spending after recoveries was 5.6 billion euros. This is a partial total, not all of health care."
+          }
+        }
+      ],
+      "gaps": {
+        "nl": "Gaten: een actueel jaartotaal per tak (volledige gezondheidszorg via het RIZIV, werkloosheid via de RVA, arbeidsongeschiktheid, kinderbijslag) dat in één officiële publicatie (rekeningen van de sociale zekerheid of Rekenhofverslag) volledig en onderling vergelijkbaar staat, konden we in deze ronde niet voor elke tak hard maken. De kinderbijslag is bovendien sinds de zesde staatshervorming een bevoegdheid van de deelstaten, met eigen instellingen per regio. Die totalen worden hier niet uit losse deelcijfers samengesteld en niet geschat.",
+        "fr": "Lacunes: un total annuel actuel par branche (soins de santé complets via l'INAMI, chômage via l'ONEM, incapacité de travail, allocations familiales) figurant de manière complète et comparable dans une seule publication officielle (comptes de la sécurité sociale ou rapport de la Cour des comptes) n'a pas pu être établi pour chaque branche dans ce tour. Les allocations familiales sont en outre, depuis la sixième réforme de l'État, une compétence des entités fédérées, avec leurs propres institutions par région. Ces totaux ne sont pas assemblés ici à partir de chiffres partiels et ne sont pas estimés.",
+        "de": "Lücken: Eine aktuelle Jahressumme pro Zweig (vollständige Gesundheitsversorgung über das INAMI, Arbeitslosigkeit über das ONEM/LfA, Arbeitsunfähigkeit, Kindergeld), die vollständig und vergleichbar in einer einzigen offiziellen Veröffentlichung (Rechnungen der sozialen Sicherheit oder Rechnungshofbericht) steht, konnten wir in dieser Runde nicht für jeden Zweig hart machen. Das Kindergeld ist zudem seit der sechsten Staatsreform eine Zuständigkeit der Teilstaaten mit eigenen Institutionen pro Region. Diese Summen werden hier nicht aus Einzelzahlen zusammengesetzt und nicht geschätzt.",
+        "en": "Gaps: a current annual total per branch (full health care through the NIHDI, unemployment through the NEO, disability, child benefits) appearing completely and comparably in a single official publication (social security accounts or Court of Audit report) could not be substantiated for every branch in this round. Child benefits have moreover been a competence of the federated entities since the sixth state reform, with their own institutions per region. Those totals are not assembled here from partial figures and are not estimated."
+      }
+    },
+    {
+      "id": "pensioenen",
+      "title": {
+        "nl": "Pensioenen van alle burgers",
+        "fr": "Pensions de tous les citoyens",
+        "de": "Pensionen aller Bürger",
+        "en": "Pensions of all citizens"
+      },
+      "intro": {
+        "nl": "Dit blok gaat over de pensioenen van alle burgers, uitbetaald door de Federale Pensioendienst. De pensioenen van politici zelf staan niet hier: die hebben een eigen stelsel en staan op de pagina 'Na het mandaat'. Er is dus geen dubbeltelling tussen beide pagina's.",
+        "fr": "Ce bloc concerne les pensions de tous les citoyens, payées par le Service fédéral des Pensions. Les pensions des politiciens eux-mêmes ne figurent pas ici: elles relèvent d'un régime propre et se trouvent sur la page 'Après le mandat'. Il n'y a donc pas de double comptage entre les deux pages.",
+        "de": "Dieser Block handelt von den Pensionen aller Bürger, ausgezahlt vom Föderalen Pensionsdienst. Die Pensionen der Politiker selbst stehen nicht hier: Sie haben ein eigenes System und stehen auf der Seite 'Nach dem Mandat'. Es gibt also keine Doppelzählung zwischen beiden Seiten.",
+        "en": "This block is about the pensions of all citizens, paid by the Federal Pensions Service. Politicians' own pensions are not here: they have a separate system and are on the 'After the mandate' page. There is therefore no double counting between the two pages."
+      },
+      "kind": "amounts",
+      "items": [
+        {
+          "label": {
+            "nl": "Alle rust- en overlevingspensioenen samen (SFPD)",
+            "fr": "Toutes les pensions de retraite et de survie confondues (SFPD)",
+            "de": "Alle Ruhe- und Hinterbliebenenpensionen zusammen (SFPD)",
+            "en": "All retirement and survivors' pensions combined (FPS)"
+          },
+          "amount": 68244925000,
+          "as_of": "2024",
+          "workers": true,
+          "source": {
+            "label": "Federale Pensioendienst (SFPD), Jaarverslag 2024 – Kerncijfers",
+            "url": "https://www.sfpd.fgov.be/media/files/3438/jaarverslag2024-kerncijfers.pdf"
+          },
+          "note": {
+            "nl": "Uitbetaald aan meer dan 2,6 miljoen gepensioneerden. Met bijkomende uitgaven zoals de inkomensgarantie voor ouderen komt de totale budgettaire uitgave op 69,4 miljard euro.",
+            "fr": "Payé à plus de 2,6 millions de pensionnés. Avec des dépenses supplémentaires comme la garantie de revenus aux personnes âgées, la dépense budgétaire totale atteint 69,4 milliards d'euros.",
+            "de": "Ausgezahlt an mehr als 2,6 Millionen Pensionierte. Mit zusätzlichen Ausgaben wie der Einkommensgarantie für Ältere erreicht die gesamte Haushaltsausgabe 69,4 Milliarden Euro.",
+            "en": "Paid to more than 2.6 million pensioners. With additional spending such as the income guarantee for the elderly, total budgetary expenditure reaches 69.4 billion euros."
+          }
+        },
+        {
+          "label": {
+            "nl": "waarvan werknemerspensioenen",
+            "fr": "dont pensions de salariés",
+            "de": "davon Arbeitnehmerpensionen",
+            "en": "of which employees' pensions"
+          },
+          "amount": 40200140000,
+          "as_of": "2024",
+          "workers": false,
+          "source": {
+            "label": "Federale Pensioendienst (SFPD), Jaarverslag 2024 – Kerncijfers",
+            "url": "https://www.sfpd.fgov.be/media/files/3438/jaarverslag2024-kerncijfers.pdf"
+          }
+        },
+        {
+          "label": {
+            "nl": "waarvan ambtenarenpensioenen",
+            "fr": "dont pensions de fonctionnaires",
+            "de": "davon Beamtenpensionen",
+            "en": "of which civil servants' pensions"
+          },
+          "amount": 22451291000,
+          "as_of": "2024",
+          "workers": false,
+          "source": {
+            "label": "Federale Pensioendienst (SFPD), Jaarverslag 2024 – Kerncijfers",
+            "url": "https://www.sfpd.fgov.be/media/files/3438/jaarverslag2024-kerncijfers.pdf"
+          }
+        },
+        {
+          "label": {
+            "nl": "waarvan zelfstandigenpensioenen",
+            "fr": "dont pensions d'indépendants",
+            "de": "davon Selbständigenpensionen",
+            "en": "of which self-employed pensions"
+          },
+          "amount": 5593494000,
+          "as_of": "2024",
+          "workers": false,
+          "source": {
+            "label": "Federale Pensioendienst (SFPD), Jaarverslag 2024 – Kerncijfers",
+            "url": "https://www.sfpd.fgov.be/media/files/3438/jaarverslag2024-kerncijfers.pdf"
+          },
+          "note": {
+            "nl": "De Pensioendienst betaalt de zelfstandigenpensioenen uit; het RSVZ berekent ze en kent ze toe.",
+            "fr": "Le Service des Pensions paie les pensions d'indépendants; l'INASTI les calcule et les octroie.",
+            "de": "Der Pensionsdienst zahlt die Selbständigenpensionen aus; das RSVZ/INASTI berechnet und gewährt sie.",
+            "en": "The Pensions Service pays the self-employed pensions; the RSVZ/INASTI calculates and grants them."
+          }
+        }
+      ]
+    }
+  ]
+}

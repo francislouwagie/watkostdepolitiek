@@ -1,0 +1,4822 @@
+{
+ "intro": {
+  "nl": "België telt 565 gemeenten, elk met een burgemeester aan het hoofd van het gemeentebestuur. Deze laag toont per gemeente wie de titelvoerende burgemeester is (legislatuur 2025–2030, na de lokale verkiezingen van 13 oktober 2024), voor welke partij of lijst hij of zij opkwam, hoeveel inwoners de gemeente telt en welke bruto jaarwedde bij dat inwonersaantal hoort volgens de officiële weddeschaal van het gewest.",
+  "fr": "La Belgique compte 565 communes, chacune dirigée par un bourgmestre. Cette couche présente, pour chaque commune, le bourgmestre titulaire (législature 2025–2030, issue des élections locales du 13 octobre 2024), le parti ou la liste pour lequel il ou elle s'est présenté, le nombre d'habitants de la commune et le traitement annuel brut correspondant à ce chiffre de population selon le barème officiel de la Région.",
+  "de": "Belgien zählt 565 Gemeinden, jede mit einem Bürgermeister an der Spitze der Gemeindeverwaltung. Diese Ebene zeigt für jede Gemeinde den amtierenden Bürgermeister (Legislatur 2025–2030, nach den Kommunalwahlen vom 13. Oktober 2024), die Partei oder Liste, für die er oder sie antrat, die Einwohnerzahl der Gemeinde und das Bruttojahresgehalt, das nach der offiziellen Gehaltsskala der Region zu dieser Einwohnerzahl gehört.",
+  "en": "Belgium has 565 municipalities, each headed by a mayor. This layer shows, for every municipality, the titular mayor (2025–2030 term, following the local elections of 13 October 2024), the party or list they stood for, the municipality's population, and the gross annual salary that matches that population under the region's official salary scale."
+ },
+ "method_note": {
+  "nl": "De vermelde wedden zijn berekeningen, geen individueel uitbetaalde bedragen: per gemeente is de officiële weddeschaal van het gewest toegepast op het inwonersaantal (Statbel, bevolking op 1 januari 2025). Het gaat om de bruto jaarwedde zonder vakantiegeld en eindejaarspremie. Wat een burgemeester werkelijk ontvangt, kan afwijken, onder meer door de wettelijke cumulatiegrens (maximaal 150% van de parlementaire vergoeding), een eventuele vermindering op eigen verzoek en de precieze index op het moment van uitbetaling. De drie gewesten indexeren op verschillende momenten; de gebruikte indexstand per gewest staat bij de schaal vermeld.",
+  "fr": "Les traitements indiqués sont des calculs, et non des montants effectivement versés à titre individuel : pour chaque commune, le barème officiel de la Région a été appliqué au chiffre de population (Statbel, population au 1er janvier 2025). Il s'agit du traitement annuel brut, hors pécule de vacances et prime de fin d'année. Le montant réellement perçu par un bourgmestre peut différer, notamment en raison du plafond légal de cumul (150 % de l'indemnité parlementaire au maximum), d'une éventuelle réduction demandée par l'intéressé et de l'indice exact au moment du paiement. Les trois Régions indexent à des moments différents ; l'indice utilisé est mentionné pour chaque barème.",
+  "de": "Die angegebenen Gehälter sind Berechnungen, keine individuell ausgezahlten Beträge: Für jede Gemeinde wurde die offizielle Gehaltsskala der Region auf die Einwohnerzahl angewendet (Statbel, Bevölkerung am 1. Januar 2025). Es handelt sich um das Bruttojahresgehalt ohne Urlaubsgeld und Jahresendprämie. Was ein Bürgermeister tatsächlich erhält, kann davon abweichen, unter anderem wegen der gesetzlichen Kumulationsgrenze (höchstens 150 % der parlamentarischen Vergütung), einer allfälligen Kürzung auf eigenen Wunsch und des genauen Index zum Zeitpunkt der Auszahlung. Die drei Regionen indexieren zu unterschiedlichen Zeitpunkten; der verwendete Indexstand ist bei jeder Skala angegeben.",
+  "en": "The salaries shown are calculations, not amounts individually paid out: for each municipality, the region's official salary scale was applied to the population figure (Statbel, population on 1 January 2025). They are gross annual salaries excluding holiday pay and the year-end bonus. What a mayor actually receives may differ, for example because of the statutory cumulation cap (at most 150% of the parliamentary indemnity), a reduction requested by the office-holder, and the exact index at the time of payment. The three regions index at different times; the index used is stated with each scale."
+ },
+ "regions": [
+  {
+   "id": "vlaanderen",
+   "name": {
+    "nl": "Vlaanderen",
+    "fr": "Flandre",
+    "de": "Flandern",
+    "en": "Flanders"
+   },
+   "scale": {
+    "formula": {
+     "nl": "De bruto jaarwedde van de burgemeester is een percentage van de parlementaire vergoeding van de leden van het Vlaams Parlement (zonder forfaitaire onkostenvergoeding, eindejaarstoelage en vakantiegeld). Het percentage hangt af van het inwonersaantal van de gemeente (22 klassen), volgens artikel 4 van het besluit van de Vlaamse Regering van 6 juli 2018 houdende het statuut van de lokale mandataris. Per gemeente is de door het Agentschap Binnenlands Bestuur gepubliceerde geïndexeerde jaarwedde van de klasse gebruikt (stand 1 september 2026).",
+     "fr": "Le traitement annuel brut du bourgmestre est un pourcentage de l'indemnité parlementaire des membres du Parlement flamand (hors indemnité forfaitaire de frais, allocation de fin d'année et pécule de vacances). Le pourcentage dépend du nombre d'habitants de la commune (22 catégories), selon l'article 4 de l'arrêté du Gouvernement flamand du 6 juillet 2018 portant le statut du mandataire local. Pour chaque commune, le traitement annuel indexé de la catégorie, publié par l'Agentschap Binnenlands Bestuur, a été utilisé (situation au 1er septembre 2026).",
+     "de": "Das Bruttojahresgehalt des Bürgermeisters ist ein Prozentsatz der parlamentarischen Vergütung der Mitglieder des Flämischen Parlaments (ohne pauschale Kostenvergütung, Jahresendzulage und Urlaubsgeld). Der Prozentsatz hängt von der Einwohnerzahl der Gemeinde ab (22 Klassen), gemäß Artikel 4 des Erlasses der Flämischen Regierung vom 6. Juli 2018 über das Statut des lokalen Mandatsträgers. Für jede Gemeinde wurde das von der Agentschap Binnenlands Bestuur veröffentlichte indexierte Jahresgehalt der Klasse verwendet (Stand 1. September 2026).",
+     "en": "A mayor's gross annual salary is a percentage of the parliamentary indemnity of the members of the Flemish Parliament (excluding the flat-rate expense allowance, year-end allowance and holiday pay). The percentage depends on the municipality's population (22 brackets), under Article 4 of the Flemish Government decree of 6 July 2018 on the status of local office-holders. For each municipality, the indexed annual salary of the bracket as published by the Agentschap Binnenlands Bestuur was used (as at 1 September 2026)."
+    },
+    "brackets": [
+     {
+      "label": "tot en met 300 inwoners",
+      "detail": "25.8788% van de parlementaire vergoeding — basisbedrag € 13.848,00 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 30.576,38"
+     },
+     {
+      "label": "301 tot en met 500 inwoners",
+      "detail": "28.6168% van de parlementaire vergoeding — basisbedrag € 15.313,14 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 33.811,41"
+     },
+     {
+      "label": "501 tot en met 750 inwoners",
+      "detail": "31.3409% van de parlementaire vergoeding — basisbedrag € 16.770,83 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 37.029,99"
+     },
+     {
+      "label": "751 tot en met 1.000 inwoners",
+      "detail": "34.9962% van de parlementaire vergoeding — basisbedrag € 18.726,82 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 41.348,82"
+     },
+     {
+      "label": "1.001 tot en met 1.250 inwoners",
+      "detail": "38.6376% van de parlementaire vergoeding — basisbedrag € 20.675,37 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 45.651,22"
+     },
+     {
+      "label": "1.251 tot en met 1.500 inwoners",
+      "detail": "39.7772% van de parlementaire vergoeding — basisbedrag € 21.285,18 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 46.997,68"
+     },
+     {
+      "label": "1.501 tot en met 2.000 inwoners",
+      "detail": "40.9169% van de parlementaire vergoeding — basisbedrag € 21.895,04 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 48.344,25"
+     },
+     {
+      "label": "2.001 tot en met 2.500 inwoners",
+      "detail": "42.3902% van de parlementaire vergoeding — basisbedrag € 22.683,42 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 50.062,80"
+     },
+     {
+      "label": "2.501 tot en met 3.000 inwoners",
+      "detail": "44.0997% van de parlementaire vergoeding — basisbedrag € 23.598,19 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 52.043,00"
+     },
+     {
+      "label": "3.001 tot en met 4.000 inwoners",
+      "detail": "46.0316% van de parlementaire vergoeding — basisbedrag € 24.631,97 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 54.280,83"
+     },
+     {
+      "label": "4.001 tot en met 5.000 inwoners",
+      "detail": "47.7411% van de parlementaire vergoeding — basisbedrag € 25.546,74 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 56.261,03"
+     },
+     {
+      "label": "5.001 tot en met 6.000 inwoners",
+      "detail": "52.7445% van de parlementaire vergoeding — basisbedrag € 28.224,11 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 62.056,73"
+     },
+     {
+      "label": "6.001 tot en met 8.000 inwoners",
+      "detail": "56.1496% van de parlementaire vergoeding — basisbedrag € 30.046,21 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 66.001,03"
+     },
+     {
+      "label": "8.001 tot en met 10.000 inwoners",
+      "detail": "60.0412% van de parlementaire vergoeding — basisbedrag € 32.128,65 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 70.508,89"
+     },
+     {
+      "label": "10.001 tot en met 15.000 inwoners",
+      "detail": "68.8250% van de parlementaire vergoeding — basisbedrag € 36.828,95 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 80.683,63"
+     },
+     {
+      "label": "15.001 tot en met 20.000 inwoners",
+      "detail": "73.7311% van de parlementaire vergoeding — basisbedrag € 39.454,25 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 86.366,61"
+     },
+     {
+      "label": "20.001 tot en met 25.000 inwoners",
+      "detail": "87.8797% van de parlementaire vergoeding — basisbedrag € 47.025,31 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 102.755,69"
+     },
+     {
+      "label": "25.001 tot en met 35.000 inwoners",
+      "detail": "93.6475% van de parlementaire vergoeding — basisbedrag € 50.111,71 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 109.436,82"
+     },
+     {
+      "label": "35.001 tot en met 50.000 inwoners",
+      "detail": "99.1374% van de parlementaire vergoeding — basisbedrag € 53.049,41 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 115.796,06"
+     },
+     {
+      "label": "50.001 tot en met 80.000 inwoners",
+      "detail": "116.2602% van de parlementaire vergoeding — basisbedrag € 62.212,00 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 135.630,32"
+     },
+     {
+      "label": "80.001 tot en met 150.000 inwoners",
+      "detail": "140.1516% van de parlementaire vergoeding — basisbedrag € 74.996,52 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 163.304,97"
+     },
+     {
+      "label": "meer dan 150.000 inwoners",
+      "detail": "151.0897% van de parlementaire vergoeding — basisbedrag € 80.849,61 (100%). geïndexeerde bruto jaarwedde per 1 september 2026: € 175.975,15"
+     }
+    ],
+    "as_of": "1 september 2026",
+    "source": {
+     "label": "Besluit van de Vlaamse Regering van 6 juli 2018 houdende het statuut van de lokale mandataris, art. 4; geïndexeerde bedragen per 1 september 2026: Vlaanderen.be (Agentschap Binnenlands Bestuur)",
+     "url": "https://www.vlaanderen.be/lokaal-bestuur/mandatarissen/wedde-uitvoerende-mandataris"
+    }
+   },
+   "coverage": {
+    "total": 285,
+    "included": 285
+   },
+   "municipalities": [
+    {
+     "name": "Aalst",
+     "mayor": "Christophe D'Haese",
+     "party": "N-VA",
+     "population": 92131,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 163305
+    },
+    {
+     "name": "Aalter",
+     "mayor": "Mathias Van de Walle",
+     "party": "CD&V/DU",
+     "population": 29830,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Aarschot",
+     "mayor": "Gwendolyn Rutten",
+     "party": "Iedereen Aarschot",
+     "population": 31514,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Aartselaar",
+     "mayor": "Sophie De Wit",
+     "party": "N-VA",
+     "population": 15093,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Affligem",
+     "mayor": "Walter De Donder",
+     "party": "CD&V",
+     "population": 13770,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Alken",
+     "mayor": "Marc Penxten",
+     "party": "N-VA",
+     "population": 11937,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Alveringem",
+     "mayor": "Gerard Liefooghe",
+     "party": "Gemeentebelangen-CD&V",
+     "population": 4966,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 56261
+    },
+    {
+     "name": "Antwerpen",
+     "mayor": "Bart De Wever",
+     "party": "N-VA",
+     "population": 562002,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 175975
+    },
+    {
+     "name": "Anzegem",
+     "mayor": "Pauline Van Marcke",
+     "party": "Samen Eén",
+     "population": 15246,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Ardooie",
+     "mayor": "Véronique Buyck",
+     "party": "Groep 82",
+     "population": 9514,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Arendonk",
+     "mayor": "Rob Blockx",
+     "party": "Iedereen 2370",
+     "population": 13323,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "As",
+     "mayor": "Tom Seurs",
+     "party": "N-VA",
+     "population": 8298,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Asse",
+     "mayor": "Koen Van Elsen",
+     "party": "CD&V",
+     "population": 35882,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Assenede",
+     "mayor": "Trees Van Eykeren",
+     "party": "Lokaal Sterk!",
+     "population": 14617,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Avelgem",
+     "mayor": "Lut Deseyn",
+     "party": "Gemeentebelangen",
+     "population": 10450,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Baarle-Hertog",
+     "mayor": "Philip Loots",
+     "party": "N-VA",
+     "population": 3083,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 54281
+    },
+    {
+     "name": "Balen",
+     "mayor": "Sofie Leysen",
+     "party": "CD&V",
+     "population": 23777,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Beernem",
+     "mayor": "Jos Sypré",
+     "party": "CD&V",
+     "population": 16318,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Beerse",
+     "mayor": "Bart Craane",
+     "party": "CDE-Vlim",
+     "population": 18710,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Beersel",
+     "mayor": "Jo Vander Meylen",
+     "party": "Lijst Burgemeester",
+     "population": 26593,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Begijnendijk",
+     "mayor": "Bob Michiels",
+     "party": "MGB",
+     "population": 10642,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Bekkevoort",
+     "mayor": "Hans Vandenberg",
+     "party": "CD&V",
+     "population": 6922,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Beringen",
+     "mayor": "Thomas Vints",
+     "party": "CD&V",
+     "population": 48755,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Berlaar",
+     "mayor": "Walter Horemans",
+     "party": "CD&V",
+     "population": 12115,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Berlare",
+     "mayor": "Katja Gabriëls",
+     "party": "Team Burgemeester",
+     "population": 15425,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Bertem",
+     "mayor": "Joël Vander Elst",
+     "party": "PLUS",
+     "population": 10342,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Bever",
+     "mayor": "Kristof Cattie",
+     "party": "Thuis in Bever",
+     "population": 2266,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 50063
+    },
+    {
+     "name": "Beveren-Kruibeke-Zwijndrecht",
+     "mayor": "Marc Van de Vijver",
+     "party": "CD&V",
+     "population": 87927,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 163305
+    },
+    {
+     "name": "Bierbeek",
+     "mayor": "Johan Vanhulst",
+     "party": "CD&V",
+     "population": 10778,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Bilzen-Hoeselt",
+     "mayor": "Bruno Steegen",
+     "party": "Team Burgemeester",
+     "population": 43052,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Blankenberge",
+     "mayor": "Björn Prasse",
+     "party": "Team Blankenberge",
+     "population": 20654,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Bocholt",
+     "mayor": "Stijn Van Baelen",
+     "party": "VIA",
+     "population": 13875,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Boechout",
+     "mayor": "Koen T'Sijen",
+     "party": "PRO Boechout&Vremde",
+     "population": 14084,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Bonheiden",
+     "mayor": "Lode Van Looy",
+     "party": "Brug!",
+     "population": 15641,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Boom",
+     "mayor": "Jeroen Baert",
+     "party": "N-VA",
+     "population": 19699,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Boortmeerbeek",
+     "mayor": "Michel Baert",
+     "party": "Samen",
+     "population": 13400,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Bornem",
+     "mayor": "Greet De Bruyn",
+     "party": "CD&V",
+     "population": 22232,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Boutersem",
+     "mayor": "Glenn Van Rillaer",
+     "party": "Voor Boutersem",
+     "population": 8709,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Brakel",
+     "mayor": "Marleen Gyselinck",
+     "party": "Anders",
+     "population": 15127,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Brasschaat",
+     "mayor": "Jan Jambon",
+     "party": "N-VA",
+     "population": 38416,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Brecht",
+     "mayor": "Frans Van Looveren",
+     "party": "nu2960",
+     "population": 30664,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Bredene",
+     "mayor": "Kelly Spillier",
+     "party": "Vooruit",
+     "population": 18196,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Bree",
+     "mayor": "Sietse Wils",
+     "party": "Verjonging",
+     "population": 17210,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Brugge",
+     "mayor": "Dirk De Fauw",
+     "party": "CD&V",
+     "population": 120283,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 163305
+    },
+    {
+     "name": "Buggenhout",
+     "mayor": "Geert Hermans",
+     "party": "CD&V",
+     "population": 15079,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Damme",
+     "mayor": "Joachim Coens",
+     "party": "CD&V Plus",
+     "population": 11278,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "De Haan",
+     "mayor": "Wilfried Vandaele",
+     "party": "Lijst Burgemeester",
+     "population": 12627,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "De Panne",
+     "mayor": "Wim Janssens",
+     "party": "Het Actieplan",
+     "population": 10874,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Deerlijk",
+     "mayor": "Louis Vanderbeken",
+     "party": "CD&V Deerlijk",
+     "population": 12690,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Deinze",
+     "mayor": "Rutger De Reu",
+     "party": "CD&V",
+     "population": 46026,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Denderleeuw",
+     "mayor": "Jo Fonck",
+     "party": "Vooruit iedereen",
+     "population": 21257,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Dendermonde",
+     "mayor": "Leen Dierick",
+     "party": "CD&V",
+     "population": 47539,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Dentergem",
+     "mayor": "Koenraad Degroote",
+     "party": "Eendracht",
+     "population": 8673,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Dessel",
+     "mayor": "Kris Van Dijck",
+     "party": "N-VA",
+     "population": 10076,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Destelbergen",
+     "mayor": "Elsie Sierens",
+     "party": "Open Vld",
+     "population": 19088,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Diepenbeek",
+     "mayor": "Rik Kriekels",
+     "party": "N-VA",
+     "population": 19788,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Diest",
+     "mayor": "Geert Cluckers",
+     "party": "DDS",
+     "population": 25141,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Diksmuide",
+     "mayor": "Koen Coupillie",
+     "party": "Actie!",
+     "population": 17337,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Dilbeek",
+     "mayor": "Stijn Quaghebeur",
+     "party": "N-VA-LvBurgemeester",
+     "population": 45069,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Dilsen-Stokkem",
+     "mayor": "Sofie Vandeweerd",
+     "party": "Open Vld",
+     "population": 21486,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Drogenbos",
+     "mayor": "Alexis Calmeyn",
+     "party": "LB Drogenbos+",
+     "population": 6040,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Duffel",
+     "mayor": "Sofie Joosen",
+     "party": "N-VA",
+     "population": 18100,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Edegem",
+     "mayor": "Koen Metsu",
+     "party": "N-VA",
+     "population": 23502,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Eeklo",
+     "mayor": "Koen Loete",
+     "party": "Team 9900 Stadslijst",
+     "population": 22733,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Erpe-Mere",
+     "mayor": "Wim Lammens",
+     "party": "CD&V",
+     "population": 21117,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Essen",
+     "mayor": "Geert Vandekeybus",
+     "party": "N-VA",
+     "population": 19606,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Evergem",
+     "mayor": "Joeri De Maertelaere",
+     "party": "N-VA",
+     "population": 37254,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Gavere",
+     "mayor": "Karel Hubau",
+     "party": "Gavere Durft",
+     "population": 13353,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Geel",
+     "mayor": "Marlon Pareijn",
+     "party": "CD&V Geel",
+     "population": 42427,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Geetbets",
+     "mayor": "Jo Roggen",
+     "party": "Open Dorp",
+     "population": 6342,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Genk",
+     "mayor": "Wim Dries",
+     "party": "CD&V",
+     "population": 68058,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 135630
+    },
+    {
+     "name": "Gent",
+     "mayor": "Mathias De Clercq",
+     "party": "Voor Gent",
+     "population": 272657,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 175975
+    },
+    {
+     "name": "Geraardsbergen",
+     "mayor": "Fernand Van Trimpont",
+     "party": "Team Geraardsbergen",
+     "population": 35236,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Gingelom",
+     "mayor": "Patrick Lismont",
+     "party": "Vooruit met goesting",
+     "population": 8788,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Gistel",
+     "mayor": "Gauthier Defreyne",
+     "party": "Team Burgemeester",
+     "population": 12117,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Glabbeek",
+     "mayor": "Peter Reekmans",
+     "party": "Dorpspartij",
+     "population": 5449,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 62057
+    },
+    {
+     "name": "Grimbergen",
+     "mayor": "Bart Laeremans",
+     "party": "Vernieuwing",
+     "population": 40062,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Grobbendonk",
+     "mayor": "Marianne Verhaert",
+     "party": "GiB",
+     "population": 11609,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Haacht",
+     "mayor": "Steven Swiggers",
+     "party": "Team 3150",
+     "population": 15671,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Haaltert",
+     "mayor": "Phaedra Van Keymolen",
+     "party": "CD&V",
+     "population": 19517,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Halen",
+     "mayor": "Erik Van Roelen",
+     "party": "CD&V",
+     "population": 9490,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Halle",
+     "mayor": "Eva Demesmaeker",
+     "party": "N-VA",
+     "population": 42884,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Hamme",
+     "mayor": "Lotte Peeters",
+     "party": "N-VA",
+     "population": 25706,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Hamont-Achel",
+     "mayor": "Tom Cox",
+     "party": "CD&V",
+     "population": 14568,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Harelbeke",
+     "mayor": "Michaël Vannieuwenhuyze",
+     "party": "Team Harelbeke",
+     "population": 30311,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Hasselt",
+     "mayor": "Steven Vandeput",
+     "party": "N-VA",
+     "population": 90249,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 163305
+    },
+    {
+     "name": "Hechtel-Eksel",
+     "mayor": "Jan Dalemans",
+     "party": "HE",
+     "population": 13105,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Heers",
+     "mayor": "Kristof Pirard",
+     "party": "VLDUMONT",
+     "population": 7574,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Heist-op-den-Berg",
+     "mayor": "Dirk Van Noten",
+     "party": "CD&V",
+     "population": 44723,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Hemiksem",
+     "mayor": "Luc Bouckaert",
+     "party": "CD&V-Groen-Open VLD",
+     "population": 12428,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Herent",
+     "mayor": "Luk Draye",
+     "party": "Pact 3020",
+     "population": 23081,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Herentals",
+     "mayor": "Jan Bertels",
+     "party": "Vooruit",
+     "population": 29001,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Herenthout",
+     "mayor": "Sander Ooms",
+     "party": "Eenheid-N-VA",
+     "population": 9504,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Herk-de-Stad",
+     "mayor": "Bert Moyaers",
+     "party": "Vooruit",
+     "population": 12927,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Herselt",
+     "mayor": "Luc Peetermans",
+     "party": "CD&V+2230",
+     "population": 14829,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Herstappe",
+     "mayor": "Marlutje Jackers",
+     "party": "GB-IC",
+     "population": 75,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 30576
+    },
+    {
+     "name": "Herzele",
+     "mayor": "Benjamin Rogiers",
+     "party": "Anders",
+     "population": 19179,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Heusden-Zolder",
+     "mayor": "Mario Borremans",
+     "party": "GOED",
+     "population": 34985,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Heuvelland",
+     "mayor": "Wieland De Meyer",
+     "party": "Gemeentebelangen",
+     "population": 8021,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Hoegaarden",
+     "mayor": "Joris Verbaeten",
+     "party": "CD&V",
+     "population": 6963,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Hoeilaart",
+     "mayor": "Tim Vandenput",
+     "party": "Team1560",
+     "population": 11565,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Holsbeek",
+     "mayor": "Bram Van Baelen",
+     "party": "Team Holsbeek",
+     "population": 10234,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Hooglede",
+     "mayor": "Kristof Pillaert",
+     "party": "Groep 21",
+     "population": 10312,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Hoogstraten",
+     "mayor": "Tinne Rombouts",
+     "party": "Samen!",
+     "population": 22403,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Horebeke",
+     "mayor": "Tom Simaeys",
+     "party": "Nieuw Horebeke",
+     "population": 2026,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 50063
+    },
+    {
+     "name": "Houthalen-Helchteren",
+     "mayor": "Alain Yzermans",
+     "party": "HOPPAH",
+     "population": 30945,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Houthulst",
+     "mayor": "Jeroen Vandromme",
+     "party": "CD&V",
+     "population": 10525,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Hove",
+     "mayor": "Thierry Lens",
+     "party": "Hove Natuurlijk",
+     "population": 8366,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Huldenberg",
+     "mayor": "Danny Vangoidtsenhoven",
+     "party": "Open VLD",
+     "population": 10071,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Hulshout",
+     "mayor": "Elien Bergmans",
+     "party": "Hulshout op Punt",
+     "population": 10634,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Ichtegem",
+     "mayor": "Lieven Cobbaert",
+     "party": "Team Burgemeester",
+     "population": 14622,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Ieper",
+     "mayor": "Katrien Desomer",
+     "party": "Team Ieper",
+     "population": 35587,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Ingelmunster",
+     "mayor": "Kurt Windels",
+     "party": "De Brug/N-VA/Open VLD",
+     "population": 11597,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Izegem",
+     "mayor": "Kurt Grymonprez",
+     "party": "STIP+",
+     "population": 29427,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Jabbeke",
+     "mayor": "Frank Casteleyn",
+     "party": "CD&V+",
+     "population": 14932,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Kalmthout",
+     "mayor": "Lukas Jacobs",
+     "party": "CD&V",
+     "population": 19712,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Kampenhout",
+     "mayor": "Kris Leaerts",
+     "party": "Team Burgemeester",
+     "population": 12606,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Kapelle-op-den-Bos",
+     "mayor": "Mathias Diricx",
+     "party": "CD&V",
+     "population": 9806,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Kapellen",
+     "mayor": "An Stokmans",
+     "party": "Open Vld",
+     "population": 27976,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Kaprijke",
+     "mayor": "Pieter Claeys",
+     "party": "Lokaal samen sterker",
+     "population": 6638,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Kasterlee",
+     "mayor": "Ward Kennes",
+     "party": "CD&V team KLT",
+     "population": 19802,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Keerbergen",
+     "mayor": "Jens Eggers",
+     "party": "Vld Keerbergen",
+     "population": 13355,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Kinrooi",
+     "mayor": "Jo Brouns",
+     "party": "CD&V",
+     "population": 12527,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Kluisbergen",
+     "mayor": "Thijs Cousaert",
+     "party": "Gemeentebelangen",
+     "population": 6869,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Knokke-Heist",
+     "mayor": "Cathy Coudyser",
+     "party": "N-VA",
+     "population": 32415,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Koekelare",
+     "mayor": "Patrick Lansens",
+     "party": "Vooruit",
+     "population": 8801,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Koksijde",
+     "mayor": "Sander Loones",
+     "party": "Samen N-VA",
+     "population": 21344,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Kontich",
+     "mayor": "Bart Seldeslachts",
+     "party": "N-VA",
+     "population": 21801,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Kortemark",
+     "mayor": "Karolien Damman",
+     "party": "CD&V",
+     "population": 12882,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Kortenaken",
+     "mayor": "Kristof Mollu",
+     "party": "KORTbij",
+     "population": 7984,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Kortenberg",
+     "mayor": "Alexandra Thienpont",
+     "party": "Team Burgemeester",
+     "population": 21386,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Kortrijk",
+     "mayor": "Ruth Vandenberghe",
+     "party": "TBSK",
+     "population": 80776,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 163305
+    },
+    {
+     "name": "Kraainem",
+     "mayor": "Bertrand Waucquez",
+     "party": "LB Kraainem-Unie",
+     "population": 13940,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Kruisem",
+     "mayor": "Joop Verzele",
+     "party": "CD&V",
+     "population": 16006,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Kuurne",
+     "mayor": "Francis Benoit",
+     "party": "Burg+",
+     "population": 14244,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Laakdal",
+     "mayor": "Tine Gielis",
+     "party": "CD&V/N-VA",
+     "population": 16935,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Laarne",
+     "mayor": "Andy De Cock",
+     "party": "Open Vld",
+     "population": 12496,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Lanaken",
+     "mayor": "Marino Keulen",
+     "party": "Team Burgemeester",
+     "population": 26457,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Landen",
+     "mayor": "Didier Reynaerts",
+     "party": "Open Landen",
+     "population": 16375,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Langemark-Poelkapelle",
+     "mayor": "Lieven Vanbelleghem",
+     "party": "Respect",
+     "population": 8202,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Lebbeke",
+     "mayor": "Jan Vanderstraeten",
+     "party": "CD&V",
+     "population": 20298,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Lede",
+     "mayor": "Geertrui Van de Velde",
+     "party": "CD&V",
+     "population": 19425,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Ledegem",
+     "mayor": "Bart Dochy",
+     "party": "CD&V",
+     "population": 9775,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Lendelede",
+     "mayor": "Carine Dewaele",
+     "party": "CD&V Lendelede 2030",
+     "population": 5849,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 62057
+    },
+    {
+     "name": "Lennik",
+     "mayor": "Irina De Knop",
+     "party": "LB",
+     "population": 9481,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Leopoldsburg",
+     "mayor": "Marleen Kauffmann",
+     "party": "PRO CD&V",
+     "population": 16858,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Leuven",
+     "mayor": "Mohamed Ridouani",
+     "party": "Vooruit",
+     "population": 104906,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 163305
+    },
+    {
+     "name": "Lichtervelde",
+     "mayor": "Ria Beeusaert-Pattyn",
+     "party": "Resp&ct 8810-CD&V",
+     "population": 9437,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Liedekerke",
+     "mayor": "Berdien Van Den Abeele",
+     "party": "N-VA",
+     "population": 14155,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Lier",
+     "mayor": "Rik Verwaest",
+     "party": "N-VA",
+     "population": 38517,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Lierde",
+     "mayor": "Jurgen Soetens",
+     "party": "VOOR LIERDE",
+     "population": 6858,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Lievegem",
+     "mayor": "Kim Martens",
+     "party": "CD&V Plus",
+     "population": 27350,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Lille",
+     "mayor": "Marleen Peeters",
+     "party": "N-VA",
+     "population": 17130,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Linkebeek",
+     "mayor": "Yves Ghequiere",
+     "party": "L.B.",
+     "population": 4646,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 56261
+    },
+    {
+     "name": "Lint",
+     "mayor": "Rudy Verhoeven",
+     "party": "N-VA",
+     "population": 8499,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Linter",
+     "mayor": "Marc Wynants",
+     "party": "Team Burgemeester",
+     "population": 7354,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Lo-Reninge",
+     "mayor": "Lieve Castryck",
+     "party": "CD&V",
+     "population": 3183,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 54281
+    },
+    {
+     "name": "Lochristi",
+     "mayor": "Yves Deswaene",
+     "party": "Open Vld",
+     "population": 30916,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Lokeren",
+     "mayor": "Filip Anthuenis",
+     "party": "Lokaal Liberaal",
+     "population": 50606,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 135630
+    },
+    {
+     "name": "Lommel",
+     "mayor": "Bob Nijs",
+     "party": "CD&V",
+     "population": 35208,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Londerzeel",
+     "mayor": "Nadia Sminate",
+     "party": "N-VA",
+     "population": 19491,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Lubbeek",
+     "mayor": "Theo Francken",
+     "party": "N-VA",
+     "population": 15236,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Lummen",
+     "mayor": "Luc Wouters",
+     "party": "CD&V",
+     "population": 15347,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Maarkedal",
+     "mayor": "Joris Nachtergaele",
+     "party": "N-VA Maarkedal",
+     "population": 6320,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Maaseik",
+     "mayor": "Gunter Haeldermans",
+     "party": "CD&V Plus",
+     "population": 25828,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Maasmechelen",
+     "mayor": "Raf Terwingen",
+     "party": "CD&V",
+     "population": 40486,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Machelen",
+     "mayor": "Jean Pierre De Groef",
+     "party": "Vooruit",
+     "population": 16784,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Maldegem",
+     "mayor": "Koenraad De Ceuninck",
+     "party": "CD&V",
+     "population": 24883,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Malle",
+     "mayor": "Sanne Van Looy",
+     "party": "N-VA",
+     "population": 16248,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Mechelen",
+     "mayor": "Bart Somers",
+     "party": "Open Vld",
+     "population": 89655,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 163305
+    },
+    {
+     "name": "Meerhout",
+     "mayor": "Fons Hannes",
+     "party": "Vooruit",
+     "population": 10377,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Meise",
+     "mayor": "Gerda Van den Brande",
+     "party": "N-VA",
+     "population": 20392,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Menen",
+     "mayor": "Kasper Vandecasteele",
+     "party": "Voor 8930",
+     "population": 34585,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Merchtem",
+     "mayor": "Maarten Mast",
+     "party": "Lijst Burgemeester (LVB)",
+     "population": 18361,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Merelbeke-Melle",
+     "mayor": "Egbert Lachaert",
+     "party": "BLAUW",
+     "population": 37369,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Merksplas",
+     "mayor": "Frank Wilrycx",
+     "party": "LM",
+     "population": 8921,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Mesen",
+     "mayor": "Sandy Evrard",
+     "party": "MLM",
+     "population": 1071,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 45651
+    },
+    {
+     "name": "Middelkerke",
+     "mayor": "Jean-Marie Dedecker",
+     "party": "Lijst Dedecker",
+     "population": 20023,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Mol",
+     "mayor": "Wim Caeyers",
+     "party": "CD&V",
+     "population": 38701,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Moorslede",
+     "mayor": "Sherley Beernaert",
+     "party": "STERK",
+     "population": 11504,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Mortsel",
+     "mayor": "Michiel Hubeau",
+     "party": "Groen",
+     "population": 26736,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Nazareth-De Pinte",
+     "mayor": "Vincent Van Peteghem",
+     "party": "CD&V",
+     "population": 23574,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Niel",
+     "mayor": "Ingrid Meulders",
+     "party": "Vooruit én Groen",
+     "population": 11032,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Nieuwerkerken",
+     "mayor": "Dries Deferm",
+     "party": "CD&V",
+     "population": 7328,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Nieuwpoort",
+     "mayor": "Kris Vandecasteele",
+     "party": "CD&V",
+     "population": 11399,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Nijlen",
+     "mayor": "Leo Verelst",
+     "party": "N-VA-Nieuw Nijlen",
+     "population": 23747,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Ninove",
+     "mayor": "Guy Dhaeseleer",
+     "party": "Forza Ninove",
+     "population": 40580,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Olen",
+     "mayor": "Kris Gebruers",
+     "party": "CD&V",
+     "population": 12915,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Oostende",
+     "mayor": "John Crombez",
+     "party": "Vooruit",
+     "population": 72817,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 135630
+    },
+    {
+     "name": "Oosterzele",
+     "mayor": "Orville Cottenie",
+     "party": "#pro9860",
+     "population": 14088,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Oostkamp",
+     "mayor": "Jan de Keyser",
+     "party": "CD&V",
+     "population": 24142,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Oostrozebeke",
+     "mayor": "Luc Derudder",
+     "party": "Oostrozebeke.nu",
+     "population": 8013,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Opwijk",
+     "mayor": "Johan Deleu",
+     "party": "N-VA",
+     "population": 15006,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Oud-Heverlee",
+     "mayor": "Bart Clerckx",
+     "party": "CLUB CD&V",
+     "population": 11406,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Oud-Turnhout",
+     "mayor": "Peter Hannes",
+     "party": "GOUDT",
+     "population": 15045,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Oudenaarde",
+     "mayor": "John Adam",
+     "party": "Open Vld",
+     "population": 32930,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Oudenburg",
+     "mayor": "Romina Vanhooren",
+     "party": "Voor Oudenburg",
+     "population": 10231,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Oudsbergen",
+     "mayor": "Ilse Wevers",
+     "party": "CD&V",
+     "population": 23871,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Overijse",
+     "mayor": "Inge Lenseclaes",
+     "party": "OV2002",
+     "population": 26250,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Pajottegem",
+     "mayor": "Kris Poelaert",
+     "party": "CD&V",
+     "population": 25287,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Peer",
+     "mayor": "Steven Matheï",
+     "party": "CD&V",
+     "population": 16685,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Pelt",
+     "mayor": "Dennis Fransen",
+     "party": "CD&V",
+     "population": 34635,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Pepingen",
+     "mayor": "Peter Van Cutsem",
+     "party": "Team Pepingen",
+     "population": 4564,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 56261
+    },
+    {
+     "name": "Pittem",
+     "mayor": "Denis Fraeyman",
+     "party": "CD&V",
+     "population": 6971,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Poperinge",
+     "mayor": "Christof Dejaegher",
+     "party": "CD&V",
+     "population": 19962,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Putte",
+     "mayor": "Glenn Smets",
+     "party": "CD&V",
+     "population": 19091,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Puurs-Sint-Amands",
+     "mayor": "Koen Van den Heuvel",
+     "party": "CD&V",
+     "population": 27066,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Ranst",
+     "mayor": "Bart Goris",
+     "party": "PIT",
+     "population": 19755,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Ravels",
+     "mayor": "Nic Andriessen",
+     "party": "CD&V",
+     "population": 15712,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Retie",
+     "mayor": "Nathalie Adriaensen",
+     "party": "NR",
+     "population": 11995,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Riemst",
+     "mayor": "Mark Vos",
+     "party": "CD&V",
+     "population": 16938,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Rijkevorsel",
+     "mayor": "Dorien Cuylaerts",
+     "party": "N-VA",
+     "population": 12560,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Roeselare",
+     "mayor": "Kris Declercq",
+     "party": "CD&V",
+     "population": 66888,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 135630
+    },
+    {
+     "name": "Ronse",
+     "mayor": "Ignace Michaux",
+     "party": "CD&V teamronse",
+     "population": 27577,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Roosdaal",
+     "mayor": "Wim Goossens",
+     "party": "CD&V",
+     "population": 12021,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Rotselaar",
+     "mayor": "Jelle Wouters",
+     "party": "ROX",
+     "population": 17689,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Rumst",
+     "mayor": "Jurgen Callaerts",
+     "party": "N-VA",
+     "population": 15692,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Schelle",
+     "mayor": "Rob Mennes",
+     "party": "CD&V",
+     "population": 8682,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Scherpenheuvel-Zichem",
+     "mayor": "Kris Peetermans",
+     "party": "Blauw-SZ",
+     "population": 24200,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Schilde",
+     "mayor": "Dirk Bauwens",
+     "party": "N-VA",
+     "population": 20508,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Schoten",
+     "mayor": "Maarten De Veuster",
+     "party": "N-VA",
+     "population": 34926,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Sint-Genesius-Rode",
+     "mayor": "Pierre Rolin",
+     "party": "LB",
+     "population": 18700,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Sint-Gillis-Waas",
+     "mayor": "Koen Daniëls",
+     "party": "N-VA",
+     "population": 20139,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Sint-Katelijne-Waver",
+     "mayor": "Ronny Slootmans",
+     "party": "Samen Anders",
+     "population": 21917,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Sint-Laureins",
+     "mayor": "Patrick De Greve",
+     "party": "CD&V Plus",
+     "population": 6941,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Sint-Lievens-Houtem",
+     "mayor": "Tim De Knyf",
+     "party": "Nieuw Houtem",
+     "population": 10748,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Sint-Martens-Latem",
+     "mayor": "Pieter Vanderheyden",
+     "party": "Welzijn",
+     "population": 8149,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Sint-Niklaas",
+     "mayor": "Lieven Dehandschutter",
+     "party": "N-VA",
+     "population": 82661,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 163305
+    },
+    {
+     "name": "Sint-Pieters-Leeuw",
+     "mayor": "Jan Desmeth",
+     "party": "N-VA",
+     "population": 36732,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Sint-Truiden",
+     "mayor": "Ludwig Vandenhove",
+     "party": "Vooruit",
+     "population": 41743,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Spiere-Helkijn",
+     "mayor": "Mathias Goos",
+     "party": "PRO8587",
+     "population": 2053,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 50063
+    },
+    {
+     "name": "Stabroek",
+     "mayor": "Herman Jongenelen",
+     "party": "STERK2940",
+     "population": 18970,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Staden",
+     "mayor": "Ludwig Willaert",
+     "party": "CD&V",
+     "population": 11696,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Steenokkerzeel",
+     "mayor": "Kurt Ryon",
+     "party": "Klaver/N-VA",
+     "population": 12727,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Stekene",
+     "mayor": "Stany De Rechter",
+     "party": "GeBe",
+     "population": 19767,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Temse",
+     "mayor": "Hugo Maes",
+     "party": "CD&V",
+     "population": 31613,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Ternat",
+     "mayor": "Ines Swaelens",
+     "party": "Voor Ternat",
+     "population": 16691,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Tervuren",
+     "mayor": "Thomas Geyns",
+     "party": "Voor Tervuren",
+     "population": 23246,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Tessenderlo-Ham",
+     "mayor": "Marc Heselmans",
+     "party": "CD&V",
+     "population": 30645,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Tielt",
+     "mayor": "Luc Vannieuwenhuyze",
+     "party": "CD&V-Lijst Burger",
+     "population": 31908,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Tielt-Winge",
+     "mayor": "Katrien Houtmeyers",
+     "party": "N-VA",
+     "population": 11568,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Tienen",
+     "mayor": "Jonathan Holslag",
+     "party": "Durf",
+     "population": 36890,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Tongeren-Borgloon",
+     "mayor": "Jo Feytons",
+     "party": "Tongeren-Borgloon.nu",
+     "population": 43980,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Torhout",
+     "mayor": "Kristof Audenaert",
+     "party": "CD&V",
+     "population": 21159,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Tremelo",
+     "mayor": "Bert de Wit",
+     "party": "CD&V",
+     "population": 15418,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Turnhout",
+     "mayor": "Hannes Anaf",
+     "party": "Vooruit",
+     "population": 47965,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Veurne",
+     "mayor": "Peter Roose",
+     "party": "Veurne Plus",
+     "population": 12564,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Vilvoorde",
+     "mayor": "Jo De Ro",
+     "party": "Open Vld",
+     "population": 48040,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Vleteren",
+     "mayor": "Bram Coppein",
+     "party": "LVP",
+     "population": 3583,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 54281
+    },
+    {
+     "name": "Voeren",
+     "mayor": "Joris Gaens",
+     "party": "Voerbelangen",
+     "population": 4412,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 56261
+    },
+    {
+     "name": "Vorselaar",
+     "mayor": "Simon Dens",
+     "party": "Koester 2290",
+     "population": 8079,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Vosselaar",
+     "mayor": "Gilles Bultinck",
+     "party": "VOLK*",
+     "population": 11816,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Waasmunster",
+     "mayor": "Jurgen Bauwens",
+     "party": "CD&V",
+     "population": 11395,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Waregem",
+     "mayor": "Kristof Chanterie",
+     "party": "CD&V",
+     "population": 40436,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Wellen",
+     "mayor": "Els Robeyns",
+     "party": "Vooruit-ROB",
+     "population": 7479,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Wemmel",
+     "mayor": "Walter Vansteenkiste",
+     "party": "LB Wemmel",
+     "population": 18292,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Wervik",
+     "mayor": "Youro Casier",
+     "party": "Vooruit",
+     "population": 19207,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Westerlo",
+     "mayor": "Guy Van Hirtum",
+     "party": "CD&V",
+     "population": 25691,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Wetteren",
+     "mayor": "Albert De Geyter",
+     "party": "Samen voor Wetteren",
+     "population": 26926,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Wevelgem",
+     "mayor": "Jan Seynhaeve",
+     "party": "CD&V",
+     "population": 31940,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Wezembeek-Oppem",
+     "mayor": "Nicolas Celis",
+     "party": "Horizon",
+     "population": 14760,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Wichelen",
+     "mayor": "Kenneth Taylor",
+     "party": "Samen",
+     "population": 12050,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Wielsbeke",
+     "mayor": "Rik Buyse",
+     "party": "samen+",
+     "population": 10256,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Wijnegem",
+     "mayor": "Tom Tachelet",
+     "party": "Dorpspartij durf!",
+     "population": 10650,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Willebroek",
+     "mayor": "Eddy Bevers",
+     "party": "N-VA",
+     "population": 28620,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Wingene",
+     "mayor": "Lieven Huys",
+     "party": "CD&V",
+     "population": 20781,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Wommelgem",
+     "mayor": "Frank Gys",
+     "party": "N-VA",
+     "population": 13564,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Wortegem-Petegem",
+     "mayor": "Luc Vandermeeren",
+     "party": "Team Burgemeester",
+     "population": 6545,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Wuustwezel",
+     "mayor": "Dieter Wouters",
+     "party": "CD&V",
+     "population": 21941,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Zandhoven",
+     "mayor": "Steven Van Staeyen",
+     "party": "CD&V",
+     "population": 13423,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Zaventem",
+     "mayor": "Dirk Philips",
+     "party": "Open Vld",
+     "population": 37271,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 115796
+    },
+    {
+     "name": "Zedelgem",
+     "mayor": "Annick Vermeulen",
+     "party": "Team Burgemeester",
+     "population": 23635,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Zele",
+     "mayor": "Hans Knop",
+     "party": "CD&V",
+     "population": 21521,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Zelzate",
+     "mayor": "Brent Meuleman",
+     "party": "Vooruit",
+     "population": 13653,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Zemst",
+     "mayor": "Bart Coopman",
+     "party": "Iedereen Zemst",
+     "population": 23369,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Zoersel",
+     "mayor": "Katrien Schryvers",
+     "party": "CD&V",
+     "population": 22770,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Zonhoven",
+     "mayor": "Bram De Raeve",
+     "party": "Open Vld",
+     "population": 21923,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 102756
+    },
+    {
+     "name": "Zonnebeke",
+     "mayor": "Koen Meersseman",
+     "party": "#TEAM8980",
+     "population": 12769,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 80684
+    },
+    {
+     "name": "Zottegem",
+     "mayor": "Evelien De Both",
+     "party": "N-VA",
+     "population": 28236,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    },
+    {
+     "name": "Zoutleeuw",
+     "mayor": "Guy Dumst",
+     "party": "CD&V",
+     "population": 8766,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Zuienkerke",
+     "mayor": "Annelies Dewulf",
+     "party": "Lijst Burgemeester",
+     "population": 2657,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52043
+    },
+    {
+     "name": "Zulte",
+     "mayor": "Simon Lagrange",
+     "party": "Open Zulte",
+     "population": 16233,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 86367
+    },
+    {
+     "name": "Zutendaal",
+     "mayor": "Ann Schrijvers",
+     "party": "ZVP Team Burgemeester",
+     "population": 7404,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 66001
+    },
+    {
+     "name": "Zwalm",
+     "mayor": "Matthijs Verschraegen",
+     "party": "Open Vld Samen Sterk",
+     "population": 8348,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 70509
+    },
+    {
+     "name": "Zwevegem",
+     "mayor": "Isabelle Degezelle",
+     "party": "CD&V",
+     "population": 25870,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 109437
+    }
+   ]
+  },
+  {
+   "id": "wallonie",
+   "name": {
+    "nl": "Wallonië",
+    "fr": "Wallonie",
+    "de": "Wallonie",
+    "en": "Wallonia"
+   },
+   "scale": {
+    "formula": {
+     "nl": "Artikel L1123-15 van de Code de la démocratie locale et de la décentralisation legt per inwonersklasse (22 klassen) een bruto jaarbedrag vast. Die Codebedragen zijn niet geïndexeerd in de Code zelf; het werkelijke bedrag is het Codebedrag vermenigvuldigd met de indexcoëfficiënt 2,1223, van toepassing sinds 1 maart 2025. Per gemeente is dat product berekend en afgerond op euro's.",
+     "fr": "L'article L1123-15 du Code de la démocratie locale et de la décentralisation fixe, par catégorie de population (22 catégories), un montant annuel brut. Ces montants du Code ne sont pas indexés dans le Code lui-même ; le montant réel est le montant du Code multiplié par le coefficient d'indexation 2,1223, applicable depuis le 1er mars 2025. Pour chaque commune, ce produit a été calculé et arrondi à l'euro.",
+     "de": "Artikel L1123-15 des Code de la démocratie locale et de la décentralisation legt pro Einwohnerklasse (22 Klassen) einen Bruttojahresbetrag fest. Diese Beträge des Code sind im Code selbst nicht indexiert; der tatsächliche Betrag ist der Codebetrag multipliziert mit dem Indexkoeffizienten 2,1223, anwendbar seit dem 1. März 2025. Für jede Gemeinde wurde dieses Produkt berechnet und auf Euro gerundet.",
+     "en": "Article L1123-15 of the Code de la démocratie locale et de la décentralisation sets a gross annual amount for each population bracket (22 brackets). Those Code amounts are not indexed in the Code itself; the actual amount is the Code amount multiplied by the indexation coefficient 2.1223, applicable since 1 March 2025. For each municipality, that product was calculated and rounded to the nearest euro."
+    },
+    "brackets": [
+     {
+      "label": "tot en met 300 inwoners",
+      "detail": "Codebedrag € 13.785,16 × indexcoëfficiënt 2,1223 = € 29.256,25 bruto per jaar"
+     },
+     {
+      "label": "301 tot en met 500 inwoners",
+      "detail": "Codebedrag € 15.242,03 × indexcoëfficiënt 2,1223 = € 32.348,16 bruto per jaar"
+     },
+     {
+      "label": "501 tot en met 750 inwoners",
+      "detail": "Codebedrag € 16.697,77 × indexcoëfficiënt 2,1223 = € 35.437,68 bruto per jaar"
+     },
+     {
+      "label": "751 tot en met 1.000 inwoners",
+      "detail": "Codebedrag € 18.639,00 × indexcoëfficiënt 2,1223 = € 39.557,55 bruto per jaar"
+     },
+     {
+      "label": "1.001 tot en met 1.250 inwoners",
+      "detail": "Codebedrag € 20.580,68 × indexcoëfficiënt 2,1223 = € 43.678,38 bruto per jaar"
+     },
+     {
+      "label": "1.251 tot en met 1.500 inwoners",
+      "detail": "Codebedrag € 21.186,92 × indexcoëfficiënt 2,1223 = € 44.965,00 bruto per jaar"
+     },
+     {
+      "label": "1.501 tot en met 2.000 inwoners",
+      "detail": "Codebedrag € 21.793,61 × indexcoëfficiënt 2,1223 = € 46.252,58 bruto per jaar"
+     },
+     {
+      "label": "2.001 tot en met 2.500 inwoners",
+      "detail": "Codebedrag € 22.582,33 × indexcoëfficiënt 2,1223 = € 47.926,48 bruto per jaar"
+     },
+     {
+      "label": "2.501 tot en met 3.000 inwoners",
+      "detail": "Codebedrag € 23.492,59 × indexcoëfficiënt 2,1223 = € 49.858,32 bruto per jaar"
+     },
+     {
+      "label": "3.001 tot en met 4.000 inwoners",
+      "detail": "Codebedrag € 24.523,74 × indexcoëfficiënt 2,1223 = € 52.046,73 bruto per jaar"
+     },
+     {
+      "label": "4.001 tot en met 5.000 inwoners",
+      "detail": "Codebedrag € 25.433,75 × indexcoëfficiënt 2,1223 = € 53.978,05 bruto per jaar"
+     },
+     {
+      "label": "5.001 tot en met 6.000 inwoners",
+      "detail": "Codebedrag € 28.100,02 × indexcoëfficiënt 2,1223 = € 59.636,67 bruto per jaar"
+     },
+     {
+      "label": "6.001 tot en met 8.000 inwoners",
+      "detail": "Codebedrag € 29.912,10 × indexcoëfficiënt 2,1223 = € 63.482,45 bruto per jaar"
+     },
+     {
+      "label": "8.001 tot en met 10.000 inwoners",
+      "detail": "Codebedrag € 31.983,61 × indexcoëfficiënt 2,1223 = € 67.878,82 bruto per jaar"
+     },
+     {
+      "label": "10.001 tot en met 15.000 inwoners",
+      "detail": "Codebedrag € 36.663,56 × indexcoëfficiënt 2,1223 = € 77.811,07 bruto per jaar"
+     },
+     {
+      "label": "15.001 tot en met 20.000 inwoners",
+      "detail": "Codebedrag € 39.276,32 × indexcoëfficiënt 2,1223 = € 83.356,13 bruto per jaar"
+     },
+     {
+      "label": "20.001 tot en met 25.000 inwoners",
+      "detail": "Codebedrag € 46.817,39 × indexcoëfficiënt 2,1223 = € 99.360,55 bruto per jaar"
+     },
+     {
+      "label": "25.001 tot en met 35.000 inwoners",
+      "detail": "Codebedrag € 49.891,02 × indexcoëfficiënt 2,1223 = € 105.883,71 bruto per jaar"
+     },
+     {
+      "label": "35.001 tot en met 50.000 inwoners",
+      "detail": "Codebedrag € 52.810,93 × indexcoëfficiënt 2,1223 = € 112.080,64 bruto per jaar"
+     },
+     {
+      "label": "50.001 tot en met 80.000 inwoners",
+      "detail": "Codebedrag € 61.937,53 × indexcoëfficiënt 2,1223 = € 131.450,02 bruto per jaar"
+     },
+     {
+      "label": "80.001 tot en met 150.000 inwoners",
+      "detail": "Codebedrag € 74.668,50 × indexcoëfficiënt 2,1223 = € 158.468,96 bruto per jaar"
+     },
+     {
+      "label": "meer dan 150.000 inwoners",
+      "detail": "Codebedrag € 80.492,09 × indexcoëfficiënt 2,1223 = € 170.828,36 bruto per jaar"
+     }
+    ],
+    "as_of": "1 maart 2025 (indexcoëfficiënt 2,1223)",
+    "source": {
+     "label": "Code de la démocratie locale et de la décentralisation, art. L1123-15; bedragen en indexcoëfficiënt 2,1223 (sinds 1 maart 2025) via UVCW (Union des Villes et Communes de Wallonie)",
+     "url": "https://uvcw.be/focus/mandataires/art-2429"
+    }
+   },
+   "coverage": {
+    "total": 261,
+    "included": 261
+   },
+   "municipalities": [
+    {
+     "name": "Aiseau-Presles",
+     "mayor": "Dominique Grenier",
+     "party": "PS",
+     "population": 10956,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Amay",
+     "mayor": "Samuel Moiny",
+     "party": "PS",
+     "population": 14494,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Amel",
+     "mayor": "Erik Wiesemes",
+     "party": "IDG",
+     "population": 5608,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Andenne",
+     "mayor": "Vincent Sampaoli",
+     "party": "PSD@",
+     "population": 28231,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Anderlues",
+     "mayor": "Hadrien Polain",
+     "party": "AJC",
+     "population": 12955,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Anhée",
+     "mayor": "Pierre Rondiat",
+     "party": "VIC",
+     "population": 7109,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Ans",
+     "mayor": "Grégory Philippin",
+     "party": "PS",
+     "population": 29110,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Anthisnes",
+     "mayor": "Marc Tarabella",
+     "party": "PS-IC",
+     "population": 4204,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Antoing",
+     "mayor": "Gauthier Dudant",
+     "party": "PS",
+     "population": 7538,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Arlon",
+     "mayor": "Vincent Magnus",
+     "party": "Arlon 2030",
+     "population": 31492,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Assesse",
+     "mayor": "Gilles Graindorge",
+     "party": "ALN",
+     "population": 7343,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Ath",
+     "mayor": "Florent Van Grootenbrulle",
+     "party": "PS",
+     "population": 30123,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Attert",
+     "mayor": "Luc Quirynen",
+     "party": "AE",
+     "population": 5788,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Aubange",
+     "mayor": "François Kinard",
+     "party": "Liste du Bourgmestre",
+     "population": 17871,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Aubel",
+     "mayor": "Freddy Lejeune",
+     "party": "Aubel Demain",
+     "population": 4288,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Awans",
+     "mayor": "Thibaud Smolders",
+     "party": "Maïeur Pour AwanS",
+     "population": 9373,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Aywaille",
+     "mayor": "Thierry Carpentier",
+     "party": "Ensemble Aywaille",
+     "population": 12969,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Baelen",
+     "mayor": "Nathalie Thönnissen",
+     "party": "Trait d Union",
+     "population": 4529,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Bassenge",
+     "mayor": "Valérie Hiance",
+     "party": "BASSENGE DEMAIN",
+     "population": 9053,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Bastogne",
+     "mayor": "Benoît Lutgen",
+     "party": "LDB",
+     "population": 20940,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Beaumont",
+     "mayor": "Bruno Lambert",
+     "party": "ICI",
+     "population": 7096,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Beauraing",
+     "mayor": "Marc Lejeune",
+     "party": "EB",
+     "population": 9496,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Beauvechain",
+     "mayor": "Carole Ghiot",
+     "party": "B. ENSEMBLE",
+     "population": 7242,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Beloeil",
+     "mayor": "Bastien Marlot",
+     "party": "MR+",
+     "population": 14232,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Berloz",
+     "mayor": "Alain Happaerts",
+     "party": "IC",
+     "population": 3394,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Bernissart",
+     "mayor": "Roger Vanderstraeten",
+     "party": "LdB",
+     "population": 11894,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Bertrix",
+     "mayor": "Mathieu Rossignol",
+     "party": "ACTION 2030",
+     "population": 9057,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Beyne-Heusay",
+     "mayor": "Didier Henrottin",
+     "party": "PS",
+     "population": 11977,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Binche",
+     "mayor": "Laurent Devin",
+     "party": "PS",
+     "population": 33784,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Bièvre",
+     "mayor": "Michaël Modave",
+     "party": "EPV",
+     "population": 3467,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Blegny",
+     "mayor": "Jérôme Cochart",
+     "party": "BLEGNY PLUS",
+     "population": 13579,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Bouillon",
+     "mayor": "Marie-Julie Nemery",
+     "party": "Transparence",
+     "population": 5351,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Boussu",
+     "mayor": "Sandra Narcisi",
+     "party": "PS",
+     "population": 20401,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Braine-l'Alleud",
+     "mayor": "Vincent Scourneau",
+     "party": "L.BOURGMESTRE",
+     "population": 40756,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 112081
+    },
+    {
+     "name": "Braine-le-Château",
+     "mayor": "Nicolas Tamigniau",
+     "party": "RB",
+     "population": 10638,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Braine-le-Comte",
+     "mayor": "Maxime Daye",
+     "party": "BRAINE",
+     "population": 23604,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Braives",
+     "mayor": "Xavier Lisein",
+     "party": "UC",
+     "population": 6476,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Brugelette",
+     "mayor": "Isabelle Liégeois",
+     "party": "Brugelette Ensemble",
+     "population": 3878,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Brunehaut",
+     "mayor": "Clara Hurbain",
+     "party": "U.S.B.",
+     "population": 8129,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Burdinne",
+     "mayor": "Frédéric Bertrand",
+     "party": "Liste du Maïeur",
+     "population": 3334,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Burg-Reuland",
+     "mayor": "Alain Stellmann",
+     "party": "Sans apparentement",
+     "population": 3962,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Büllingen",
+     "mayor": "Rainer Stoffels",
+     "party": "Sans apparentement",
+     "population": 5533,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Bütgenbach",
+     "mayor": "Daniel Franzen",
+     "party": "Sans apparentement",
+     "population": 5586,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Celles",
+     "mayor": "Michaël Busine",
+     "party": "LB/OC",
+     "population": 5775,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Cerfontaine",
+     "mayor": "Christophe Bombled",
+     "party": "MR-IC",
+     "population": 4989,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Chapelle-lez-Herlaimont",
+     "mayor": "Mourad Sahli",
+     "party": "PS",
+     "population": 15030,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Charleroi",
+     "mayor": "Thomas Dermine",
+     "party": "PS",
+     "population": 205763,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 170828
+    },
+    {
+     "name": "Chastre",
+     "mayor": "Thierry Champagne",
+     "party": "Chastre20+ LB",
+     "population": 7813,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Chaudfontaine",
+     "mayor": "Daniel Bacquelaine",
+     "party": "UP!",
+     "population": 20523,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Chaumont-Gistoux",
+     "mayor": "Philippe Barras",
+     "party": "VILLAGES",
+     "population": 11894,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Chimay",
+     "mayor": "Tanguy Dardenne",
+     "party": "Bouge !",
+     "population": 9673,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Chiny",
+     "mayor": "Sébastian Pirlot",
+     "party": "MAJORITE",
+     "population": 5265,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Chièvres",
+     "mayor": "Zoé Delhaye",
+     "party": "Commune En Vie",
+     "population": 7145,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Châtelet",
+     "mayor": "Alpaslan Beklevic",
+     "party": "PS",
+     "population": 35979,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 112081
+    },
+    {
+     "name": "Ciney",
+     "mayor": "Frédéric Deville",
+     "party": "ICI",
+     "population": 17220,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Clavier",
+     "mayor": "Damien Wathelet",
+     "party": "I.C.",
+     "population": 4989,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Colfontaine",
+     "mayor": "Lucien D'Antonio",
+     "party": "PS",
+     "population": 20813,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Comblain-au-Pont",
+     "mayor": "Jean Paulus",
+     "party": "IC",
+     "population": 5366,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Comines-Warneton",
+     "mayor": "Alice Leeuwerck",
+     "party": "ENSEMBLE-ECOLO-MCI",
+     "population": 18337,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Courcelles",
+     "mayor": "Caroline Taquin",
+     "party": "BOURGMESTRE",
+     "population": 31436,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Court-Saint-Etienne",
+     "mayor": "Steve De Wevere",
+     "party": "ATOUT COURT",
+     "population": 10927,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Couvin",
+     "mayor": "Raymond Douniaux",
+     "party": "UNIS",
+     "population": 13919,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Crisnée",
+     "mayor": "Philippe Goffin",
+     "party": "Code 4367 !",
+     "population": 3573,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Dalhem",
+     "mayor": "Benoit Defauwes",
+     "party": "Maïeur",
+     "population": 7711,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Daverdisse",
+     "mayor": "Patricia Poncin",
+     "party": "POUR !",
+     "population": 1416,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 44965
+    },
+    {
+     "name": "Dinant",
+     "mayor": "Richard Fournaux",
+     "party": "AMBITION",
+     "population": 13261,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Dison",
+     "mayor": "Véronique Bonni",
+     "party": "PS",
+     "population": 15226,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Doische",
+     "mayor": "Pascal Jacquiez dit Cali",
+     "party": "Doische à coeur",
+     "population": 2973,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 49858
+    },
+    {
+     "name": "Donceel",
+     "mayor": "Geneviève Bernard Rolans",
+     "party": "IC",
+     "population": 3128,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Dour",
+     "mayor": "Vincent Loiseau",
+     "party": "Ensemble",
+     "population": 16559,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Durbuy",
+     "mayor": "Philippe Bontemps",
+     "party": "Ldb Durbuy",
+     "population": 11511,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Ecaussinnes",
+     "mayor": "Sébastien Deschamps",
+     "party": "Ensemble",
+     "population": 11622,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Eghezée",
+     "mayor": "Rudy Delhaise",
+     "party": "EPV",
+     "population": 16954,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Ellezelles",
+     "mayor": "Alexandre Boitte",
+     "party": "LB",
+     "population": 5948,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Enghien",
+     "mayor": "Marc Vanderstichelen",
+     "party": "Généractions",
+     "population": 14567,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Engis",
+     "mayor": "Marc Voué",
+     "party": "COHEsion",
+     "population": 6391,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Erezée",
+     "mayor": "Michel Jacquet",
+     "party": "IC-EREZEE",
+     "population": 3356,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Erquelinnes",
+     "mayor": "Jonathan Delespinette",
+     "party": "IC",
+     "population": 9983,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Esneux",
+     "mayor": "Laura Iker",
+     "party": "MR",
+     "population": 12794,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Estaimpuis",
+     "mayor": "Frédéric Di Lorenzo",
+     "party": "PS",
+     "population": 10878,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Estinnes",
+     "mayor": "Aurore Tourneur",
+     "party": "EMC",
+     "population": 7947,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Etalle",
+     "mayor": "Henri Thiry",
+     "party": "MAYEUR",
+     "population": 6035,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Eupen",
+     "mayor": "Thomas Lennertz",
+     "party": "CSP",
+     "population": 20053,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Faimes",
+     "mayor": "Jean-Marc Delchambre",
+     "party": "EDF",
+     "population": 4192,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Farciennes",
+     "mayor": "Hugues Bayet",
+     "party": "Equipe du Bourgmestre!",
+     "population": 11471,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Fauvillers",
+     "mayor": "Geoffrey Chetter",
+     "party": "Construire avec vous",
+     "population": 2512,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 49858
+    },
+    {
+     "name": "Fernelmont",
+     "mayor": "Christelle Plomteux",
+     "party": "LDB+",
+     "population": 8175,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Ferrières",
+     "mayor": "Christian Verdin",
+     "party": "C@P CITOYENS",
+     "population": 5156,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Fexhe-le-Haut-Clocher",
+     "mayor": "Henri Christophe",
+     "party": "La Liste du Mayeur",
+     "population": 3399,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Fleurus",
+     "mayor": "Loïc D'Haeyer",
+     "party": "Equipe du Bourgmestre",
+     "population": 22922,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Flobecq",
+     "mayor": "Dominique Marcil",
+     "party": "MR",
+     "population": 3441,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Floreffe",
+     "mayor": "Philippe Vautard",
+     "party": "RPF",
+     "population": 8083,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Florennes",
+     "mayor": "Antonin Collinet",
+     "party": "LES ENGAGÉS-CONTACT 21",
+     "population": 11394,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Florenville",
+     "mayor": "Camille Maitrejean",
+     "party": "FLORENVILLE LES ENGAGÉS",
+     "population": 5705,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Flémalle",
+     "mayor": "Sophie Thémont",
+     "party": "PS",
+     "population": 27045,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Fléron",
+     "mayor": "Thierry Ancion",
+     "party": "IC - BOURGMESTRE",
+     "population": 16374,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Fontaine-l'Evêque",
+     "mayor": "Gianni Galluzzo",
+     "party": "PS",
+     "population": 17985,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Fosses-la-Ville",
+     "mayor": "Gaëtan De Bilderling",
+     "party": "UD",
+     "population": 10436,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Frameries",
+     "mayor": "Manu Disabato",
+     "party": "Be Frameries",
+     "population": 21630,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Frasnes-lez-Anvaing",
+     "mayor": "Jacques Dupire",
+     "party": "Ensemble Citoyens !",
+     "population": 12256,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Froidchapelle",
+     "mayor": "Alain Vandromme",
+     "party": "EC",
+     "population": 4067,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Gedinne",
+     "mayor": "Magali Bihain",
+     "party": "GEDINNE2024",
+     "population": 4661,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Geer",
+     "mayor": "Pierre-Philippe Dumont",
+     "party": "IC",
+     "population": 3571,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Gembloux",
+     "mayor": "Benoît Dispa",
+     "party": "BAILLI",
+     "population": 26550,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Genappe",
+     "mayor": "Gérard Couronne",
+     "party": "MR-LE",
+     "population": 16160,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Gerpinnes",
+     "mayor": "Julien Matagne",
+     "party": "LES ENGAGÉS",
+     "population": 12900,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Gesves",
+     "mayor": "Martin Van Audenrode",
+     "party": "RPG+",
+     "population": 7445,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Gouvy",
+     "mayor": "Véronique Léonard",
+     "party": "Équipe du Bourgmestre",
+     "population": 5452,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Grez-Doiceau",
+     "mayor": "Paul Vandeleene",
+     "party": "AVEC VOUS, L.BOURGMESTRE",
+     "population": 14014,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Grâce-Hollogne",
+     "mayor": "Maurice Mottard",
+     "party": "Liste du Bourgmestre",
+     "population": 23416,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Habay",
+     "mayor": "Olivier Barthélemy",
+     "party": "Forgeons ensemble",
+     "population": 8668,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Ham-sur-Heure-Nalinnes",
+     "mayor": "Olivier Leclercq",
+     "party": "MR",
+     "population": 13838,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Hamoir",
+     "mayor": "Patrick Lecerf",
+     "party": "ICOM",
+     "population": 3776,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Hamois",
+     "mayor": "Valérie Warzée-Caverenne",
+     "party": "Ensemble 2024",
+     "population": 7438,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Hannut",
+     "mayor": "Manu Douette",
+     "party": "Liste du MayeuR",
+     "population": 17202,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Hastière",
+     "mayor": "Simon Bultot",
+     "party": "EN AVANT",
+     "population": 6081,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Havelange",
+     "mayor": "Nathalie Demanet",
+     "party": "Ensemble",
+     "population": 5461,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Hensies",
+     "mayor": "Eric Thiébaut",
+     "party": "E Bourgmestre",
+     "population": 6776,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Herbeumont",
+     "mayor": "Catherine Mathelin",
+     "party": "Action",
+     "population": 1743,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 46253
+    },
+    {
+     "name": "Herstal",
+     "mayor": "Frédéric Daerden",
+     "party": "PS-H",
+     "population": 40834,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 112081
+    },
+    {
+     "name": "Herve",
+     "mayor": "Marc Drouguet",
+     "party": "HDM",
+     "population": 17784,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Honnelles",
+     "mayor": "Matthieu Lemiez",
+     "party": "PHA",
+     "population": 5104,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Hotton",
+     "mayor": "Philippe Courard",
+     "party": "H12.O",
+     "population": 5682,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Houffalize",
+     "mayor": "Josette Deville",
+     "party": "Gestion et Service",
+     "population": 5336,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Houyet",
+     "mayor": "Hélène Lebrun",
+     "party": "UV",
+     "population": 5215,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Huy",
+     "mayor": "Christophe Collignon",
+     "party": "PS+",
+     "population": 21850,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Hélécine",
+     "mayor": "Pascal Collin",
+     "party": "Liste du Bourgmestre",
+     "population": 3894,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Héron",
+     "mayor": "Eric Hautphenne",
+     "party": "LB",
+     "population": 5599,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Incourt",
+     "mayor": "Benoit Malevé",
+     "party": "EPI",
+     "population": 5658,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Ittre",
+     "mayor": "Christian Fayt",
+     "party": "EPI",
+     "population": 6963,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Jalhay",
+     "mayor": "Victoria Vandeberg",
+     "party": "MR-IC-EJS",
+     "population": 8770,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Jemeppe-sur-Sambre",
+     "mayor": "Jean-Luc Evrard",
+     "party": "JEM",
+     "population": 19225,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Jodoigne",
+     "mayor": "Jean-Luc Meurice",
+     "party": "LB",
+     "population": 14935,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Juprelle",
+     "mayor": "Christine Servaes",
+     "party": "IC",
+     "population": 9906,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Jurbise",
+     "mayor": "Jacqueline Galant",
+     "party": "LB",
+     "population": 10912,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Kelmis",
+     "mayor": "Daniel Hilligsmann",
+     "party": "Sans apparentement",
+     "population": 11338,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "La Bruyère",
+     "mayor": "Yves Depas",
+     "party": ".Bé",
+     "population": 9397,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "La Hulpe",
+     "mayor": "Xavier Verhaeghe",
+     "party": "LB",
+     "population": 7482,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "La Louvière",
+     "mayor": "Jacques Gobert",
+     "party": "PS",
+     "population": 81674,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 158469
+    },
+    {
+     "name": "La Roche-en-Ardenne",
+     "mayor": "Jean-Pierre Dardenne",
+     "party": "EN AVANT",
+     "population": 4067,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Lasne",
+     "mayor": "Laurence Rotthier",
+     "party": "MR",
+     "population": 14175,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Le Roeulx",
+     "mayor": "Virginie Kulawik",
+     "party": "IC",
+     "population": 8709,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Lens",
+     "mayor": "Isabelle Galant",
+     "party": "Liste du Bourgmestre",
+     "population": 4677,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Les Bons Villers",
+     "mayor": "Mathieu Perin",
+     "party": "CITOYENS BONSVILLERSOIS",
+     "population": 9705,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Lessines",
+     "mayor": "Antoine Motte",
+     "party": "MR-Ensemble",
+     "population": 18853,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Leuze-en-Hainaut",
+     "mayor": "Hervé Cornillie",
+     "party": "MR",
+     "population": 14200,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Libin",
+     "mayor": "Anne Laffut",
+     "party": "HORIZON 2030",
+     "population": 5367,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Libramont-Chevigny",
+     "mayor": "Laurence Crucifix",
+     "party": "Chevy & Vous",
+     "population": 12033,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Lierneux",
+     "mayor": "André Samray",
+     "party": "Lx en mieux",
+     "population": 3611,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Limbourg",
+     "mayor": "Valérie Dejardin",
+     "party": "La Limbourgeoise",
+     "population": 5689,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Lincent",
+     "mayor": "Yves Kinnard",
+     "party": "4287",
+     "population": 3375,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Liège",
+     "mayor": "Willy Demeyer",
+     "party": "PS+",
+     "population": 197323,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 170828
+    },
+    {
+     "name": "Lobbes",
+     "mayor": "Steven Royez",
+     "party": "LES ENGAGÉS",
+     "population": 5958,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Lontzen",
+     "mayor": "Patrick Thevissen",
+     "party": "Energie",
+     "population": 6092,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Léglise",
+     "mayor": "Simon Huberty",
+     "party": "Ensemble",
+     "population": 5868,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Malmedy",
+     "mayor": "Jean-Paul Bastin",
+     "party": "Alternative",
+     "population": 12991,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Manage",
+     "mayor": "Bruno Pozzoni",
+     "party": "PS",
+     "population": 24202,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Manhay",
+     "mayor": "Anne Mottet",
+     "party": "EAV",
+     "population": 3762,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Marche-en-Famenne",
+     "mayor": "Nicolas Gregoire",
+     "party": "LES ENGAGÉS - MAYEUR",
+     "population": 17946,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Marchin",
+     "mayor": "Adrien Carlozzi",
+     "party": "PS IC",
+     "population": 5636,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Martelange",
+     "mayor": "Thierry Kenler",
+     "party": "Union Communale",
+     "population": 2124,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 47926
+    },
+    {
+     "name": "Meix-devant-Virton",
+     "mayor": "Pascal François",
+     "party": "MAÏEUR",
+     "population": 2849,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 49858
+    },
+    {
+     "name": "Merbes-le-Château",
+     "mayor": "Jean-Philippe Goffin",
+     "party": "PS",
+     "population": 4137,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Messancy",
+     "mayor": "Christiane Kirsch",
+     "party": "NUC",
+     "population": 8627,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Mettet",
+     "mayor": "Yves Delforge",
+     "party": "ICAP Mettet",
+     "population": 13613,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Modave",
+     "mayor": "Bruno Dal Molin",
+     "party": "OSE",
+     "population": 4169,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Momignies",
+     "mayor": "Jean-Marc Monin",
+     "party": "Ensemble pour Momignies",
+     "population": 5213,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Mons",
+     "mayor": "Nicolas Martin",
+     "party": "Liste du Bourgmestre",
+     "population": 97120,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 158469
+    },
+    {
+     "name": "Mont-Saint-Guibert",
+     "mayor": "Julien Breuer",
+     "party": "MSG Co.Hé.sion",
+     "population": 8451,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Mont-de-l'Enclus",
+     "mayor": "Jean-Pierre Bourdeaud'Huy",
+     "party": "MR",
+     "population": 3838,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Montigny-le-Tilleul",
+     "mayor": "Marie-Hélène Knoops",
+     "party": "MR",
+     "population": 10170,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Morlanwelz",
+     "mayor": "Jean-Charles Deneufbourg",
+     "party": "PS",
+     "population": 19113,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Mouscron",
+     "mayor": "Ann Cloet",
+     "party": "LES ENGAGÉS",
+     "population": 60304,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 131450
+    },
+    {
+     "name": "Musson",
+     "mayor": "Sylvie Guillaume",
+     "party": "ACTION COMMUNE",
+     "population": 4708,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Namur",
+     "mayor": "Maxime Prévot",
+     "party": "LES ENGAGÉS",
+     "population": 115029,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 158469
+    },
+    {
+     "name": "Nandrin",
+     "mayor": "Christophe Ovidio",
+     "party": "VIVRE NANDRIN",
+     "population": 5755,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Nassogne",
+     "mayor": "Marc Quirynen",
+     "party": "I.C.N.",
+     "population": 5716,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Neufchâteau",
+     "mayor": "François Huberty",
+     "party": "UnisVers L du Bourgmestre",
+     "population": 8350,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Neupré",
+     "mayor": "Virginie Defrang-Firket",
+     "party": "MR",
+     "population": 9952,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Nivelles",
+     "mayor": "Bernard De Ro",
+     "party": "LES ENGAGÉS",
+     "population": 29429,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Ohey",
+     "mayor": "Christophe Gilon",
+     "party": "LBO",
+     "population": 5316,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Olne",
+     "mayor": "Cédric Halin",
+     "party": "Pour Olne",
+     "population": 4172,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Onhaye",
+     "mayor": "Christophe Bastin",
+     "party": "ICO",
+     "population": 3243,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Oreye",
+     "mayor": "Jean-Marc Daerden",
+     "party": "ENSEMBLE",
+     "population": 4062,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Orp-Jauche",
+     "mayor": "Hugues Ghenne",
+     "party": "UP",
+     "population": 9092,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Ottignies-Louvain-la-Neuve",
+     "mayor": "Nicolas Van der Maren",
+     "party": "MR",
+     "population": 31766,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Ouffet",
+     "mayor": "Caroline Cassart-Mailleux",
+     "party": "EC",
+     "population": 2822,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 49858
+    },
+    {
+     "name": "Oupeye",
+     "mayor": "Serge Fillot",
+     "party": "PS",
+     "population": 25846,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Paliseul",
+     "mayor": "Alain Poncelet",
+     "party": "DYNAMIQUE CITOYENNE",
+     "population": 5530,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Pecq",
+     "mayor": "Aurélien Brabant",
+     "party": "Community - LB",
+     "population": 5899,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Pepinster",
+     "mayor": "Philippe Godin",
+     "party": "Pepin",
+     "population": 9294,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Perwez",
+     "mayor": "Jordan Godfriaux",
+     "party": "Ensemble !",
+     "population": 9844,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Philippeville",
+     "mayor": "Jérémy De Martin",
+     "party": "AGIR ENSEMBLE",
+     "population": 9589,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Plombières",
+     "mayor": "Michelle Habets",
+     "party": "URP",
+     "population": 10814,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Pont-à-Celles",
+     "mayor": "Philippe Knaepen",
+     "party": "MR",
+     "population": 17662,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Profondeville",
+     "mayor": "Luc Delire",
+     "party": "Mics",
+     "population": 12322,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Péruwelz",
+     "mayor": "Jimmy Ababio",
+     "party": "PS",
+     "population": 17350,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Quaregnon",
+     "mayor": "Damien Jenart",
+     "party": "PS",
+     "population": 19022,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Quiévrain",
+     "mayor": "Jean-Pierre Landrain",
+     "party": "PS",
+     "population": 6861,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Quévy",
+     "mayor": "David Volant",
+     "party": "MR+",
+     "population": 8194,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Raeren",
+     "mayor": "Mario Pitz",
+     "party": "CSL",
+     "population": 11185,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Ramillies",
+     "mayor": "Jean-Jacques Mathy",
+     "party": "Liste du Bourgmestre",
+     "population": 6710,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Rebecq",
+     "mayor": "Dimitri Legasse",
+     "party": "Union citoyenne",
+     "population": 11185,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Remicourt",
+     "mayor": "Luc Lhoest",
+     "party": "Alternatives",
+     "population": 6023,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Rendeux",
+     "mayor": "Cédric Lerusse",
+     "party": "EdB",
+     "population": 2717,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 49858
+    },
+    {
+     "name": "Rixensart",
+     "mayor": "Patricia Lebon",
+     "party": "AP-MR",
+     "population": 23052,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Rochefort",
+     "mayor": "Julien Defaux",
+     "party": "MR-IC",
+     "population": 12772,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Rouvroy",
+     "mayor": "Carmen Ramlot",
+     "party": "GO",
+     "population": 2111,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 47926
+    },
+    {
+     "name": "Rumes",
+     "mayor": "Michel Casterman",
+     "party": "I.C.",
+     "population": 5345,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Saint-Georges-sur-Meuse",
+     "mayor": "Francis Dejon",
+     "party": "Ensemble",
+     "population": 7184,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Saint-Ghislain",
+     "mayor": "Florence Monier",
+     "party": "PS",
+     "population": 23756,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Saint-Hubert",
+     "mayor": "Didier Neuvens",
+     "party": "DYNAMIC",
+     "population": 5691,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Saint-Léger",
+     "mayor": "Vinciane Gigi Migeaux",
+     "party": "Écoute",
+     "population": 3809,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Saint-Nicolas",
+     "mayor": "Valérie Maes",
+     "party": "PS",
+     "population": 24517,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 99361
+    },
+    {
+     "name": "Sainte-Ode",
+     "mayor": "Pierre Pirard",
+     "party": "Com VOUS",
+     "population": 2687,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 49858
+    },
+    {
+     "name": "Sambreville",
+     "mayor": "Olivier Bordon",
+     "party": "ENSEMBLE",
+     "population": 28638,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Sankt Vith",
+     "mayor": "Werner Henkes",
+     "party": "Sans apparentement",
+     "population": 10180,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Seneffe",
+     "mayor": "Benedicte Poll",
+     "party": "LB",
+     "population": 11631,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Seraing",
+     "mayor": "Déborah Géradon",
+     "party": "PS",
+     "population": 64609,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 131450
+    },
+    {
+     "name": "Silly",
+     "mayor": "Violaine Herbaux",
+     "party": "LB",
+     "population": 8422,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Sivry-Rance",
+     "mayor": "Jean-François Gatelier",
+     "party": "MIL",
+     "population": 4862,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Soignies",
+     "mayor": "Fabienne Winckel",
+     "party": "PS-LB",
+     "population": 29249,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Sombreffe",
+     "mayor": "Jonathan Burtaux",
+     "party": "IC-MR",
+     "population": 8384,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Somme-Leuze",
+     "mayor": "Valérie Lecomte",
+     "party": "UC",
+     "population": 6191,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Soumagne",
+     "mayor": "Benjamin Houet",
+     "party": "AVEC LE BOURGMESTRE",
+     "population": 17265,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Spa",
+     "mayor": "Nicolas Tefnin",
+     "party": "MRuc",
+     "population": 9806,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Sprimont",
+     "mayor": "Luc Delvaux",
+     "party": "Liste du Bourgmestre",
+     "population": 15171,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Stavelot",
+     "mayor": "Fabien Legros",
+     "party": "LB",
+     "population": 7279,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Stoumont",
+     "mayor": "Didier Gilkinet",
+     "party": "#VivrEnsemble",
+     "population": 3233,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Tellin",
+     "mayor": "Frédéric Clarinval",
+     "party": "ETIC",
+     "population": 2519,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 49858
+    },
+    {
+     "name": "Tenneville",
+     "mayor": "Nicolas Charlier",
+     "party": "IC Liste du Bourgmestre",
+     "population": 2876,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 49858
+    },
+    {
+     "name": "Theux",
+     "mayor": "Philippe Boury",
+     "party": "IFR",
+     "population": 12144,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Thimister-Clermont",
+     "mayor": "Alice Jacquinet",
+     "party": "E.I.C.",
+     "population": 5584,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Thuin",
+     "mayor": "Rachel Sobry",
+     "party": "MR - Bleus de Thuin",
+     "population": 14864,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Tinlot",
+     "mayor": "Christine Guyot",
+     "party": "TP",
+     "population": 2782,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 49858
+    },
+    {
+     "name": "Tintigny",
+     "mayor": "Benoit Piedboeuf",
+     "party": "Commune en Vie",
+     "population": 4593,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Tournai",
+     "mayor": "Marie-Christine Marghem",
+     "party": "MR",
+     "population": 68991,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 131450
+    },
+    {
+     "name": "Trois-Ponts",
+     "mayor": "Claude Legrand",
+     "party": "Oser !",
+     "population": 2566,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 49858
+    },
+    {
+     "name": "Trooz",
+     "mayor": "Fabien Beltran",
+     "party": "ENSEMBLE BOURGMESTRE",
+     "population": 8200,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    },
+    {
+     "name": "Tubize",
+     "mayor": "Samuel D'Orazio",
+     "party": "MR",
+     "population": 28716,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Vaux-sur-Sûre",
+     "mayor": "Yves Besseling",
+     "party": "BOURGMESTRE",
+     "population": 6352,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Verlaine",
+     "mayor": "Vincent Gerday",
+     "party": "ICV",
+     "population": 4414,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 53978
+    },
+    {
+     "name": "Verviers",
+     "mayor": "Maxime Degey",
+     "party": "ENSEMBLE VERVIERS",
+     "population": 56127,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 131450
+    },
+    {
+     "name": "Vielsalm",
+     "mayor": "Elie Deblire",
+     "party": "LISTE DU BOURGMESTRE",
+     "population": 7853,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Villers-la-Ville",
+     "mayor": "Emmanuel Burton",
+     "party": "MR",
+     "population": 11059,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Villers-le-Bouillet",
+     "mayor": "François Wautelet",
+     "party": "Videm",
+     "population": 6869,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Viroinval",
+     "mayor": "Jean-Marc Delizée",
+     "party": "POUR L Avenir",
+     "population": 5616,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 59637
+    },
+    {
+     "name": "Virton",
+     "mayor": "Etienne Chalon",
+     "party": "Citoyens",
+     "population": 11466,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Visé",
+     "mayor": "Viviane Dessart",
+     "party": "MR",
+     "population": 18110,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Vresse-sur-Semois",
+     "mayor": "Arnaud Allard",
+     "party": "ECD",
+     "population": 2549,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 49858
+    },
+    {
+     "name": "Waimes",
+     "mayor": "Eugène Wansart",
+     "party": "Volonté commune",
+     "population": 7560,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Walcourt",
+     "mayor": "Christine Poulin",
+     "party": "PS",
+     "population": 18353,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Walhain",
+     "mayor": "Xavier Dubois",
+     "party": "Avenir Communal",
+     "population": 7556,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 63482
+    },
+    {
+     "name": "Wanze",
+     "mayor": "Christophe Lacroix",
+     "party": "Liste du Bourgmestre",
+     "population": 14005,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Waremme",
+     "mayor": "Raphaël Dubois",
+     "party": "POUR WAREMME",
+     "population": 15366,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 83356
+    },
+    {
+     "name": "Wasseiges",
+     "mayor": "Thomas Courtois",
+     "party": "UNION COMMUNALE",
+     "population": 3187,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Waterloo",
+     "mayor": "Florence Reuter",
+     "party": "MR",
+     "population": 30389,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 105884
+    },
+    {
+     "name": "Wavre",
+     "mayor": "Benoît Thoreau",
+     "party": "LES ENGAGÉS",
+     "population": 35581,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 112081
+    },
+    {
+     "name": "Welkenraedt",
+     "mayor": "Jean-Luc Nix",
+     "party": "LB",
+     "population": 10521,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 77811
+    },
+    {
+     "name": "Wellin",
+     "mayor": "Benoît Closson",
+     "party": "Wellin dem@in",
+     "population": 3207,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 52047
+    },
+    {
+     "name": "Yvoir",
+     "mayor": "Alexandre Visée",
+     "party": "La Relève",
+     "population": 9210,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 67879
+    }
+   ]
+  },
+  {
+   "id": "brussel",
+   "name": {
+    "nl": "Brussels Hoofdstedelijk Gewest",
+    "fr": "Région de Bruxelles-Capitale",
+    "de": "Region Brüssel-Hauptstadt",
+    "en": "Brussels-Capital Region"
+   },
+   "scale": {
+    "formula": {
+     "nl": "De bruto jaarwedde van de burgemeester is een percentage van de parlementaire basisvergoeding van de leden van het federaal Parlement, tegen 100% en zonder bijkomende vergoedingen (artikel 2 van het besluit van de Brusselse Hoofdstedelijke Regering van 14 september 2023, in uitvoering van artikel 19 van de Nieuwe Gemeentewet zoals gewijzigd bij de ordonnantie van 6 juli 2022). Referentiebedrag: de maandelijkse basisvergoeding tegen 100% bedraagt € 9.463,87 bij index 2,1223 (sinds 1 maart 2025), dus € 113.566,44 per jaar. Het percentage hangt af van het inwonersaantal (5 klassen).",
+     "fr": "Le traitement annuel brut du bourgmestre est un pourcentage de l'indemnité parlementaire de base des membres du Parlement fédéral, à 100 % et hors indemnités annexes (article 2 de l'arrêté du Gouvernement de la Région de Bruxelles-Capitale du 14 septembre 2023, en exécution de l'article 19 de la Nouvelle loi communale tel que modifié par l'ordonnance du 6 juillet 2022). Montant de référence : l'indemnité mensuelle de base à 100 % s'élève à 9.463,87 € à l'indice 2,1223 (depuis le 1er mars 2025), soit 113.566,44 € par an. Le pourcentage dépend du nombre d'habitants (5 catégories).",
+     "de": "Das Bruttojahresgehalt des Bürgermeisters ist ein Prozentsatz der parlamentarischen Grundvergütung der Mitglieder des Föderalen Parlaments, zu 100 % und ohne Zusatzvergütungen (Artikel 2 des Erlasses der Regierung der Region Brüssel-Hauptstadt vom 14. September 2023, in Ausführung von Artikel 19 des Neuen Gemeindegesetzes in der durch die Verordnung vom 6. Juli 2022 geänderten Fassung). Referenzbetrag: Die monatliche Grundvergütung zu 100 % beträgt 9.463,87 € beim Index 2,1223 (seit dem 1. März 2025), also 113.566,44 € pro Jahr. Der Prozentsatz hängt von der Einwohnerzahl ab (5 Klassen).",
+     "en": "A mayor's gross annual salary is a percentage of the basic parliamentary indemnity of the members of the Federal Parliament, at 100% and excluding additional allowances (Article 2 of the Brussels-Capital Government decree of 14 September 2023, implementing Article 19 of the New Municipal Law as amended by the ordinance of 6 July 2022). Reference amount: the monthly basic indemnity at 100% is €9,463.87 at index 2.1223 (since 1 March 2025), i.e. €113,566.44 per year. The percentage depends on the population (5 brackets)."
+    },
+    "brackets": [
+     {
+      "label": "tot en met 25.000 inwoners",
+      "detail": "100% van de parlementaire basisvergoeding tegen 100% (€ 113.566,44 per jaar) = € 113.566,44 bruto per jaar"
+     },
+     {
+      "label": "25.001 tot en met 50.000 inwoners",
+      "detail": "106% van de parlementaire basisvergoeding tegen 100% (€ 113.566,44 per jaar) = € 120.380,43 bruto per jaar"
+     },
+     {
+      "label": "50.001 tot en met 80.000 inwoners",
+      "detail": "124% van de parlementaire basisvergoeding tegen 100% (€ 113.566,44 per jaar) = € 140.822,39 bruto per jaar"
+     },
+     {
+      "label": "80.001 tot en met 150.000 inwoners",
+      "detail": "150% van de parlementaire basisvergoeding tegen 100% (€ 113.566,44 per jaar) = € 170.349,66 bruto per jaar"
+     },
+     {
+      "label": "meer dan 150.000 inwoners",
+      "detail": "162% van de parlementaire basisvergoeding tegen 100% (€ 113.566,44 per jaar) = € 183.977,63 bruto per jaar"
+     }
+    ],
+    "as_of": "1 maart 2025 (index 2,1223)",
+    "source": {
+     "label": "Besluit van de Brusselse Hoofdstedelijke Regering van 14 september 2023; omzendbrief 2024/15 van 9 juli 2024 over de bezoldiging van de lokale mandatarissen (Belgisch Staatsblad)",
+     "url": "https://etaamb.openjustice.be/nl/2024007497.html"
+    }
+   },
+   "coverage": {
+    "total": 19,
+    "included": 19
+   },
+   "municipalities": [
+    {
+     "name": "Anderlecht",
+     "mayor": "Fabrice Cumps",
+     "party": "PS+Vooruit",
+     "population": 128724,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 170350
+    },
+    {
+     "name": "Brussel",
+     "mayor": "Philippe Close",
+     "party": "PS-Vooruit",
+     "population": 198314,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 183978
+    },
+    {
+     "name": "Elsene",
+     "mayor": "Romain De Reusme",
+     "party": "PS-Vooruit",
+     "population": 89897,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 170350
+    },
+    {
+     "name": "Etterbeek",
+     "mayor": "Vincent De Wolf",
+     "party": "Liste du Bourgmestre (MR)",
+     "population": 49131,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 120380
+    },
+    {
+     "name": "Evere",
+     "mayor": "Alessandro Zappala",
+     "party": "Liste du Bourgmestre (PS)",
+     "population": 45892,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 120380
+    },
+    {
+     "name": "Ganshoren",
+     "mayor": "Jean-Paul Van Laethem",
+     "party": "LB - Liste Bourgmestre (Les Engagés)",
+     "population": 25693,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 120380
+    },
+    {
+     "name": "Jette",
+     "mayor": "Claire Vandevivere",
+     "party": "LB Jette (Les Engagés)",
+     "population": 54390,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 140822
+    },
+    {
+     "name": "Koekelberg",
+     "mayor": "Olivia P'tito",
+     "party": "PS - Vooruit - Alternative Humaniste",
+     "population": 22979,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 113566
+    },
+    {
+     "name": "Oudergem",
+     "mayor": "Sophie de Vos",
+     "party": "Liste de la Bourgmestre (DéFI)",
+     "population": 35698,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 120380
+    },
+    {
+     "name": "Schaarbeek",
+     "mayor": "Audrey Henry",
+     "party": "MR & Les Engagés 1030",
+     "population": 129775,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 170350
+    },
+    {
+     "name": "Sint-Agatha-Berchem",
+     "mayor": "Christian Lamouline",
+     "party": "Liste du Bourgmestre (Les Engagés)",
+     "population": 25803,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 120380
+    },
+    {
+     "name": "Sint-Gillis",
+     "mayor": "Jean Spinette",
+     "party": "Liste du Bourgmestre (PS)",
+     "population": 48827,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 120380
+    },
+    {
+     "name": "Sint-Jans-Molenbeek",
+     "mayor": "Catherine Moureaux",
+     "party": "PS-Vooruit",
+     "population": 98713,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 170350
+    },
+    {
+     "name": "Sint-Joost-ten-Node",
+     "mayor": "Emir Kir",
+     "party": "Liste du Bourgmestre",
+     "population": 27258,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 120380
+    },
+    {
+     "name": "Sint-Lambrechts-Woluwe",
+     "mayor": "Olivier Maingain",
+     "party": "Liste du Bourgmestre (lib·res)",
+     "population": 60956,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 140822
+    },
+    {
+     "name": "Sint-Pieters-Woluwe",
+     "mayor": "Benoît Cerexhe",
+     "party": "Liste du Bourgmestre (Les Engagés)",
+     "population": 42549,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 120380
+    },
+    {
+     "name": "Ukkel",
+     "mayor": "Boris Dilliès",
+     "party": "Liste du Bourgmestre (MR)",
+     "population": 87194,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 170350
+    },
+    {
+     "name": "Vorst",
+     "mayor": "Charles Spapens",
+     "party": "PS-Vooruit",
+     "population": 58675,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 140822
+    },
+    {
+     "name": "Watermaal-Bosvoorde",
+     "mayor": "David Leisterh",
+     "party": "MR - GM - Les Engagés",
+     "population": 25327,
+     "population_as_of": "1 januari 2025",
+     "wage_year": 120380
+    }
+   ]
+  }
+ ]
+}

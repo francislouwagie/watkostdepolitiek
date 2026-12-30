@@ -294,6 +294,18 @@
      "fr": "Région wallonne",
      "nl": "Waals Gewest"
     }
+   },
+   "pct_counts": {
+    "nl": "Van {pop} inwoners werken er {emp}.",
+    "fr": "Sur {pop} habitants, {emp} travaillent.",
+    "de": "Von {pop} Einwohnern arbeiten {emp}.",
+    "en": "Of {pop} residents, {emp} are in work."
+   },
+   "rate_note": {
+    "nl": "Achter elk aantal werklozen staat de ILO-werkloosheidsgraad (15 tot 64 jaar): het aandeel werklozen in de beroepsbevolking, jaargemiddelde 2025 (Statbel, EAK).",
+    "fr": "Derrière chaque nombre de chômeurs figure le taux de chômage OIT (15 à 64 ans): la part des chômeurs dans la population active, moyenne annuelle 2025 (Statbel, EFT).",
+    "de": "Hinter jeder Arbeitslosenzahl steht die ILO-Arbeitslosenquote (15 bis 64 Jahre): der Anteil der Arbeitslosen an der Erwerbsbevölkerung, Jahresdurchschnitt 2025 (Statbel, AKE).",
+    "en": "Behind each unemployment count is the ILO unemployment rate (ages 15 to 64): the share of unemployed in the labour force, annual average 2025 (Statbel, LFS)."
    }
   },
   "intro": {

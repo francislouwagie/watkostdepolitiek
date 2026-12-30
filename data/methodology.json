@@ -353,6 +353,40 @@
     "fr": "Les autres assemblées et le Parlement européen",
     "nl": "De andere assemblees en het Europees Parlement"
    }
+  },
+  {
+   "heading": {
+    "nl": "Wat doen ze met ons geld, en de burgemeesters",
+    "fr": "Que font-ils de notre argent, et les bourgmestres",
+    "de": "Was machen sie mit unserem Geld, und die Bürgermeister",
+    "en": "What do they do with our money, and the mayors"
+   },
+   "body": {
+    "nl": [
+     "De pagina 'Wat doen ze met ons geld' zet de grote uitgavenstromen van de overheid bij elkaar: subsidies, infrastructuur, adviezen en consultancy, onderwijs, ICT, veiligheid, overheidsbedrijven, sociale zekerheid en de pensioenen van alle burgers. Elk bedrag draagt zijn bron en peildatum; wat niet met officiële stukken te staven is, staat als gat in het blok zelf.",
+     "Bovenaan die pagina staat de begroting in mensentaal: de verdeling per € 100 overheidsuitgaven. Die verdeling is een berekening uit gestaafde, onderling niet-overlappende totalen. De blokken subsidies, adviezen en ICT lopen dwars door de andere categorieën heen en zitten bewust niet in de verdeling; ze daar meetellen zou dubbel tellen zijn.",
+     "Bij infrastructuurprojecten tonen wij de oorspronkelijke raming en de laatste gestaafde kost naast elkaar, met het verschil, en vermelden wij feitelijk onder welke bevoegde minister het project werd beslist. Bij adviezen en consultancy tonen wij alleen gestaafde gunningen, met de firma en de gunnende overheid.",
+     "De burgemeesterslaag toont per gemeente de burgemeester, zijn partij en zijn wedde. Die wedde is een berekening: de officiële weddeschaal van het gewest, toegepast op het inwonersaantal van de gemeente (Statbel). Het is dus het wettelijke bedrag volgens de schaal, geen individueel uitbetaalde loonfiche. Namen en partijen komen uit de officiële mandatarissenregisters; de dekking per gewest staat op de pagina zelf."
+    ],
+    "fr": [
+     "La page «Que font-ils de notre argent» rassemble les grands flux de dépenses des pouvoirs publics: subventions, infrastructures, conseils et consultance, enseignement, TIC, sécurité, entreprises publiques, sécurité sociale et pensions de tous les citoyens. Chaque montant porte sa source et sa date de référence; ce qui ne peut être étayé par des pièces officielles figure comme lacune dans le bloc même.",
+     "En haut de cette page figure le budget en langage clair: la répartition par 100 € de dépenses publiques. Cette répartition est un calcul à partir de totaux étayés et mutuellement non chevauchants. Les blocs subventions, conseils et TIC traversent les autres catégories et sont délibérément absents de la répartition; les y compter serait un double comptage.",
+     "Pour les projets d'infrastructure, nous montrons l'estimation initiale et le dernier coût établi côte à côte, avec la différence, et nous mentionnons factuellement sous quel ministre compétent le projet a été décidé. Pour les conseils et la consultance, nous ne montrons que des attributions étayées, avec l'entreprise et le pouvoir adjudicateur.",
+     "La couche des bourgmestres montre, par commune, le bourgmestre, son parti et son traitement. Ce traitement est un calcul: l'échelle de traitement officielle de la région, appliquée au nombre d'habitants de la commune (Statbel). Il s'agit donc du montant légal selon l'échelle, et non d'une fiche de paie individuelle. Les noms et partis proviennent des registres officiels des mandataires; la couverture par région figure sur la page même."
+    ],
+    "de": [
+     "Die Seite 'Was machen sie mit unserem Geld' fasst die großen Ausgabenströme des Staates zusammen: Subventionen, Infrastruktur, Beratung und Consultancy, Bildung, IKT, Sicherheit, Staatsbetriebe, soziale Sicherheit und die Pensionen aller Bürger. Jeder Betrag trägt seine Quelle und seinen Stichtag; was sich nicht mit offiziellen Unterlagen belegen lässt, steht als Lücke im Block selbst.",
+     "Oben auf dieser Seite steht der Haushalt in einfacher Sprache: die Verteilung pro 100 € Staatsausgaben. Diese Verteilung ist eine Berechnung aus belegten, einander nicht überschneidenden Summen. Die Blöcke Subventionen, Beratung und IKT laufen quer durch die anderen Kategorien und sind bewusst nicht in der Verteilung; sie dort mitzuzählen wäre eine Doppelzählung.",
+     "Bei Infrastrukturprojekten zeigen wir die ursprüngliche Schätzung und die letzten belegten Kosten nebeneinander, mit der Differenz, und vermerken sachlich, unter welchem zuständigen Minister das Projekt beschlossen wurde. Bei Beratung und Consultancy zeigen wir nur belegte Vergaben, mit Firma und auftraggebender Behörde.",
+     "Die Bürgermeisterschicht zeigt pro Gemeinde den Bürgermeister, seine Partei und sein Gehalt. Dieses Gehalt ist eine Berechnung: die offizielle Gehaltsskala der Region, angewendet auf die Einwohnerzahl der Gemeinde (Statbel). Es ist also der gesetzliche Betrag nach der Skala, kein individueller Lohnzettel. Namen und Parteien stammen aus den offiziellen Mandatarregistern; die Abdeckung pro Region steht auf der Seite selbst."
+    ],
+    "en": [
+     "The page 'What do they do with our money' brings together the government's major spending flows: subsidies, infrastructure, advice and consultancy, education, ICT, security, public companies, social security and the pensions of all citizens. Every amount carries its source and reference date; anything that cannot be backed by official documents appears as a gap within the block itself.",
+     "At the top of that page is the budget in plain language: the distribution per €100 of government spending. That distribution is a calculation from sourced, mutually non-overlapping totals. The subsidies, advice and ICT blocks cut across the other categories and are deliberately excluded from the distribution; counting them there would be double counting.",
+     "For infrastructure projects we show the original estimate and the latest established cost side by side, with the difference, and we state factually under which competent minister the project was decided. For advice and consultancy we show only sourced awards, with the firm and the awarding authority.",
+     "The mayors layer shows, per municipality, the mayor, their party and their salary. That salary is a calculation: the region's official salary scale applied to the municipality's population (Statbel). It is therefore the statutory amount under the scale, not an individual payslip. Names and parties come from the official registers of mandate holders; the coverage per region is shown on the page itself."
+    ]
+   }
   }
  ],
  "version_log": {
@@ -506,6 +540,16 @@
      "nl": "Uitbreidingsronde: de Senaat en de vier overige deelparlementen (Waals, Brussels, Franse Gemeenschap, Duitstalige Gemeenschap) als assemblees met ledenprofielen en eigen pakketten uit hun eigen statuten; een pagina Partijfinanciering met de federale dotaties per partij over boekjaar 2024 en de gewestelijke bedragen apart per niveau; de 22 Belgische Europarlementsleden als eigen laag (Europees geld, niet in de Belgische totalen); werkende-burgerspictogrammen op de Koningshuis-kaarten en -profielen. Het hoofdtotaal van de persoonlijke pakketten is ongewijzigd; de nieuwe assemblees staan in een apart subtotaal op de totalenpagina. De zin over nog niet in kaart gebrachte parlementen en partijfinanciering in 'Wat wij nog niet weten' is bijgewerkt."
     },
     "version": "2.4"
+   },
+   {
+    "version": "2.5",
+    "date": "2026-12-30",
+    "note": {
+     "nl": "Nieuwe pagina 'Wat doen ze met ons geld' met de begroting in mensentaal (verdeling per € 100 als berekening uit niet-overlappende gestaafde totalen) en negen uitgavenblokken; nieuwe laag burgemeesters met de wedde als berekening uit de officiële gewestelijke schalen; op de burgerkant staan nu ook de absolute aantallen bij het draagpercentage en de ILO-werkloosheidsgraad bij de werkloosheidsaantallen.",
+     "fr": "Nouvelle page «Que font-ils de notre argent» avec le budget en langage clair (répartition par 100 € comme calcul à partir de totaux étayés non chevauchants) et neuf blocs de dépenses; nouvelle couche des bourgmestres avec le traitement comme calcul à partir des échelles régionales officielles; côté citoyen, les nombres absolus accompagnent désormais le pourcentage de portage et le taux de chômage OIT accompagne les nombres de chômeurs.",
+     "de": "Neue Seite 'Was machen sie mit unserem Geld' mit dem Haushalt in einfacher Sprache (Verteilung pro 100 € als Berechnung aus nicht überschneidenden belegten Summen) und neun Ausgabenblöcken; neue Bürgermeisterschicht mit dem Gehalt als Berechnung aus den offiziellen regionalen Skalen; auf der Bürgerseite stehen nun auch die absoluten Zahlen bei dem Tragprozentsatz und die ILO-Arbeitslosenquote bei den Arbeitslosenzahlen.",
+     "en": "New page 'What do they do with our money' with the budget in plain language (distribution per €100 as a calculation from non-overlapping sourced totals) and nine spending blocks; new mayors layer with the salary as a calculation from the official regional scales; on the citizen page, the absolute numbers now accompany the carrying percentage and the ILO unemployment rate accompanies the unemployment counts."
+    }
    }
   ],
   "title": {

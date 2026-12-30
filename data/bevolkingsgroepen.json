@@ -226,6 +226,12 @@
      "source": {
       "label": "Statbel, be.STAT (EAK, jaargemiddelde 2025): bevolking 15-64, inactieven en werkgelegenheidsgraad per gewest; het aantal werklozen is hieruit berekend (beroepsbevolking min werkenden)",
       "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=6e7d620a-5968-4439-bb14-9b810de0aa96"
+     },
+     "rate": 6.2,
+     "rate_as_of": "jaargemiddelde 2025",
+     "rate_source": {
+      "label": "Statbel, Enquête naar de Arbeidskrachten (EAK), jaarresultaten 2025: ILO-werkloosheidsgraad van 15- tot 64-jarigen, jaargemiddelde 2025 (België 6,2%, Vlaams Gewest 4,3%, Waals Gewest 7,9%, Brussels Hoofdstedelijk Gewest 12,7%)",
+      "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=6e7d620a-5968-4439-bb14-9b810de0aa96"
      }
     },
     "vl": {
@@ -235,6 +241,12 @@
      "source": {
       "label": "Statbel, be.STAT (EAK, jaargemiddelde 2025): bevolking 15-64, inactieven en werkgelegenheidsgraad per gewest; het aantal werklozen is hieruit berekend (beroepsbevolking min werkenden)",
       "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=6e7d620a-5968-4439-bb14-9b810de0aa96"
+     },
+     "rate": 4.3,
+     "rate_as_of": "jaargemiddelde 2025",
+     "rate_source": {
+      "label": "Statbel, Enquête naar de Arbeidskrachten (EAK), jaarresultaten 2025: ILO-werkloosheidsgraad van 15- tot 64-jarigen, jaargemiddelde 2025 (België 6,2%, Vlaams Gewest 4,3%, Waals Gewest 7,9%, Brussels Hoofdstedelijk Gewest 12,7%)",
+      "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=6e7d620a-5968-4439-bb14-9b810de0aa96"
      }
     },
     "wa": {
@@ -243,6 +255,12 @@
      "source": {
       "label": "IWEPS, structuur van de activiteit van de Waalse bevolking (bron: Statbel, EAK 2025): 124.583 ILO-werklozen van 15-64 jaar",
       "url": "https://www.iweps.be/indicateur-statistique/structure-dactivite-de-population-wallonne/"
+     },
+     "rate": 7.9,
+     "rate_as_of": "jaargemiddelde 2025",
+     "rate_source": {
+      "label": "Statbel, Enquête naar de Arbeidskrachten (EAK), jaarresultaten 2025: ILO-werkloosheidsgraad van 15- tot 64-jarigen, jaargemiddelde 2025 (België 6,2%, Vlaams Gewest 4,3%, Waals Gewest 7,9%, Brussels Hoofdstedelijk Gewest 12,7%)",
+      "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=6e7d620a-5968-4439-bb14-9b810de0aa96"
      }
     },
     "br": {
@@ -251,6 +269,12 @@
      "as_of": "jaargemiddelde 2025",
      "source": {
       "label": "Statbel, be.STAT (EAK, jaargemiddelde 2025): bevolking 15-64, inactieven en werkgelegenheidsgraad per gewest; het aantal werklozen is hieruit berekend (beroepsbevolking min werkenden)",
+      "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=6e7d620a-5968-4439-bb14-9b810de0aa96"
+     },
+     "rate": 12.7,
+     "rate_as_of": "jaargemiddelde 2025",
+     "rate_source": {
+      "label": "Statbel, Enquête naar de Arbeidskrachten (EAK), jaarresultaten 2025: ILO-werkloosheidsgraad van 15- tot 64-jarigen, jaargemiddelde 2025 (België 6,2%, Vlaams Gewest 4,3%, Waals Gewest 7,9%, Brussels Hoofdstedelijk Gewest 12,7%)",
       "url": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=6e7d620a-5968-4439-bb14-9b810de0aa96"
      }
     }

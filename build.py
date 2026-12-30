@@ -807,13 +807,27 @@ def car_workers_html(lease_month, lang):
 # het eigen gebied ingekleurd. Eenvoudige gewestgrenzen (Vlaanderen,
 # Wallonië, Brussel als stip, de Duitstalige Gemeenschap als strook langs
 # de oostgrens), statische inline SVG, geen kaartdienst, geen scripts.
-_MAP_FL = ("M46 52 L84 40 L118 48 L168 36 L222 40 L252 58 L262 84 L220 102 "
-           "L186 96 L160 98 L155 110 L133 110 L126 100 L100 106 L68 116 "
-           "L34 126 L26 100 L30 80 Z")
-_MAP_WA = ("M34 126 L68 116 L100 106 L126 100 L133 110 L155 110 L160 98 "
-           "L186 96 L220 102 L262 84 L276 94 L264 128 L276 164 L250 206 "
-           "L206 184 L162 192 L118 182 L70 172 L40 146 Z")
-_MAP_DG = "M260 100 L272 106 L264 130 L270 152 L258 146 L254 120 Z"
+# Ronde v2.10 (30 december 2026, punten 20 en 21): de grove blobvormen
+# zijn vervangen door de echte, vereenvoudigde omtrek van België
+# (coördinaten afgeleid van lengte- en breedtegraden: kust in het
+# noordwesten, de Maastrichtse inspringing in het oosten, de Ardennen
+# in het zuiden), met de taalgrens als Vlaams-Waalse scheiding, Brussel
+# als stip in Vlaanderen en de Duitstalige Gemeenschap als het gebied
+# langs de Duitse grens. De drie polygonen sluiten naadloos op elkaar
+# en op de landsomtrek aan.
+_MAP_FL = ("M8 49 L20 45 L33 36 L50 26 L63 19 L83 30 L107 29 L122 24 "
+           "L154 17 L186 14 L209 24 L231 29 L247 30 L253 53 L258 71 "
+           "L259 88 L247 91 L233 91 L217 85 L198 82 L178 79 L167 81 "
+           "L154 87 L137 91 L126 90 L107 91 L95 92 L75 90 L57 90 "
+           "L41 75 L25 62 Z")
+_MAP_WA = ("M57 90 L75 90 L95 92 L107 91 L126 90 L137 91 L154 87 "
+           "L167 81 L178 79 L198 82 L217 85 L233 91 L247 91 L259 88 "
+           "L263 86 L278 91 L283 105 L282 122 L286 140 L288 160 "
+           "L296 166 L305 168 L305 180 L289 198 L262 202 L242 215 "
+           "L237 224 L221 215 L196 204 L180 189 L171 173 L142 167 "
+           "L122 161 L103 165 L83 153 L73 133 L63 111 L54 92 Z")
+_MAP_DG = ("M278 91 L285 107 L294 126 L303 146 L309 161 L305 168 "
+           "L296 166 L288 160 L286 140 L282 122 L283 105 Z")
 _MAP_HIGHLIGHT = {
     "federaal": ("fl", "wa", "dg", "br"), "kamer": ("fl", "wa", "dg", "br"),
     "vlaanderen": ("fl",), "vlaamsparlement": ("fl",),
@@ -831,7 +845,10 @@ def belgium_map_svg(gov_id, lang):
     """Schematisch België-kaartje: het gebied van deze regering in het
     huisrood, de rest lichtgrijs. Het Waals Gewest omvat territoriaal ook
     het Duitstalige gebied; vandaar dat 'wallonie' beide delen kleurt
-    (zonder scheidingslijn ertussen)."""
+    (zonder scheidingslijn ertussen). Het Europees Parlement krijgt geen
+    België-kaartje maar de Europakaart hieronder (punt 21)."""
+    if gov_id == "europarlement":
+        return europe_map_svg(lang)
     hl = _MAP_HIGHLIGHT.get(gov_id, ())
 
     def fill(key):
@@ -843,8 +860,167 @@ def belgium_map_svg(gov_id, lang):
             f'<path d="{_MAP_FL}" fill="{fill("fl")}" stroke="#fff" stroke-width="2"/>'
             f'<path d="{_MAP_WA}" fill="{fill("wa")}" stroke="#fff" stroke-width="2"/>'
             f'<path d="{_MAP_DG}" fill="{fill("dg")}" stroke="{dg_stroke}" stroke-width="2"/>'
-            f'<circle cx="144" cy="101" r="6.5" fill="{fill("br")}" '
+            f'<circle cx="150" cy="80" r="6.5" fill="{fill("br")}" '
             f'stroke="#fff" stroke-width="2"/></svg>')
+
+
+# --------------------------------------------------------- kaart Europa
+# Ronde v2.10 (30 december 2026, punt 21): op de kaart van het Europees
+# Parlement hoort geen België-kaartje maar een kaart van Europa.
+# Kleurregel van de gebruiker: de EU-lidstaten (EU-27) groen, elk ander
+# afgebeeld land rood (ook het Verenigd Koninkrijk, Noorwegen,
+# Zwitserland, IJsland en de niet-lidstaten op de Balkan). België is
+# binnen de groene leden donkerder groen gemarkeerd. Vereenvoudigde
+# landpolygonen uit lengte- en breedtegraden, statische inline SVG.
+_EU_MEMBER_FILL = "#23924f"
+_EU_OTHER_FILL = "#c8102e"
+_EU_BELGIUM_FILL = "#14532d"
+# Niet-leden die eerst worden getekend (onder de leden waar ze grenzen).
+_EU_PATHS_OTHER_BACK = [
+    # IJsland
+    "M13 31 L37 29 L56 31 L60 39 L53 44 L35 51 L16 51 L6 41 Z",
+    # Verenigd Koninkrijk (Groot-Brittannië en Noord-Ierland)
+    "M103 139 L120 135 L141 131 L142 120 L133 109 L123 89 L111 83 "
+    "L106 87 L103 98 L108 107 L107 117 L105 127 L107 129 Z",
+    "M91 110 L104 111 L103 105 L90 105 Z",
+    # Noorwegen
+    "M160 87 L175 86 L190 80 L192 81 L202 58 L213 33 L229 14 L245 13 "
+    "L288 8 L299 13 L296 3 L271 1 L240 9 L218 17 L205 25 L195 40 "
+    "L176 51 L165 65 L160 70 Z",
+    # Zwitserland
+    "M165 164 L169 164 L177 156 L185 156 L189 160 L186 166 L178 169 "
+    "L168 168 Z",
+    # Wit-Rusland
+    "M257 126 L261 113 L272 101 L283 101 L301 103 L304 125 L283 126 "
+    "L269 128 L261 134 Z",
+    # Oekraïne
+    "M253 151 L261 154 L291 171 L287 164 L301 164 L320 163 L320 125 "
+    "L304 125 L283 126 L269 128 L261 134 Z",
+    # Moldavië
+    "M283 151 L291 155 L291 163 L282 167 L283 160 Z",
+    # Rusland (afgebeeld deel) en de enclave Kaliningrad
+    "M284 77 L290 71 L296 60 L305 45 L308 25 L320 18 L320 125 "
+    "L304 125 L301 103 L283 101 L283 90 Z",
+    "M234 111 L245 108 L246 112 L238 114 Z",
+    # Turkije (Thracië en het afgebeelde deel van Anatolië)
+    "M272 195 L274 201 L280 199 L284 199 L284 207 L277 210 L273 204 Z",
+    "M273 218 L277 227 L296 228 L320 224 L320 240 L282 240 L274 230 Z",
+]
+# De 27 lidstaten (België en Luxemburg volgen apart hieronder).
+_EU_PATHS_MEMBER = [
+    # Ierland
+    "M78 128 L100 125 L103 111 L90 105 L79 113 L81 116 L78 126 Z",
+    # Portugal
+    "M86 193 L83 214 L86 227 L94 225 L96 219 L97 211 L94 200 L91 194 Z",
+    # Spanje
+    "M84 182 L94 182 L113 182 L124 185 L133 189 L150 191 L149 195 "
+    "L134 210 L130 221 L122 229 L110 229 L104 233 L100 227 L94 225 "
+    "L96 219 L97 211 L94 200 L91 194 L88 187 Z",
+    # Frankrijk
+    "M125 183 L122 168 L117 158 L108 151 L114 146 L123 142 L128 147 "
+    "L133 144 L142 139 L146 133 L156 140 L166 143 L177 147 L174 156 "
+    "L169 164 L170 167 L173 179 L173 183 L165 186 L150 185 L149 191 "
+    "L140 188 L133 189 Z",
+    # Nederland
+    "M151 131 L154 124 L158 120 L165 117 L172 117 L171 125 L165 127 "
+    "L165 133 L164 135 L157 131 Z",
+    # Duitsland
+    "M172 117 L180 107 L191 111 L210 113 L212 123 L213 133 L208 135 "
+    "L205 144 L198 145 L207 149 L203 152 L189 157 L185 156 L177 147 "
+    "L178 141 L171 144 L168 143 L167 139 L165 135 L165 127 L171 125 Z",
+    # Denemarken (Jutland en Seeland; Funen als stip hieronder)
+    "M177 107 L179 89 L190 89 L191 103 L184 107 Z",
+    "M196 102 L200 99 L202 104 L197 105 Z",
+    # Polen
+    "M210 113 L234 111 L261 113 L259 123 L260 130 L261 134 L253 143 "
+    "L240 143 L234 141 L224 134 L213 133 L212 123 Z",
+    # Tsjechië
+    "M198 145 L213 133 L224 134 L234 141 L232 147 L218 148 L207 149 Z",
+    # Oostenrijk
+    "M185 156 L189 161 L207 163 L213 163 L222 161 L223 154 L222 151 "
+    "L218 148 L207 149 L203 152 Z",
+    # Slowakije
+    "M224 151 L226 143 L239 143 L253 146 L254 148 L250 151 L234 154 "
+    "L229 153 L223 154 Z",
+    # Hongarije
+    "M222 161 L223 154 L229 153 L234 154 L250 151 L253 151 L245 158 "
+    "L240 166 L229 168 L222 164 Z",
+    # Slovenië
+    "M206 163 L213 163 L222 161 L219 165 L213 170 L206 170 Z",
+    # Kroatië
+    "M206 170 L213 171 L221 180 L231 189 L237 191 L237 168 L229 168 "
+    "L219 165 L213 170 Z",
+    # Italië (vasteland, Sicilië en Sardinië)
+    "M173 179 L181 178 L189 161 L207 163 L206 170 L212 191 L224 199 "
+    "L232 206 L222 214 L217 220 L216 207 L208 199 L199 190 L189 182 Z",
+    "M200 221 L214 223 L216 219 L203 223 Z",
+    "M177 213 L185 199 L185 207 L178 201 Z",
+    # Griekenland (vasteland en Kreta)
+    "M239 204 L242 209 L247 213 L246 218 L249 227 L256 227 L259 220 "
+    "L260 202 L274 201 L272 195 L256 197 L249 195 Z",
+    "M252 233 L270 232 L269 235 L253 235 Z",
+    # Roemenië
+    "M253 151 L272 151 L283 151 L291 171 L286 177 L282 182 L267 181 "
+    "L259 180 L255 178 L245 167 L250 159 Z",
+    # Bulgarije
+    "M255 178 L259 180 L267 181 L282 182 L283 190 L280 193 L272 195 "
+    "L256 197 L255 192 L254 184 Z",
+    # Estland, Letland, Litouwen
+    "M253 81 L256 77 L265 76 L284 77 L283 81 L277 87 L267 87 L261 83 Z",
+    "M245 89 L261 88 L267 87 L277 87 L283 90 L284 98 L272 101 "
+    "L258 101 L248 101 L245 97 Z",
+    "M246 101 L248 101 L272 101 L272 113 L267 114 L261 113 L259 109 "
+    "L250 103 Z",
+    # Finland
+    "M255 74 L268 72 L281 70 L288 64 L296 55 L301 40 L301 21 L288 7 "
+    "L256 8 L247 41 L248 53 L247 63 L250 71 Z",
+    # Zweden
+    "M197 89 L202 104 L209 104 L222 96 L233 78 L225 67 L234 54 "
+    "L245 35 L255 30 L262 27 L259 14 L240 13 L229 14 L213 33 "
+    "L202 58 L192 81 Z",
+]
+_EU_PATH_BELGIUM = ("M148 137 L151 132 L158 131 L165 132 L166 136 "
+                    "L167 140 L164 144 L155 144 L149 142 Z")
+_EU_PATH_LUXEMBOURG = "M163 140 L168 140 L168 145 L163 145 Z"
+# Niet-leden op de Balkan: ná de leden getekend, zodat ze tegen Kroatië,
+# Griekenland en Bulgarije scherp afsteken.
+_EU_PATHS_OTHER_FRONT = [
+    # Servië
+    "M237 168 L240 166 L256 180 L255 192 L250 191 L243 192 L237 191 "
+    "L234 180 L235 173 Z",
+    # Bosnië en Herzegovina
+    "M218 172 L237 173 L237 180 L237 189 L229 187 L221 180 L213 171 Z",
+    # Montenegro
+    "M231 189 L237 191 L243 192 L240 194 L237 194 L234 193 Z",
+    # Albanië
+    "M237 189 L240 194 L246 202 L242 209 L239 204 L236 198 L237 193 Z",
+    # Noord-Macedonië
+    "M243 192 L249 195 L256 197 L255 192 L250 191 Z",
+]
+
+
+def europe_map_svg(lang):
+    """Kaart van Europa voor de kaart van het Europees Parlement:
+    EU-lidstaten groen (België donkerder), alle andere afgebeelde
+    landen in het huisrood."""
+    def paths(ds, fill):
+        return "".join(f'<path d="{d}" fill="{fill}" stroke="#fff" '
+                       f'stroke-width="1"/>' for d in ds)
+
+    return (f'<svg class="be-map eu-map" viewBox="0 0 320 240" role="img" '
+            f'aria-label="{esc(t(lang, "map_europe_aria"))}">'
+            + paths(_EU_PATHS_OTHER_BACK, _EU_OTHER_FILL)
+            + paths(_EU_PATHS_MEMBER, _EU_MEMBER_FILL)
+            + paths([_EU_PATH_BELGIUM], _EU_BELGIUM_FILL)
+            + paths([_EU_PATH_LUXEMBOURG], _EU_MEMBER_FILL)
+            + f'<circle cx="189" cy="103" r="2.2" fill="{_EU_MEMBER_FILL}" '
+              f'stroke="#fff" stroke-width="1"/>'
+            + f'<circle cx="210" cy="234" r="2" fill="{_EU_MEMBER_FILL}" '
+              f'stroke="#fff" stroke-width="1"/>'
+            + f'<circle cx="309" cy="237" r="2.5" fill="{_EU_MEMBER_FILL}" '
+              f'stroke="#fff" stroke-width="1"/>'
+            + paths(_EU_PATHS_OTHER_FRONT, _EU_OTHER_FILL)
+            + '</svg>')
 
 
 # ------------------------------------------------------- dienstwagenlaag
@@ -3888,10 +4064,10 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .shop-pick{background:var(--surface);border:1.5px dashed #c7c7cc;border-radius:14px;padding:9px 16px;margin:16px 0 -4px;font-size:.92rem}
 .shop-pick label{display:flex;gap:9px;align-items:center;cursor:pointer;font-weight:600}
 .shop-pick input{width:19px;height:19px;accent-color:var(--red);flex:0 0 auto;cursor:pointer}
-.cart-link{position:relative;display:inline-flex;align-items:center;color:var(--ink);text-decoration:none;padding:7px 9px;border-radius:999px}
+.cart-link{position:relative;display:inline-flex;align-items:center;gap:7px;color:var(--ink);text-decoration:none;padding:7px 9px;border-radius:999px}
 .cart-link:hover{background:#ececf0}
 .cart-icon{width:21px;height:21px;display:block}
-.cart-count{position:absolute;top:-3px;right:-5px;background:var(--red);color:#fff;font-size:.68rem;font-weight:700;min-width:18px;height:18px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px}
+.cart-count{position:static;background:var(--red);color:#fff;font-size:.68rem;font-weight:700;min-width:18px;height:18px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;padding:0 5px;white-space:nowrap}
 .cart-count[hidden]{display:none}
 .shop-steps{font-size:1.02rem;line-height:1.65}
 .cart-item{display:flex;gap:14px;align-items:center;justify-content:space-between;background:var(--surface);border-radius:16px;box-shadow:var(--shadow);padding:13px 18px;margin:10px 0}

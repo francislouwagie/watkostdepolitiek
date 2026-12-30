@@ -598,6 +598,16 @@
      "nl": "Taal- en eindcontrole over de volledige site: alle interne links, ankers en afbeeldingen opnieuw gecontroleerd (0 gebroken), de shop opnieuw functioneel getest (minimum € 4,95, maximum € 19,95 en de grens van 40 stukken per rapport werken), en alle cijfers nagerekend tegen de brongegevens. Daarbij zijn twee bedragen rechtgezet: het hoofdtotaal van de persoonlijke pakketten is nu € 47.716.280,25 (de som van de pakketten per regering zoals ze op deze site staan; het oude totaal volgde nog de afronding op hele euro's uit de dataset) en de basis van de begroting in mensentaal is overal € 335,29 miljard (in de toelichting stond nog 334 miljard). Tot slot is een reeks zinnen ontdaan van onderzoeks- en procestaal en natuurlijker geformuleerd; aan cijfers, statussen en bronnen is daarbij niets veranderd."
     },
     "version": "2.9"
+   },
+   {
+    "date": "2026-12-30",
+    "note": {
+     "de": "Karten und Kopfzeile nach einem Besucherhinweis überprüft: Die Gebietskarten auf den Karten der Regierungen und Versammlungen zeichnen nun die echte Umrisslinie Belgiens (mit dem eigenen Gebiet eingefärbt und Brüssel als Punkt), die Karte des Europäischen Parlaments zeigt nun Europa mit den EU-Mitgliedstaaten in Grün und den übrigen Ländern in Rot, und die Zählerpille des Warenkorbs in der Kopfzeile steht nun neben dem Warenkorbsymbol statt darüber, sodass sie nirgends mehr abgeschnitten wird. An Zahlen und Texten wurde sonst nichts geändert.",
+     "en": "Maps and header checked after a visitor report: the territory maps on the government and assembly cards now draw the real outline of Belgium (with the body's own territory coloured in and Brussels as a dot), the European Parliament card now shows a map of Europe with the EU member states in green and the other countries in red, and the shopping cart counter pill in the header now sits next to the cart icon instead of on top of it, so it is no longer cut off anywhere. No figures or texts were otherwise changed.",
+     "fr": "Cartes et en-tête revérifiés après le signalement d'un visiteur : les cartes de territoire sur les cartes des gouvernements et des assemblées dessinent désormais le contour réel de la Belgique (avec le territoire de l'organe coloré et Bruxelles en point), la carte du Parlement européen montre désormais l'Europe avec les États membres de l'UE en vert et les autres pays en rouge, et la pastille compteur du panier dans l'en-tête se trouve désormais à côté de l'icône du panier au lieu de la recouvrir, de sorte qu'elle n'est plus tronquée nulle part. Aucun chiffre ni texte n'a été modifié par ailleurs.",
+     "nl": "Kaartjes en kopbalk nagekeken na een melding van een bezoeker: de gebiedskaartjes op de kaarten van regeringen en assemblees tekenen nu de echte omtrek van België (met het eigen gebied ingekleurd en Brussel als stip), de kaart van het Europees Parlement toont nu Europa met de EU-lidstaten in het groen en de overige landen in het rood, en de tellerpil van het winkelmandje in de kopbalk staat nu naast het mandicoon in plaats van eroverheen, zodat ze nergens meer wordt afgesneden. Aan cijfers en teksten is verder niets veranderd."
+    },
+    "version": "2.10"
    }
   ],
   "title": {

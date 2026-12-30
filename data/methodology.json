@@ -550,6 +550,16 @@
      "de": "Neue Seite 'Was machen sie mit unserem Geld' mit dem Haushalt in einfacher Sprache (Verteilung pro 100 € als Berechnung aus nicht überschneidenden belegten Summen) und neun Ausgabenblöcken; neue Bürgermeisterschicht mit dem Gehalt als Berechnung aus den offiziellen regionalen Skalen; auf der Bürgerseite stehen nun auch die absoluten Zahlen bei dem Tragprozentsatz und die ILO-Arbeitslosenquote bei den Arbeitslosenzahlen.",
      "en": "New page 'What do they do with our money' with the budget in plain language (distribution per €100 as a calculation from non-overlapping sourced totals) and nine spending blocks; new mayors layer with the salary as a calculation from the official regional scales; on the citizen page, the absolute numbers now accompany the carrying percentage and the ILO unemployment rate accompanies the unemployment counts."
     }
+   },
+   {
+    "version": "2.6",
+    "date": "2026-12-30",
+    "note": {
+     "nl": "Leesbaarheid (geen cijfers gewijzigd): bedragen vanaf € 1 miljoen staan nu overal op de site in een korte vorm (€ 40,2 miljard, € 824,2 miljoen), met het exacte bedrag altijd zichtbaar als kleine regel onder het kerncijfer of als tweede regel in de tabelcel. Daarnaast is de interne onderzoeksformulering uit de blokken over nevenmandaten verwijderd; wat niet vast te stellen is, staat er nu als 'onbekend' of 'niet vast te stellen'.",
+     "fr": "Lisibilité (aucun chiffre modifié) : les montants à partir de 1 million € s'affichent désormais partout sur le site sous une forme courte (40,2 milliards €, 824,2 millions €), le montant exact restant toujours visible en petite ligne sous le chiffre clé ou en deuxième ligne dans la cellule du tableau. La formulation interne de recherche a en outre été retirée des blocs sur les mandats accessoires ; ce qui ne peut pas être établi y figure désormais comme « inconnu » ou « ne peut pas être établi ».",
+     "de": "Lesbarkeit (keine Zahlen geändert): Beträge ab 1 Million € stehen nun überall auf der Seite in einer Kurzform (40,2 Mrd. €, 824,2 Mio. €), wobei der genaue Betrag immer als kleine Zeile unter der Kennzahl oder als zweite Zeile in der Tabellenzelle sichtbar bleibt. Außerdem wurde die interne Rechercheformulierung aus den Blöcken zu den Nebenmandaten entfernt; was sich nicht feststellen lässt, steht dort nun als 'unbekannt' oder 'nicht feststellbar'.",
+     "en": "Readability (no figures changed): amounts from €1 million upwards are now shown everywhere on the site in a short form (€40.2 billion, €824.2 million), with the exact amount always visible as a small line under the key figure or as a second line in the table cell. Internal research wording has also been removed from the side-mandate blocks; what cannot be established is now stated as 'unknown' or 'cannot be established'."
+    }
    }
   ],
   "title": {

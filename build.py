@@ -38,6 +38,7 @@ EXTRA = {
     "package_of": {"nl": "Persoonlijk pakket", "fr": "Package personnel", "de": "Persönliches Paket", "en": "Personal package"},
     "cabinet_of": {"nl": "Kabinet", "fr": "Cabinet", "de": "Kabinett", "en": "Cabinet"},
     "calculation": {"nl": "Berekening", "fr": "Calcul", "de": "Berechnung", "en": "Calculation"},
+    "exact_amount": {"nl": "Exact", "fr": "Montant exact", "de": "Exakt", "en": "Exact"},
     "gov_total_label": {"nl": "Totaal voor deze regering", "fr": "Total pour ce gouvernement", "de": "Summe für diese Regierung", "en": "Total for this government"},
 }
 
@@ -61,6 +62,58 @@ def fmt_num(v, force_dec=None):
 
 def fmt_money(v):
     return "€ " + fmt_num(v)
+
+
+# Leesbare bedragen (netheidsronde 30 december 2026): bedragen vanaf
+# € 1 miljoen worden overal op de site in een korte vorm getoond —
+# "€ 40,2 miljard", "€ 824,2 miljoen" — omdat de kale vorm met
+# puntgroepen (€ 40.200.140.000) op een telefoonscherm niet te lezen
+# is. Eén decimaal; EN gebruikt een punt als decimaalteken. Het exacte
+# bedrag blijft altijd zichtbaar: als kleine regel onder het kerncijfer
+# of als tweede regel in de tabelcel (money_exact_html), of als kleine
+# inline-vermelding in een lopende notitie (money_exact_inline).
+# Daaronder blijft fmt_money (het exacte bedrag) de hoofdweergave.
+SHORT_WORDS = {
+    "nl": ("miljard", "miljoen"),
+    "fr": ("milliards", "millions"),
+    "de": ("Mrd.", "Mio."),
+    "en": ("billion", "million"),
+}
+
+
+def fmt_money_short(v, lang):
+    """Korte vorm van een bedrag: >= 1 mld '€ 40,2 miljard',
+    >= 1 mln '€ 824,2 miljoen'; daaronder het exacte fmt_money."""
+    if v is None:
+        return ""
+    a = abs(v)
+    if a >= 1_000_000_000:
+        x, word = v / 1e9, SHORT_WORDS[lang][0]
+    elif a >= 1_000_000:
+        x, word = v / 1e6, SHORT_WORDS[lang][1]
+    else:
+        return fmt_money(v)
+    num = f"{x:,.1f}" if lang == "en" else fmt_num(x, 1)
+    return f"€ {num} {word}"
+
+
+def money_exact_html(v, lang):
+    """Kleine blokregel met het exacte bedrag, onder een kerncijfer of
+    als tweede regel in een tabelcel. Leeg onder € 1 miljoen: daar is
+    de hoofdweergave zelf al het exacte bedrag."""
+    if v is None or abs(v) < 1_000_000:
+        return ""
+    return (f'<span class="exact-amount">{esc(EXTRA["exact_amount"][lang])}: '
+            f'{fmt_money(v)}</span>')
+
+
+def money_exact_inline(v, lang):
+    """Kleine inline-vermelding van het exacte bedrag in een lopende
+    notitie of tekstregel. Leeg onder € 1 miljoen."""
+    if v is None or abs(v) < 1_000_000:
+        return ""
+    return (f' <span class="exact-amount-inline">({esc(EXTRA["exact_amount"][lang])}: '
+            f'{fmt_money(v)})</span>')
 
 
 MONTHS = {
@@ -629,7 +682,8 @@ def pie_chart(parts, lang):
     for i, (label, amount) in enumerate(parts):
         pct = fmt_num(amount / total * 100, 1)
         legend.append(f'<li><span class="pie-swatch" style="background:{PIE_COLORS[i % len(PIE_COLORS)]}"></span>'
-                      f'{esc(label)} — {fmt_money(amount)} ({pct}%)</li>')
+                      f'{esc(label)} — {fmt_money_short(amount, lang)} ({pct}%)'
+                      f'{money_exact_html(amount, lang)}</li>')
     return (f'<div class="pie"><svg viewBox="0 0 200 200" role="img">{"".join(slices)}</svg>'
             f'<ul class="pie-legend">{"".join(legend)}</ul></div>')
 
@@ -1834,7 +1888,9 @@ def party_cards_html(gov, lang, full):
             # verzonnen of misleidend cijfer zijn.
             total_html = ""
         else:
-            total_html = (f'<p class="key-figure">{fmt_money(party_total(gov["id"], len(g["members"])))} {esc(t(lang, "per_year"))}</p>'
+            ptot = party_total(gov["id"], len(g["members"]))
+            total_html = (f'<p class="key-figure">{fmt_money_short(ptot, lang)} {esc(t(lang, "per_year"))}</p>'
+                          f'{money_exact_html(ptot, lang)}'
                           f'<p class="note">{esc(t(lang, "party_total_note"))}</p>')
         cards.append(f'<a class="card party-card" style="--party:{esc(info["color"])}" href="{href}">'
                      f'<span class="party-strip" style="background:{esc(info["color"])};{outline}"></span>'
@@ -1869,15 +1925,18 @@ def build_government(gov, lang):
     if gov.get("personal_total"):
         fed_info = info_details("info_federal", lang) if gov["id"] == "federaal" else ""
         parts.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_personal"))}</h2>'
-                     f'{fed_info}<p class="big-number">{fmt_money(gov["personal_total"])}</p>'
+                     f'{fed_info}<p class="big-number">{fmt_money_short(gov["personal_total"], lang)}</p>'
+                     f'{money_exact_html(gov["personal_total"], lang)}'
                      f'<p class="note">{esc(pick(gov["personal_total_note"], lang))}</p></div>')
     if gov.get("forfait_total_year"):
         parts.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_personal"))}</h2>'
-                     f'<p class="big-number">{fmt_money(gov["forfait_total_year"])}</p>'
+                     f'<p class="big-number">{fmt_money_short(gov["forfait_total_year"], lang)}</p>'
+                     f'{money_exact_html(gov["forfait_total_year"], lang)}'
                      f'<p class="note">{esc(pick(gov["forfait_total_note"], lang))}</p></div>')
     if gov.get("cabinet_total"):
         parts.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_cabinets"))}</h2>'
-                     f'<p class="big-number">{fmt_money(gov["cabinet_total"])}</p>'
+                     f'<p class="big-number">{fmt_money_short(gov["cabinet_total"], lang)}</p>'
+                     f'{money_exact_html(gov["cabinet_total"], lang)}'
                      f'<p class="note">{esc(pick(gov["cabinet_total_note"], lang))}</p></div>')
     if gov["id"] == "dg":
         # Verhoudingsdiagram persoonlijke pakketten / kabinetten: alleen bij
@@ -1931,9 +1990,10 @@ def build_party_page(gov, group, lang):
     parts.append(f'<p class="stats">{len(group["members"])} {esc(t(lang, "seats"))} · '
                  f'{esc(pick(gov["full_name"], lang))}{chip}</p>')
     if not PACKAGES[gov["id"]].get("no_party_total"):
-        parts.append(f'<p class="party-total-line"><strong>{fmt_money(total)}</strong> {esc(t(lang, "per_year"))} '
+        parts.append(f'<p class="party-total-line"><strong>{fmt_money_short(total, lang)}</strong> {esc(t(lang, "per_year"))} '
                      f'<span class="note">({esc(t(lang, "party_total_note"))}: '
-                     f'{len(group["members"])} × {fmt_money(per_member)})</span></p>')
+                     f'{len(group["members"])} × {fmt_money(per_member)})</span>'
+                     f'{money_exact_html(total, lang)}</p>')
     parts.append(f'</div>{visual}</div>')
     credit = party_logo_credit_html(group["party"])
     if credit:
@@ -1967,13 +2027,13 @@ def build_home(lang):
              f'<p class="intro">{esc(t(lang, "home_intro"))}</p>']
     parts.append(f'<section><h2>{esc(t(lang, "home_highlights"))}</h2><div class="cards">')
     hl = [
-        (fmt_money(4268526), t(lang, "hl_federal"), "info_federal"),
-        (fmt_money(113015361.42), t(lang, "hl_cabinets"), "info_cabinets"),
+        (fmt_money_short(4268526, lang) + money_exact_html(4268526, lang), t(lang, "hl_federal"), "info_federal"),
+        (fmt_money_short(113015361.42, lang) + money_exact_html(113015361.42, lang), t(lang, "hl_cabinets"), "info_cabinets"),
         ("€ 261,1 – 276,0 " + ("miljard" if lang == "nl" else "bn"), t(lang, "hl_revenue"), "info_revenue"),
         (fmt_money(41616), t(lang, "hl_worker"), "info_worker"),
     ]
     for big, small, info_key in hl:
-        parts.append(f'<article class="card highlight">{info_details(info_key, lang)}<p class="big-number">{esc(big)}</p><p>{esc(small)}</p></article>')
+        parts.append(f'<article class="card highlight">{info_details(info_key, lang)}<p class="big-number">{big}</p><p>{esc(small)}</p></article>')
     parts.append("</div></section>")
     parts.append(f'<section><h2 class="flag-title">{esc(t(lang, "home_governments"))}</h2><div class="cards">')
     for gov in GOVS:
@@ -2030,14 +2090,18 @@ def build_totals(lang):
             continue
         personal = ""
         if gov.get("personal_total"):
-            personal = fmt_money(gov["personal_total"])
+            personal = (fmt_money_short(gov["personal_total"], lang)
+                        + money_exact_html(gov["personal_total"], lang))
         elif gov.get("forfait_total_year"):
-            personal = fmt_money(gov["forfait_total_year"]) + " *"
+            personal = (fmt_money_short(gov["forfait_total_year"], lang) + " *"
+                        + money_exact_html(gov["forfait_total_year"], lang))
         cab = ""
         if gov.get("cabinet_total"):
-            cab = fmt_money(gov["cabinet_total"])
+            cab = (fmt_money_short(gov["cabinet_total"], lang)
+                   + money_exact_html(gov["cabinet_total"], lang))
         elif gov["id"] in cab_extra:
-            cab = fmt_money(cab_extra[gov["id"]][0])
+            cab = (fmt_money_short(cab_extra[gov["id"]][0], lang)
+                   + money_exact_html(cab_extra[gov["id"]][0], lang))
         else:
             cab = "—"
         rows.append(f"<tr><td>{esc(pick(gov['name'], lang))}</td><td class='num'>{personal}</td><td class='num'>{cab}</td></tr>")
@@ -2045,8 +2109,8 @@ def build_totals(lang):
                  f"<th>{esc(t(lang, 'gov_personal'))}</th><th>{esc(t(lang, 'gov_cabinets'))}</th></tr></thead>"
                  f"<tbody>{''.join(rows)}"
                  f"<tr class='sum'><td>{esc(t(lang, 'gov_total_row'))}</td>"
-                 f"<td class='num'>{fmt_money(tot['combined_personal'])}</td>"
-                 f"<td class='num'>{fmt_money(tot['combined_cabinets'])}{info_details('info_cabinets', lang, variant='right')}</td></tr></tbody></table>")
+                 f"<td class='num'>{fmt_money_short(tot['combined_personal'], lang)}{money_exact_html(tot['combined_personal'], lang)}</td>"
+                 f"<td class='num'>{fmt_money_short(tot['combined_cabinets'], lang)}{money_exact_html(tot['combined_cabinets'], lang)}{info_details('info_cabinets', lang, variant='right')}</td></tr></tbody></table>")
     parts.append(f'<p class="note">* {esc(t(lang, "salary_not_public"))} — '
                  + {"nl": "voor Vlaanderen, Wallonië en de Franse Gemeenschap telt alleen het gestaafde forfaitaire deel mee; de wedden zijn niet publiek. Brussel is een theoretisch maximum. De federale kabinetten zijn niet optelbaar en ontbreken in de kabinettenkolom.",
                     "fr": "pour la Flandre, la Wallonie et la Fédération Wallonie-Bruxelles, seule la partie forfaitaire étayée compte; les traitements ne sont pas publics. Bruxelles est un maximum théorique. Les cabinets fédéraux ne sont pas additionnables et manquent dans la colonne des cabinets.",
@@ -2069,7 +2133,8 @@ def build_totals(lang):
         g = GOV_BY_ID[gid]
         if g.get("personal_total"):
             asm_subtotal += g["personal_total"]
-            cell = fmt_money(g["personal_total"])
+            cell = (fmt_money_short(g["personal_total"], lang)
+                    + money_exact_html(g["personal_total"], lang))
         else:
             cell = "—"
         asm_rows.append(f"<tr><td>{esc(pick(g['name'], lang))}</td><td class='num'>{cell}</td></tr>")
@@ -2082,7 +2147,7 @@ def build_totals(lang):
                  f"<th>{esc(t(lang, 'gov_personal'))}</th></tr></thead>"
                  f"<tbody>{''.join(asm_rows)}"
                  f"<tr class='sum'><td>{esc(asm_heading)}</td>"
-                 f"<td class='num'>{fmt_money(asm_subtotal)}</td></tr></tbody></table>"
+                 f"<td class='num'>{fmt_money_short(asm_subtotal, lang)}{money_exact_html(asm_subtotal, lang)}</td></tr></tbody></table>"
                  f'<p class="note">{esc(asm_note)}</p></section>')
     # Eigen vermelding: het Europees Parlement is Europees geld.
     ep_full = LANG_PREFIX[lang] + "totaaloverzicht.html"
@@ -2139,15 +2204,16 @@ def build_partijfinanciering(lang):
         outline = (f' box-shadow:inset 0 0 0 1.5px {esc(info["strip_outline"])};'
                    if info.get("strip_outline") else "")
         visual = party_visual_html(p["party"], full)
-        breakdown = (f'{esc(lbl_kamer)} {fmt_money(p["kamer"])} · '
-                     f'{esc(lbl_senaat)} {fmt_money(p["senaat"])}')
+        breakdown = (f'{esc(lbl_kamer)} {fmt_money_short(p["kamer"], lang)}{money_exact_inline(p["kamer"], lang)} · '
+                     f'{esc(lbl_senaat)} {fmt_money_short(p["senaat"], lang)}{money_exact_inline(p["senaat"], lang)}')
         note_html = (f'<p class="note">{esc(pick(p["note"], lang))}</p>'
                      if p.get("note") else "")
         parts.append(
             f'<article class="card party-card" style="--party:{esc(info["color"])}">'
             f'<span class="party-strip" style="background:{esc(info["color"])};{outline}"></span>'
             f'<div class="party-card-main"><div class="party-card-text"><h3>{esc(p["party"])}</h3>'
-            f'<p class="key-figure">{fmt_money(p["total"])} {esc(t(lang, "per_year"))}</p>'
+            f'<p class="key-figure">{fmt_money_short(p["total"], lang)} {esc(t(lang, "per_year"))}</p>'
+            f'{money_exact_html(p["total"], lang)}'
             f'<p class="note">{breakdown}</p>{note_html}'
             f'<p class="note">{esc(p["source"])}</p></div>{visual}</div>'
             f'{workers_block(p["total"], lang, "workers_funding", grid=True)}</article>')
@@ -2164,7 +2230,7 @@ def build_partijfinanciering(lang):
         blk = fd["regional"][key]
         parts.append(f'<h3>{esc(pick(blk["title"], lang))}</h3>')
         trs = "".join(
-            f"<tr><td>{esc(r['party'])}</td><td class='num'>{fmt_money(r['amount'])}</td></tr>"
+            f"<tr><td>{esc(r['party'])}</td><td class='num'>{fmt_money_short(r['amount'], lang)}{money_exact_html(r['amount'], lang)}</td></tr>"
             for r in blk["rows"])
         parts.append(f"<table class='package-table'>{trs}</table>")
         parts.append(f'<p class="note">{esc(pick(blk["note"], lang))}</p>')
@@ -2257,7 +2323,7 @@ def build_budget100(lang):
     parts.append(f'<ul class="budget100-list">{"".join(lis)}</ul>')
     parts.append(f'<p class="note"><span class="chip chip-berekening">'
                  f'{esc(EXTRA["calculation"][lang])}</span> '
-                 f'{esc(GELD_LABELS["total_label"][lang])}: {fmt_money(total)} '
+                 f'{esc(GELD_LABELS["total_label"][lang])}: {fmt_money_short(total, lang)}{money_exact_inline(total, lang)} '
                  f'({esc(b["total_as_of"])}). {esc(pick(b["basis_note"], lang))}</p>')
     parts.append(_geld_sources(b["items"], lang))
     if b.get("total_source"):
@@ -2287,7 +2353,8 @@ def build_geld(lang):
                         if it.get("as_of") else "")
                 parts.append(
                     f'<article class="card"><h3>{esc(pick(it["label"], lang))}</h3>'
-                    f'<p class="key-figure">{fmt_money(it["amount"])}</p>{note}{asof}'
+                    f'<p class="key-figure">{fmt_money_short(it["amount"], lang)}</p>'
+                    f'{money_exact_html(it["amount"], lang)}{note}{asof}'
                     f'{sources_html([it["source"]]) if it.get("source") else ""}'
                     f'{workers_block(it["amount"], lang, "workers_royal") if it.get("workers") else ""}'
                     f'</article>')
@@ -2305,9 +2372,9 @@ def build_geld(lang):
                     minister = f'<a href="{href}">{minister}</a>'
                 trs.append(
                     f"<tr><td>{esc(pick(r['name'], lang))}</td>"
-                    f"<td class='num'>{fmt_money(r['original'])}</td>"
-                    f"<td class='num'>{fmt_money(r['current'])}</td>"
-                    f"<td class='num'>{sign} {fmt_money(abs(diff))}</td>"
+                    f"<td class='num'>{fmt_money_short(r['original'], lang)}{money_exact_html(r['original'], lang)}</td>"
+                    f"<td class='num'>{fmt_money_short(r['current'], lang)}{money_exact_html(r['current'], lang)}</td>"
+                    f"<td class='num'>{sign} {fmt_money_short(abs(diff), lang)}{money_exact_html(abs(diff), lang)}</td>"
                     f"<td>{esc(GELD_LABELS['decided_under'][lang])} {minister}</td></tr>")
             parts.append(
                 f"<table><thead><tr><th>{esc(GELD_LABELS['col_project'][lang])}</th>"
@@ -2328,7 +2395,7 @@ def build_geld(lang):
             for r in rows:
                 trs.append(
                     f"<tr><td>{esc(r['firm'])}</td>"
-                    f"<td class='num'>{fmt_money(r['amount'])}"
+                    f"<td class='num'>{fmt_money_short(r['amount'], lang)}{money_exact_html(r['amount'], lang)}"
                     f"<br><span class='note'>{esc(r.get('as_of', ''))}</span></td>"
                     f"<td>{esc(pick(r['authority'], lang))}</td>"
                     f"<td>{esc(r.get('minister') or '—')}</td></tr>")
@@ -2736,15 +2803,36 @@ def kh_render_blocks(blocks, lang):
     return parts
 
 
+def kh_amount_display(amount_str, lang):
+    """De Koningshuis-bedragen staan als kant-en-klare string in de data
+    ('€ 15.574.000'). Vanaf € 1 miljoen geldt dezelfde leesbare weergave
+    als op de rest van de site: de korte vorm als hoofdweergave en de
+    oorspronkelijke string als exacte regel eronder. Geeft
+    (hoofdweergave, exacte-regel) terug; bij een string die geen zuiver
+    bedrag is, blijft de string zelf de hoofdweergave."""
+    m = re.fullmatch(r"€\s*([0-9][0-9.]*)(?:,([0-9]+))?", (amount_str or "").strip())
+    if not m:
+        return esc(amount_str), ""
+    v = int(m.group(1).replace(".", ""))
+    if m.group(2):
+        v += int(m.group(2)) / (10 ** len(m.group(2)))
+    if v < 1_000_000:
+        return esc(amount_str), ""
+    exact = (f'<span class="exact-amount">{esc(EXTRA["exact_amount"][lang])}: '
+             f'{esc(amount_str)}</span>')
+    return fmt_money_short(v, lang), exact
+
+
 def kh_amount_html(a, lang):
     cls = "kh-amount niet" if a.get("status") == "niet" else "kh-amount"
     per = pick(a["per"], lang) if a.get("per") else ""
     detail = (f'<p class="dtl">{esc(pick(a["detail"], lang))}</p>'
               if a.get("detail") else "")
+    main_amt, exact = kh_amount_display(a["amount"], lang)
     return (f'<div class="{cls}"><span class="lbl">{esc(pick(a["label"], lang))}</span>'
             f'{kh_badge(a.get("status"), lang)}{kh_kind_chip(a.get("kind"), lang)}'
-            f'<div class="amt">{esc(a["amount"])} '
-            f'<span class="per">{esc(per)}</span></div>{detail}</div>')
+            f'<div class="amt">{main_amt} '
+            f'<span class="per">{esc(per)}</span>{exact}</div>{detail}</div>')
 
 
 def kh_photo_html(m, lang, full):
@@ -2794,9 +2882,10 @@ def kh_member_card(m, lang):
     # als berekening op dezelfde basis van € 41.616.
     wb = (workers_block(m["workers_amount"], lang, "workers_royal", grid=True)
           if m.get("workers_amount") else "")
+    main_amt, exact = kh_amount_display(amt["amount"], lang)
     return (f'<article class="card">{head}'
             f'<p class="key-figure">{esc(pick(amt["label"], lang))}: '
-            f'{esc(amt["amount"])}</p>{kh_badge(amt.get("status"), lang)}'
+            f'{main_amt}</p>{exact}{kh_badge(amt.get("status"), lang)}'
             f'{wb}'
             f'<p><a class="more" href="{href}">{esc(t(lang, "view_profile"))}</a></p>'
             f'{credit_line}</article>')
@@ -2833,9 +2922,10 @@ def build_royal_overview(lang):
     for key in ("dubbel", "dubbel2026", "niet"):
         e = tot[key]
         status = "niet" if key == "niet" else "dubbel"
+        main_amt, exact = kh_amount_display(e["amount"], lang)
         parts.append(
             f'<div class="kh-total {status}"><strong>{esc(pick(e["label"], lang))}</strong>'
-            f'{kh_badge(status, lang)}<div class="amt">{esc(e["amount"])}</div>'
+            f'{kh_badge(status, lang)}<div class="amt">{main_amt}{exact}</div>'
             f'<p class="dtl">{esc(pick(e["detail"], lang))}</p></div>')
     parts.append('</div>'
                  f'<p class="note"><em>{esc(pick(tot["note"], lang))}</em></p></section>')
@@ -2982,6 +3072,9 @@ h3{font-size:1.08rem;font-weight:700}
 .card-head-text .party{margin:0}
 .avatar{width:54px;height:54px;border-radius:50%;object-fit:cover;flex:0 0 auto;box-shadow:0 2px 8px rgba(0,0,0,.16)}
 .key-figure{font-weight:700}
+.exact-amount{display:block;font-size:.8rem;font-weight:400;color:var(--muted,#666);margin-top:2px}
+td.num .exact-amount{font-size:.74rem}
+.exact-amount-inline{font-size:.86em;color:var(--muted,#666);white-space:nowrap}
 .more{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:7px 16px;border-radius:999px;font-size:.88rem;font-weight:600;margin-top:6px}
 .more:hover{background:#a50d26}
 .big-number{font-size:1.75rem;font-weight:800;letter-spacing:-.01em;margin:.1em 0}

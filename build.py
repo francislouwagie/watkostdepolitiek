@@ -247,6 +247,50 @@ KONINGSHUIS = load_json("koningshuis.json")
 FUNDING = load_json("partijfinanciering.json") if (DATA / "partijfinanciering.json").exists() else None
 GELD = load_json("geld.json") if (DATA / "geld.json").exists() else None
 MAYORS = load_json("burgemeesters.json") if (DATA / "burgemeesters.json").exists() else None
+# Postcodes per gemeente (ronde 4, punt 14): alleen voor de zoekindex van
+# de burgemeesterslaag, niet als gepubliceerd cijfer. Bron: de
+# postcodelijst van bpost, zoals overgenomen in de gemeentetabellen van
+# aardling.com (opgehaald 30 december 2026); de sleutels zijn
+# gemeentenamen, de waarden de postcodes van de gemeente (ook die van de
+# deelgemeenten, want daar zoekt de bezoeker op).
+POSTCODES = load_json("postcodes.json") if (DATA / "postcodes.json").exists() else {}
+
+
+def _norm_name(s):
+    import unicodedata as _ud
+    s = _ud.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
+    return " ".join(s.lower().replace("-", " ").replace("'", " ").split())
+
+
+def _norm_pc_key(k):
+    # In de postcodelijst dragen Waalse gemeenten de Nederlandse naam
+    # tussen haakjes achter de Franse ("Liège (Luik)"); die toevoeging
+    # valt weg voor de matching.
+    return _norm_name(re.sub(r"\s*\([^)]*\)\s*$", "", k or ""))
+
+
+_POSTCODES_NORM = {_norm_pc_key(k): v for k, v in POSTCODES.items()}
+# Naamvarianten tussen de burgemeestersdata (officiële registers, deels
+# Frans/Duits) en de postcodelijst (Nederlandse/Franse vormen).
+_POSTCODE_ALIASES = {
+    "sankt vith": "saint vith", "bullingen": "bullange",
+    "kelmis": "la calamine", "amel": "ambleve",
+    "bruxelles": "brussel", "ville de bruxelles": "brussel",
+    "waimes": "weismes", "enghien": "edingen",
+    "ham sur heure nalinnes": "ham sur heure",
+    "comines warneton": "komen waasten", "mouscron": "moeskroen",
+    "flobecq": "vloesberg",
+}
+
+
+def mayor_postcodes(muni):
+    """Postcodes van een gemeente als komma-gescheiden string (voor de
+    zoekindex); leeg als de gemeente niet in de postcodelijst staat."""
+    key = _norm_name(muni["name"])
+    codes = _POSTCODES_NORM.get(key)
+    if codes is None and key in _POSTCODE_ALIASES:
+        codes = _POSTCODES_NORM.get(_POSTCODE_ALIASES[key])
+    return ",".join(codes or [])
 STEMGEDRAG = load_json("stemgedrag.json") if (DATA / "stemgedrag.json").exists() else {"assemblies": {}}
 VOTES_BY_ASSEMBLY = {a: v.get("votes", []) for a, v in STEMGEDRAG.get("assemblies", {}).items()}
 VOTES_BY_SLUG = {}
@@ -1019,6 +1063,11 @@ def render_cumul_section(person, lang):
         parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
     parts.append(f'<p class="cumul-head">{esc(rec["header"])}</p>')
     parts.append(f'<div class="cumul-warning"><p>{esc(t(lang, "cumul_timegap"))}</p></div>')
+    if person.get("type") == "parlementslid" and not rec.get("intro"):
+        # Parlementsleden (ronde 4): de fiches hebben geen eigen
+        # inleidende alinea; de vaste uitleg dat het parlementaire mandaat
+        # het hoofdambt is en hier niet meetelt, komt uit i18n.
+        parts.append(f'<p>{esc(t(lang, "cumul_intro_parl"))}</p>')
     if rec.get("gap") == "429":
         parts.append(f'<p class="cumul-gap"><span class="chip chip-gat">{esc(t(lang, "label_gat"))}</span> '
                      f'{esc(t(lang, "cumul_gap_429"))}</p>')
@@ -1054,8 +1103,9 @@ def render_cumul_section(person, lang):
                    f"<td>{status_cell}</td>"
                    f"<td>{cumul_sources_cell(row, lang)}</td>"
                    "</tr>")
-    parts.append(f"<table class='cumul-table'><thead><tr>{head}</tr></thead>"
-                 f"<tbody>{''.join(trs)}</tbody></table>")
+    if trs:
+        parts.append(f"<table class='cumul-table'><thead><tr>{head}</tr></thead>"
+                     f"<tbody>{''.join(trs)}</tbody></table>")
     for row in rec["rows"]:
         if row.get("note"):
             parts.append(f'<p class="note"><em>{esc(row["org"])} — {esc(row["note"])}</em></p>')
@@ -1092,7 +1142,25 @@ def render_cumul_overview(lang):
     parts.append(f'<h3>{esc(t(lang, "cumul_gaps_title"))}</h3><ul>')
     for g in ov["gaps"]:
         parts.append(f"<li>{esc(g)}</li>")
-    parts.append("</ul></section>")
+    parts.append("</ul>")
+    parl = NEVENMANDATEN.get("parliament")
+    if parl:
+        # Ronde 4: dezelfde telling voor de Kamer (150) en het Vlaams
+        # Parlement (124), uit dezelfde aangiften over 2024.
+        parts.append(f'<h3>{esc(t(lang, "cumul_ov_parl_title"))}</h3>')
+        parts.append('<div class="cards">')
+        for asm, tot_n in (("kamer", 150), ("vlaamsparlement", 124)):
+            s = parl[asm]
+            short = "kamer" if asm == "kamer" else "vp"
+            for cls, cls_key in (("bezoldigd", "bez"), ("geen", "geen"),
+                                 ("onbekend", "onbekend")):
+                parts.append(
+                    f'<article class="card highlight"><p class="big-number">'
+                    f'{s[cls]["n"]} / {tot_n}</p>'
+                    f'<p>{esc(t(lang, f"cumul_ov_{short}_{cls_key}"))}</p>'
+                    f'<p class="note">{esc(s[cls]["names"])}</p></article>')
+        parts.append("</div>")
+    parts.append("</section>")
     return "\n".join(parts)
 
 
@@ -1281,7 +1349,7 @@ CART_SVG = ('<svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="curr
             '<path d="M2.6 3.2h2.1l2.5 12.3a1.8 1.8 0 0 0 1.8 1.5h8.6a1.8 1.8 0 0 0 1.8-1.4L21.4 7H6"/></svg>')
 
 
-def layout(lang, path_in_lang, title, body, description="", shop_script=False, body_class=""):
+def layout(lang, path_in_lang, title, body, description="", shop_script=False, body_class="", mayor_search=False):
     full = LANG_PREFIX[lang] + path_in_lang
     css = rel_href(full, "assets/style.css")
     active = active_section(path_in_lang)
@@ -1322,6 +1390,9 @@ def layout(lang, path_in_lang, title, body, description="", shop_script=False, b
     # links in de balk staat en zichtbaar is dat er nog items achter zitten.
     script_tag = (f'<script src="{rel_href(full, "assets/shop.js")}" defer></script>'
                   if shop_script else "")
+    if mayor_search:
+        script_tag += (f'<script src="{rel_href(full, "assets/mayor-search.js")}"'
+                       f' defer></script>')
     script_tag += f'<script src="{rel_href(full, "assets/nav.js")}" defer></script>'
     body_attr = f' class="{esc(body_class)}"' if body_class else ""
     mail = ("mailto:melding@watkostdepolitiek.be"
@@ -1367,11 +1438,12 @@ def layout(lang, path_in_lang, title, body, description="", shop_script=False, b
 """
 
 
-def write_page(lang, path_in_lang, title, body, description="", shop_script=False, body_class=""):
+def write_page(lang, path_in_lang, title, body, description="", shop_script=False, body_class="", mayor_search=False):
     out = DIST / LANG_PREFIX[lang] / path_in_lang
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(layout(lang, path_in_lang, title, body, description,
-                          shop_script=shop_script, body_class=body_class), encoding="utf-8")
+                          shop_script=shop_script, body_class=body_class,
+                          mayor_search=mayor_search), encoding="utf-8")
 
 
 # --------------------------------------------------------------- pakket render
@@ -1610,18 +1682,23 @@ def shop_block_size(block_key):
     return "extended"
 
 
-def shop_pick_html(person, block_key, lang, price_cents=None):
-    """Aanvinkbalkje "In mijn rapport" boven een profielblok (of, met
-    block_key 'full', voor het volledige profiel). Het blok is
-    taal-onafhankelijk geïdentificeerd als <slug>:<blok>, zodat een
-    selectie in het Nederlands ook in het Frans, Duits of Engels herkend
-    wordt; shop.js synchroniseert de toestand met het mandje."""
+def shop_pick_html(page_key, block_key, lang, price_cents=None, size=None):
+    """Aanvinkbalkje "In mijn rapport" boven een inhoudelijk blok (of, met
+    block_key 'full', voor het volledige profiel of de volledige pagina).
+    Het blok is taal-onafhankelijk geïdentificeerd als <sleutel>:<blok>,
+    zodat een selectie in het Nederlands ook in het Frans, Duits of Engels
+    herkend wordt; shop.js synchroniseert de toestand met het mandje.
+    Sinds ronde 4 (december 2026) geldt dit voor de hele site, niet alleen
+    voor de politici-profielen: page_key is dan de paginasleutel (bv.
+    'geld', 'burgemeester-antwerpen' of 'regering-federaal')."""
+    if size is None:
+        size = shop_block_size(block_key)
     if price_cents is None:
-        price_cents = SHOP_PRICE_CENTS[shop_block_size(block_key)]
+        price_cents = SHOP_PRICE_CENTS[size]
     size_label = (t(lang, "shop_full_profile") if block_key == "full"
-                  else t(lang, "shop_size_" + shop_block_size(block_key)))
+                  else t(lang, "shop_size_" + size))
     return (f'<div class="shop-pick"><label><input type="checkbox" class="shop-check" '
-            f'data-shop-id="{esc(person["slug"])}:{esc(block_key)}"> '
+            f'data-shop-id="{esc(page_key)}:{esc(block_key)}"> '
             f'{esc(t(lang, "shop_add"))} · {esc(size_label)} · '
             f'{fmt_money(price_cents / 100)}</label></div>')
 
@@ -1766,47 +1843,80 @@ def build_profile(person, lang, secs=None):
     # 'volledig profiel' en losse blokken van dezelfde persoon sluiten
     # elkaar uit.
     full_price = sum(SHOP_PRICE_CENTS[shop_block_size(k)] for k, _, _ in secs)
-    parts.append(shop_pick_html(person, "full", lang, full_price))
+    parts.append(shop_pick_html(person["slug"], "full", lang, full_price))
     for key, _title, block_html in secs:
-        parts.append(shop_pick_html(person, key, lang))
+        parts.append(shop_pick_html(person["slug"], key, lang))
         parts.append(block_html)
     return "\n".join(parts)
 
 
-def write_shop_person(person, lang, secs, catalog):
-    """Gegevensbestand per persoon per taal voor het voorbeeldrapport
-    (assets/shop/<taal>/<slug>.json: per blok de titel, het formaat, de
+# Catalogus van de shop, tijdens de bouw gevuld door write_shop_entry
+# (één dict voor alle pagina's en talen; main() schrijft hem aan het einde
+# weg als assets/shop/catalog.json).
+SHOP_CATALOG = {}
+
+
+def write_shop_entry(page_key, name, lang, secs, source_full, with_full=True):
+    """Gegevensbestand per pagina per taal voor het voorbeeldrapport
+    (assets/shop/<taal>/<sleutel>.json: per blok de titel, het formaat, de
     prijs en de volledige gerenderde inhoud, met links herschreven naar de
     taalwortel), plus de taal-onafhankelijke catalogusregels voor het
     mandje (assets/shop/catalog.json, één keer opgebouwd over alle talen).
-    """
+    secs is een lijst van (block_key, titel, html, formaat). Met
+    with_full=False komt er geen 'volledig'-regel (pagina's met één blok,
+    waar het blok zelf al de hele pagina is)."""
     blocks = {}
-    profile_full = LANG_PREFIX[lang] + f"politici/{person['slug']}.html"
-    for key, title, block_html in secs:
-        size = shop_block_size(key)
+    for key, title, block_html, size in secs:
         blocks[key] = {"title": title, "size": size,
                        "price_cents": SHOP_PRICE_CENTS[size],
-                       "html": reroot_html(block_html, profile_full, lang)}
-        entry = catalog.setdefault(
-            f"{person['slug']}:{key}",
-            {"slug": person["slug"], "person": person["name"], "size": size,
+                       "html": reroot_html(block_html, source_full, lang)}
+        entry = SHOP_CATALOG.setdefault(
+            f"{page_key}:{key}",
+            {"slug": page_key, "person": name, "size": size,
              "price_cents": SHOP_PRICE_CENTS[size], "pieces": 1, "titles": {}})
         entry["titles"][lang] = title
-    full_price = sum(b["price_cents"] for b in blocks.values())
-    fentry = catalog.setdefault(
-        f"{person['slug']}:full",
-        {"slug": person["slug"], "person": person["name"], "size": "full",
-         "price_cents": full_price, "pieces": len(blocks), "titles": {}})
-    fentry["titles"][lang] = t(lang, "shop_full_profile")
-    # Een volledig profiel telt voor de grens van 40 stukken als het aantal
-    # blokken dat erin zit; shop.js krijgt deze telling mee (zie
-    # shop_js_text), omdat de catalogus op de profielpagina's niet laadt.
-    SHOP_FULL_PIECES[person["slug"]] = len(blocks)
+    if with_full and blocks:
+        full_price = sum(b["price_cents"] for b in blocks.values())
+        fentry = SHOP_CATALOG.setdefault(
+            f"{page_key}:full",
+            {"slug": page_key, "person": name, "size": "full",
+             "price_cents": full_price, "pieces": len(blocks), "titles": {}})
+        fentry["titles"][lang] = t(lang, "shop_full_profile")
+        # Een volledige pagina telt voor de grens van 40 stukken als het
+        # aantal blokken dat erin zit; shop.js krijgt deze telling mee
+        # (zie shop_js_text), omdat de catalogus niet overal laadt.
+        SHOP_FULL_PIECES[page_key] = len(blocks)
     out = DIST / "assets" / "shop" / lang
     out.mkdir(parents=True, exist_ok=True)
-    (out / f"{person['slug']}.json").write_text(
-        json.dumps({"name": person["name"], "blocks": blocks}, ensure_ascii=False),
+    (out / f"{page_key}.json").write_text(
+        json.dumps({"name": name, "blocks": blocks}, ensure_ascii=False),
         encoding="utf-8")
+
+
+def write_shop_person(person, lang, secs, catalog=None):
+    """Persoonsvariant van write_shop_entry voor de politici-profielen;
+    het formaat per blok volgt shop_block_size."""
+    secs4 = [(key, title, block_html, shop_block_size(key))
+             for key, title, block_html in secs]
+    write_shop_entry(person["slug"], person["name"], lang, secs4,
+                     LANG_PREFIX[lang] + f"politici/{person['slug']}.html")
+
+
+def shop_sections_html(page_key, name, lang, source_full, secs, with_full=True):
+    """De aanvinkbalkjes plus de blokken zelf voor een gewone pagina, in
+    dezelfde vorm als op de profielen: eerst eventueel het vinkje voor de
+    volledige pagina, daarna per blok een vinkje en het blok. Registreert
+    de blokken meteen in de shopdata (write_shop_entry). secs is een lijst
+    van (block_key, titel, html, formaat)."""
+    parts = []
+    if with_full and secs:
+        full_price = sum(SHOP_PRICE_CENTS[s] for _, _, _, s in secs)
+        parts.append(shop_pick_html(page_key, "full", lang, full_price))
+    for key, title, block_html, size in secs:
+        parts.append(shop_pick_html(page_key, key, lang, size=size))
+        parts.append(block_html)
+    write_shop_entry(page_key, name, lang, secs, source_full, with_full)
+    return "\n".join(parts)
 
 
 def build_shop_page(lang):
@@ -1901,40 +2011,58 @@ def party_cards_html(gov, lang, full):
     return "\n".join(cards)
 
 
+GOV_SHOP_TITLES = {
+    "totalen": {"nl": "Totalen van de regering", "fr": "Totaux du gouvernement",
+                "de": "Summen der Regierung", "en": "Government totals"},
+    "partijen": {"nl": "Partijen, zetels en leden", "fr": "Partis, sièges et membres",
+                 "de": "Parteien, Sitze und Mitglieder", "en": "Parties, seats and members"},
+    "leden": {"nl": "De leden", "fr": "Les membres", "de": "Die Mitglieder",
+              "en": "The members"},
+    "inhoud": {"nl": "Inhoudelijke blokken", "fr": "Blocs de contenu",
+               "de": "Inhaltliche Blöcke", "en": "Content blocks"},
+}
+
+
 def build_government(gov, lang):
     full = LANG_PREFIX[lang] + f"regeringen/{gov['id']}.html"
     parts = [f"<h1>{esc(pick(gov['full_name'], lang))}</h1>"]
     parts.append(f'<p class="intro">{esc(pick(gov["intro"], lang))}</p>')
     parts.append(f'<p class="stats">{gov["mandates"]} {esc(t(lang, "mandates"))} · {gov["persons"]} {esc(t(lang, "persons"))}</p>')
+    # Shop (ronde 4, punt 15): de pagina wordt in afgebakende segmenten
+    # opgebouwd (partijen/totalen/wagenpark/leden/inhoud), elk een stuk
+    # in het rapport op maat; de visuele volgorde blijft ongewijzigd.
+    secs = []
     if gov.get("type") == "assemblee":
         # Volgordewijziging gebruiker (29 dec 2026): de partijblokken staan
         # bovenaan de assembleepagina, direct onder titel en intro, omdat
         # dat is wat bezoekers zoeken; alle verklarende tekst hieronder
         # (scope-note, stemgedrag, totalen en de inhoudsblokken) schuift
         # integraal onder de partijen.
-        parts.append(party_cards_html(gov, lang, full))
-    if gov.get("type") == "assemblee":
+        seg = [party_cards_html(gov, lang, full)]
         # Ontwerpregel parlementslaag: op de overzichtspagina van een assemblee
         # staat expliciet dat er geen persoonlijke beloftescore is, zodat
         # bezoekers niet verwachten dat een (oppositie)lid een belofte had
         # kunnen uitvoeren.
-        parts.append(f'<div class="scope-note"><p>{esc(t(lang, "assembly_promises_note"))}</p></div>')
+        seg.append(f'<div class="scope-note"><p>{esc(t(lang, "assembly_promises_note"))}</p></div>')
         votes_ov = render_votes_overview(gov, lang)
         if votes_ov:
-            parts.append(votes_ov)
+            seg.append(votes_ov)
+        secs.append(("partijen", GOV_SHOP_TITLES["partijen"][lang],
+                     "\n".join(seg), "extended"))
+    totals_seg = []
     if gov.get("personal_total"):
         fed_info = info_details("info_federal", lang) if gov["id"] == "federaal" else ""
-        parts.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_personal"))}</h2>'
+        totals_seg.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_personal"))}</h2>'
                      f'{fed_info}<p class="big-number">{fmt_money_short(gov["personal_total"], lang)}</p>'
                      f'{money_exact_html(gov["personal_total"], lang)}'
                      f'<p class="note">{esc(pick(gov["personal_total_note"], lang))}</p></div>')
     if gov.get("forfait_total_year"):
-        parts.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_personal"))}</h2>'
+        totals_seg.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_personal"))}</h2>'
                      f'<p class="big-number">{fmt_money_short(gov["forfait_total_year"], lang)}</p>'
                      f'{money_exact_html(gov["forfait_total_year"], lang)}'
                      f'<p class="note">{esc(pick(gov["forfait_total_note"], lang))}</p></div>')
     if gov.get("cabinet_total"):
-        parts.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_cabinets"))}</h2>'
+        totals_seg.append(f'<div class="gov-total"><h2>{esc(t(lang, "gov_cabinets"))}</h2>'
                      f'<p class="big-number">{fmt_money_short(gov["cabinet_total"], lang)}</p>'
                      f'{money_exact_html(gov["cabinet_total"], lang)}'
                      f'<p class="note">{esc(pick(gov["cabinet_total_note"], lang))}</p></div>')
@@ -1947,24 +2075,35 @@ def build_government(gov, lang):
         # loonkosten 2025 van alle kabinetten samen, dubbel gestaafd via het
         # antwoord op vraag nr. 125 in het Parlement van de DG, 10 maart 2026)
         # staat als getal in de datasets, niet als veld in governments.json.
-        parts.append(f'<h2>{esc(t(lang, "pie_gov_title"))}</h2>')
-        parts.append(pie_chart([(t(lang, "gov_personal"), gov["personal_total"]),
+        totals_seg.append(f'<h2>{esc(t(lang, "pie_gov_title"))}</h2>')
+        totals_seg.append(pie_chart([(t(lang, "gov_personal"), gov["personal_total"]),
                                 (t(lang, "gov_cabinets"), 3463361.42)], lang))
     if gov.get("gold_block"):
-        parts.append(gold_block_html(gov["gold_block"], lang))
+        totals_seg.append(gold_block_html(gov["gold_block"], lang))
+    if totals_seg:
+        secs.append(("totalen", GOV_SHOP_TITLES["totalen"][lang],
+                     "\n".join(totals_seg), "compact"))
     fleet = render_fleet(gov["id"], lang, full)
     if fleet:
-        parts.append(fleet)
+        secs.append(("wagenpark", t(lang, "fleet_heading"), fleet, "compact"))
     if gov.get("type") != "assemblee":
         members = [p for p in PEOPLE if any(m["gov"] == gov["id"] for m in p["mandates"])]
         # volgorde zoals in de datasets: de volgorde waarin personen zijn ingelezen
         ordered = [p for p in PEOPLE if p in members]
-        parts.append('<div class="cards">')
+        cards = ['<div class="cards">']
         for p in ordered:
-            parts.append(member_card(p, gov["id"], lang, full))
-        parts.append("</div>")
-    for item in gov.get("blocks", []):
-        parts.append(render_item(item, lang))
+            cards.append(member_card(p, gov["id"], lang, full))
+        cards.append("</div>")
+        secs.append(("leden", GOV_SHOP_TITLES["leden"][lang],
+                     "\n".join(cards), "extended"))
+    blocks = [render_item(item, lang) for item in gov.get("blocks", [])]
+    if blocks:
+        secs.append(("inhoud", GOV_SHOP_TITLES["inhoud"][lang],
+                     "\n".join(blocks), "compact"))
+    if secs:
+        parts.append(shop_sections_html(
+            f"regering-{gov['id']}", pick(gov["full_name"], lang), lang, full,
+            secs, with_full=len(secs) >= 2))
     return "\n".join(parts)
 
 
@@ -2018,14 +2157,21 @@ def build_party_page(gov, group, lang):
     for p in group["members"]:
         parts.append(member_card(p, gov["id"], lang, full))
     parts.append("</div>")
-    return "\n".join(parts)
+    # Shop (ronde 4, punt 15): de partijpagina is één afgebakend stuk
+    # (partijtotaal plus ledenkaarten); de teruglink blijft erbuiten.
+    back_link, body = parts[0], "\n".join(parts[1:])
+    page_key = f"partij-{gov['id']}-{party_slug(group['party'])}"
+    return "\n".join([back_link, shop_sections_html(
+        page_key, f"{group['party']} — {pick(gov['full_name'], lang)}", lang, full,
+        [("partijpagina", f"{group['party']} — {pick(gov['full_name'], lang)}",
+          body, "compact")], with_full=False)])
 
 
 def build_home(lang):
     full = LANG_PREFIX[lang] + "index.html"
     parts = [f"<h1>WatKostDePolitiek.be</h1>", f'<p class="tagline">{esc(t(lang, "tagline"))}</p>',
              f'<p class="intro">{esc(t(lang, "home_intro"))}</p>']
-    parts.append(f'<section><h2>{esc(t(lang, "home_highlights"))}</h2><div class="cards">')
+    hl_seg = [f'<section><h2>{esc(t(lang, "home_highlights"))}</h2><div class="cards">']
     hl = [
         (fmt_money_short(4268526, lang) + money_exact_html(4268526, lang), t(lang, "hl_federal"), "info_federal"),
         (fmt_money_short(113015361.42, lang) + money_exact_html(113015361.42, lang), t(lang, "hl_cabinets"), "info_cabinets"),
@@ -2033,8 +2179,12 @@ def build_home(lang):
         (fmt_money(41616), t(lang, "hl_worker"), "info_worker"),
     ]
     for big, small, info_key in hl:
-        parts.append(f'<article class="card highlight">{info_details(info_key, lang)}<p class="big-number">{big}</p><p>{esc(small)}</p></article>')
-    parts.append("</div></section>")
+        hl_seg.append(f'<article class="card highlight">{info_details(info_key, lang)}<p class="big-number">{big}</p><p>{esc(small)}</p></article>')
+    hl_seg.append("</div></section>")
+    parts.append(shop_sections_html(
+        "startpagina", "WatKostDePolitiek.be", lang, full,
+        [("kerncijfers", t(lang, "home_highlights"), "\n".join(hl_seg), "compact")],
+        with_full=False))
     parts.append(f'<section><h2 class="flag-title">{esc(t(lang, "home_governments"))}</h2><div class="cards">')
     for gov in GOVS:
         href = rel_href(full, LANG_PREFIX[lang] + f"regeringen/{gov['id']}.html")
@@ -2072,9 +2222,25 @@ def build_home(lang):
     return "\n".join(parts)
 
 
+TOT_TITLES = {
+    "regeringen": {"nl": "Regeringen: persoonlijke pakketten en kabinetten",
+                   "fr": "Gouvernements : paquets personnels et cabinets",
+                   "de": "Regierungen: persönliche Pakete und Kabinette",
+                   "en": "Governments: personal packages and cabinets"},
+    "assemblees": {"nl": "Senaat en deelparlementen", "fr": "Sénat et parlements des entités fédérées",
+                   "de": "Senat und Gliedstaatsparlamente", "en": "Senate and federated-entity parliaments"},
+    "europees": {"nl": "Europees Parlement", "fr": "Parlement européen",
+                 "de": "Europäisches Parlament", "en": "European Parliament"},
+    "pensioenen": {"nl": "Pensioenen van gewezen leden", "fr": "Pensions des anciens membres",
+                   "de": "Pensionen ehemaliger Mitglieder", "en": "Pensions of former members"},
+}
+
+
 def build_totals(lang):
     tot = PAGES["totals"]
-    parts = [f"<h1>{esc(t(lang, 'totals_title'))}</h1>", f'<p class="intro">{esc(pick(tot["intro"], lang))}</p>']
+    full = LANG_PREFIX[lang] + "totaaloverzicht.html"
+    head = [f"<h1>{esc(t(lang, 'totals_title'))}</h1>", f'<p class="intro">{esc(pick(tot["intro"], lang))}</p>']
+    parts = []
     rows = []
     cab_extra = {"vlaanderen": (41617000, "begroot")}
     # Uitbreidingsronde 29 dec 2026: de nieuwe assemblees (Senaat en de
@@ -2118,6 +2284,8 @@ def build_totals(lang):
                     "en": "for Flanders, Wallonia and the French Community only the sourced flat-rate part counts; the salaries are not public. Brussels is a theoretical maximum. The federal cabinets cannot be added up and are missing from the cabinets column."}[lang] + "</p>")
     parts.append(f'<p>{esc(pick(tot["pct_note"], lang))}</p>')
     parts.append(f'<div class="scope-note"><p><em>{esc(pick(tot["scope_note"], lang))}</em></p></div>')
+    seg_reg = list(parts)
+    parts = []
     # Apart blok: de nieuwe assemblees met een eigen subtotaal. Het
     # subtotaal is een berekening (som van de gestaafde of berekende
     # pakketten per assemblee); het Parlement van de Duitstalige
@@ -2149,6 +2317,8 @@ def build_totals(lang):
                  f"<tr class='sum'><td>{esc(asm_heading)}</td>"
                  f"<td class='num'>{fmt_money_short(asm_subtotal, lang)}{money_exact_html(asm_subtotal, lang)}</td></tr></tbody></table>"
                  f'<p class="note">{esc(asm_note)}</p></section>')
+    seg_asm = list(parts)
+    parts = []
     # Eigen vermelding: het Europees Parlement is Europees geld.
     ep_full = LANG_PREFIX[lang] + "totaaloverzicht.html"
     ep_href = rel_href(ep_full, LANG_PREFIX[lang] + "regeringen/europarlement.html")
@@ -2162,7 +2332,13 @@ def build_totals(lang):
                "en": "The 22 Belgian MEPs are paid from the budget of the European Union: €194,463.12 per member per year in fixed allowances (calculation from the single MEP statute, excluding daily allowances and travel costs). That amount is deliberately not added to any Belgian total. See the page "}[lang]
     parts.append(f'<section><h2>{esc(ep_heading)}</h2><p>{esc(ep_text)}'
                  f'<a href="{ep_href}">{esc(pick(GOV_BY_ID["europarlement"]["name"], lang))}</a>.</p></section>')
-    parts.append(render_cumul_overview(lang))
+    seg_ep = list(parts)
+    parts = []
+    cumul_ov = render_cumul_overview(lang)
+    if cumul_ov:
+        parts.append(cumul_ov)
+    seg_cumul = list(parts)
+    parts = []
     # Apart gelabeld blok: de pensioenen van gewezen leden horen NIET in
     # het hoofdtotaal hierboven (dat telt alleen de huidige mandatarissen);
     # ze staan als eigen laag op de pagina "Na het mandaat".
@@ -2178,7 +2354,15 @@ def build_totals(lang):
                "en": "The pensions of former members run through the assemblies' own pension funds and are separate from the total above: the federal pension fund paid out €24,120,984 in pensions in 2024 (annual accounts). The full layer — severance allowances, the pension formula, the ceilings and the documented exceptions — is on the page "}[lang]
     parts.append(f'<section><h2>{esc(nm_heading)}</h2><p>{esc(nm_text)}'
                  f'<a href="{nm_href}">{esc(t(lang, "nav_after_mandate"))}</a>.</p></section>')
-    return "\n".join(parts)
+    secs = [("regeringen", TOT_TITLES["regeringen"][lang], "\n".join(seg_reg), "extended"),
+            ("assemblees", TOT_TITLES["assemblees"][lang], "\n".join(seg_asm), "compact"),
+            ("europees", TOT_TITLES["europees"][lang], "\n".join(seg_ep), "compact")]
+    if seg_cumul:
+        secs.append(("nevenmandaten", t(lang, "cumul_section"), "\n".join(seg_cumul), "compact"))
+    secs.append(("pensioenen", TOT_TITLES["pensioenen"][lang], "\n".join(parts), "compact"))
+    head.append(shop_sections_html("totaaloverzicht", t(lang, "totals_title"),
+                                   lang, full, secs, with_full=True))
+    return "\n".join(head)
 
 
 def build_partijfinanciering(lang):
@@ -2220,6 +2404,8 @@ def build_partijfinanciering(lang):
     parts.append("</div>")
     parts.append(f'<p class="note">{esc(pick(fd["federal_note"], lang))}</p>')
     parts.append(f'<p>{esc(pick(fd["formula"], lang))}</p></section>')
+    seg_fed = list(parts[2:])
+    parts = parts[:2]
     reg_title = {"nl": "Gewestelijke financiering (apart per niveau, niet optellen)",
                  "fr": "Financement régional (séparé par niveau, ne pas additionner)",
                  "de": "Regionale Finanzierung (getrennt pro Ebene, nicht addieren)",
@@ -2239,6 +2425,13 @@ def build_partijfinanciering(lang):
                   "de": "Was wir noch nicht wissen", "en": "What we do not know yet"}[lang]
     parts.append(f'<section><h2>{esc(gaps_title)}</h2>'
                  f'<p>{esc(pick(fd["gaps"], lang))}</p></section>')
+    seg_reg = list(parts[2:])
+    parts = parts[:2]
+    parts.append(shop_sections_html(
+        "partijfinanciering", t(lang, "nav_partyfunding"), lang, full,
+        [("federaal", fed_title, "\n".join(seg_fed), "extended"),
+         ("gewestelijk", reg_title, "\n".join(seg_reg), "compact")],
+        with_full=True))
     parts.append(sources_html(fd.get("sources")))
     return "\n".join(parts)
 
@@ -2336,11 +2529,18 @@ def build_geld(lang):
     full = LANG_PREFIX[lang] + "geld.html"
     parts = [f"<h1>{esc(t(lang, 'nav_geld'))}</h1>",
              f'<p class="intro">{esc(pick(GELD["intro"], lang))}</p>']
-    parts.append(build_budget100(lang))
-    toc = "".join(f'<li><a href="#{esc(b["id"])}">{esc(pick(b["title"], lang))}</a></li>'
+    # Inhoudsopgave als pilvormige ballonnetjes (ronde 4, punt 16) in
+    # plaats van losse tekstlinks.
+    toc = "".join(f'<a class="toc-chip" href="#{esc(b["id"])}">{esc(pick(b["title"], lang))}</a>'
                   for b in GELD["blocks"])
-    parts.append(f'<nav class="geld-toc"><ul>{toc}</ul></nav>')
+    parts.append(f'<nav class="toc-chips">{toc}</nav>')
+    # Shop (ronde 4, punt 15): elk blok van de geldpagina is een stuk in
+    # het rapport op maat; de begroting in mensentaal is het eerste blok.
+    secs = [("begroting", pick(GELD["budget100"]["title"], lang),
+             build_budget100(lang), "compact")]
     for b in GELD["blocks"]:
+        block_parts = []
+        parts = block_parts
         parts.append(f'<section id="{esc(b["id"])}"><h2>{esc(pick(b["title"], lang))}</h2>')
         parts.append(f'<p>{esc(pick(b["intro"], lang))}</p>')
         items = b.get("items") or []
@@ -2410,7 +2610,14 @@ def build_geld(lang):
             parts.append(f'<h3>{esc(GELD_LABELS["gaps_heading"][lang])}</h3>'
                          f'<p>{esc(pick(b["gaps"], lang))}</p>')
         parts.append("</section>")
-    return "\n".join(parts)
+        size = "extended" if b["id"] in ("infrastructuur", "onderwijs") else "compact"
+        secs.append((b["id"], pick(b["title"], lang), "\n".join(block_parts), size))
+    page = [f"<h1>{esc(t(lang, 'nav_geld'))}</h1>",
+            f'<p class="intro">{esc(pick(GELD["intro"], lang))}</p>',
+            f'<nav class="toc-chips">{toc}</nav>']
+    page.append(shop_sections_html("geld", t(lang, "nav_geld"), lang, full,
+                                   secs, with_full=True))
+    return "\n".join(page)
 
 
 # --------------------------------------------------------- burgemeesters
@@ -2458,25 +2665,33 @@ def build_mayors_overview(lang):
              f'{esc(EXTRA["calculation"][lang])}</span> '
              f'{esc(pick(MAYORS["method_note"], lang))}</p>']
     full = LANG_PREFIX[lang] + "burgemeesters.html"
-    parts.append('<div class="cards">')
+    parts.append(mayor_search_html(lang, full))
+    cards = ['<div class="cards">']
     for region in MAYORS["regions"]:
         cov = region["coverage"]
         href = rel_href(full, LANG_PREFIX[lang] + f"burgemeesters/{region['id']}.html")
-        parts.append(
+        cards.append(
             f'<a class="card gov-card" href="{href}"><h3>{esc(pick(region["name"], lang))}</h3>'
             f'<p>{esc(MAYOR_LABELS["municipalities"][lang].format(n=fmt_num(cov["included"])))}'
             f' · {esc(MAYOR_LABELS["coverage"][lang].format(inc=fmt_num(cov["included"]), tot=fmt_num(cov["total"])))}</p></a>')
-    parts.append("</div>")
+    cards.append("</div>")
+    parts.append(shop_sections_html(
+        "burgemeesters", t(lang, "nav_mayors"), lang, full,
+        [("overzicht", t(lang, "nav_mayors"), "\n".join(cards), "compact")],
+        with_full=False))
     return "\n".join(parts)
 
 
 def build_mayors_region(region, lang):
     full = LANG_PREFIX[lang] + f"burgemeesters/{region['id']}.html"
-    parts = [f'<p><a href="{rel_href(full, LANG_PREFIX[lang] + "burgemeesters.html")}">'
-             f'← {esc(t(lang, "nav_mayors"))}</a></p>',
-             f"<h1>{esc(pick(region['name'], lang))}</h1>"]
+    head = [f'<p><a href="{rel_href(full, LANG_PREFIX[lang] + "burgemeesters.html")}">'
+            f'← {esc(t(lang, "nav_mayors"))}</a></p>',
+            f"<h1>{esc(pick(region['name'], lang))}</h1>"]
     cov = region["coverage"]
-    parts.append(f'<p>{esc(MAYOR_LABELS["coverage"][lang].format(inc=fmt_num(cov["included"]), tot=fmt_num(cov["total"])))}</p>')
+    head.append(f'<p>{esc(MAYOR_LABELS["coverage"][lang].format(inc=fmt_num(cov["included"]), tot=fmt_num(cov["total"])))}</p>')
+    head.append(mayor_search_html(lang, full))
+    shop_body = []
+    parts = shop_body
     scale = region["scale"]
     parts.append(f'<section><h2>{esc(MAYOR_LABELS["scale_title"][lang])}</h2>'
                  f'<p>{esc(pick(scale["formula"], lang))}</p>')
@@ -2508,7 +2723,11 @@ def build_mayors_region(region, lang):
         f"<tbody>{''.join(trs)}</tbody></table>")
     if region.get("register_source"):
         parts.append(sources_html([region["register_source"]]))
-    return "\n".join(parts)
+    head.append(shop_sections_html(
+        f"burgemeesters-{region['id']}", pick(region["name"], lang), lang, full,
+        [("weddes", MAYOR_LABELS["scale_title"][lang], "\n".join(shop_body),
+          "compact")], with_full=False))
+    return "\n".join(head)
 
 
 def build_mayor_profile(region, muni, lang):
@@ -2519,7 +2738,7 @@ def build_mayor_profile(region, muni, lang):
              f'<div><h1>{esc(muni["mayor"])}</h1>'
              f'<p>{esc(MAYOR_LABELS["mayor"][lang])} · {esc(muni["name"])}'
              f' · {esc(muni.get("party") or "—")}</p></div></div>']
-    parts.append(
+    body = [
         f'<section><p class="big-number">{fmt_money(muni["wage_year"])} '
         f'{esc(t(lang, "per_year"))}</p>'
         f'<p class="note"><span class="chip chip-berekening">'
@@ -2527,12 +2746,17 @@ def build_mayor_profile(region, muni, lang):
         f'{esc(pick(region["scale"]["formula"], lang))}</p>'
         f'<p>{esc(MAYOR_LABELS["population"][lang])}: {fmt_num(muni["population"])} '
         f'({esc(muni.get("population_as_of", ""))})</p>'
-        f'{workers_block(muni["wage_year"], lang, "workers_mayor")}</section>')
-    parts.append(f'<p class="note">{esc(pick(MAYORS["method_note"], lang))}</p>')
+        f'{workers_block(muni["wage_year"], lang, "workers_mayor")}</section>',
+        f'<p class="note">{esc(pick(MAYORS["method_note"], lang))}</p>']
     if region["scale"].get("source"):
-        parts.append(sources_html([region["scale"]["source"]]))
+        body.append(sources_html([region["scale"]["source"]]))
     if region.get("register_source"):
-        parts.append(sources_html([region["register_source"]]))
+        body.append(sources_html([region["register_source"]]))
+    parts.append(shop_sections_html(
+        f"burgemeester-{region['id']}-{mayor_slug(muni)}",
+        f"{muni['mayor']} — {muni['name']}", lang, full,
+        [("profiel", f"{MAYOR_LABELS['mayor'][lang]} · {muni['name']}",
+          "\n".join(body), "compact")], with_full=False))
     return "\n".join(parts)
 
 
@@ -2641,17 +2865,23 @@ def build_citizen_groups(lang):
 
 def build_citizen(lang):
     bc = PAGES["burgerkant"]
-    parts = [f"<h1>{esc(t(lang, 'citizen_title'))}</h1>", f'<p class="intro">{esc(pick(bc["intro"], lang))}</p>']
+    full = LANG_PREFIX[lang] + "burgerkant.html"
+    head = [f"<h1>{esc(t(lang, 'citizen_title'))}</h1>", f'<p class="intro">{esc(pick(bc["intro"], lang))}</p>']
+    parts = []
     parts.append(f'<section><h2>{esc(pick(bc["total_title"], lang))}</h2><p>{esc(pick(bc["total_text"], lang))}</p>{info_details("info_revenue", lang, variant="left")}')
     rows = "".join(f"<tr><td>{esc(r['system'])}</td><td class='num'>{esc(r['total'])}</td><td>{esc(r['share'])}</td></tr>" for r in bc["total_rows"])
     parts.append(f"<table>{rows}</table>")
     parts.append(f'<p class="note">{esc(pick(bc["total_note"], lang))}</p></section>')
     parts.append(f'<section><h2>{esc(pick(bc["per_citizen_title"], lang))}</h2><p>{esc(pick(bc["per_citizen_text"], lang))}</p></section>')
+    seg_opbrengst = list(parts)
+    parts = []
     worker_pie = pie_chart([(pick(c["label"], lang), c["amount"]) for c in bc["worker_components"]], lang)
     parts.append(f'<section><h2>{esc(pick(bc["worker_title"], lang))}</h2><p>{esc(pick(bc["worker_text"], lang))}</p>{info_details("info_worker", lang, variant="left")}'
                  f'{worker_pie}'
                  f'<p class="note">{esc(pick(bc["worker_note"], lang))}</p></section>')
     parts.append(f'<section><h2>{esc(pick(bc["vat_title"], lang))}</h2><p>{esc(pick(bc["vat_text"], lang))}</p></section>')
+    seg_werknemer = list(parts)
+    parts = []
     parts.append(f'<section><h2>{esc(pick(bc["conv_title"], lang))}</h2><p>{esc(pick(bc["conv_intro"], lang))}</p>')
     hdr = bc["conv_headers"]
     rows = "".join(
@@ -2662,10 +2892,19 @@ def build_citizen(lang):
     tot = PAGES["totals"]
     parts.append(f'<section><p>{esc(pick(tot["pct_note"], lang))}</p>'
                  f'<div class="scope-note"><p><em>{esc(pick(tot["scope_note"], lang))}</em></p></div></section>')
+    seg_vergelijking = list(parts)
+    parts = []
+    groups_title = {"nl": "Wie draagt het land", "fr": "Qui porte le pays",
+                    "de": "Wer trägt das Land", "en": "Who carries the country"}[lang]
+    secs = [("opbrengst", pick(bc["total_title"], lang), "\n".join(seg_opbrengst), "extended"),
+            ("werknemer", pick(bc["worker_title"], lang), "\n".join(seg_werknemer), "compact"),
+            ("vergelijking", pick(bc["conv_title"], lang), "\n".join(seg_vergelijking), "compact")]
     if BEVOLKING:
-        parts.append(build_citizen_groups(lang))
-    parts.append(f'<section><h2>{esc(t(lang, "sources"))}</h2>{sources_html(bc["sources"])}</section>')
-    return "\n".join(parts)
+        secs.append(("groepen", groups_title, build_citizen_groups(lang), "compact"))
+    head.append(shop_sections_html("burgerkant", t(lang, "citizen_title"),
+                                   lang, full, secs, with_full=True))
+    head.append(f'<section><h2>{esc(t(lang, "sources"))}</h2>{sources_html(bc["sources"])}</section>')
+    return "\n".join(head)
 
 
 # ------------------------------------------------------- "Na het mandaat"
@@ -2696,8 +2935,12 @@ def build_after_mandate(lang):
     aardlabels (hard/formule/pers/zelf/partij/niet publiek) staan als chip
     bij elk blok en tegenstrijdigheden staan naast elkaar in de noten."""
     nm = NAMANDAAT
+    full = LANG_PREFIX[lang] + "na-het-mandaat.html"
     parts = [f"<h1>{esc(t(lang, 'nav_after_mandate'))}</h1>",
              f'<p class="intro">{esc(pick(nm["intro"], lang))}</p>']
+    # Shop (ronde 4, punt 15): de blokken worden per kop van niveau 2
+    # gegroepeerd tot stukken van het rapport op maat.
+    groups = []
     for b in nm["blocks"]:
         heading = esc(pick(b["heading"], lang))
         if b["level"] == 2:
@@ -2718,9 +2961,21 @@ def build_after_mandate(lang):
         if b.get("note"):
             inner.append(f'<p class="note"><em>{esc(pick(b["note"], lang))}</em></p>')
         if b.get("style") == "scope":
-            parts.append('<div class="scope-note">' + "\n".join(inner) + "</div>")
+            block_html = '<div class="scope-note">' + "\n".join(inner) + "</div>"
         else:
-            parts.append("<section>" + "\n".join(inner) + "</section>")
+            block_html = "<section>" + "\n".join(inner) + "</section>"
+        if b["level"] == 2 or not groups:
+            groups.append({"title": pick(b["heading"], lang), "html": [],
+                           "table": bool(tbl)})
+        groups[-1]["html"].append(block_html)
+        groups[-1]["table"] = groups[-1]["table"] or bool(tbl)
+    secs = [(f"blok-{i + 1}", g["title"], "\n".join(g["html"]),
+             "extended" if g["table"] else "compact")
+            for i, g in enumerate(groups)]
+    if secs:
+        parts.append(shop_sections_html("na-het-mandaat",
+                                        t(lang, "nav_after_mandate"), lang,
+                                        full, secs, with_full=True))
     parts.append(f'<section><h2>{esc(t(lang, "sources"))}</h2>'
                  f'{nm_sources_html(nm["sources"])}</section>')
     return "\n".join(parts)
@@ -2899,37 +3154,44 @@ def build_royal_overview(lang):
     data/koningshuis.json, dat op zijn beurt uitsluitend de
     onderzoeksdataset volgt, statussen inbegrepen."""
     kh = KONINGSHUIS
+    full = LANG_PREFIX[lang] + "koningshuis.html"
     parts = [f"<h1>{esc(t(lang, 'nav_royal'))}</h1>",
              f'<p class="intro">{esc(pick(kh["intro"], lang))}</p>',
-             kh_warn_bar(lang),
-             f'<section><h2>{esc(pick(kh["members_heading"], lang))}</h2>',
-             '<div class="cards">']
-    parts += [kh_member_card(m, lang) for m in kh["members"]]
-    parts.append("</div></section>")
+             kh_warn_bar(lang)]
+    leden_seg = [f'<section><h2>{esc(pick(kh["members_heading"], lang))}</h2>',
+                 '<div class="cards">']
+    leden_seg += [kh_member_card(m, lang) for m in kh["members"]]
+    leden_seg.append("</div></section>")
     inner = [f"<h2>{esc(pick(kh['no_dotation_heading'], lang))}</h2>"]
     for p in kh["no_dotation"]:
         inner.append(f"<h3>{esc(p['name'])}{kh_badge(p.get('status'), lang)}</h3>")
         paras = p["paras"]
         for para in paras.get(lang) or paras.get("nl", []):
             inner.append(f"<p>{esc(para)}</p>")
-    parts.append("<section>" + "\n".join(inner) + "</section>")
+    leden_seg.append("<section>" + "\n".join(inner) + "</section>")
     # Totalen: alleen gesplitst. Het dubbel gecontroleerde deel en het
     # niet-dubbel-gecontroleerde deel staan in aparte kaders met hun
     # eigen label; er wordt nergens een samengesteld totaal getoond.
     tot = kh["totals"]
-    parts.append(f'<section><h2>{esc(pick(tot["heading"], lang))}</h2>'
-                 f'<p>{esc(pick(tot["intro"], lang))}</p><div class="kh-totals">')
+    tot_seg = [f'<section><h2>{esc(pick(tot["heading"], lang))}</h2>'
+               f'<p>{esc(pick(tot["intro"], lang))}</p><div class="kh-totals">']
     for key in ("dubbel", "dubbel2026", "niet"):
         e = tot[key]
         status = "niet" if key == "niet" else "dubbel"
         main_amt, exact = kh_amount_display(e["amount"], lang)
-        parts.append(
+        tot_seg.append(
             f'<div class="kh-total {status}"><strong>{esc(pick(e["label"], lang))}</strong>'
             f'{kh_badge(status, lang)}<div class="amt">{main_amt}{exact}</div>'
             f'<p class="dtl">{esc(pick(e["detail"], lang))}</p></div>')
-    parts.append('</div>'
-                 f'<p class="note"><em>{esc(pick(tot["note"], lang))}</em></p></section>')
-    parts += kh_render_blocks(kh["blocks"], lang)
+    tot_seg.append('</div>'
+                   f'<p class="note"><em>{esc(pick(tot["note"], lang))}</em></p></section>')
+    secs = [("leden", pick(kh["members_heading"], lang), "\n".join(leden_seg), "compact"),
+            ("totalen", pick(tot["heading"], lang), "\n".join(tot_seg), "extended"),
+            ("blokken", {"nl": "Kosten en achtergrond", "fr": "Coûts et contexte",
+                         "de": "Kosten und Hintergrund", "en": "Costs and background"}[lang],
+             "\n".join(kh_render_blocks(kh["blocks"], lang)), "extended")]
+    parts.append(shop_sections_html("koningshuis", t(lang, "nav_royal"), lang,
+                                    full, secs, with_full=True))
     parts.append(f'<section><h2>{esc(t(lang, "sources"))}</h2>'
                  f'{nm_sources_html(kh["sources"])}</section>')
     return "\n".join(parts)
@@ -2956,25 +3218,37 @@ def build_royal_profile(member, lang):
                 or any(b.get("status") == "niet" for b in member["blocks"]))
     if has_niet:
         parts.append(kh_warn_bar(lang))
-    parts.append(f'<section><h2>{esc(t(lang, "kh_amounts_heading"))}</h2>')
-    parts += [kh_amount_html(a, lang) for a in member["amounts"]]
+    amt_seg = [f'<section><h2>{esc(t(lang, "kh_amounts_heading"))}</h2>']
+    amt_seg += [kh_amount_html(a, lang) for a in member["amounts"]]
     # Punt 8 (zie kh_member_card): het werkende-burgersblok hoort ook op
     # het profiel, direct onder de bedragen waarop het berekend is.
     if member.get("workers_amount"):
-        parts.append(workers_block(member["workers_amount"], lang,
-                                   "workers_royal", grid=True))
-    parts.append("</section>")
-    parts += kh_render_blocks(member["blocks"], lang)
+        amt_seg.append(workers_block(member["workers_amount"], lang,
+                                     "workers_royal", grid=True))
+    amt_seg.append("</section>")
+    secs = [("bedragen", t(lang, "kh_amounts_heading"), "\n".join(amt_seg), "compact")]
+    blocks_html = kh_render_blocks(member["blocks"], lang)
+    if blocks_html:
+        secs.append(("blokken", {"nl": "Kosten en achtergrond", "fr": "Coûts et contexte",
+                                 "de": "Kosten und Hintergrund",
+                                 "en": "Costs and background"}[lang],
+                     "\n".join(blocks_html), "extended"))
+    parts.append(shop_sections_html(
+        f"koningshuis-{member['slug']}", member["name"], lang, full, secs,
+        with_full=len(secs) >= 2))
     parts.append(f'<p class="note"><a href="{rel_href(full, over)}">'
                  f'{esc(t(lang, "kh_sources_note"))}</a></p>')
     return "\n".join(parts)
 
 
 def build_promises(lang):
-    parts = [f"<h1>{esc(t(lang, 'nav_promises'))}</h1>", f'<p class="intro">{esc(t(lang, "promises_intro"))}</p>',
-             f'<p class="note">{esc(t(lang, "status_emoji_note"))}</p>']
+    full = LANG_PREFIX[lang] + "beloftes.html"
+    head = [f"<h1>{esc(t(lang, 'nav_promises'))}</h1>", f'<p class="intro">{esc(t(lang, "promises_intro"))}</p>',
+            f'<p class="note">{esc(t(lang, "status_emoji_note"))}</p>']
     if lang != "nl":
-        parts.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
+        head.append(f'<p class="translation-note"><em>{esc(t(lang, "translation_pending"))}</em></p>')
+    articles = []
+    parts = articles
     for pr in PROMISES:
         parts.append(f'<article class="promise" id="{pr["anchor"]}">')
         parts.append(f"<h2>{esc(pr['title'])}</h2>")
@@ -2991,7 +3265,11 @@ def build_promises(lang):
         parts.append(f'<p class="promise-meta">{" · ".join(meta)}</p>')
         parts.append(md_block(pr["body_md"]))
         parts.append("</article>")
-    return "\n".join(parts)
+    head.append(shop_sections_html(
+        "beloftes", t(lang, "nav_promises"), lang, full,
+        [("beloftes", t(lang, "nav_promises"), "\n".join(articles), "extended")],
+        with_full=False))
+    return "\n".join(head)
 
 
 def build_methodology(lang):
@@ -3257,8 +3535,20 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .budget100-list{list-style:none;padding:0;margin:10px 0}
 .budget100-list li{display:flex;gap:.55em;align-items:baseline;margin:.35em 0}
 .budget100-dot{width:.8em;height:.8em;border-radius:3px;flex:none;position:relative;top:.08em}
-.geld-toc ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.geld-toc a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--chip);text-decoration:none}
+.toc-chips{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 6px}
+.toc-chip{display:inline-flex;align-items:center;padding:9px 18px;border-radius:999px;background:var(--surface);color:var(--ink);font-weight:600;font-size:.95rem;text-decoration:none;border:1px solid var(--line);box-shadow:0 1px 3px rgba(0,0,0,.06);transition:box-shadow .15s ease,transform .15s ease}
+.toc-chip:hover{box-shadow:var(--shadow);transform:translateY(-1px)}
+.toc-chip:active{transform:translateY(0)}
+.mayor-search{position:relative;margin:18px 0 6px;max-width:560px}
+.mayor-search-label{display:block;font-weight:600;margin-bottom:6px}
+.mayor-search input{width:100%;padding:11px 16px;font-size:1rem;font-family:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;box-shadow:0 1px 3px rgba(0,0,0,.05);-webkit-appearance:none;appearance:none}
+.mayor-search input:focus{outline:2px solid var(--red);outline-offset:1px}
+.mayor-results{position:absolute;left:0;right:0;top:100%;margin-top:6px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);overflow:hidden;z-index:40}
+.mayor-results a{display:block;padding:10px 16px;color:var(--ink);text-decoration:none}
+.mayor-results a:hover,.mayor-results a:focus{background:var(--chip)}
+.mayor-results .mr-name{font-weight:600}
+.mayor-results .mr-sub{color:var(--muted);font-size:.88rem}
+.mayor-results .mr-none{padding:10px 16px;color:var(--muted)}
 .groups-pct{background:var(--surface);border-radius:20px;box-shadow:var(--shadow);padding:18px 20px}
 .groups-pct .big-number{color:var(--red)}
 """
@@ -3598,6 +3888,101 @@ def shop_js_text():
         "/*__FULLPIECES__*/", json.dumps(SHOP_FULL_PIECES, ensure_ascii=False))
 
 
+# Zoekscript van de burgemeesterslaag (ronde 4, punt 14): laadt alleen op
+# de burgemeesterspagina's. Eigen script, zelfde oorsprong, geen derden en
+# geen tracking: het haalt één keer de lokale zoekindex op
+# (assets/mayors-index.json, bij de bouw gegenereerd uit
+# data/burgemeesters.json) en filtert in de browser tijdens het typen op
+# burgemeestersnaam, gemeentenaam of postcode. De treffers linken naar het
+# burgemeestersprofiel in de taal van de pagina.
+MAYOR_SEARCH_JS_TEMPLATE = r"""/* WatKostDePolitiek.be — zoekbalk burgemeesters.
+   Eigen script, alleen op de burgemeesterspagina's. De index is een
+   lokaal bestand van de site zelf; er gaat niets naar een server. */
+(function () {
+  "use strict";
+  var STR = /*__STRINGS__*/;
+  var LANG = document.documentElement.lang || "nl";
+  var S = STR[LANG] || STR.nl || {};
+  var scriptEl = document.currentScript;
+  var ASSETS = scriptEl ? scriptEl.src.replace(/mayor-search\.js.*$/, "") : "assets/";
+  var box = document.querySelector("[data-mayor-search]");
+  if (!box) return;
+  var input = box.querySelector("[data-mayor-input]");
+  var results = box.querySelector("[data-mayor-results]");
+  var prefix = box.getAttribute("data-href-prefix") || "";
+  var index = null, loading = false;
+
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+  function norm(s) {
+    return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  }
+  function loadIndex() {
+    if (index || loading) return;
+    loading = true;
+    fetch(ASSETS + "mayors-index.json").then(function (r) { return r.json(); })
+      .then(function (d) { index = d; loading = false; render(); })
+      .catch(function () { loading = false; });
+  }
+  function render() {
+    var q = norm(input.value.trim());
+    if (!index || q.length < 2) { results.hidden = true; results.innerHTML = ""; return; }
+    var hits = [];
+    for (var i = 0; i < index.length && hits.length < 8; i++) {
+      var e = index[i];
+      var pc = String(e.p || "").split(",");
+      var pcHit = pc.some(function (c) { return c.indexOf(q) === 0; });
+      if (norm(e.n).indexOf(q) >= 0 || norm(e.m).indexOf(q) >= 0 || pcHit) hits.push(e);
+    }
+    if (!hits.length) {
+      results.innerHTML = '<div class="mr-none">' + esc(S.mayor_search_none) + "</div>";
+    } else {
+      results.innerHTML = hits.map(function (e) {
+        var sub = esc(e.m) + (e.p ? " · " + esc(String(e.p).replace(/,/g, ", ")) : "");
+        return '<a href="' + esc(prefix + e.r + "/" + e.s + ".html") + '">'
+          + '<span class="mr-name">' + esc(e.n) + "</span> "
+          + '<span class="mr-sub">' + sub + "</span></a>";
+      }).join("");
+    }
+    results.hidden = false;
+  }
+  input.addEventListener("focus", loadIndex);
+  input.addEventListener("input", function () { loadIndex(); render(); });
+  input.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape") { results.hidden = true; }
+  });
+  document.addEventListener("click", function (ev) {
+    if (!box.contains(ev.target)) results.hidden = true;
+  });
+})();
+"""
+
+
+def mayor_search_js_text():
+    """mayor-search.js met de vertalingen uit i18n.json erin gezet."""
+    keys = ["mayor_search_none"]
+    strings = {lang: {k: I18N[lang][k] for k in keys} for lang in LANGS}
+    return MAYOR_SEARCH_JS_TEMPLATE.replace(
+        "/*__STRINGS__*/", json.dumps(strings, ensure_ascii=False))
+
+
+def mayor_search_html(lang, full):
+    """De zoekbalk bovenaan de burgemeesterspagina's (ronde 4, punt 14):
+    een invoerveld met een uitklappende resultatenlijst eronder;
+    mayor-search.js vult de lijst tijdens het typen. data-href-prefix is
+    het pad van deze pagina naar de map burgemeesters/, zodat de
+    trefferlinks in elke taal en vanaf elk niveau kloppen."""
+    prefix = rel_href(full, LANG_PREFIX[lang] + "burgemeesters/")
+    return (f'<div class="mayor-search" data-mayor-search '
+            f'data-href-prefix="{esc(prefix)}">'
+            f'<label class="mayor-search-label" for="mayor-q">'
+            f'{esc(t(lang, "mayor_search_label"))}</label>'
+            f'<input type="search" id="mayor-q" data-mayor-input autocomplete="off" '
+            f'placeholder="{esc(t(lang, "mayor_search_placeholder"))}">'
+            f'<div class="mayor-results" data-mayor-results hidden></div></div>')
+
+
 def main():
     if DIST.exists():
         import shutil
@@ -3613,31 +3998,40 @@ def main():
                 dest = DIST / "assets" / f.relative_to(src_assets)
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(f, dest)
-    catalog = {}
+    catalog = SHOP_CATALOG
     for lang in LANGS:
-        write_page(lang, "index.html", t(lang, "nav_home"), build_home(lang))
-        write_page(lang, "totaaloverzicht.html", t(lang, "totals_title"), build_totals(lang))
-        write_page(lang, "burgerkant.html", t(lang, "citizen_title"), build_citizen(lang))
-        write_page(lang, "na-het-mandaat.html", t(lang, "nav_after_mandate"), build_after_mandate(lang))
-        write_page(lang, "koningshuis.html", t(lang, "nav_royal"), build_royal_overview(lang))
+        write_page(lang, "index.html", t(lang, "nav_home"), build_home(lang),
+                   shop_script=True)
+        write_page(lang, "totaaloverzicht.html", t(lang, "totals_title"), build_totals(lang),
+                   shop_script=True)
+        write_page(lang, "burgerkant.html", t(lang, "citizen_title"), build_citizen(lang),
+                   shop_script=True)
+        write_page(lang, "na-het-mandaat.html", t(lang, "nav_after_mandate"), build_after_mandate(lang),
+                   shop_script=True)
+        write_page(lang, "koningshuis.html", t(lang, "nav_royal"), build_royal_overview(lang),
+                   shop_script=True)
         for member in KONINGSHUIS["members"]:
             write_page(lang, f"koningshuis/{member['slug']}.html", member["name"],
-                       build_royal_profile(member, lang))
-        write_page(lang, "beloftes.html", t(lang, "nav_promises"), build_promises(lang))
+                       build_royal_profile(member, lang), shop_script=True)
+        write_page(lang, "beloftes.html", t(lang, "nav_promises"), build_promises(lang),
+                   shop_script=True)
         if FUNDING:
             write_page(lang, "partijfinanciering.html", t(lang, "nav_partyfunding"),
-                       build_partijfinanciering(lang))
+                       build_partijfinanciering(lang), shop_script=True)
         if GELD:
-            write_page(lang, "geld.html", t(lang, "nav_geld"), build_geld(lang))
+            write_page(lang, "geld.html", t(lang, "nav_geld"), build_geld(lang),
+                       shop_script=True)
         if MAYORS:
             write_page(lang, "burgemeesters.html", t(lang, "nav_mayors"),
-                       build_mayors_overview(lang))
+                       build_mayors_overview(lang), shop_script=True, mayor_search=True)
             for region in MAYORS["regions"]:
                 write_page(lang, f"burgemeesters/{region['id']}.html",
-                           pick(region["name"], lang), build_mayors_region(region, lang))
+                           pick(region["name"], lang), build_mayors_region(region, lang),
+                           shop_script=True, mayor_search=True)
                 for muni in region["municipalities"]:
                     write_page(lang, f"burgemeesters/{region['id']}/{mayor_slug(muni)}.html",
-                               muni["mayor"], build_mayor_profile(region, muni, lang))
+                               muni["mayor"], build_mayor_profile(region, muni, lang),
+                               shop_script=True)
         write_page(lang, "methodologie.html", t(lang, "methodology_title"), build_methodology(lang))
         write_page(lang, "rapport.html", t(lang, "shop_title"), build_shop_page(lang),
                    shop_script=True)
@@ -3645,14 +4039,14 @@ def main():
                    shop_script=True, body_class="report-page")
         for gov in GOVS:
             write_page(lang, f"regeringen/{gov['id']}.html", pick(gov["full_name"], lang),
-                       build_government(gov, lang))
+                       build_government(gov, lang), shop_script=True)
             if gov.get("type") == "assemblee":
                 # Per partij een eigen partijpagina in deze assemblee,
                 # bereikbaar via de partijknoppen op de assembleepagina.
                 for g in party_groups(gov["id"]):
                     write_page(lang, party_path(gov["id"], g["party"]),
                                f"{g['party']} — {pick(gov['name'], lang)}",
-                               build_party_page(gov, g, lang))
+                               build_party_page(gov, g, lang), shop_script=True)
         for person in PEOPLE:
             secs = profile_sections(person, lang)
             write_page(lang, f"politici/{person['slug']}.html", person["name"],
@@ -3665,6 +4059,20 @@ def main():
                     "max_pieces": SHOP_MAX_PIECES,
                     "items": catalog}, ensure_ascii=False), encoding="utf-8")
     (DIST / "assets" / "shop.js").write_text(shop_js_text(), encoding="utf-8")
+    # Zoekindex en zoekscript van de burgemeesterslaag (ronde 4, punt 14):
+    # één taal-onafhankelijke index (naam, gemeente, postcode, gewest,
+    # profielslug); de trefferlinks bouwt mayor-search.js in de taal van
+    # de pagina waarop de bezoeker zoekt.
+    if MAYORS:
+        index = [{"n": muni["mayor"], "m": muni["name"],
+                  "p": mayor_postcodes(muni),
+                  "r": region["id"], "s": mayor_slug(muni)}
+                 for region in MAYORS["regions"]
+                 for muni in region["municipalities"]]
+        (DIST / "assets" / "mayors-index.json").write_text(
+            json.dumps(index, ensure_ascii=False), encoding="utf-8")
+        (DIST / "assets" / "mayor-search.js").write_text(
+            mayor_search_js_text(), encoding="utf-8")
     print(f"Klaar: {len(PEOPLE)} personen, {sum(len(p['mandates']) for p in PEOPLE)} mandaten, "
           f"{len(PROMISES)} beloftes, {len(CONTROVERSIES)} controverses, talen: {', '.join(LANGS)}, "
           f"shop: {len(catalog)} catalogusregels")

@@ -229,7 +229,18 @@
   "workers_title": "Erwerbstätige",
   "nav_geld": "Was machen sie mit unserem Geld",
   "nav_mayors": "Bürgermeister",
-  "workers_mayor": "{n} arbeitende Bürger zahlen dieses Gehalt"
+  "workers_mayor": "{n} arbeitende Bürger zahlen dieses Gehalt",
+  "mayor_search_label": "Bürgermeister oder Gemeinde suchen",
+  "mayor_search_placeholder": "Name, Gemeinde oder Postleitzahl…",
+  "mayor_search_none": "Kein Bürgermeister und keine Gemeinde gefunden.",
+  "cumul_intro_parl": "Was dieses Parlamentsmitglied 2024 neben dem parlamentarischen Mandat selbst noch ausübte, laut der Mandatsliste des Rechnungshofs (Referenzjahr 2024, veröffentlicht im Februar 2026). Das parlamentarische Mandat selbst ist das Hauptamt und steht hier nicht dabei; sein Paket steht im Kostenblock oben. Ein Nebenmandat ohne Enddatum in der Erklärung ist nicht automatisch noch aktiv: Die Erklärung ist eine Momentaufnahme von 2024, und diese Seite wird nicht laufend aktualisiert.",
+  "cumul_ov_parl_title": "Die Parlamentsmitglieder: dieselbe Kontrolle",
+  "cumul_ov_kamer_bez": "Kammermitglieder mit mindestens einem besoldeten Nebenmandat 2024",
+  "cumul_ov_kamer_geen": "Kammermitglieder ohne besoldetes Nebenmandat 2024",
+  "cumul_ov_kamer_onbekend": "Kammermitglieder, bei denen dies nicht feststellbar ist",
+  "cumul_ov_vp_bez": "Flämische Abgeordnete mit mindestens einem besoldeten Nebenmandat 2024",
+  "cumul_ov_vp_geen": "Flämische Abgeordnete ohne besoldetes Nebenmandat 2024",
+  "cumul_ov_vp_onbekend": "Flämische Abgeordnete, bei denen dies nicht feststellbar ist"
  },
  "en": {
   "all_promises": "All promises",
@@ -461,7 +472,18 @@
   "workers_title": "Working citizens",
   "nav_geld": "What do they do with our money",
   "nav_mayors": "Mayors",
-  "workers_mayor": "{n} working citizens pay this salary"
+  "workers_mayor": "{n} working citizens pay this salary",
+  "mayor_search_label": "Search for a mayor or municipality",
+  "mayor_search_placeholder": "Name, municipality or postcode…",
+  "mayor_search_none": "No mayor or municipality found.",
+  "cumul_intro_parl": "What this member of parliament also held in 2024 besides the parliamentary mandate itself, according to the Court of Audit's list of mandates (reference year 2024, published in February 2026). The parliamentary mandate itself is the main office and is not listed here; its package is in the cost block above. A side mandate without an end date in the declaration is not automatically still active: the declaration is a snapshot of 2024 and this page is not updated continuously.",
+  "cumul_ov_parl_title": "Members of parliament: the same check",
+  "cumul_ov_kamer_bez": "Chamber members with at least one paid secondary mandate in 2024",
+  "cumul_ov_kamer_geen": "Chamber members with no paid secondary mandate in 2024",
+  "cumul_ov_kamer_onbekend": "Chamber members for whom this cannot be established",
+  "cumul_ov_vp_bez": "Flemish MPs with at least one paid secondary mandate in 2024",
+  "cumul_ov_vp_geen": "Flemish MPs with no paid secondary mandate in 2024",
+  "cumul_ov_vp_onbekend": "Flemish MPs for whom this cannot be established"
  },
  "fr": {
   "all_promises": "Toutes les promesses",
@@ -693,7 +715,18 @@
   "workers_title": "Travailleurs",
   "nav_geld": "Que font-ils de notre argent",
   "nav_mayors": "Bourgmestres",
-  "workers_mayor": "{n} citoyens actifs paient ce traitement"
+  "workers_mayor": "{n} citoyens actifs paient ce traitement",
+  "mayor_search_label": "Rechercher un bourgmestre ou une commune",
+  "mayor_search_placeholder": "Nom, commune ou code postal…",
+  "mayor_search_none": "Aucun bourgmestre ni commune trouvé.",
+  "cumul_intro_parl": "Ce que ce parlementaire exerçait encore en 2024 à côté du mandat parlementaire lui-même, selon la liste des mandats de la Cour des comptes (année de référence 2024, publiée en février 2026). Le mandat parlementaire lui-même est la fonction principale et ne figure pas ici ; son paquet se trouve dans le bloc des coûts ci-dessus. Un mandat accessoire sans date de fin dans la déclaration n'est pas automatiquement toujours actif : la déclaration est une photographie de 2024 et cette page n'est pas mise à jour en continu.",
+  "cumul_ov_parl_title": "Les parlementaires : le même contrôle",
+  "cumul_ov_kamer_bez": "Députés avec au moins un mandat accessoire rémunéré en 2024",
+  "cumul_ov_kamer_geen": "Députés sans mandat accessoire rémunéré en 2024",
+  "cumul_ov_kamer_onbekend": "Députés pour lesquels cela ne peut pas être établi",
+  "cumul_ov_vp_bez": "Députés flamands avec au moins un mandat accessoire rémunéré en 2024",
+  "cumul_ov_vp_geen": "Députés flamands sans mandat accessoire rémunéré en 2024",
+  "cumul_ov_vp_onbekend": "Députés flamands pour lesquels cela ne peut pas être établi"
  },
  "nl": {
   "all_promises": "Alle beloftes",
@@ -925,6 +958,17 @@
   "workers_title": "Werkende burgers",
   "nav_geld": "Wat doen ze met ons geld",
   "nav_mayors": "Burgemeesters",
-  "workers_mayor": "{n} werkende burgers betalen deze wedde"
+  "workers_mayor": "{n} werkende burgers betalen deze wedde",
+  "mayor_search_label": "Zoek een burgemeester of gemeente",
+  "mayor_search_placeholder": "Naam, gemeente of postcode…",
+  "mayor_search_none": "Geen burgemeester of gemeente gevonden.",
+  "cumul_intro_parl": "Wat dit parlementslid in 2024 naast het parlementaire mandaat zelf nog uitoefende, volgens de mandatenlijst van het Rekenhof (referentiejaar 2024, gepubliceerd in februari 2026). Het parlementaire mandaat zelf is het hoofdambt en staat hier niet bij; het pakket ervan staat in het kostblok hierboven. Een nevenmandaat zonder einddatum in de aangifte is niet automatisch nog actief: de aangifte is een momentopname van 2024 en deze pagina wordt niet doorlopend bijgewerkt.",
+  "cumul_ov_parl_title": "De parlementsleden: dezelfde controle",
+  "cumul_ov_kamer_bez": "Kamerleden met minstens één bezoldigd nevenmandaat in 2024",
+  "cumul_ov_kamer_geen": "Kamerleden zonder bezoldigd nevenmandaat in 2024",
+  "cumul_ov_kamer_onbekend": "Kamerleden bij wie dit niet vast te stellen is",
+  "cumul_ov_vp_bez": "Vlaamse volksvertegenwoordigers met minstens één bezoldigd nevenmandaat in 2024",
+  "cumul_ov_vp_geen": "Vlaamse volksvertegenwoordigers zonder bezoldigd nevenmandaat in 2024",
+  "cumul_ov_vp_onbekend": "Vlaamse volksvertegenwoordigers bij wie dit niet vast te stellen is"
  }
 }

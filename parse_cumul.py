@@ -29,6 +29,9 @@ CHECKED = "29 december 2026"
 HEADER_DEFAULT = ("Bron: mandatenlijst Rekenhof, referentiejaar 2024 "
                   "(gepubliceerd februari 2026), gecontroleerd op 29 december 2026. "
                   "De aangiften over 2025 verschijnen in februari 2027.")
+HEADER_PARL = ("Bron: mandatenlijst Rekenhof, referentiejaar 2024 "
+               "(gepubliceerd februari 2026), gecontroleerd op 30 december 2026. "
+               "De aangiften over 2025 verschijnen in februari 2027.")
 HEADER_BRUSSELS_2025 = ("Bronnen: verklaring van het Brussels Parlement 2026, referentiejaar 2025 "
                         "(gepubliceerd september 2026), naast de federale mandatenlijst van het "
                         "Rekenhof over 2024 (gepubliceerd februari 2026), gecontroleerd op "
@@ -182,8 +185,7 @@ def extract_row_note(staving_raw):
 
 
 def parse_fiches(text):
-    part3 = text.split("\n## 4. ")[0]
-    chunks = re.split(r"\n(?=#### )", part3)
+    chunks = re.split(r"\n(?=#### )", text)
     fiches = []
     for chunk in chunks:
         m = re.match(r"#### (.+)", chunk)
@@ -331,24 +333,24 @@ OVERVIEW = {
         "en": "Ministers and state secretaries must declare all their mandates, offices and professions to the Court of Audit, including unpaid and private ones. These mandate lists are public. Below is what those declarations show for the 46 government members. Mind the time gap: the most recent reference year is 2024, before the current governments; most paid secondary mandates ended when they took office as minister. The amounts and ranges are deliberately not added up: most secondary mandates are published only as a range, so a total would be an estimate.",
     },
     "counts": [
-        {"n": 30,
+        {"n": 38,
          "label": {"nl": "van de 46 hebben minstens één bezoldigd nevenmandaat in hun meest recente aangifte",
                    "fr": "sur 46 ont au moins un mandat accessoire rémunéré dans leur déclaration la plus récente",
                    "de": "von 46 haben mindestens ein besoldetes Nebenmandat in ihrer jüngsten Erklärung",
                    "en": "of the 46 have at least one paid secondary mandate in their most recent declaration"},
-         "names": "De Wever, Clarinval, Prévot, Francken, Van Bossuyt, Quintin, Simonet, Bihet, Crucke, Matz, Verlinden (federaal); Diependaele, Weyts, Demir, Van Achter (Vlaams); Dolimont, Desquesnes, Jeholet, Galant, Lescrenier, Dalcq, Degryse, Glatigny (Waals/Franse Gemeenschap); Dilliès, Laaouej, De Smedt, Henry, Lalieux (Brussel); Franssen, Freches (Duitstalig)"},
-        {"n": 5,
+         "names": "De Wever, Jambon, Clarinval, Prévot, Van Peteghem, Francken, Van Bossuyt, Quintin, Simonet, Bihet, Crucke, Matz, Verlinden (federaal); Diependaele, Depraetere, Weyts, Demir, Gennez, De Ridder, Van Achter (Vlaams); Dolimont, Desquesnes, Jeholet, Coppieters, Galant, Lescrenier, Neven, Dalcq, Degryse, Glatigny (Waals/Franse Gemeenschap); Dilliès, Laaouej, Van den Brandt, De Smedt, Henry, Lalieux (Brussel); Franssen, Freches (Duitstalig)"},
+        {"n": 6,
          "label": {"nl": "van de 46 hebben vastgesteld geen bezoldigd nevenmandaat in het referentiejaar",
                    "fr": "sur 46 n'ont, de manière établie, aucun mandat accessoire rémunéré dans l'année de référence",
                    "de": "von 46 haben nachweislich kein besoldetes Nebenmandat im Referenzjahr",
                    "en": "of the 46 demonstrably have no paid secondary mandate in the reference year"},
-         "names": "Brouns (Vlaams), Van den Brandt en Persoons (Brussel), Paasch en Klinkenberg (Duitstalig)"},
-        {"n": 11,
-         "label": {"nl": "van de 46 zijn niet vast te stellen: de aangiftetabel kon niet volledig worden opgehaald, dus hun bedragen en vorken staan als gat genoteerd en zijn nergens geraden",
-                   "fr": "sur 46 ne peuvent pas être établis: le tableau de déclaration n'a pas pu être récupéré complètement, leurs montants et fourchettes sont donc notés comme lacune et n'ont été devinés nulle part",
-                   "de": "von 46 sind nicht feststellbar: Die Erklärungstabelle konnte nicht vollständig abgerufen werden, ihre Beträge und Spannen sind daher als Lücke vermerkt und nirgends geraten",
-                   "en": "of the 46 cannot be established: the declaration table could not be retrieved in full, so their amounts and ranges are recorded as a gap and have not been guessed anywhere"},
-         "names": "Jambon, Vandenbroucke, Van Peteghem, Beenders (federaal); Depraetere, Crevits, Gennez, De Ridder (Vlaams); Coppieters, Neven (Waals); Hublet (Brussel)"},
+         "names": "Vandenbroucke (federaal), Crevits en Brouns (Vlaams), Persoons (Brussel), Paasch en Klinkenberg (Duitstalig)"},
+        {"n": 2,
+         "label": {"nl": "van de 46 zijn niet vast te stellen: er bestaat voor hen geen verklaring over 2024, dus er valt niets te lezen en er is nergens iets geraden",
+                   "fr": "sur 46 ne peuvent pas être établis: il n'existe pour eux aucune déclaration sur 2024, il n'y a donc rien à lire et rien n'a été deviné",
+                   "de": "von 46 sind nicht feststellbar: Für sie existiert keine Erklärung über 2024, es gibt also nichts zu lesen und es wurde nirgends geraten",
+                   "en": "of the 46 cannot be established: no declaration over 2024 exists for them, so there is nothing to read and nothing has been guessed anywhere"},
+         "names": "Beenders (federaal), Hublet (Brussel)"},
     ],
     "still_active": {
         "nl": "Wat er vandaag nog echt doorloopt naast het ambt is klein en bevestigd met een tweede bron: uitgeoefende bezoldigde nevenmandaten bij Simonet (gemeenteraad en politieraad Sint-Lambrechts-Woluwe), Verlinden (voorzitter gemeenteraad Schoten), Demir (gemeenteraad Genk) en Van Bossuyt (gemeenteraad Gent). Daarnaast houden zes ministers een titelvoerend maar niet-uitgeoefend burgemeestersambt aan: De Wever (Antwerpen), Prévot (Namen), Francken (Lubbeek), Jambon (Brasschaat), Van Peteghem (Nazareth-De Pinte) en Clarinval (Bièvre, verhinderd burgemeester). Of een verhinderd burgemeester tijdens de verhindering iets ontvangt, is nergens dubbel gestaafd en wordt dus nergens als bedrag getoond.",
@@ -367,35 +369,81 @@ def main():
         people += json.loads(f.read_text(encoding="utf-8"))
     by_norm = {norm(p["name"]): p["slug"] for p in people}
 
+    def section_segment(number):
+        """Tekst van een deel (bv. '## 8.') tot het volgende deel of het
+        einde van het bestand; leeg als het deel er niet is."""
+        m = re.search(r"\n## " + re.escape(number) + r"\. ", text)
+        if not m:
+            return ""
+        rest = text[m.start() + 1:]
+        m2 = re.search(r"\n## \d+\. ", rest[3:])
+        return rest[:m2.start() + 1] if m2 else rest
+
     records = {}
-    fiches = parse_fiches(text)
-    for fiche in fiches:
-        slug = by_norm.get(norm(fiche["name"])) or slugify(fiche["name"])
-        rec = {
-            "name": fiche["name"],
-            "matched": norm(fiche["name"]) in by_norm,
-            "ref_year": REF_YEAR_OVERRIDES.get(slug, 2024),
-            "header": HEADER_OVERRIDES.get(slug, HEADER_DEFAULT),
-            "gap": fiche["gap"],
-            "cumuleo_url": fiche["cumuleo_url"],
-            "intro_note": fiche["intro_note"],
-            "intro": fiche["intro"],
-            "rows": fiche["rows"],
-            "notes": fiche["notes"],
-            "closing": fiche["closing"],
-        }
-        records[slug] = rec
+    # Deel 3 (ministers) staat vóór deel 4; de delen 8 en 9 (ronde 4:
+    # Kamer en Vlaams Parlement) staan achteraan het bestand.
+    segments = [(text.split("\n## 4. ")[0], None),
+                (section_segment("8"), "kamer"),
+                (section_segment("9"), "vlaamsparlement")]
+    for segment, assembly in segments:
+        if not segment:
+            continue
+        for fiche in parse_fiches(segment):
+            slug = by_norm.get(norm(fiche["name"])) or slugify(fiche["name"])
+            rec = {
+                "name": fiche["name"],
+                "matched": norm(fiche["name"]) in by_norm,
+                "ref_year": REF_YEAR_OVERRIDES.get(slug, 2024),
+                "header": HEADER_OVERRIDES.get(
+                    slug, HEADER_PARL if assembly else HEADER_DEFAULT),
+                "gap": fiche["gap"],
+                "cumuleo_url": fiche["cumuleo_url"],
+                "intro_note": fiche["intro_note"],
+                "intro": fiche["intro"],
+                "rows": fiche["rows"],
+                "notes": fiche["notes"],
+                "closing": fiche["closing"],
+            }
+            if assembly:
+                rec["assembly"] = assembly
+            records[slug] = rec
 
     contra, gaps = parse_contradictions(text)
     overview = dict(OVERVIEW)
     overview["contradictions"] = contra
     overview["gaps"] = gaps
 
+    # Tellingen voor de parlementsleden (ronde 4), in dezelfde vorm als
+    # de ministerstelling in deel 2: minstens één bezoldigd nevenmandaat
+    # vastgesteld (bedrag of vork uit de aangifte gelezen), vastgesteld
+    # geen, of niet vast te stellen (gat).
+    def summarize(assembly):
+        bez, geen, onbekend = [], [], []
+        for rec in records.values():
+            if rec.get("assembly") != assembly:
+                continue
+            if rec.get("gap"):
+                onbekend.append(rec["name"])
+            elif any(r["paid"] == "ja" for r in rec["rows"]):
+                bez.append(rec["name"])
+            elif rec["rows"] or rec.get("closing") or any(
+                    "geen nevenmandaten" in s for s in rec.get("intro", [])):
+                geen.append(rec["name"])
+            else:
+                onbekend.append(rec["name"])
+        def entry(names):
+            return {"n": len(names), "names": ", ".join(sorted(names))}
+        return {"bezoldigd": entry(bez), "geen": entry(geen),
+                "onbekend": entry(onbekend)}
+    parliament = {"kamer": summarize("kamer"),
+                  "vlaamsparlement": summarize("vlaamsparlement")}
+
     out = {
-        "source": "files/dataset-cumul-mandaten.md (deel 3 en 4), omgezet door parse_cumul.py",
+        "source": "files/dataset-cumul-mandaten.md (delen 3, 4, 8 en 9), omgezet door parse_cumul.py",
         "checked_date": CHECKED,
         "records": records,
         "overview": overview,
+        "parliament": parliament,
     }
     dest = DATA / "nevenmandaten.json"
     dest.write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True),
@@ -411,6 +459,15 @@ def main():
                          for m in p["mandates"])}
     for slug in sorted(site_slugs - set(records)):
         print(f"  PROFIEL ZONDER FICHE: {slug}")
+    parl_slugs = {p["slug"] for p in people
+                  if any(m["gov"] in ("kamer", "vlaamsparlement") for m in p["mandates"])
+                  and p.get("type") == "parlementslid"}
+    for slug in sorted(parl_slugs - set(records)):
+        print(f"  PARLEMENTSPROFIEL ZONDER FICHE: {slug}")
+    for asm, tot in (("kamer", 150), ("vlaamsparlement", 124)):
+        s = parliament[asm]
+        print(f"{asm}: {s['bezoldigd']['n']} bezoldigd / {s['geen']['n']} geen / "
+              f"{s['onbekend']['n']} niet vast te stellen (van {tot})")
     from collections import Counter
     print(Counter(row["status"] for r in records.values() for row in r["rows"]))
     print(Counter(row["paid"] for r in records.values() for row in r["rows"]))

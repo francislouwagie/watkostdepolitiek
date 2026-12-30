@@ -1825,7 +1825,6 @@ def layout(lang, path_in_lang, title, body, description="", shop_script=False, b
 <p>{esc(t(lang, 'footer_note'))}</p>
 <p>{esc(t(lang, 'footer_rights'))}</p>
 <p>{esc(t(lang, 'peildatum'))} · <a class="report" href="{mail}">{esc(t(lang, 'report_error'))}</a></p>
-<!-- Meldadres is een placeholder; definitief adres nog te bepalen door de gebruiker. -->
 </div>
 </footer>
 {script_tag}

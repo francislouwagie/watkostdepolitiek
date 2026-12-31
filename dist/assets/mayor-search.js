@@ -13,6 +13,7 @@
   var input = box.querySelector("[data-mayor-input]");
   var results = box.querySelector("[data-mayor-results]");
   var prefix = box.getAttribute("data-href-prefix") || "";
+  if (prefix && prefix.slice(-1) !== "/") prefix += "/";
   var index = null, loading = false;
 
   function esc(s) {

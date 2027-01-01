@@ -199,6 +199,24 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .pie svg{width:180px;height:180px;flex:0 0 auto}
 .pie-legend{list-style:none;padding:0;margin:0}
 .pie-swatch{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px}
+.kies-subtitle{font-size:1.18rem;font-weight:600;color:var(--muted);margin:.2em 0 .8em}
+.kies-chart{margin:14px 0 20px}
+.kies-row{display:flex;align-items:center;gap:10px;margin:5px 0}
+.kies-name{flex:0 0 150px;font-weight:600;font-size:.92rem}
+.kies-track{flex:1;display:flex;background:#ececf0;border-radius:999px;height:18px;overflow:hidden}
+.kies-fill{display:block;height:100%}
+.kies-fill-votes{background:#8a8a8e}
+.kies-fill-own{background:var(--red)}
+.kies-fill-topup{background:var(--gold)}
+.kies-val{flex:0 0 auto;font-size:.9rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kies-sub{color:var(--muted);font-weight:400;font-size:.82rem}
+.kies-mini{font-size:.82rem;color:var(--muted);font-weight:400}
+.kies-group{margin:12px 0}
+.kies-group-name{font-weight:700;margin:0 0 2px}
+.kies-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin:4px 0 8px}
+.kies-dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}
+.kies-elected{color:#14532d;font-weight:700;font-size:.85rem}
+@media (max-width:760px){.kies-name{flex-basis:104px;font-size:.85rem}.kies-val{font-size:.82rem}}
 @media (max-width:760px){.header-in{flex-wrap:wrap;gap:8px 14px}.main-nav{order:3;flex:1 1 100%}.lang-switch{margin-left:auto}.portrait img{width:110px;height:136px}.portrait.monogram{width:110px;height:136px;font-size:2.1rem}section.package,section.cabinet,section.car,section.cumul,section.promises,section.controversies,section.fleet,section.cumul-overview{padding:18px}h1{font-size:1.7rem}.car-info{min-width:min(240px,100%)}.profile-title{min-width:min(260px,100%)}}
 @media (max-width:480px){.big-number{font-size:1.42rem}.cards{grid-template-columns:1fr}.pie svg{width:150px;height:150px}.wrap{padding:0 14px}}
 .shop-pick{background:var(--surface);border:1.5px dashed #c7c7cc;border-radius:14px;padding:9px 16px;margin:16px 0 -4px;font-size:.92rem}

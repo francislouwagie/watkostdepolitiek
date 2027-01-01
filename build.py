@@ -242,6 +242,7 @@ CUMUL_OVERVIEW = NEVENMANDATEN["overview"]
 # gepubliceerde namenlijst (zie data/stemgedrag.json en
 # files/dataset-stemgedrag.md voor de dekkingsverklaring per assemblee).
 NAMANDAAT = load_json("namandaat.json")
+KIES = load_json("kiessysteem.json") if (DATA / "kiessysteem.json").exists() else None
 BEVOLKING = load_json("bevolkingsgroepen.json") if (DATA / "bevolkingsgroepen.json").exists() else None
 KONINGSHUIS = load_json("koningshuis.json")
 FUNDING = load_json("partijfinanciering.json") if (DATA / "partijfinanciering.json").exists() else None
@@ -1904,6 +1905,8 @@ def active_section(path_in_lang):
         return "promises"
     if path_in_lang.startswith("burgerkant"):
         return "citizen"
+    if path_in_lang.startswith("ons-kiessysteem"):
+        return "kiessysteem"
     if path_in_lang.startswith("na-het-mandaat"):
         return "aftermandate"
     if path_in_lang.startswith("koningshuis"):
@@ -1944,6 +1947,7 @@ def layout(lang, path_in_lang, title, body, description="", shop_script=False, b
         ("bijverdiensten.html", "bijverdiensten", t(lang, "nav_bijverdiensten")),
         ("beloftes.html", "promises", t(lang, "nav_promises")),
         ("burgerkant.html", "citizen", t(lang, "nav_citizen")),
+        ("ons-kiessysteem.html", "kiessysteem", t(lang, "nav_kiessysteem")),
         ("na-het-mandaat.html", "aftermandate", t(lang, "nav_after_mandate")),
         ("methodologie.html", "methodology", t(lang, "nav_methodology")),
     ]
@@ -3559,6 +3563,181 @@ def build_after_mandate(lang):
     return "\n".join(parts)
 
 
+# ------------------------------------------------------- "Ons kiessysteem"
+# Uitlegpagina in mensentaal (niveau twaalfjarige, bedoeld ook voor
+# schoolprojecten): hoe het Belgische kiessysteem werkt, met de echte
+# uitslag van de Kamerverkiezingen van 9 juni 2024 als balkjes. Alle
+# inhoud komt uit data/kiessysteem.json; elk echt cijfer daarin is
+# dubbel gestaafd (bronnenlijst onderaan de pagina). Het rekenvoorbeeld
+# met de Partij Voorbeeld is uitdrukkelijk als verzonnen gelabeld; de
+# rekenregels erin (helft van de lijststemmen, devolutieve verdeling in
+# lijstvolgorde, verkiesbaarheidscijfer) zijn de echte regels.
+def _kies_pct(v, lang, dec=2):
+    """Percentage in de notatie van de taal: 16,71% (nl/fr/de) of
+    16.71% (en)."""
+    s = f"{v:.{dec}f}"
+    if lang != "en":
+        s = s.replace(".", ",")
+    return s + "%"
+
+
+def _kies_row(label_html, track_inner, value_html):
+    return (f'<div class="kies-row"><span class="kies-name">{label_html}</span>'
+            f'<span class="kies-track">{track_inner}</span>'
+            f'<span class="kies-val">{value_html}</span></div>')
+
+
+def kies_seats_chart(lang):
+    """Balkjes met de zetels per partij in de Kamer na de verkiezingen
+    van 9 juni 2024, in de partijkkleuren uit data/parties.json."""
+    res = KIES["results2024"]
+    labels = KIES["chart_labels"]
+    max_seats = max(r["seats"] for r in res["rows"])
+    out = ['<div class="kies-chart">']
+    for r in res["rows"]:
+        color = party_info(r["key"])["color"]
+        w = r["seats"] / max_seats * 100
+        val = (f'{r["seats"]} {esc(labels["seats"][lang])} · '
+               f'{fmt_num(r["votes"])} {esc(labels["votes"][lang])}')
+        out.append(_kies_row(
+            esc(r["party"]),
+            f'<span class="kies-fill" style="width:{w:.1f}%;background:{esc(color)}"></span>',
+            val))
+    out.append("</div>")
+    return "\n".join(out)
+
+
+def kies_compare_chart(lang):
+    """Per partij twee balkjes op één schaal: het aandeel in de stemmen
+    (grijs) en het aandeel in de zetels (partijkleur), voor de zes
+    partijen met de meeste stemmen in 2024."""
+    res = KIES["results2024"]
+    labels = KIES["chart_labels"]
+    by_party = {r["party"]: r for r in res["rows"]}
+    sel = [by_party[p] for p in res["compare"]]
+    maxv = max(r["vote_pct"] for r in sel)
+    out = ['<div class="kies-chart">']
+    for r in sel:
+        color = party_info(r["key"])["color"]
+        seat_pct = r["seats"] / res["total_seats"] * 100
+        out.append(f'<div class="kies-group"><p class="kies-group-name">{esc(r["party"])}</p>')
+        out.append(_kies_row(
+            f'<span class="kies-mini">{esc(labels["votes"][lang])}</span>',
+            f'<span class="kies-fill kies-fill-votes" style="width:{r["vote_pct"] / maxv * 100:.1f}%"></span>',
+            _kies_pct(r["vote_pct"], lang)))
+        out.append(_kies_row(
+            f'<span class="kies-mini">{esc(labels["seats"][lang])}</span>',
+            f'<span class="kies-fill" style="width:{seat_pct / maxv * 100:.1f}%;background:{esc(color)}"></span>',
+            _kies_pct(seat_pct, lang, 1)))
+        out.append("</div>")
+    out.append("</div>")
+    return "\n".join(out)
+
+
+def kies_uk_chart(lang):
+    """Vergelijkingsbalk Verenigd Koninkrijk 2024: het stemmenaandeel
+    van Labour (grijs) tegenover haar zetelaandeel (Labour-rood)."""
+    uk = KIES["uk2024"]
+    labels = KIES["chart_labels"]
+    out = [f'<div class="kies-chart"><div class="kies-group">'
+           f'<p class="kies-group-name">{esc(uk["party"])}</p>']
+    out.append(_kies_row(
+        f'<span class="kies-mini">{esc(labels["votes"][lang])}</span>',
+        f'<span class="kies-fill kies-fill-votes" style="width:{uk["vote_pct"]:.1f}%"></span>',
+        _kies_pct(uk["vote_pct"], lang, 1)))
+    out.append(_kies_row(
+        f'<span class="kies-mini">{esc(labels["seats"][lang])}</span>',
+        f'<span class="kies-fill" style="width:{uk["seat_pct"]:.1f}%;background:{esc(uk["color"])}"></span>',
+        f'{_kies_pct(uk["seat_pct"], lang, 1)} · {uk["seats"]} '
+        f'{esc(labels["seats"][lang])}'))
+    out.append("</div></div>")
+    return "\n".join(out)
+
+
+def kies_example_own_chart(lang):
+    """Verzonnen voorbeeld, stap 1: de eigen voorkeurstemmen per
+    kandidaat, in lijstvolgorde."""
+    ex = KIES["example"]
+    labels = KIES["chart_labels"]
+    maxv = max(c["own"] for c in ex["candidates"])
+    out = ['<div class="kies-chart">']
+    for c in ex["candidates"]:
+        name = (f'{esc(c["name"])} <span class="kies-sub">'
+                f'{esc(labels["place"][lang].format(n=c["place"]))}</span>')
+        out.append(_kies_row(
+            name,
+            f'<span class="kies-fill kies-fill-own" style="width:{c["own"] / maxv * 100:.1f}%"></span>',
+            fmt_num(c["own"])))
+    out.append("</div>")
+    return "\n".join(out)
+
+
+def kies_example_total_chart(lang):
+    """Verzonnen voorbeeld, stap 2: de eindstand na de devolutieve
+    verdeling van de helft van de lijststemmen. Gestapelde balkjes:
+    eigen voorkeurstemmen (rood) plus de aanvulling uit de
+    lijststemmen (goud), gerangschikt van hoog naar laag."""
+    ex = KIES["example"]
+    labels = KIES["chart_labels"]
+    ranked = sorted(ex["candidates"], key=lambda c: -(c["own"] + c["topup"]))
+    maxv = max(c["own"] + c["topup"] for c in ranked)
+    out = ['<div class="kies-chart">',
+           '<p class="kies-legend">'
+           f'<span><span class="kies-dot kies-fill-own"></span>{esc(labels["own"][lang])}</span>'
+           f'<span><span class="kies-dot kies-fill-topup"></span>{esc(labels["topup"][lang])}</span>'
+           "</p>"]
+    for c in ranked:
+        total = c["own"] + c["topup"]
+        fills = (f'<span class="kies-fill kies-fill-own" style="width:{c["own"] / maxv * 100:.1f}%"></span>')
+        if c["topup"]:
+            fills += (f'<span class="kies-fill kies-fill-topup" '
+                      f'style="width:{c["topup"] / maxv * 100:.1f}%"></span>')
+        badge = (f' <span class="kies-elected">✓ {esc(labels["elected"][lang])}</span>'
+                 if c["elected"] else
+                 f' <span class="kies-sub">{esc(labels["not_elected"][lang])}</span>')
+        out.append(_kies_row(esc(c["name"]), fills, fmt_num(total) + badge))
+    out.append("</div>")
+    return "\n".join(out)
+
+
+KIES_CHARTS = {
+    "seats2024": kies_seats_chart,
+    "compare2024": kies_compare_chart,
+    "uk2024": kies_uk_chart,
+    "example_own": kies_example_own_chart,
+    "example_total": kies_example_total_chart,
+}
+
+
+def build_kiessysteem(lang):
+    """Pagina 'Ons kiessysteem': blokken uit data/kiessysteem.json
+    (kop, paragrafen, optioneel een waarschuwing in een scope-note, een
+    cursieve noot en balkjes tussen de paragrafen), met onderaan de
+    bronnenlijst zoals op de andere inhoudspagina's."""
+    kies = KIES
+    parts = [f"<h1>{esc(t(lang, 'nav_kiessysteem'))}</h1>",
+             f'<p class="kies-subtitle">{esc(pick(kies["subtitle"], lang))}</p>',
+             f'<p class="intro">{esc(pick(kies["intro"], lang))}</p>']
+    for b in kies["blocks"]:
+        heading = esc(pick(b["heading"], lang))
+        inner = [f"<h2>{heading}</h2>" if b["level"] == 2 else f"<h3>{heading}</h3>"]
+        if b.get("warn"):
+            inner.append(f'<div class="scope-note"><p>{esc(pick(b["warn"], lang))}</p></div>')
+        paras = b.get("paras") or {}
+        for item in paras.get(lang) or paras.get("nl", []):
+            if isinstance(item, dict):
+                inner.append(KIES_CHARTS[item["chart"]](lang))
+            else:
+                inner.append(f"<p>{esc(item)}</p>")
+        if b.get("note"):
+            inner.append(f'<p class="note"><em>{esc(pick(b["note"], lang))}</em></p>')
+        parts.append("<section>" + "\n".join(inner) + "</section>")
+    parts.append(f'<section><h2>{esc(t(lang, "sources"))}</h2>'
+                 f'<p class="note">{esc(pick(kies["sources_note"], lang))}</p>'
+                 f'{nm_sources_html(kies["sources"])}</section>')
+    return "\n".join(parts)
+
+
 # --------------------------------------------------------- "Koningshuis"
 def kh_badge(status, lang):
     """Statuslabel van de laag 'Koningshuis', letterlijk uit de dataset
@@ -4066,6 +4245,24 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .pie svg{width:180px;height:180px;flex:0 0 auto}
 .pie-legend{list-style:none;padding:0;margin:0}
 .pie-swatch{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px}
+.kies-subtitle{font-size:1.18rem;font-weight:600;color:var(--muted);margin:.2em 0 .8em}
+.kies-chart{margin:14px 0 20px}
+.kies-row{display:flex;align-items:center;gap:10px;margin:5px 0}
+.kies-name{flex:0 0 150px;font-weight:600;font-size:.92rem}
+.kies-track{flex:1;display:flex;background:#ececf0;border-radius:999px;height:18px;overflow:hidden}
+.kies-fill{display:block;height:100%}
+.kies-fill-votes{background:#8a8a8e}
+.kies-fill-own{background:var(--red)}
+.kies-fill-topup{background:var(--gold)}
+.kies-val{flex:0 0 auto;font-size:.9rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kies-sub{color:var(--muted);font-weight:400;font-size:.82rem}
+.kies-mini{font-size:.82rem;color:var(--muted);font-weight:400}
+.kies-group{margin:12px 0}
+.kies-group-name{font-weight:700;margin:0 0 2px}
+.kies-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin:4px 0 8px}
+.kies-dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}
+.kies-elected{color:#14532d;font-weight:700;font-size:.85rem}
+@media (max-width:760px){.kies-name{flex-basis:104px;font-size:.85rem}.kies-val{font-size:.82rem}}
 @media (max-width:760px){.header-in{flex-wrap:wrap;gap:8px 14px}.main-nav{order:3;flex:1 1 100%}.lang-switch{margin-left:auto}.portrait img{width:110px;height:136px}.portrait.monogram{width:110px;height:136px;font-size:2.1rem}section.package,section.cabinet,section.car,section.cumul,section.promises,section.controversies,section.fleet,section.cumul-overview{padding:18px}h1{font-size:1.7rem}.car-info{min-width:min(240px,100%)}.profile-title{min-width:min(260px,100%)}}
 @media (max-width:480px){.big-number{font-size:1.42rem}.cards{grid-template-columns:1fr}.pie svg{width:150px;height:150px}.wrap{padding:0 14px}}
 .shop-pick{background:var(--surface);border:1.5px dashed #c7c7cc;border-radius:14px;padding:9px 16px;margin:16px 0 -4px;font-size:.92rem}
@@ -4597,6 +4794,10 @@ def main():
                    build_bijverdiensten(lang), shop_script=True)
         write_page(lang, "burgerkant.html", t(lang, "citizen_title"), build_citizen(lang),
                    shop_script=True)
+        if KIES:
+            write_page(lang, "ons-kiessysteem.html", t(lang, "nav_kiessysteem"),
+                       build_kiessysteem(lang),
+                       description=pick(KIES["subtitle"], lang))
         write_page(lang, "na-het-mandaat.html", t(lang, "nav_after_mandate"), build_after_mandate(lang),
                    shop_script=True)
         write_page(lang, "koningshuis.html", t(lang, "nav_royal"), build_royal_overview(lang),

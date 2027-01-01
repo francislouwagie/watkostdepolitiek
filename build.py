@@ -1934,27 +1934,55 @@ def layout(lang, path_in_lang, title, body, description="", shop_script=False, b
     full = LANG_PREFIX[lang] + path_in_lang
     css = rel_href(full, "assets/style.css")
     active = active_section(path_in_lang)
-    nav = [
-        ("index.html", "home", t(lang, "nav_home")),
-        ("regeringen/federaal.html", "governments", t(lang, "nav_governments")),
-        ("regeringen/kamer.html", "kamer", t(lang, "nav_kamer")),
-        ("regeringen/vlaamsparlement.html", "vlaamsparlement", t(lang, "nav_vlaamsparlement")),
-        ("koningshuis.html", "royal", t(lang, "nav_royal")),
-        ("partijfinanciering.html", "partyfunding", t(lang, "nav_partyfunding")),
-        ("geld.html", "geld", t(lang, "nav_geld")),
-        ("burgemeesters.html", "mayors", t(lang, "nav_mayors")),
-        ("totaaloverzicht.html", "totals", t(lang, "nav_totals")),
-        ("bijverdiensten.html", "bijverdiensten", t(lang, "nav_bijverdiensten")),
-        ("beloftes.html", "promises", t(lang, "nav_promises")),
-        ("burgerkant.html", "citizen", t(lang, "nav_citizen")),
-        ("ons-kiessysteem.html", "kiessysteem", t(lang, "nav_kiessysteem")),
-        ("na-het-mandaat.html", "aftermandate", t(lang, "nav_after_mandate")),
-        ("methodologie.html", "methodology", t(lang, "nav_methodology")),
+    # Hoofdnavigatie gegroepeerd in hoofdstukken met CSS-only uitklapmenu's
+    # (details/summary, geen JavaScript nodig), beslist 1 jan 2027 omdat de
+    # platte rij van 15 tabbladen te lang werd. Elk vroeger navigatie-item
+    # zit in precies één hoofdstuk; geen enkele link is verwijderd.
+    # Structuur: (hoofdstuklabel of None voor een directe link, items),
+    # met per item (href, sectiesleutel, label).
+    nav_groups = [
+        (None, [("index.html", "home", t(lang, "nav_home"))]),
+        (t(lang, "nav_ch_governments"), [
+            ("regeringen/federaal.html", "governments", t(lang, "nav_all_governments")),
+            ("burgemeesters.html", "mayors", t(lang, "nav_mayors")),
+            ("koningshuis.html", "royal", t(lang, "nav_royal")),
+            ("na-het-mandaat.html", "aftermandate", t(lang, "nav_after_mandate")),
+        ]),
+        (t(lang, "nav_ch_parliaments"), [
+            ("regeringen/kamer.html", "kamer", t(lang, "nav_kamer")),
+            ("regeringen/vlaamsparlement.html", "vlaamsparlement", t(lang, "nav_vlaamsparlement")),
+        ]),
+        (t(lang, "nav_ch_money"), [
+            ("geld.html", "geld", t(lang, "nav_geld")),
+            ("totaaloverzicht.html", "totals", t(lang, "nav_totals")),
+            ("bijverdiensten.html", "bijverdiensten", t(lang, "nav_bijverdiensten")),
+            ("partijfinanciering.html", "partyfunding", t(lang, "nav_partyfunding")),
+        ]),
+        (t(lang, "nav_ch_system"), [
+            ("ons-kiessysteem.html", "kiessysteem", t(lang, "nav_kiessysteem")),
+            ("beloftes.html", "promises", t(lang, "nav_promises")),
+            ("methodologie.html", "methodology", t(lang, "nav_methodology")),
+        ]),
+        (None, [("burgerkant.html", "citizen", t(lang, "nav_citizen"))]),
     ]
-    nav_html = "".join(
-        f'<a class="nav-link{" active" if key == active else ""}" '
-        f'href="{rel_href(full, LANG_PREFIX[lang] + href)}">{esc(label)}</a>'
-        for href, key, label in nav)
+
+    def nav_link(href, key, label):
+        return (f'<a class="nav-link{" active" if key == active else ""}" '
+                f'href="{rel_href(full, LANG_PREFIX[lang] + href)}">{esc(label)}</a>')
+
+    nav_parts = []
+    for chapter, items in nav_groups:
+        if chapter is None:
+            nav_parts.append(nav_link(*items[0]))
+            continue
+        chapter_active = any(key == active for _, key, _ in items)
+        links = "".join(nav_link(href, key, label) for href, key, label in items)
+        nav_parts.append(
+            f'<details class="nav-group">'
+            f'<summary class="nav-link nav-summary{" active" if chapter_active else ""}">'
+            f'{esc(chapter)}</summary>'
+            f'<div class="nav-panel">{links}</div></details>')
+    nav_html = "".join(nav_parts)
     switcher = "".join(
         f'<a class="lang-link{" active" if l2 == lang else ""}" '
         f'href="{rel_href(full, LANG_PREFIX[l2] + path_in_lang)}">{LANG_NAME[l2]}</a>'
@@ -3589,19 +3617,19 @@ def _kies_row(label_html, track_inner, value_html):
 
 def kies_seats_chart(lang):
     """Balkjes met de zetels per partij in de Kamer na de verkiezingen
-    van 9 juni 2024, in de partijkkleuren uit data/parties.json."""
+    van 9 juni 2024. Kleurregeling van deze pagina (beslist 1 jan 2027):
+    zetels altijd rood, stemmen altijd zwart, geel als accent."""
     res = KIES["results2024"]
     labels = KIES["chart_labels"]
     max_seats = max(r["seats"] for r in res["rows"])
     out = ['<div class="kies-chart">']
     for r in res["rows"]:
-        color = party_info(r["key"])["color"]
         w = r["seats"] / max_seats * 100
         val = (f'{r["seats"]} {esc(labels["seats"][lang])} · '
                f'{fmt_num(r["votes"])} {esc(labels["votes"][lang])}')
         out.append(_kies_row(
             esc(r["party"]),
-            f'<span class="kies-fill" style="width:{w:.1f}%;background:{esc(color)}"></span>',
+            f'<span class="kies-fill" style="width:{w:.1f}%;background:var(--red)"></span>',
             val))
     out.append("</div>")
     return "\n".join(out)
@@ -3609,7 +3637,7 @@ def kies_seats_chart(lang):
 
 def kies_compare_chart(lang):
     """Per partij twee balkjes op één schaal: het aandeel in de stemmen
-    (grijs) en het aandeel in de zetels (partijkleur), voor de zes
+    (zwart) en het aandeel in de zetels (rood), voor de zes
     partijen met de meeste stemmen in 2024."""
     res = KIES["results2024"]
     labels = KIES["chart_labels"]
@@ -3618,7 +3646,6 @@ def kies_compare_chart(lang):
     maxv = max(r["vote_pct"] for r in sel)
     out = ['<div class="kies-chart">']
     for r in sel:
-        color = party_info(r["key"])["color"]
         seat_pct = r["seats"] / res["total_seats"] * 100
         out.append(f'<div class="kies-group"><p class="kies-group-name">{esc(r["party"])}</p>')
         out.append(_kies_row(
@@ -3627,7 +3654,7 @@ def kies_compare_chart(lang):
             _kies_pct(r["vote_pct"], lang)))
         out.append(_kies_row(
             f'<span class="kies-mini">{esc(labels["seats"][lang])}</span>',
-            f'<span class="kies-fill" style="width:{seat_pct / maxv * 100:.1f}%;background:{esc(color)}"></span>',
+            f'<span class="kies-fill" style="width:{seat_pct / maxv * 100:.1f}%;background:var(--red)"></span>',
             _kies_pct(seat_pct, lang, 1)))
         out.append("</div>")
     out.append("</div>")
@@ -3636,7 +3663,7 @@ def kies_compare_chart(lang):
 
 def kies_uk_chart(lang):
     """Vergelijkingsbalk Verenigd Koninkrijk 2024: het stemmenaandeel
-    van Labour (grijs) tegenover haar zetelaandeel (Labour-rood)."""
+    van Labour (zwart) tegenover haar zetelaandeel (rood)."""
     uk = KIES["uk2024"]
     labels = KIES["chart_labels"]
     out = [f'<div class="kies-chart"><div class="kies-group">'
@@ -3647,7 +3674,7 @@ def kies_uk_chart(lang):
         _kies_pct(uk["vote_pct"], lang, 1)))
     out.append(_kies_row(
         f'<span class="kies-mini">{esc(labels["seats"][lang])}</span>',
-        f'<span class="kies-fill" style="width:{uk["seat_pct"]:.1f}%;background:{esc(uk["color"])}"></span>',
+        f'<span class="kies-fill" style="width:{uk["seat_pct"]:.1f}%;background:var(--red)"></span>',
         f'{_kies_pct(uk["seat_pct"], lang, 1)} · {uk["seats"]} '
         f'{esc(labels["seats"][lang])}'))
     out.append("</div></div>")
@@ -3675,8 +3702,8 @@ def kies_example_own_chart(lang):
 def kies_example_total_chart(lang):
     """Verzonnen voorbeeld, stap 2: de eindstand na de devolutieve
     verdeling van de helft van de lijststemmen. Gestapelde balkjes:
-    eigen voorkeurstemmen (rood) plus de aanvulling uit de
-    lijststemmen (goud), gerangschikt van hoog naar laag."""
+    eigen voorkeurstemmen (zwart) plus de aanvulling uit de
+    lijststemmen (rood), gerangschikt van hoog naar laag."""
     ex = KIES["example"]
     labels = KIES["chart_labels"]
     ranked = sorted(ex["candidates"], key=lambda c: -(c["own"] + c["topup"]))
@@ -4061,11 +4088,18 @@ a{color:var(--red)}
 .header-in{display:flex;align-items:center;gap:18px;padding-top:10px;padding-bottom:10px}
 .brand{font-size:1.18rem;font-weight:800;letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
 .brand-red{color:var(--red)}
-.main-nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.main-nav::-webkit-scrollbar{display:none}
+.main-nav{display:flex;gap:2px;align-items:flex-start;flex-wrap:wrap}
 .nav-link{padding:7px 13px;border-radius:999px;color:var(--ink);text-decoration:none;font-size:.92rem;white-space:nowrap}
 .nav-link:hover{background:#ececf0}
 .nav-link.active{background:var(--ink);color:#fff;font-weight:600}
+.nav-group{position:relative}
+.nav-group summary{list-style:none;cursor:pointer}
+.nav-group summary::-webkit-details-marker{display:none}
+.nav-summary::after{content:"▾";margin-left:5px;font-size:.72em;color:var(--muted)}
+.nav-summary.active::after{color:#fff}
+.nav-panel{position:absolute;top:calc(100% + 8px);left:0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-lg);padding:6px;min-width:240px;max-width:86vw;display:flex;flex-direction:column;gap:2px;z-index:60}
+.nav-panel .nav-link{border-radius:10px}
+.nav-group:last-of-type .nav-panel{left:auto;right:0}
 .lang-switch{margin-left:auto;display:flex;gap:2px}
 .lang-link{padding:5px 9px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:.82rem;font-weight:600}
 .lang-link:hover{background:#ececf0}
@@ -4246,14 +4280,14 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .pie-legend{list-style:none;padding:0;margin:0}
 .pie-swatch{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px}
 .kies-subtitle{font-size:1.18rem;font-weight:600;color:var(--muted);margin:.2em 0 .8em}
-.kies-chart{margin:14px 0 20px}
+.kies-chart{margin:14px 0 20px;border-bottom:3px solid var(--yellow);padding-bottom:12px}
 .kies-row{display:flex;align-items:center;gap:10px;margin:5px 0}
 .kies-name{flex:0 0 150px;font-weight:600;font-size:.92rem}
 .kies-track{flex:1;display:flex;background:#ececf0;border-radius:999px;height:18px;overflow:hidden}
 .kies-fill{display:block;height:100%}
-.kies-fill-votes{background:#8a8a8e}
-.kies-fill-own{background:var(--red)}
-.kies-fill-topup{background:var(--gold)}
+.kies-fill-votes{background:#111}
+.kies-fill-own{background:#111}
+.kies-fill-topup{background:var(--red)}
 .kies-val{flex:0 0 auto;font-size:.9rem;font-variant-numeric:tabular-nums;white-space:nowrap}
 .kies-sub{color:var(--muted);font-weight:400;font-size:.82rem}
 .kies-mini{font-size:.82rem;color:var(--muted);font-weight:400}
@@ -4261,7 +4295,7 @@ blockquote{border-left:3px solid var(--red);margin:12px 0;padding:6px 16px;backg
 .kies-group-name{font-weight:700;margin:0 0 2px}
 .kies-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin:4px 0 8px}
 .kies-dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px}
-.kies-elected{color:#14532d;font-weight:700;font-size:.85rem}
+.kies-elected{color:var(--gold);font-weight:700;font-size:.85rem}
 @media (max-width:760px){.kies-name{flex-basis:104px;font-size:.85rem}.kies-val{font-size:.82rem}}
 @media (max-width:760px){.header-in{flex-wrap:wrap;gap:8px 14px}.main-nav{order:3;flex:1 1 100%}.lang-switch{margin-left:auto}.portrait img{width:110px;height:136px}.portrait.monogram{width:110px;height:136px;font-size:2.1rem}section.package,section.cabinet,section.car,section.cumul,section.promises,section.controversies,section.fleet,section.cumul-overview{padding:18px}h1{font-size:1.7rem}.car-info{min-width:min(240px,100%)}.profile-title{min-width:min(260px,100%)}}
 @media (max-width:480px){.big-number{font-size:1.42rem}.cards{grid-template-columns:1fr}.pie svg{width:150px;height:150px}.wrap{padding:0 14px}}

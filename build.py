@@ -1934,10 +1934,13 @@ def layout(lang, path_in_lang, title, body, description="", shop_script=False, b
     full = LANG_PREFIX[lang] + path_in_lang
     css = rel_href(full, "assets/style.css")
     active = active_section(path_in_lang)
-    # Hoofdnavigatie gegroepeerd in hoofdstukken met CSS-only uitklapmenu's
-    # (details/summary, geen JavaScript nodig), beslist 1 jan 2027 omdat de
-    # platte rij van 15 tabbladen te lang werd. Elk vroeger navigatie-item
-    # zit in precies één hoofdstuk; geen enkele link is verwijderd.
+    # Hoofdnavigatie gegroepeerd in hoofdstukken met uitklapmenu's
+    # (details/summary), beslist 1 jan 2027 omdat de platte rij van 15
+    # tabbladen te lang werd. Elk vroeger navigatie-item zit in precies
+    # één hoofdstuk; geen enkele link is verwijderd. De panelen hangen
+    # sinds 2 jan 2027 aan de navigatiebalk zelf (volle breedte, recht
+    # eronder) in plaats van aan hun eigen knop, en nav.js zorgt dat er
+    # maar één paneel tegelijk openstaat.
     # Structuur: (hoofdstuklabel of None voor een directe link, items),
     # met per item (href, sectiesleutel, label).
     nav_groups = [
@@ -3611,7 +3614,7 @@ def _kies_pct(v, lang, dec=2):
 
 def _kies_row(label_html, track_inner, value_html):
     return (f'<div class="kies-row"><span class="kies-name">{label_html}</span>'
-            f'<span class="kies-track">{track_inner}</span>'
+            f'<div class="kies-track">{track_inner}</div>'
             f'<span class="kies-val">{value_html}</span></div>')
 
 
@@ -3629,7 +3632,7 @@ def kies_seats_chart(lang):
                f'{fmt_num(r["votes"])} {esc(labels["votes"][lang])}')
         out.append(_kies_row(
             esc(r["party"]),
-            f'<span class="kies-fill" style="width:{w:.1f}%;background:var(--red)"></span>',
+            f'<div class="kies-fill" style="width:{w:.1f}%;background:var(--red)"></div>',
             val))
     out.append("</div>")
     return "\n".join(out)
@@ -3650,11 +3653,11 @@ def kies_compare_chart(lang):
         out.append(f'<div class="kies-group"><p class="kies-group-name">{esc(r["party"])}</p>')
         out.append(_kies_row(
             f'<span class="kies-mini">{esc(labels["votes"][lang])}</span>',
-            f'<span class="kies-fill kies-fill-votes" style="width:{r["vote_pct"] / maxv * 100:.1f}%"></span>',
+            f'<div class="kies-fill kies-fill-votes" style="width:{r["vote_pct"] / maxv * 100:.1f}%"></div>',
             _kies_pct(r["vote_pct"], lang)))
         out.append(_kies_row(
             f'<span class="kies-mini">{esc(labels["seats"][lang])}</span>',
-            f'<span class="kies-fill" style="width:{seat_pct / maxv * 100:.1f}%;background:var(--red)"></span>',
+            f'<div class="kies-fill" style="width:{seat_pct / maxv * 100:.1f}%;background:var(--red)"></div>',
             _kies_pct(seat_pct, lang, 1)))
         out.append("</div>")
     out.append("</div>")
@@ -3670,11 +3673,11 @@ def kies_uk_chart(lang):
            f'<p class="kies-group-name">{esc(uk["party"])}</p>']
     out.append(_kies_row(
         f'<span class="kies-mini">{esc(labels["votes"][lang])}</span>',
-        f'<span class="kies-fill kies-fill-votes" style="width:{uk["vote_pct"]:.1f}%"></span>',
+        f'<div class="kies-fill kies-fill-votes" style="width:{uk["vote_pct"]:.1f}%"></div>',
         _kies_pct(uk["vote_pct"], lang, 1)))
     out.append(_kies_row(
         f'<span class="kies-mini">{esc(labels["seats"][lang])}</span>',
-        f'<span class="kies-fill" style="width:{uk["seat_pct"]:.1f}%;background:var(--red)"></span>',
+        f'<div class="kies-fill" style="width:{uk["seat_pct"]:.1f}%;background:var(--red)"></div>',
         f'{_kies_pct(uk["seat_pct"], lang, 1)} · {uk["seats"]} '
         f'{esc(labels["seats"][lang])}'))
     out.append("</div></div>")
@@ -3693,7 +3696,7 @@ def kies_example_own_chart(lang):
                 f'{esc(labels["place"][lang].format(n=c["place"]))}</span>')
         out.append(_kies_row(
             name,
-            f'<span class="kies-fill kies-fill-own" style="width:{c["own"] / maxv * 100:.1f}%"></span>',
+            f'<div class="kies-fill kies-fill-own" style="width:{c["own"] / maxv * 100:.1f}%"></div>',
             fmt_num(c["own"])))
     out.append("</div>")
     return "\n".join(out)
@@ -3715,10 +3718,10 @@ def kies_example_total_chart(lang):
            "</p>"]
     for c in ranked:
         total = c["own"] + c["topup"]
-        fills = (f'<span class="kies-fill kies-fill-own" style="width:{c["own"] / maxv * 100:.1f}%"></span>')
+        fills = (f'<div class="kies-fill kies-fill-own" style="width:{c["own"] / maxv * 100:.1f}%"></div>')
         if c["topup"]:
-            fills += (f'<span class="kies-fill kies-fill-topup" '
-                      f'style="width:{c["topup"] / maxv * 100:.1f}%"></span>')
+            fills += (f'<div class="kies-fill kies-fill-topup" '
+                      f'style="width:{c["topup"] / maxv * 100:.1f}%"></div>')
         badge = (f' <span class="kies-elected">✓ {esc(labels["elected"][lang])}</span>'
                  if c["elected"] else
                  f' <span class="kies-sub">{esc(labels["not_elected"][lang])}</span>')
@@ -4088,18 +4091,17 @@ a{color:var(--red)}
 .header-in{display:flex;align-items:center;gap:18px;padding-top:10px;padding-bottom:10px}
 .brand{font-size:1.18rem;font-weight:800;letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
 .brand-red{color:var(--red)}
-.main-nav{display:flex;gap:2px;align-items:flex-start;flex-wrap:wrap}
+.main-nav{display:flex;gap:2px;align-items:flex-start;flex-wrap:wrap;position:relative}
 .nav-link{padding:7px 13px;border-radius:999px;color:var(--ink);text-decoration:none;font-size:.92rem;white-space:nowrap}
 .nav-link:hover{background:#ececf0}
 .nav-link.active{background:var(--ink);color:#fff;font-weight:600}
-.nav-group{position:relative}
+.nav-group{position:static}
 .nav-group summary{list-style:none;cursor:pointer}
 .nav-group summary::-webkit-details-marker{display:none}
 .nav-summary::after{content:"▾";margin-left:5px;font-size:.72em;color:var(--muted)}
 .nav-summary.active::after{color:#fff}
-.nav-panel{position:absolute;top:calc(100% + 8px);left:0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-lg);padding:6px;min-width:240px;max-width:86vw;display:flex;flex-direction:column;gap:2px;z-index:60}
+.nav-panel{position:absolute;top:calc(100% + 8px);left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-lg);padding:6px;display:flex;flex-direction:column;gap:2px;z-index:60}
 .nav-panel .nav-link{border-radius:10px}
-.nav-group:last-of-type .nav-panel{left:auto;right:0}
 .lang-switch{margin-left:auto;display:flex;gap:2px}
 .lang-link{padding:5px 9px;border-radius:999px;color:var(--muted);text-decoration:none;font-size:.82rem;font-weight:600}
 .lang-link:hover{background:#ececf0}
